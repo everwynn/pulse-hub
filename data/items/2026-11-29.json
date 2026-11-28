@@ -1,0 +1,43 @@
+[
+  {
+    "id": "b3ddafaff7183600",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Insider Trades: Palantir, Walmart, Home Depot among notable names",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677103-insider-trades-palantir-walmart-home-depot-among-notable-names?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677103-insider-trades-palantir-walmart-home-depot-among-notable-names?feed_item_type=news",
+    "publishedAt": "2026-11-28T16:03:28.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "o",
+      "hd",
+      "cvx",
+      "wmt",
+      "exe",
+      "wmb"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "insidertradespalantirwalmarthomedepotamongnotablenames"
+  },
+  {
+    "id": "6e8c08d59bd72d86",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
+    "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads…",
+    "url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-28T16:00:00.000Z",
+    "fetchedAt": "2026-11-26T08:12:44.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "wearelivinginperiloustimesifnvidiaceojensenhuangdictatesyour401kbalance"
+  }
+]

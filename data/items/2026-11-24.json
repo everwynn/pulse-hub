@@ -1462,8 +1462,8 @@
       "Python"
     ],
     "signals": {
-      "stars": 3017,
-      "forks": 657
+      "stars": 3181,
+      "forks": 683
     },
     "lang": "en",
     "weight": 90,
@@ -1570,7 +1570,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "Marvisak/VIctory",
-    "summary": "An attempt at running GTA VI on PC · Rust · ★ 13893",
+    "summary": "An attempt at running GTA VI on PC · Rust · ★ 14063",
     "url": "https://github.com/Marvisak/VIctory",
     "canonicalUrl": "https://github.com/Marvisak/VIctory",
     "publishedAt": "2026-11-23T21:47:25.000Z",
@@ -1579,8 +1579,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 13893,
-      "forks": 2415
+      "stars": 14063,
+      "forks": 2476
     },
     "lang": "en",
     "weight": 90,

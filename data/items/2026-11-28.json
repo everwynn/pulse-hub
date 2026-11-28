@@ -1,5 +1,613 @@
 [
   {
+    "id": "d952c096ca168aa6",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Black Friday online sales hit $13.1B, topping estimates: Adobe Analytics",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677120-black-friday-online-sales-hit-131b-topping-estimates?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677120-black-friday-online-sales-hit-131b-topping-estimates?feed_item_type=news",
+    "publishedAt": "2026-11-28T15:48:57.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "amzn",
+      "wmt",
+      "tgt",
+      "cost",
+      "m",
+      "aapl"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "blackfridayonlinesaleshit131btoppingestimatesadobeanalytics"
+  },
+  {
+    "id": "5e64fdff0f9d6705",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "图书作者指控英伟达做种盗版电子书",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86020",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86020",
+    "publishedAt": "2026-11-28T15:37:07.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "图书作者指控英伟达做种盗版电子书"
+  },
+  {
+    "id": "3c8e6c8ac5bdefe6",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+    "summary": "“My wife stopped working outside the home in 1970.”",
+    "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-28T15:30:00.000Z",
+    "fetchedAt": "2026-11-24T09:50:52.947Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "ivebeenmarriedfor58yearsitsourmoneynothisandherswhydosomanycoupleskeeptheirfinancesseparate"
+  },
+  {
+    "id": "38944ff8f44083fb",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Notable tech headlines for the week: Nvidia, Dell, and CrowdStrike in focus",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677081-notable-tech-headlines-for-the-week-nvidia-dell-and-crowdstrike-in-focus?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677081-notable-tech-headlines-for-the-week-nvidia-dell-and-crowdstrike-in-focus?feed_item_type=news",
+    "publishedAt": "2026-11-28T15:05:34.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "xlk",
+      "crwv",
+      "panw",
+      "dell",
+      "crwd",
+      "zs"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "notabletechheadlinesfortheweeknvidiadellandcrowdstrikeinfocus"
+  },
+  {
+    "id": "3e761a6148d42b90",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86019",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86019",
+    "publishedAt": "2026-11-28T15:03:53.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "前沿ai实验室可能找到了rsa的弱点"
+  },
+  {
+    "id": "76f5ebf3c1cc7227",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Notable analyst calls this week: Nvidia, Micron and Texas Instruments among top picks",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677014-notable-analyst-calls-this-week-nvidia-micron-and-texas-instruments-among-top-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677014-notable-analyst-calls-this-week-nvidia-micron-and-texas-instruments-among-top-picks?feed_item_type=news",
+    "publishedAt": "2026-11-28T15:00:41.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "nvda",
+      "mu",
+      "txn",
+      "dg",
+      "mrvl"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "notableanalystcallsthisweeknvidiamicronandtexasinstrumentsamongtoppicks"
+  },
+  {
+    "id": "8b6516c28f970fca",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Brazilian stocks, Visa, Mastercard, Chaince Digital among gainers: week's financials wrap",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677106-brazilian-stocks-visa-mastercard-chaince-digital-among-gainers-weeks-financials-wrap?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677106-brazilian-stocks-visa-mastercard-chaince-digital-among-gainers-weeks-financials-wrap?feed_item_type=news",
+    "publishedAt": "2026-11-28T15:00:22.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "xlf",
+      "ma",
+      "gs",
+      "bbd",
+      "ms",
+      "wulf"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "brazilianstocksvisamastercardchaincedigitalamonggainersweeksfinancialswrap"
+  },
+  {
+    "id": "042f14aeab080a20",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+    "summary": "“Given my age, I never make a major new purchase without thinking about the futu…",
+    "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-28T15:00:00.000Z",
+    "fetchedAt": "2026-11-25T08:28:38.679Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "iminmy70sandbuyinganewbmwx1shouldiputmyonlysononthetitle"
+  },
+  {
+    "id": "84ddbdbff1f2c293",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "U.S. forces repelled drones at U.K. airbase this month: FT",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677118-us-forces-repelled-drones-uk-airbase-this-month?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677118-us-forces-repelled-drones-uk-airbase-this-month?feed_item_type=news",
+    "publishedAt": "2026-11-28T14:53:48.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "rcat",
+      "onds",
+      "avav",
+      "umac",
+      "dfen",
+      "jedi"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "usforcesrepelleddronesatukairbasethismonthft"
+  },
+  {
+    "id": "c539df436dcf8175",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Physics Breakthrough Simulator",
+    "summary": "",
+    "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+    "canonicalUrl": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+    "publishedAt": "2026-11-28T14:52:45.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 70,
+      "comments": 10
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "physicsbreakthroughsimulator"
+  },
+  {
+    "id": "c28a1dcb3d741cd2",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "200亿美元…史上最贵AI自媒体",
+    "summary": "这可能是有史以来，ROI（投资回报率）最高的个人博客。",
+    "url": "https://www.qbitai.com/2026/11/513577.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513577.html",
+    "publishedAt": "2026-11-28T14:38:56.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "资讯",
+      "AI",
+      "Anthropic"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "200亿美元史上最贵ai自媒体"
+  },
+  {
+    "id": "f54db6d1ba9fa244",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "谷歌Tibo亲授Gemini 4 Neon内部打开方式！第一步：删光旧规则",
+    "summary": "这两天转投Gemini的有福了！",
+    "url": "https://www.qbitai.com/2026/11/513555.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513555.html",
+    "publishedAt": "2026-11-28T14:29:15.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "资讯",
+      "Gemini"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "谷歌tibo亲授gemini4neon内部打开方式第一步删光旧规则"
+  },
+  {
+    "id": "9397bd218b7534e3",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "What’s the most tax-efficient way to donate to charity?",
+    "summary": "How to make your donations beneficial for both you and the recipient",
+    "url": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-28T14:27:00.000Z",
+    "fetchedAt": "2026-11-14T15:02:15.630Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "whatsthemosttaxefficientwaytodonatetocharity"
+  },
+  {
+    "id": "8f20fde034af7074",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开",
+    "summary": "国产芯片训千亿大模型，终于有人把施工图纸摊开了",
+    "url": "https://www.qbitai.com/2026/11/513535.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513535.html",
+    "publishedAt": "2026-11-28T14:12:50.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "资讯",
+      "中国电信",
+      "华为"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "刚刚8192张昇腾训出285b大模型权重开源32页训练手册全公开"
+  },
+  {
+    "id": "522996d585af4c40",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
+    "summary": "",
+    "url": "https://github.com/RiccardoSottini/AffrescoUI",
+    "canonicalUrl": "https://github.com/RiccardoSottini/AffrescoUI",
+    "publishedAt": "2026-11-28T14:09:39.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 37,
+      "comments": 34
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "whystopatemacsnativeappsyouoranaireprograminclojurewhiletheyrun"
+  },
+  {
+    "id": "fc493d79cb3e6add",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My husband secretly sends his ex-wife $1,500 a month after she lost her job. We have $2.4 million saved. Has he lied by omission?",
+    "summary": "“He explained that he wasn’t trying to hide the payment, but his former wife los…",
+    "url": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/my-husband-secretly-sends-his-ex-wife-1-500-a-month-after-she-lost-her-job-we-have-2-4-million-saved-has-he-lied-by-omission-ede1972a?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-28T14:01:00.000Z",
+    "fetchedAt": "2026-11-25T08:28:38.679Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "myhusbandsecretlysendshisexwife1500amonthaftershelostherjobwehave24millionsavedhasheliedbyomission"
+  },
+  {
+    "id": "86a7909a08753e6f",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "能在PC上启动的 Lisp machine 仅 7KB 还带个打方块",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86018",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86018",
+    "publishedAt": "2026-11-28T13:34:09.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "能在pc上启动的lispmachine仅7kb还带个打方块"
+  },
+  {
+    "id": "626e09af5b55086c",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+    "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+    "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-28T13:30:00.000Z",
+    "fetchedAt": "2026-11-26T08:12:44.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "ihatethatjensenhuangisbackatnvidiabutilovewhatitsdoneformy401kamiahypocrite"
+  },
+  {
+    "id": "adf507facbda4c24",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "美团每年砸百亿做AI，王兴不想只做外卖生意",
+    "summary": "外卖竞争降温后，美团的利润开始修复，AI投入也到了需要进一步检验成效的时候。",
+    "url": "https://www.tmtpost.com/8220970.html",
+    "canonicalUrl": "https://www.tmtpost.com/8220970.html",
+    "publishedAt": "2026-11-28T13:14:51.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "美团每年砸百亿做ai王兴不想只做外卖生意"
+  },
+  {
+    "id": "6c6d0b97a3ecbc3c",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+    "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rul…",
+    "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-28T13:00:00.000Z",
+    "fetchedAt": "2026-11-28T07:44:28.948Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "clearingoutmyparentshousewasalegalnightmarehowcanidownsizewithoutputtingmykidsthroughthesameordeal"
+  },
+  {
+    "id": "ec1dd3e7ef200eeb",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "美团Q3扭亏：利润回来了，但“边界”问题没有",
+    "summary": "美团Q3扭亏，利润修复下仍存长期增长待解问题。",
+    "url": "https://www.tmtpost.com/8220533.html",
+    "canonicalUrl": "https://www.tmtpost.com/8220533.html",
+    "publishedAt": "2026-11-28T12:59:21.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "美团q3扭亏利润回来了但边界问题没有"
+  },
+  {
+    "id": "5ed7141d18190207",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "资本泡沫破了，AI应用与中国公司的机会就来了",
+    "summary": "算力便宜了，机会轮到应用。",
+    "url": "https://www.tmtpost.com/8221264.html",
+    "canonicalUrl": "https://www.tmtpost.com/8221264.html",
+    "publishedAt": "2026-11-28T12:55:15.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "资本泡沫破了ai应用与中国公司的机会就来了"
+  },
+  {
+    "id": "1b47c0548f193461",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "每日优鲜消失后，我在小象超市买不到“对味”",
+    "summary": "生鲜赛道巨头收割，平价好货成为过往。",
+    "url": "https://www.tmtpost.com/8220757.html",
+    "canonicalUrl": "https://www.tmtpost.com/8220757.html",
+    "publishedAt": "2026-11-28T12:55:05.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "每日优鲜消失后我在小象超市买不到对味"
+  },
+  {
+    "id": "48e8f718ee0e4af5",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "xAI联创张国栋戴自航创业，90天搓出互联网时光机",
+    "summary": "这还只是热身",
+    "url": "https://www.qbitai.com/2026/11/513507.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513507.html",
+    "publishedAt": "2026-11-28T12:53:02.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "资讯",
+      "AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "xai联创张国栋戴自航创业90天搓出互联网时光机"
+  },
+  {
+    "id": "e43f52161c00da71",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: Luciole Mono – terminal font designed for legibility",
+    "summary": "",
+    "url": "https://scriptor-pro.github.io/luciole-mono/",
+    "canonicalUrl": "https://scriptor-pro.github.io/luciole-mono",
+    "publishedAt": "2026-11-28T12:50:15.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 90,
+      "comments": 34
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnluciolemonoterminalfontdesignedforlegibility"
+  },
+  {
+    "id": "8147cb854172219d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "最新：黎曼猜想证明通过独立验证！",
+    "summary": "六种检查全通过",
+    "url": "https://www.qbitai.com/2026/11/513484.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513484.html",
+    "publishedAt": "2026-11-28T12:42:37.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "资讯",
+      "AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "最新黎曼猜想证明通过独立验证"
+  },
+  {
+    "id": "962e1ce8a0388d80",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "有人进门就点名宁德时代，有人甩出5亿欧元清单，309家海外采购团挤爆深圳",
+    "summary": "光储充出海买家多极化，但各地采购逻辑分化，中国企业须匹配差异化能力而非仅追求订单量。",
+    "url": "https://www.tmtpost.com/8221377.html",
+    "canonicalUrl": "https://www.tmtpost.com/8221377.html",
+    "publishedAt": "2026-11-28T12:40:28.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "有人进门就点名宁德时代有人甩出5亿欧元清单309家海外采购团挤爆深圳"
+  },
+  {
+    "id": "015af231ef76db0f",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "AI短剧，正把游戏踹下吸金王座",
+    "summary": "游戏这门年入三千亿的爽感生意，面临着被AI短剧高效绞杀的局面。",
+    "url": "https://www.tmtpost.com/8221355.html",
+    "canonicalUrl": "https://www.tmtpost.com/8221355.html",
+    "publishedAt": "2026-11-28T12:40:24.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "ai短剧正把游戏踹下吸金王座"
+  },
+  {
+    "id": "8aca5e3105d76b03",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "These tech stocks may let you play defense without giving up on AI",
+    "summary": "Amphenol, CDW, Sensata Technologies and TE Connectivity stood out when an Everco…",
+    "url": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-28T12:30:00.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thesetechstocksmayletyouplaydefensewithoutgivinguponai"
+  },
+  {
+    "id": "43473a336e880532",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "用Claude证明黎曼猜想的90后数学家，收到了致命威胁",
+    "summary": "为了证明黎曼猜想，他已经准备了十几年",
+    "url": "https://www.qbitai.com/2026/11/513463.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513463.html",
+    "publishedAt": "2026-11-28T12:25:48.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "资讯",
+      "AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "用claude证明黎曼猜想的90后数学家收到了致命威胁"
+  },
+  {
+    "id": "99dac620452a0bea",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "科学家用海鸟监视关闭 AIS 信号的船只",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86016",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86016",
+    "publishedAt": "2026-11-28T12:14:46.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "科学家用海鸟监视关闭ais信号的船只"
+  },
+  {
     "id": "8ca7901ce7c3431d",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -17,6 +625,72 @@
     "titleKey": "技术没有按时改变世界但有些事正在发生与werner聊2027技术趋势的一小时"
   },
   {
+    "id": "bd0f3afb62493de7",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "summary": "",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "canonicalUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+    "publishedAt": "2026-11-28T11:57:04.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 128,
+      "comments": 40
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "ggufllmmodelswithhiddenmalwareonhuggingfacereached2400victims"
+  },
+  {
+    "id": "16a44f45e2ee39d7",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Audible removes download option for purchased audiobooks",
+    "summary": "",
+    "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "canonicalUrl": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "publishedAt": "2026-11-28T11:51:27.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 380,
+      "comments": 169
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "audibleremovesdownloadoptionforpurchasedaudiobooks"
+  },
+  {
+    "id": "a6fe371ad7b71cc7",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Farewell",
+    "summary": "",
+    "url": "https://github.com/p-e-w/heretic/issues/601",
+    "canonicalUrl": "https://github.com/p-e-w/heretic/issues/601",
+    "publishedAt": "2026-11-28T11:42:26.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 722,
+      "comments": 310
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "farewell"
+  },
+  {
     "id": "ae0a90a8672de32e",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -32,6 +706,28 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "十年谷歌更新sre著作拥抱ai时代"
+  },
+  {
+    "id": "252708889dba1748",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Claude Code sabotage: preliminary benchmarking",
+    "summary": "",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "canonicalUrl": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "publishedAt": "2026-11-28T10:37:40.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 436,
+      "comments": 145
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "claudecodesabotagepreliminarybenchmarking"
   },
   {
     "id": "acd791d846c511cb",
@@ -68,6 +764,49 @@
     "titleKey": "netflix将gpu可靠性视为分布式系统的问题"
   },
   {
+    "id": "fc9ebc10762b72da",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Diablo II",
+    "summary": "",
+    "url": "https://www.filfre.net/2026/11/diablo-ii/",
+    "canonicalUrl": "https://www.filfre.net/2026/11/diablo-ii",
+    "publishedAt": "2026-11-28T09:54:19.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 123,
+      "comments": 52
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "diabloii"
+  },
+  {
+    "id": "861c0eeaa70615d4",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "指纹浏览器这个词是什么时候开始出现的? 好奇怪的叫法",
+    "summary": "正常不应该是叫反指纹或者反追踪, 或者什么隔离之类的吗?",
+    "url": "https://www.v2ex.com/t/1260584",
+    "canonicalUrl": "https://www.v2ex.com/t/1260584",
+    "publishedAt": "2026-11-28T08:41:57.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 27
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "指纹浏览器这个词是什么时候开始出现的好奇怪的叫法"
+  },
+  {
     "id": "bf98a40826fa53d6",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -83,6 +822,27 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "谷歌发布新一代tpu开发者真正重要的不是芯片"
+  },
+  {
+    "id": "c8d94ba36455eacf",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Antigravity 被封号了",
+    "summary": "今天使用 Antigravity 的时候突然报 This service has been disabled in this account for viola…",
+    "url": "https://www.v2ex.com/t/1260571",
+    "canonicalUrl": "https://www.v2ex.com/t/1260571",
+    "publishedAt": "2026-11-28T07:32:04.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 51
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "antigravity被封号了"
   },
   {
     "id": "2f0d164a176cd900",
@@ -125,6 +885,49 @@
     "titleKey": "蔚来开始用ai改造自己这笔经济账怎么算"
   },
   {
+    "id": "ff0496382caf5330",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "作为一名普通程序员，好像看不到未来了",
+    "summary": "转行过来的，在小公司蹲了 4 年。",
+    "url": "https://www.v2ex.com/t/1260547",
+    "canonicalUrl": "https://www.v2ex.com/t/1260547",
+    "publishedAt": "2026-11-28T05:14:33.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 27
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "作为一名普通程序员好像看不到未来了"
+  },
+  {
+    "id": "8d5066d2bcf0aec8",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Knuth: Moratorium on Error Reports",
+    "summary": "",
+    "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+    "canonicalUrl": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+    "publishedAt": "2026-11-28T03:49:21.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 321,
+      "comments": 161
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "knuthmoratoriumonerrorreports"
+  },
+  {
     "id": "4d6e141c1a5d7780",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -139,8 +942,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 180,
-      "comments": 26
+      "points": 488,
+      "comments": 131
     },
     "lang": "en",
     "weight": 92,
@@ -266,6 +1069,69 @@
     "titleKey": "有了ai之后开发越来越容易推广却越来越难"
   },
   {
+    "id": "13651d7ff09f7cd5",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "译哥 Poly：Mac 本机把视频换成另一种语言，并用原片音色配音（v 站用户送 10 个买断码）",
+    "summary": "我平时做视频，经常要把一条视频换成另一种语言：要么把中文视频发到海外，要么把生肉英文教程转成中文看。",
+    "url": "https://www.v2ex.com/t/1260512",
+    "canonicalUrl": "https://www.v2ex.com/t/1260512",
+    "publishedAt": "2026-11-28T02:13:30.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 29
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "译哥polymac本机把视频换成另一种语言并用原片音色配音v站用户送10个买断码"
+  },
+  {
+    "id": "c31f11dc131b5e24",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "用闪极充电头充电导致 MacBook Pro 损坏",
+    "summary": "有一段时间持续用闪极充电头给 M 芯片的 MacBook Pro 充电，有一天电脑突然黑屏断电，然后再也无法开机，用原装磁吸充电也没反应了。",
+    "url": "https://www.v2ex.com/t/1260509",
+    "canonicalUrl": "https://www.v2ex.com/t/1260509",
+    "publishedAt": "2026-11-28T01:57:33.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "MacBook Pro"
+    ],
+    "signals": {
+      "replies": 33
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "用闪极充电头充电导致macbookpro损坏"
+  },
+  {
+    "id": "89c790ddae8cc188",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "各位还会买 JetBrains 全家桶吗",
+    "summary": "JetBrains 中国地区官网 在 12 月 12 日之前全系列半价，各位这次还会续费吗。",
+    "url": "https://www.v2ex.com/t/1260504",
+    "canonicalUrl": "https://www.v2ex.com/t/1260504",
+    "publishedAt": "2026-11-28T01:49:38.000Z",
+    "fetchedAt": "2026-11-28T16:51:47.018Z",
+    "tags": [
+      "JetBrains"
+    ],
+    "signals": {
+      "replies": 31
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "各位还会买jetbrains全家桶吗"
+  },
+  {
     "id": "039c424c96ab6768",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -280,7 +1146,7 @@
       "Google"
     ],
     "signals": {
-      "replies": 32
+      "replies": 41
     },
     "lang": "zh",
     "weight": 55,
@@ -298,65 +1164,14 @@
     "publishedAt": "2026-11-28T00:53:32.000Z",
     "fetchedAt": "2026-11-28T07:44:28.948Z",
     "tags": [
-      "问与答"
+      "NVIDIA"
     ],
     "signals": {
-      "replies": 23
+      "replies": 40
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "按照nvidia的迭代速度是不是现在投入买算力越狠的后面淘汰的越快"
-  },
-  {
-    "id": "042f14aeab080a20",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-    "summary": "“Given my age, I never make a major new purchase without thinking about the futu…",
-    "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-28T00:00:00.000Z",
-    "fetchedAt": "2026-11-25T08:28:38.679Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "iminmy70sandbuyinganewbmwx1shouldiputmyonlysononthetitle"
-  },
-  {
-    "id": "626e09af5b55086c",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-    "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
-    "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-27T23:30:00.000Z",
-    "fetchedAt": "2026-11-26T08:12:44.201Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "ihatethatjensenhuangisbackatnvidiabutilovewhatitsdoneformy401kamiahypocrite"
-  },
-  {
-    "id": "6c6d0b97a3ecbc3c",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-    "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rul…",
-    "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-27T23:15:00.000Z",
-    "fetchedAt": "2026-11-28T07:44:28.948Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "clearingoutmyparentshousewasalegalnightmarehowcanidownsizewithoutputtingmykidsthroughthesameordeal"
   },
   {
     "id": "82f1edecd2215fb1",
@@ -373,8 +1188,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 319,
-      "comments": 133
+      "points": 521,
+      "comments": 183
     },
     "lang": "en",
     "weight": 92,

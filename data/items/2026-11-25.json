@@ -68,8 +68,8 @@
       "agents"
     ],
     "signals": {
-      "reactions": 110,
-      "comments": 63
+      "reactions": 111,
+      "comments": 64
     },
     "lang": "en",
     "weight": 60,
@@ -222,8 +222,8 @@
       "career"
     ],
     "signals": {
-      "reactions": 105,
-      "comments": 43
+      "reactions": 107,
+      "comments": 47
     },
     "lang": "en",
     "weight": 60,
@@ -351,8 +351,8 @@
       "codex"
     ],
     "signals": {
-      "stars": 2495,
-      "forks": 395
+      "stars": 2824,
+      "forks": 433
     },
     "lang": "en",
     "weight": 90,
@@ -489,8 +489,8 @@
       "mentalhealth"
     ],
     "signals": {
-      "reactions": 155,
-      "comments": 99
+      "reactions": 166,
+      "comments": 100
     },
     "lang": "en",
     "weight": 60,
@@ -747,8 +747,8 @@
       "machine-learning"
     ],
     "signals": {
-      "stars": 2381,
-      "forks": 364
+      "stars": 2674,
+      "forks": 409
     },
     "lang": "en",
     "weight": 90,
@@ -1688,8 +1688,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 42,
-      "comments": 2
+      "points": 233,
+      "comments": 29
     },
     "lang": "en",
     "weight": 92,
@@ -1710,8 +1710,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 3366,
-      "forks": 1015
+      "stars": 3379,
+      "forks": 1014
     },
     "lang": "en",
     "weight": 90,

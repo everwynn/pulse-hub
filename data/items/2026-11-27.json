@@ -190,8 +190,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 86,
-      "comments": 43
+      "reactions": 90,
+      "comments": 46
     },
     "lang": "en",
     "weight": 60,
@@ -1523,23 +1523,6 @@
     "titleKey": "网传hysteria的多名代码贡献者已经被抓"
   },
   {
-    "id": "3c8e6c8ac5bdefe6",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-    "summary": "“My wife stopped working outside the home in 1970.”",
-    "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-27T01:00:00.000Z",
-    "fetchedAt": "2026-11-24T09:50:52.947Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "ivebeenmarriedfor58yearsitsourmoneynothisandherswhydosomanycoupleskeeptheirfinancesseparate"
-  },
-  {
     "id": "a155c71432eda09d",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -1559,23 +1542,6 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "最近antigravity重置太频繁了于是我上线了一个agyreset重置信号监测站让你不错过每一次重置且本贴随楼抽50位评论者每位赠送50v2ex"
-  },
-  {
-    "id": "6e8c08d59bd72d86",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "We are living in perilous times if Nvidia CEO Jensen Huang dictates your 401(k) balance",
-    "summary": "Why did a futurist with Huang’s prescient vision build a company where all roads…",
-    "url": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/we-are-living-in-perilous-times-if-nvidias-jensen-huang-dictates-your-401-k-balance-e0942d1e?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-27T00:31:00.000Z",
-    "fetchedAt": "2026-11-26T08:12:44.201Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "wearelivinginperiloustimesifnvidiaceojensenhuangdictatesyour401kbalance"
   },
   {
     "id": "36484b134c778b9e",

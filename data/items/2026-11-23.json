@@ -85,8 +85,8 @@
       "gratitude"
     ],
     "signals": {
-      "reactions": 187,
-      "comments": 94
+      "reactions": 189,
+      "comments": 96
     },
     "lang": "en",
     "weight": 60,
@@ -1077,7 +1077,7 @@
       "management"
     ],
     "signals": {
-      "reactions": 123,
+      "reactions": 125,
       "comments": 58
     },
     "lang": "en",
@@ -2114,8 +2114,8 @@
       "rust"
     ],
     "signals": {
-      "stars": 1692,
-      "forks": 155
+      "stars": 1770,
+      "forks": 165
     },
     "lang": "en",
     "weight": 90,
