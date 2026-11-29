@@ -230,6 +230,27 @@
     "titleKey": "200亿美元史上最贵ai自媒体"
   },
   {
+    "id": "195718ec9963f5b2",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "最近的 Codex 是不是越来越容易失焦：没规划、丢上下文，越改越偏？",
+    "summary": "最近的 codex 经常出现这种情况，是吗？",
+    "url": "https://www.v2ex.com/t/1260636",
+    "canonicalUrl": "https://www.v2ex.com/t/1260636",
+    "publishedAt": "2026-11-28T14:37:34.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 16
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "最近的codex是不是越来越容易失焦没规划丢上下文越改越偏"
+  },
+  {
     "id": "f54db6d1ba9fa244",
     "sourceId": "qbitai",
     "sourceName": "量子位",
@@ -359,6 +380,27 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "ihatethatjensenhuangisbackatnvidiabutilovewhatitsdoneformy401kamiahypocrite"
+  },
+  {
+    "id": "48338e625b13ec3a",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "买了 gemini pro 年会员，我后悔了。",
+    "summary": "受到了一些评分账号的诱惑开通的，然后又受到了黑色星期五的促销诱惑。",
+    "url": "https://www.v2ex.com/t/1260623",
+    "canonicalUrl": "https://www.v2ex.com/t/1260623",
+    "publishedAt": "2026-11-28T13:21:00.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 31
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "买了geminipro年会员我后悔了"
   },
   {
     "id": "adf507facbda4c24",
@@ -800,7 +842,7 @@
       "程序员"
     ],
     "signals": {
-      "replies": 27
+      "replies": 34
     },
     "lang": "zh",
     "weight": 55,
@@ -838,7 +880,7 @@
       "程序员"
     ],
     "signals": {
-      "replies": 51
+      "replies": 62
     },
     "lang": "zh",
     "weight": 55,
@@ -1494,22 +1536,5 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "kimi向科学家提供最高2万美元api免费额度"
-  },
-  {
-    "id": "a7042f9f1bcddf3a",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-    "summary": "“Retirement is a financial status, not an age.”",
-    "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-27T16:00:00.000Z",
-    "fetchedAt": "2026-11-26T08:12:44.201Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "a66yearoldnurseisfacingdownretirementwithjust500savedwhostoblame"
   }
 ]

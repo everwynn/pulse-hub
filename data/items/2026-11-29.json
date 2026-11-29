@@ -1,5 +1,729 @@
 [
   {
+    "id": "37f520207ffa4817",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK",
+    "publishedAt": "2026-11-29T11:00:00.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "qwik20rc替换html注释标记实现更快的响应速度和无序流式传输"
+  },
+  {
+    "id": "a7fb3ff93162f3e4",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+    "publishedAt": "2026-11-29T10:00:00.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "datadog将生产环境实验能力引入ai智能体可观测性"
+  },
+  {
+    "id": "f253695bbd50236e",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6",
+    "publishedAt": "2026-11-29T10:00:00.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "如何构建并实践生产级sreagentaicon北京"
+  },
+  {
+    "id": "d12582485c0dcfb0",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Dropbox 给 Cookie 审计器又配了一个“审计器”：200 多个页面一个都不能漏",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/7KVcvo2OcctG72LS3FrA",
+    "publishedAt": "2026-11-29T10:00:00.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "dropbox给cookie审计器又配了一个审计器200多个页面一个都不能漏"
+  },
+  {
+    "id": "0bfc284f138bdb34",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+    "publishedAt": "2026-11-29T08:00:00.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "微软给ai编码智能体配上权威命令行但本地运行也可能改动云端"
+  },
+  {
+    "id": "1c1471a6d6cf1b48",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "当车企疯狂造大车，零跑却在小车上寻找增量",
+    "summary": "从家庭用车到个性化消费，零跑试图通过Lafa5打开精品车市场。",
+    "url": "https://www.tmtpost.com/8221679.html",
+    "canonicalUrl": "https://www.tmtpost.com/8221679.html",
+    "publishedAt": "2026-11-29T06:54:40.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "钛度车库"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "当车企疯狂造大车零跑却在小车上寻找增量"
+  },
+  {
+    "id": "37183f3767d70fc7",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "“AI股神”167页内部信曝光：A社之外，皆为输家",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/11/513695.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513695.html",
+    "publishedAt": "2026-11-29T06:37:47.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "资讯",
+      "Anthropic"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "ai股神167页内部信曝光a社之外皆为输家"
+  },
+  {
+    "id": "91713c51f98bd9cc",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+    "summary": "",
+    "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+    "canonicalUrl": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+    "publishedAt": "2026-11-29T05:43:28.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 25,
+      "comments": 5
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "beatingfloatingpointatitsowngamepositarithmeticpdf"
+  },
+  {
+    "id": "c6edee668ba488b6",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "市占率四成、年销十亿包，德佑冲刺A股“湿厕纸第一股”",
+    "summary": "直至2026年4月底启动IPO辅导前半年，逸祥科技才首次引入外部融资，投资方为黑蚁资本与铭耀资本。",
+    "url": "https://www.tmtpost.com/8219944.html",
+    "canonicalUrl": "https://www.tmtpost.com/8219944.html",
+    "publishedAt": "2026-11-29T05:15:30.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "市占率四成年销十亿包德佑冲刺a股湿厕纸第一股"
+  },
+  {
+    "id": "6a65ce993765fd3a",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "美团发布2026年三季报：营收扭亏同比增21.6%，外卖迎来拐点",
+    "summary": "“今年通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此预计明年AI相关的资本支出将低于今年。",
+    "url": "https://www.tmtpost.com/8221620.html",
+    "canonicalUrl": "https://www.tmtpost.com/8221620.html",
+    "publishedAt": "2026-11-29T05:15:15.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "美团发布2026年三季报营收扭亏同比增216外卖迎来拐点"
+  },
+  {
+    "id": "3676535d42b7a003",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "2026中美创投：狂热与冷酷",
+    "summary": "钱到底流向了哪里，押在了什么人身上，押在了什么事上，而它们终将面对怎样的退出环境。",
+    "url": "https://www.tmtpost.com/8221624.html",
+    "canonicalUrl": "https://www.tmtpost.com/8221624.html",
+    "publishedAt": "2026-11-29T05:14:53.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "2026中美创投狂热与冷酷"
+  },
+  {
+    "id": "891078e3dd8f8084",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "机器人也有“三折叠”了！明年量产进家庭",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/11/513654.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513654.html",
+    "publishedAt": "2026-11-29T04:53:48.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "资讯",
+      "具身智能",
+      "机器人"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "机器人也有三折叠了明年量产进家庭"
+  },
+  {
+    "id": "4d473550b0fa0325",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+    "summary": "",
+    "url": "https://github.com/petabyt/clanker-rkqemu",
+    "canonicalUrl": "https://github.com/petabyt/clanker-rkqemu",
+    "publishedAt": "2026-11-29T04:52:21.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 21,
+      "comments": 5
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnrk3588qemuemulatorrunningunmodifiedarmbianimages"
+  },
+  {
+    "id": "b3be5133a4cfddfe",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "98.2%成功率暴降至0.2%！360×北大点破安全训练“刷分”现状｜ACL’26",
+    "summary": "让安全训练持续获得新的挑战与反馈",
+    "url": "https://www.qbitai.com/2026/11/513642.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513642.html",
+    "publishedAt": "2026-11-29T04:23:23.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "982成功率暴降至02360北大点破安全训练刷分现状acl26"
+  },
+  {
+    "id": "553c3a5a1a52ab02",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "审稿人匿名的时代结束了！Claude一句话就能找出谁是谁",
+    "summary": "怕是要被Claude给搅黄了",
+    "url": "https://www.qbitai.com/2026/11/513627.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513627.html",
+    "publishedAt": "2026-11-29T04:20:03.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "审稿人匿名的时代结束了claude一句话就能找出谁是谁"
+  },
+  {
+    "id": "9a2e1212b8f1513b",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "董明珠的一杯咖啡，喝出了中国式“懂事”的代价",
+    "summary": "一个真正成熟的商业社会，应该让人们把聪明才智用在研究问题上，而不是研究比自己更有权力的人",
+    "url": "https://www.tmtpost.com/8221763.html",
+    "canonicalUrl": "https://www.tmtpost.com/8221763.html",
+    "publishedAt": "2026-11-29T04:13:11.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "董明珠的一杯咖啡喝出了中国式懂事的代价"
+  },
+  {
+    "id": "69f6878aec9c80e3",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
+    "summary": "答案泛滥的时代，好问题最值钱",
+    "url": "https://www.tmtpost.com/8221788.html",
+    "canonicalUrl": "https://www.tmtpost.com/8221788.html",
+    "publishedAt": "2026-11-29T04:13:09.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "ai破解黎曼猜想后提问成了人类最后的堡垒"
+  },
+  {
+    "id": "004dc55b5f92f8d7",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Claude 付完款就弹 kyc～",
+    "summary": "被 Google 耍猴，错过了 99 的活动，一狠心上了 Claude； 虽然上次 Claude 风波后痛失了两个号，但是后来又注册了两个，免费的一直跑了这好几…",
+    "url": "https://www.v2ex.com/t/1260687",
+    "canonicalUrl": "https://www.v2ex.com/t/1260687",
+    "publishedAt": "2026-11-29T04:10:26.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 14
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "claude付完款就弹kyc"
+  },
+  {
+    "id": "12402a5647c3f185",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Claude 现在封号封到杀红眼，但说实话真不怪它......",
+    "summary": "最近身边被误封的人越来越多，正常写代码也照封不误。",
+    "url": "https://www.v2ex.com/t/1260684",
+    "canonicalUrl": "https://www.v2ex.com/t/1260684",
+    "publishedAt": "2026-11-29T04:00:19.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 16
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "claude现在封号封到杀红眼但说实话真不怪它"
+  },
+  {
+    "id": "a64ce47aa32aac66",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "刚刚，A社否认「投毒AI研究」：恩…Claude有时会犯错",
+    "summary": "马斯克：亟需反内鬼机制",
+    "url": "https://www.qbitai.com/2026/11/513611.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513611.html",
+    "publishedAt": "2026-11-29T03:30:12.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "资讯",
+      "Anthropic"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "刚刚a社否认投毒ai研究恩claude有时会犯错"
+  },
+  {
+    "id": "9f4c59bb01528e6f",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Attention Kmart shoppers – music played over the store PA",
+    "summary": "",
+    "url": "https://www.attentionshoppers.net/",
+    "canonicalUrl": "https://www.attentionshoppers.net/",
+    "publishedAt": "2026-11-29T02:24:23.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 213,
+      "comments": 59
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "attentionkmartshoppersmusicplayedoverthestorepa"
+  },
+  {
+    "id": "c5c9f8f41a9567c0",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "我感觉免费的 Gemini 蛮好用的么，为什么大家还要买收费版",
+    "summary": "",
+    "url": "https://www.v2ex.com/t/1260659",
+    "canonicalUrl": "https://www.v2ex.com/t/1260659",
+    "publishedAt": "2026-11-29T01:26:29.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "Google"
+    ],
+    "signals": {
+      "replies": 29
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "我感觉免费的gemini蛮好用的么为什么大家还要买收费版"
+  },
+  {
+    "id": "78d63818d0ec50d0",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+    "summary": "",
+    "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+    "canonicalUrl": "https://adamgreenough.net/blog/wordpress-php-versions",
+    "publishedAt": "2026-11-29T01:14:32.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 64,
+      "comments": 24
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "elephantintheserverroom50ofwordpresssitesrunphpthatseolbyjan"
+  },
+  {
+    "id": "eb128d76838dfe53",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Microsoft, Apple Pay and FAA: A Recap of November's worst tech days",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677064-microsoft-apple-pay-and-faa-a-recap-of-novembers-worst-tech-days?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677064-microsoft-apple-pay-and-faa-a-recap-of-novembers-worst-tech-days?feed_item_type=news",
+    "publishedAt": "2026-11-29T00:05:11.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "msft",
+      "ual",
+      "wday",
+      "jpm",
+      "aapl",
+      "sap"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "microsoftapplepayandfaaarecapofnovembersworsttechdays"
+  },
+  {
+    "id": "3edede0944e40719",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+    "summary": "“Our financial and healthcare situation has become increasingly concerning.”",
+    "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-28T22:30:00.000Z",
+    "fetchedAt": "2026-11-18T17:14:38.805Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "ivebeenastayathomemomim50andhaveachronicillnessmyhusbandlosthisjobshouldheraidhis401k"
+  },
+  {
+    "id": "c66eed38e3b12bf5",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+    "summary": "“We have a house worth $450,000.",
+    "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-28T22:15:00.000Z",
+    "fetchedAt": "2026-11-19T17:21:58.016Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imterrifiedofamarketcrashshouldiput400000ofmy1millionretirementsavingsintoanannuity"
+  },
+  {
+    "id": "738c48698f2c5e73",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "PocketBase has moved off GitHub",
+    "summary": "",
+    "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "canonicalUrl": "https://github.com/pocketbase/pocketbase/issues/7872",
+    "publishedAt": "2026-11-28T22:12:15.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 288,
+      "comments": 121
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "pocketbasehasmovedoffgithub"
+  },
+  {
+    "id": "0f554a37381c9944",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The importance of understanding what the fuck is going on",
+    "summary": "",
+    "url": "https://blog.jsbarretto.com/post/understanding",
+    "canonicalUrl": "https://blog.jsbarretto.com/post/understanding",
+    "publishedAt": "2026-11-28T21:41:36.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 308,
+      "comments": 185
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "theimportanceofunderstandingwhatthefuckisgoingon"
+  },
+  {
+    "id": "ddc27d93f5565fc6",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: I made a tiny live replica of SFO",
+    "summary": "",
+    "url": "https://tinysfo.com/",
+    "canonicalUrl": "https://tinysfo.com/",
+    "publishedAt": "2026-11-28T20:19:37.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 434,
+      "comments": 126
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnimadeatinylivereplicaofsfo"
+  },
+  {
+    "id": "1a0c4a6b0c414b1d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Gmail \"Send as\" ends January 2027",
+    "summary": "",
+    "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "canonicalUrl": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+    "publishedAt": "2026-11-28T20:07:37.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 382,
+      "comments": 216
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "gmailsendasendsjanuary2027"
+  },
+  {
+    "id": "7ee71b9546e9e6a6",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?feed_item_type=news",
+    "publishedAt": "2026-11-28T19:39:10.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "nvda"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "bullsvsbearsnvidiainthespotlightasjensenhuangreclaimsceorole"
+  },
+  {
+    "id": "8e4bc85613f26e7c",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "American Airlines planes clip wings at Reagan Airport before takeoff",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677123-american-airlines-planes-collide-reagan-airport?feed_item_type=news",
+    "publishedAt": "2026-11-28T18:27:39.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "aal"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "americanairlinesplanesclipwingsatreaganairportbeforetakeoff"
+  },
+  {
+    "id": "be02a2bdafdea340",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+    "summary": "“We have $2.9 million in retirement accounts.",
+    "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-28T18:15:00.000Z",
+    "fetchedAt": "2026-11-21T16:08:15.035Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "myhusbandspent80000onaboatyetsaysmyplansfora100000potterystudioareirresponsiblewhosright"
+  },
+  {
+    "id": "a7042f9f1bcddf3a",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+    "summary": "“Retirement is a financial status, not an age.”",
+    "url": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-28T18:03:00.000Z",
+    "fetchedAt": "2026-11-26T08:12:44.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "a66yearoldnurseisfacingdownretirementwithjust500savedwhostoblame"
+  },
+  {
+    "id": "667e27fb698511e1",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Aschenbrenner’s Situational Awareness records 65% net loss in Q3",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677121-situational-awareness-posts-65-net-loss-q3?feed_item_type=news",
+    "publishedAt": "2026-11-28T17:22:49.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "ant",
+      "openai"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "aschenbrennerssituationalawarenessrecords65netlossinq3"
+  },
+  {
+    "id": "1870a4a29a561abd",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "几个月没关注，GPT 已经跟国模坐一桌了吗？",
+    "summary": "今天看到大家的讨论，有不少人的意思是 GPT 已经不行了，这是真的假的？",
+    "url": "https://www.v2ex.com/t/1260648",
+    "canonicalUrl": "https://www.v2ex.com/t/1260648",
+    "publishedAt": "2026-11-28T17:16:17.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 15
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "几个月没关注gpt已经跟国模坐一桌了吗"
+  },
+  {
+    "id": "279a42e0095fc68f",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Real estate stocks jump amid broader market optimism",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677109-real-estate-stocks-jump-amid-broader-market-optimism?feed_item_type=news",
+    "publishedAt": "2026-11-28T17:00:59.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "xlre",
+      "vnq",
+      "iyr",
+      "rem",
+      "rez",
+      "rwr"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "realestatestocksjumpamidbroadermarketoptimism"
+  },
+  {
     "id": "b3ddafaff7183600",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",

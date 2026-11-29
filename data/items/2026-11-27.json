@@ -77,6 +77,60 @@
     "titleKey": "推广发码做了个ai阅读器我们想将ai和阅读器做深度结合而不仅仅是简单问答"
   },
   {
+    "id": "8411da2fe4622a3d",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "Leaf82770/windows-mica-backdrop-customizer",
+    "summary": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effe…",
+    "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+    "canonicalUrl": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+    "publishedAt": "2026-11-27T15:24:42.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "C#",
+      "acrylic",
+      "backdrop",
+      "customization",
+      "desktop",
+      "desktop-app"
+    ],
+    "signals": {
+      "stars": 1800,
+      "forks": 0
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "leaf82770windowsmicabackdropcustomizer"
+  },
+  {
+    "id": "f97dc87869c82cbe",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "quartzdev666/windows-pdf-editor",
+    "summary": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and o…",
+    "url": "https://github.com/quartzdev666/windows-pdf-editor",
+    "canonicalUrl": "https://github.com/quartzdev666/windows-pdf-editor",
+    "publishedAt": "2026-11-27T15:09:07.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "Python",
+      "desktop-application",
+      "document-editor",
+      "document-management",
+      "gtk",
+      "gtk3"
+    ],
+    "signals": {
+      "stars": 1773,
+      "forks": 0
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "quartzdev666windowspdfeditor"
+  },
+  {
     "id": "a5f7ebcd556be656",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -190,8 +244,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 90,
-      "comments": 46
+      "reactions": 91,
+      "comments": 49
     },
     "lang": "en",
     "weight": 60,
@@ -1580,23 +1634,6 @@
     "titleKey": "jyncv247目标标识符大小写达梦原生自增与实时同步加固"
   },
   {
-    "id": "3edede0944e40719",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-    "summary": "“Our financial and healthcare situation has become increasingly concerning.”",
-    "url": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-26T22:00:00.000Z",
-    "fetchedAt": "2026-11-18T17:14:38.805Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "ivebeenastayathomemomim50andhaveachronicillnessmyhusbandlosthisjobshouldheraidhis401k"
-  },
-  {
     "id": "f0db3ccc15d6c964",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1617,23 +1654,6 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "aimadeselfhostingfunagain"
-  },
-  {
-    "id": "c66eed38e3b12bf5",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-    "summary": "“We have a house worth $450,000.",
-    "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-26T21:45:00.000Z",
-    "fetchedAt": "2026-11-19T17:21:58.016Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "imterrifiedofamarketcrashshouldiput400000ofmy1millionretirementsavingsintoanannuity"
   },
   {
     "id": "64e4d85dfca78a98",

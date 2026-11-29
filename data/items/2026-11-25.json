@@ -68,7 +68,7 @@
       "agents"
     ],
     "signals": {
-      "reactions": 111,
+      "reactions": 112,
       "comments": 64
     },
     "lang": "en",
@@ -222,8 +222,8 @@
       "career"
     ],
     "signals": {
-      "reactions": 107,
-      "comments": 47
+      "reactions": 116,
+      "comments": 53
     },
     "lang": "en",
     "weight": 60,
@@ -279,6 +279,28 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "glm54编程能力暴涨3d惊艳但推理变久了智谱押注双路线首发loop架构下一代继续scaling"
+  },
+  {
+    "id": "3e29cba72fffd744",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Optimizing Rustc's next trait solver",
+    "summary": "",
+    "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+    "canonicalUrl": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+    "publishedAt": "2026-11-25T13:23:58.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 89,
+      "comments": 6
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "optimizingrustcsnexttraitsolver"
   },
   {
     "id": "e82c6a5e1940df36",
@@ -351,8 +373,8 @@
       "codex"
     ],
     "signals": {
-      "stars": 2824,
-      "forks": 433
+      "stars": 3107,
+      "forks": 468
     },
     "lang": "en",
     "weight": 90,
@@ -489,8 +511,8 @@
       "mentalhealth"
     ],
     "signals": {
-      "reactions": 166,
-      "comments": 100
+      "reactions": 168,
+      "comments": 105
     },
     "lang": "en",
     "weight": 60,
@@ -747,8 +769,8 @@
       "machine-learning"
     ],
     "signals": {
-      "stars": 2674,
-      "forks": 409
+      "stars": 3203,
+      "forks": 493
     },
     "lang": "en",
     "weight": 90,
@@ -1491,6 +1513,28 @@
     "titleKey": "curiosityisnosoloact"
   },
   {
+    "id": "d97545f7e5ce936f",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The Rise of Low Precision Floating Point",
+    "summary": "",
+    "url": "https://arxiv.org/abs/2611.00301",
+    "canonicalUrl": "https://arxiv.org/abs/2611.00301",
+    "publishedAt": "2026-11-25T00:17:54.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 24,
+      "comments": 2
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "theriseoflowprecisionfloatingpoint"
+  },
+  {
     "id": "0bec25898f138962",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -1710,8 +1754,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 3379,
-      "forks": 1014
+      "stars": 3390,
+      "forks": 1015
     },
     "lang": "en",
     "weight": 90,

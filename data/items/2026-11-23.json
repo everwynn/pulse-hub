@@ -338,6 +338,33 @@
     "titleKey": "广告风控为何越审越强轻量基座与审核agent的协同进化实践aicon北京"
   },
   {
+    "id": "3a5211932337d008",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "DeadInternetStudios/100x-engineer-skill",
+    "summary": "100x is a skill by a former Cursor engineer that turns prompts into formally ver…",
+    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "canonicalUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+    "publishedAt": "2026-11-23T11:06:07.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "JavaScript",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "codex",
+      "cursor"
+    ],
+    "signals": {
+      "stars": 1920,
+      "forks": 262
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "deadinternetstudios100xengineerskill"
+  },
+  {
     "id": "732f006fffa4885f",
     "sourceId": "qbitai",
     "sourceName": "量子位",
@@ -2222,23 +2249,6 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "nvidiasturmoilhasmespookedisittimetosellmystocksandbuyrealestate"
-  },
-  {
-    "id": "be02a2bdafdea340",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-    "summary": "“We have $2.9 million in retirement accounts.",
-    "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-22T16:10:00.000Z",
-    "fetchedAt": "2026-11-21T16:08:15.035Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "myhusbandspent80000onaboatyetsaysmyplansfora100000potterystudioareirresponsiblewhosright"
   },
   {
     "id": "894b0f6f3ae3d7d9",

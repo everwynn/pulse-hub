@@ -51,6 +51,28 @@
     "titleKey": "破发不算最疼claudecode核心班底被openai疯狂收割才是anthropic的编程王座悬了"
   },
   {
+    "id": "517e3b00e359224d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "People who refuse to let their gadgets die",
+    "summary": "",
+    "url": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874/",
+    "canonicalUrl": "https://www.theatlantic.com/technology/2026/10/meet-the-upgrade-holdouts/688874",
+    "publishedAt": "2026-11-26T15:34:06.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 20,
+      "comments": 13
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "peoplewhorefusetolettheirgadgetsdie"
+  },
+  {
     "id": "aa4144aeca3aab84",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -718,6 +740,31 @@
     "lang": "zh",
     "weight": 74,
     "titleKey": "极客公园创新大会2027全议程公布"
+  },
+  {
+    "id": "08b995a28bbd90ae",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Nostalgia and the AI Productivity Paradox",
+    "summary": "There is something strangely nostalgic about November 2026.",
+    "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
+    "canonicalUrl": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
+    "publishedAt": "2026-11-26T08:03:09.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "ai",
+      "productivity",
+      "watercooler",
+      "discuss"
+    ],
+    "signals": {
+      "reactions": 102,
+      "comments": 77
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "nostalgiaandtheaiproductivityparadox"
   },
   {
     "id": "9b6a981a508efb23",
@@ -1634,8 +1681,8 @@
       "nvidia"
     ],
     "signals": {
-      "stars": 5999,
-      "forks": 2036
+      "stars": 7478,
+      "forks": 2426
     },
     "lang": "en",
     "weight": 90,
@@ -1725,6 +1772,28 @@
     "titleKey": "thenewyorktimeswarnsphotographersnottoupdatephotoshopoveraifeatures"
   },
   {
+    "id": "830d8690b9340372",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Guitar Hero, but for Hand Bells",
+    "summary": "",
+    "url": "https://dingdonghero.com",
+    "canonicalUrl": "https://dingdonghero.com/",
+    "publishedAt": "2026-11-25T20:05:04.000Z",
+    "fetchedAt": "2026-11-29T07:21:34.131Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 18,
+      "comments": 2
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "guitarherobutforhandbells"
+  },
+  {
     "id": "3d084de18b4ccfa2",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1778,8 +1847,8 @@
       "Swift"
     ],
     "signals": {
-      "stars": 2439,
-      "forks": 523
+      "stars": 2850,
+      "forks": 607
     },
     "lang": "en",
     "weight": 90,
