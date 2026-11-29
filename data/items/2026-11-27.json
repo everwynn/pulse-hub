@@ -96,7 +96,7 @@
       "desktop-app"
     ],
     "signals": {
-      "stars": 1800,
+      "stars": 1808,
       "forks": 0
     },
     "lang": "en",
@@ -123,7 +123,7 @@
       "gtk3"
     ],
     "signals": {
-      "stars": 1773,
+      "stars": 1777,
       "forks": 0
     },
     "lang": "en",
@@ -244,8 +244,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 91,
-      "comments": 49
+      "reactions": 93,
+      "comments": 51
     },
     "lang": "en",
     "weight": 60,
@@ -398,6 +398,28 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "jep543在jdk28中结束七轮预览正式定稿结构化并发功能"
+  },
+  {
+    "id": "f05fbcbe034e7c7c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The Math Behind Counter-Strike Surfing",
+    "summary": "",
+    "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+    "canonicalUrl": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+    "publishedAt": "2026-11-27T10:47:20.000Z",
+    "fetchedAt": "2026-11-29T16:55:37.480Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 80,
+      "comments": 14
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "themathbehindcounterstrikesurfing"
   },
   {
     "id": "a040ca9d3fb1d6f7",

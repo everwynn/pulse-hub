@@ -1,0 +1,80 @@
+[
+  {
+    "id": "ad681ce86f86684f",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "估值430亿、明年1月量产：何小鹏详谈人形机器人何以反向颠覆车企",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/yBW8DMsxTdqOzpmqJCCZ",
+    "publishedAt": "2026-11-29T21:52:37.000Z",
+    "fetchedAt": "2026-11-29T16:55:37.480Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "估值430亿明年1月量产何小鹏详谈人形机器人何以反向颠覆车企"
+  },
+  {
+    "id": "43e410b83b855c8d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Spectral imaging through time – Elad Orbach",
+    "summary": "",
+    "url": "https://eladorbach.com/writing/rolling-shutter-multispectral/",
+    "canonicalUrl": "https://eladorbach.com/writing/rolling-shutter-multispectral",
+    "publishedAt": "2026-11-29T16:37:15.000Z",
+    "fetchedAt": "2026-11-29T16:55:37.480Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 4,
+      "comments": 0
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "spectralimagingthroughtimeeladorbach"
+  },
+  {
+    "id": "593ae0a61a064455",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Salesforce: Turning a Freescale Dev Board into a Macintosh",
+    "summary": "",
+    "url": "https://bbenchoff.com/pages/Salesforce.html",
+    "canonicalUrl": "https://bbenchoff.com/pages/Salesforce.html",
+    "publishedAt": "2026-11-29T16:32:52.000Z",
+    "fetchedAt": "2026-11-29T16:55:37.480Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 5,
+      "comments": 3
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "salesforceturningafreescaledevboardintoamacintosh"
+  },
+  {
+    "id": "042f14aeab080a20",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
+    "summary": "“Given my age, I never make a major new purchase without thinking about the futu…",
+    "url": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-29T16:01:00.000Z",
+    "fetchedAt": "2026-11-25T08:28:38.679Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "iminmy70sandbuyinganewbmwx1shouldiputmyonlysononthetitle"
+  }
+]

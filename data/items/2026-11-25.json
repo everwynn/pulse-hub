@@ -69,7 +69,7 @@
     ],
     "signals": {
       "reactions": 112,
-      "comments": 64
+      "comments": 65
     },
     "lang": "en",
     "weight": 60,
@@ -222,8 +222,8 @@
       "career"
     ],
     "signals": {
-      "reactions": 116,
-      "comments": 53
+      "reactions": 125,
+      "comments": 66
     },
     "lang": "en",
     "weight": 60,
@@ -337,6 +337,31 @@
     "titleKey": "谷歌开源环境质量智能体aqua用于诊断生产环境ai智能体故障"
   },
   {
+    "id": "00b5253483c034b9",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "I Know It's You, But I Can't Prove It",
+    "summary": "Imagine you have a list of usernames and passwords.",
+    "url": "https://dev.to/codingwithjiro/i-know-its-you-but-i-cant-prove-it-39i2",
+    "canonicalUrl": "https://dev.to/codingwithjiro/i-know-its-you-but-i-cant-prove-it-39i2",
+    "publishedAt": "2026-11-25T12:24:08.000Z",
+    "fetchedAt": "2026-11-29T16:55:37.480Z",
+    "tags": [
+      "jwt",
+      "security",
+      "backend",
+      "webdev"
+    ],
+    "signals": {
+      "reactions": 36,
+      "comments": 20
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "iknowitsyoubuticantproveit"
+  },
+  {
     "id": "dae29b3fd6e398d0",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -373,8 +398,8 @@
       "codex"
     ],
     "signals": {
-      "stars": 3107,
-      "forks": 468
+      "stars": 3338,
+      "forks": 511
     },
     "lang": "en",
     "weight": 90,
@@ -511,8 +536,8 @@
       "mentalhealth"
     ],
     "signals": {
-      "reactions": 168,
-      "comments": 105
+      "reactions": 169,
+      "comments": 111
     },
     "lang": "en",
     "weight": 60,
@@ -769,8 +794,8 @@
       "machine-learning"
     ],
     "signals": {
-      "stars": 3203,
-      "forks": 493
+      "stars": 3519,
+      "forks": 545
     },
     "lang": "en",
     "weight": 90,
@@ -1754,8 +1779,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 3390,
-      "forks": 1015
+      "stars": 3401,
+      "forks": 1017
     },
     "lang": "en",
     "weight": 90,

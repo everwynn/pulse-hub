@@ -759,8 +759,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 102,
-      "comments": 77
+      "reactions": 104,
+      "comments": 83
     },
     "lang": "en",
     "weight": 60,
@@ -1681,8 +1681,8 @@
       "nvidia"
     ],
     "signals": {
-      "stars": 7478,
-      "forks": 2426
+      "stars": 8602,
+      "forks": 2718
     },
     "lang": "en",
     "weight": 90,
@@ -1838,7 +1838,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "Reukix/Reloc",
-    "summary": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA…",
+    "summary": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) · Swift · ★ 3088",
     "url": "https://github.com/Reukix/Reloc",
     "canonicalUrl": "https://github.com/Reukix/Reloc",
     "publishedAt": "2026-11-25T17:29:48.000Z",
@@ -1847,8 +1847,8 @@
       "Swift"
     ],
     "signals": {
-      "stars": 2850,
-      "forks": 607
+      "stars": 3088,
+      "forks": 653
     },
     "lang": "en",
     "weight": 90,
