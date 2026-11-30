@@ -1,5 +1,1019 @@
 [
   {
+    "id": "dec17239c3bb1876",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "别再给老系统打补丁了！Shopify创始人：一年内，AI将把全球线上软件全部重写一遍",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/hfDHsMozwPqVzIWhC77s",
+    "publishedAt": "2026-11-30T15:34:59.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "别再给老系统打补丁了shopify创始人一年内ai将把全球线上软件全部重写一遍"
+  },
+  {
+    "id": "52c98d416eb4d9cd",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "被中国网友扒出“偷数据”，7.7 万星开源AI编程神器创始人当场破防：今晚就闭源！",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/l28ZwJrLFELAm0fsKxpH?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/l28ZwJrLFELAm0fsKxpH",
+    "publishedAt": "2026-11-30T15:18:38.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "被中国网友扒出偷数据77万星开源ai编程神器创始人当场破防今晚就闭源"
+  },
+  {
+    "id": "9fc946f64082bdf5",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "让 AI Agent 学会数据可视化：15 条设计规则与实战经验 ｜ 技术实践",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/Xaz0JDCXJEyAdoCu2ahF?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/Xaz0JDCXJEyAdoCu2ahF",
+    "publishedAt": "2026-11-30T14:39:25.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "让aiagent学会数据可视化15条设计规则与实战经验技术实践"
+  },
+  {
+    "id": "59c5305fdffd057c",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Agent如何跨Session持续工作？实测JiuwenAgentOS Hyper-Agent",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/RAa7xcRsVBzcQhxEMIVi?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/RAa7xcRsVBzcQhxEMIVi",
+    "publishedAt": "2026-11-30T14:19:52.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "agent如何跨session持续工作实测jiuwenagentoshyperagent"
+  },
+  {
+    "id": "a8f8b8d5337b0a77",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "每个 Pod 一台虚拟机，亚马逊云科技用密度换隔离值得吗？",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/Oeojp7DL2UKxZQAvl450?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/Oeojp7DL2UKxZQAvl450",
+    "publishedAt": "2026-11-30T14:00:00.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "每个pod一台虚拟机亚马逊云科技用密度换隔离值得吗"
+  },
+  {
+    "id": "1826d0752704db34",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Uno Platform 7.0 押注统一渲染：WebGPU 来了，原生渲染退场",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/xA1EeJY3z43WGUUWNKDW?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/xA1EeJY3z43WGUUWNKDW",
+    "publishedAt": "2026-11-30T13:00:00.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "unoplatform70押注统一渲染webgpu来了原生渲染退场"
+  },
+  {
+    "id": "6fd6c83210cf9f77",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "禁止密码登录也不一定安全？OpenSSH 漏洞已遭实际利用",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/b0LGQxtxjwT0PQ2ETaCu?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/b0LGQxtxjwT0PQ2ETaCu",
+    "publishedAt": "2026-11-30T12:00:00.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "禁止密码登录也不一定安全openssh漏洞已遭实际利用"
+  },
+  {
+    "id": "3fb6063ab04a3c0a",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu",
+    "publishedAt": "2026-11-30T11:00:00.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "shopify推出remotedev协调ai驱动的移动应用开发"
+  },
+  {
+    "id": "f46c767c795a0a20",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "NatWest set to name Luisa Gomez-Bravo as CFO, succeeding Katie Murray",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677169-natwest-set-to-name-luisa-gomez-bravo-as-cfo-succeeding-katie-murray?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677169-natwest-set-to-name-luisa-gomez-bravo-as-cfo-succeeding-katie-murray?feed_item_type=news",
+    "publishedAt": "2026-11-30T07:23:59.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "nwg",
+      "bbva"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "natwestsettonameluisagomezbravoascfosucceedingkatiemurray"
+  },
+  {
+    "id": "7e105b5d5c156306",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "全世界 20 年内净减少 1.77 亿公顷天然林",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86026",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86026",
+    "publishedAt": "2026-11-30T07:22:51.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "全世界20年内净减少177亿公顷天然林"
+  },
+  {
+    "id": "adf3b95ab91e2cb7",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Kimi 给科学家提供最高 2 万美元 API 额度",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503921/kimi-for-science-program",
+    "canonicalUrl": "https://www.oschina.net/news/503921/kimi-for-science-program",
+    "publishedAt": "2026-11-30T07:17:09.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "kimi给科学家提供最高2万美元api额度"
+  },
+  {
+    "id": "8ac38f7277b151e0",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Apimeds subsidiary MindWave partners with Digital Prizm to build trust infrastructure for humanoid robots",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677154-apimeds-subsidiary-mindwave-partners-with-digital-prizm-to-build-trust-infrastructure-for-humanoid-robots?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677154-apimeds-subsidiary-mindwave-partners-with-digital-prizm-to-build-trust-infrastructure-for-humanoid-robots?feed_item_type=news",
+    "publishedAt": "2026-11-30T07:15:27.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "apus"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "apimedssubsidiarymindwavepartnerswithdigitalprizmtobuildtrustinfrastructureforhumanoidrobots"
+  },
+  {
+    "id": "55218a5c76a58a4d",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "残差连接改成按 token 动态路由，Google 说训练快了三倍",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503920/google-supercharging-transformer-residual-connections",
+    "canonicalUrl": "https://www.oschina.net/news/503920/google-supercharging-transformer-residual-connections",
+    "publishedAt": "2026-11-30T07:10:02.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "残差连接改成按token动态路由google说训练快了三倍"
+  },
+  {
+    "id": "fe7b50415eec21ed",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "跟着做了一遍升级实测，PostgreSQL 19 最有用的改动只有三处",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503919",
+    "canonicalUrl": "https://www.oschina.net/news/503919",
+    "publishedAt": "2026-11-30T07:03:54.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "跟着做了一遍升级实测postgresql19最有用的改动只有三处"
+  },
+  {
+    "id": "9457a421166193cb",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Germany retail sales fall 2.1% YoY in October",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677168-germany-retail-sales-fall-21-yoy-in-october?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677168-germany-retail-sales-fall-21-yoy-in-october?feed_item_type=news",
+    "publishedAt": "2026-11-30T07:02:45.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "eur:usd",
+      "ewg",
+      "gf",
+      "ewi",
+      "fgm",
+      "ewq"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "germanyretailsalesfall21yoyinoctober"
+  },
+  {
+    "id": "f41f30346851a81e",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Visa curbs hit Boeing jet talks alongside H-1B crackdown: report",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677150-visa-curbs-hit-boeing-jet-talks-alongside-h-1b-crackdown-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677150-visa-curbs-hit-boeing-jet-talks-alongside-h-1b-crackdown-report?feed_item_type=news",
+    "publishedAt": "2026-11-30T07:00:12.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "ba",
+      "msft"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "visacurbshitboeingjettalksalongsideh1bcrackdownreport"
+  },
+  {
+    "id": "23dfbbc0206d12fe",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "臻驱科技：营收暴涨累计亏超10亿，主产品曾亏本销售，产能利用率偏低仍拟募资扩产",
+    "summary": "臻驱科技能成功港股上市吗？",
+    "url": "https://www.tmtpost.com/8216846.html",
+    "canonicalUrl": "https://www.tmtpost.com/8216846.html",
+    "publishedAt": "2026-11-30T06:57:21.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "IPO速递"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "臻驱科技营收暴涨累计亏超10亿主产品曾亏本销售产能利用率偏低仍拟募资扩产"
+  },
+  {
+    "id": "b9d5f85eb052018c",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "粤十控股：营收狂飙但账面巨亏近20亿，冷链主业毛利率不足3%",
+    "summary": "笔者注意到，报告期内，粤十控股营收快速扩张，但利润表现波动剧烈。",
+    "url": "https://www.tmtpost.com/8216855.html",
+    "canonicalUrl": "https://www.tmtpost.com/8216855.html",
+    "publishedAt": "2026-11-30T06:55:06.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "IPO速递"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "粤十控股营收狂飙但账面巨亏近20亿冷链主业毛利率不足3"
+  },
+  {
+    "id": "d97cc2f23d3ac77f",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "B 站网友发现技嘉应用导致游戏性能下降，技嘉已解雇开发团队",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86025",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86025",
+    "publishedAt": "2026-11-30T06:51:00.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "b站网友发现技嘉应用导致游戏性能下降技嘉已解雇开发团队"
+  },
+  {
+    "id": "3c739894a23c7bfb",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "AllianceBernstein Global High Income Fund GAAP NII of $0.17",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677167-alliancebernstein-global-high-income-fund-gaap-nii-of-017?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677167-alliancebernstein-global-high-income-fund-gaap-nii-of-017?feed_item_type=news",
+    "publishedAt": "2026-11-30T06:42:50.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "awf",
+      "xawfx"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "alliancebernsteinglobalhighincomefundgaapniiof017"
+  },
+  {
+    "id": "b116153787b3418e",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Valneva wins $53M-$75M U.S. DoD IXIARO vaccine deal",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4677166-valneva-wins-53m-75m-us-dod-ixiaro-vaccine-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4677166-valneva-wins-53m-75m-us-dod-ixiaro-vaccine-deal?feed_item_type=news",
+    "publishedAt": "2026-11-30T06:41:13.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "inrlf",
+      "valn"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "valnevawins53m75musdodixiarovaccinedeal"
+  },
+  {
+    "id": "19da921663aa1dd3",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "物理智能进入Scaling时间！物原科技发布物理世界模拟器TensorOrbit，10秒生成AI自主进化训练场",
+    "summary": "无须传统仿真器或真机，练好后直接部署",
+    "url": "https://www.qbitai.com/2026/11/513865.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513865.html",
+    "publishedAt": "2026-11-30T06:34:16.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "物原科技"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "物理智能进入scaling时间物原科技发布物理世界模拟器tensororbit10秒生成ai自主进化训练场"
+  },
+  {
+    "id": "1e6fdc127cd86d4b",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "优化静态生成性能 | gpress v1.2.8 发布",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503918",
+    "canonicalUrl": "https://www.oschina.net/news/503918",
+    "publishedAt": "2026-11-30T06:33:21.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "优化静态生成性能gpressv128发布"
+  },
+  {
+    "id": "5e9cae904b8f2647",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "马斯克围观“Claude攻破RSA”，反转了",
+    "summary": "500万围观Claude“破RSA-2048”，结果A社又耍了把猴",
+    "url": "https://www.qbitai.com/2026/11/513838.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513838.html",
+    "publishedAt": "2026-11-30T06:06:27.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "资讯",
+      "Claude"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "马斯克围观claude攻破rsa反转了"
+  },
+  {
+    "id": "c2879456d19bfb58",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Google 因违规暂停比利时的数据中心项目建设",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86024",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86024",
+    "publishedAt": "2026-11-30T05:57:05.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "google因违规暂停比利时的数据中心项目建设"
+  },
+  {
+    "id": "e9aa0a295e9af0a4",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "【Fintech 周报】大额存单门槛下调至10万元；美国近两年规模最大银行破产案曝出",
+    "summary": "中互金协会召开互联网助贷业务规范健康发展座谈会；甘肃金控董事长赵鹏被调查；三大行股票回购合计超4600亿元；兴业银行临门一脚终止九江银行定增；两家港险公司被黑；…",
+    "url": "https://www.tmtpost.com/8222669.html",
+    "canonicalUrl": "https://www.tmtpost.com/8222669.html",
+    "publishedAt": "2026-11-30T05:25:05.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "Fintech周报"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "fintech周报大额存单门槛下调至10万元美国近两年规模最大银行破产案曝出"
+  },
+  {
+    "id": "4d3484c4a28d6987",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Most Americans believe their finances will get better next year. Here’s how to make that happen.",
+    "summary": "Even though more than half of people feel overwhelmed by their money worries rig…",
+    "url": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-30T05:01:00.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mostamericansbelievetheirfinanceswillgetbetternextyearhereshowtomakethathappen"
+  },
+  {
+    "id": "b0b17aa7484cf492",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "“AI六小虎”三年考，谁在领跑？谁在掉队的路上？",
+    "summary": "三年大考结束，谁在领跑？",
+    "url": "https://www.tmtpost.com/8222619.html",
+    "canonicalUrl": "https://www.tmtpost.com/8222619.html",
+    "publishedAt": "2026-11-30T04:54:42.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "ai六小虎三年考谁在领跑谁在掉队的路上"
+  },
+  {
+    "id": "c0e237a1e8d5cd40",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "大厂争抢AI购物入口，先被订单泼了一盆冷水",
+    "summary": "Agent想替人消费，钱却花不明白？",
+    "url": "https://www.tmtpost.com/8222558.html",
+    "canonicalUrl": "https://www.tmtpost.com/8222558.html",
+    "publishedAt": "2026-11-30T04:54:38.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "大厂争抢ai购物入口先被订单泼了一盆冷水"
+  },
+  {
+    "id": "7ff3fdb31cd81cd2",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "曾拿到上亿融资的明星创始人，被带走调查了",
+    "summary": "墨鱼旅行停摆，一家“搭子经济”明星公司是怎么走到这一步的。",
+    "url": "https://www.tmtpost.com/8222528.html",
+    "canonicalUrl": "https://www.tmtpost.com/8222528.html",
+    "publishedAt": "2026-11-30T04:54:19.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "曾拿到上亿融资的明星创始人被带走调查了"
+  },
+  {
+    "id": "874233d0468077a3",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Nim 下一代编译器稳定版确认了版本号：6.0.0",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503906",
+    "canonicalUrl": "https://www.oschina.net/news/503906",
+    "publishedAt": "2026-11-30T03:59:54.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "nim下一代编译器稳定版确认了版本号600"
+  },
+  {
+    "id": "868ec77634c1bb44",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Sudoku's Hidden Rule",
+    "summary": "",
+    "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+    "canonicalUrl": "https://cyrusjavan.com/posts/solving-with-uniqueness",
+    "publishedAt": "2026-11-30T03:49:48.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 159,
+      "comments": 69
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "sudokushiddenrule"
+  },
+  {
+    "id": "b0994d0f38678d13",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "刚刚，黎曼猜想「升级版」也被AI攻破！00后华人女生创业公司成果",
+    "summary": "AI在数学领域开无双了……",
+    "url": "https://www.qbitai.com/2026/11/513824.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513824.html",
+    "publishedAt": "2026-11-30T03:49:14.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "资讯",
+      "AI数学"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "刚刚黎曼猜想升级版也被ai攻破00后华人女生创业公司成果"
+  },
+  {
+    "id": "c4278cbceba71b43",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "范式智能开源Phai-A1/Phai-M1：权重上线Hugging Face与ModelScope",
+    "summary": "11 月 25 日，范式智能（前第四范式）宣布首批自研基础模型 Phai-A1、Phai-M1 正式开源",
+    "url": "https://www.qbitai.com/2026/11/513820.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513820.html",
+    "publishedAt": "2026-11-30T03:41:09.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "资讯",
+      "范式智能"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "范式智能开源phaia1phaim1权重上线huggingface与modelscope"
+  },
+  {
+    "id": "4d957163381864d9",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "gemini 怎么读？",
+    "summary": "",
+    "url": "https://www.v2ex.com/t/1260881",
+    "canonicalUrl": "https://www.v2ex.com/t/1260881",
+    "publishedAt": "2026-11-30T03:33:13.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "发音"
+    ],
+    "signals": {
+      "replies": 88
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "gemini怎么读"
+  },
+  {
+    "id": "6c6d0b97a3ecbc3c",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+    "summary": "Some countercultural advice this Black Friday: stop buying stuff, plus other rul…",
+    "url": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-30T03:30:00.000Z",
+    "fetchedAt": "2026-11-28T07:44:28.948Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "clearingoutmyparentshousewasalegalnightmarehowcanidownsizewithoutputtingmykidsthroughthesameordeal"
+  },
+  {
+    "id": "96decd26a11aa37b",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "做了个纯离线不联网的 iOS 中文输入法 Lokey，支持 26 键/9 键/双拼/滑行，抽 10 个 Pro 码",
+    "summary": "在 iOS 上打中文又在意隐私的人，大概率都走过同一条折腾路：系统自带键盘太健忘，打熟的词过几天就不认了；换大厂输入法，哪怕关了权限、用代理软件抓包把域名全拒了…",
+    "url": "https://www.v2ex.com/t/1260856",
+    "canonicalUrl": "https://www.v2ex.com/t/1260856",
+    "publishedAt": "2026-11-30T02:44:58.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 106
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "做了个纯离线不联网的ios中文输入法lokey支持26键9键双拼滑行抽10个pro码"
+  },
+  {
+    "id": "80e947148e4acfdb",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "WIKI 知识库 v1.1.5 正式发布 v1.1 正式定版",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503905",
+    "canonicalUrl": "https://www.oschina.net/news/503905",
+    "publishedAt": "2026-11-30T02:35:51.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "wiki知识库v115正式发布v11正式定版"
+  },
+  {
+    "id": "89881aa7afe0f238",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "开智以后绝对不会买的衣服是什么",
+    "summary": "",
+    "url": "https://www.v2ex.com/t/1260826",
+    "canonicalUrl": "https://www.v2ex.com/t/1260826",
+    "publishedAt": "2026-11-30T01:56:28.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 94
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "开智以后绝对不会买的衣服是什么"
+  },
+  {
+    "id": "a98b14b9bf34a06d",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "关于“婚姻和性义务”",
+    "summary": "今早看到个报道：法国议会两院就“婚姻不构成性义务”法案达成一致 想看看 v 友怎么看待婚姻和性义务之间的关系 理性讨论！",
+    "url": "https://www.v2ex.com/t/1260825",
+    "canonicalUrl": "https://www.v2ex.com/t/1260825",
+    "publishedAt": "2026-11-30T01:53:37.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 88
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "关于婚姻和性义务"
+  },
+  {
+    "id": "d97c069aa75acb4c",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "[HyperAPI 中转站]新老用户们来领鸡蛋了，评论留 ID，送$15 体验额度",
+    "summary": "站点： https://hyperapi.cc 欢迎加 QQ 群：1095326876",
+    "url": "https://www.v2ex.com/t/1260821",
+    "canonicalUrl": "https://www.v2ex.com/t/1260821",
+    "publishedAt": "2026-11-30T01:50:35.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 82
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "hyperapi中转站新老用户们来领鸡蛋了评论留id送15体验额度"
+  },
+  {
+    "id": "792a24c58c31be0e",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "👍JeeSite AI 智枢：模型、工具、智能体、表单帮填，一处配置，处处用",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503888",
+    "canonicalUrl": "https://www.oschina.net/news/503888",
+    "publishedAt": "2026-11-30T01:47:36.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "jeesiteai智枢模型工具智能体表单帮填一处配置处处用"
+  },
+  {
+    "id": "841d7d1a09d87cc6",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "个人观点：黎曼猜想的解决预示着，大模型战争的第一阶段以西大胜利而结束。",
+    "summary": "观点：黎曼猜想的解决，表明在大模型算力比拼中，西大获得了压倒性胜利。",
+    "url": "https://www.v2ex.com/t/1260817",
+    "canonicalUrl": "https://www.v2ex.com/t/1260817",
+    "publishedAt": "2026-11-30T01:40:56.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 88
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "个人观点黎曼猜想的解决预示着大模型战争的第一阶段以西大胜利而结束"
+  },
+  {
+    "id": "47ca6d5d363a8c1d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+    "summary": "",
+    "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+    "canonicalUrl": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+    "publishedAt": "2026-11-30T01:40:11.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 68,
+      "comments": 14
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "lessonsfromcharliemungersharvardschoolcommencementspeech"
+  },
+  {
+    "id": "009c6cafbdd2e165",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "AI 全面接手编程工作后，感觉工作越来越无聊了",
+    "summary": "以前古法编程的时候，时间过得很快。",
+    "url": "https://www.v2ex.com/t/1260812",
+    "canonicalUrl": "https://www.v2ex.com/t/1260812",
+    "publishedAt": "2026-11-30T01:24:17.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 87
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "ai全面接手编程工作后感觉工作越来越无聊了"
+  },
+  {
+    "id": "42a10d483cdafec6",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "3年20倍，自动驾驶卡车开始收「复利」",
+    "summary": "原生货运物理AI",
+    "url": "https://www.qbitai.com/2026/11/513789.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513789.html",
+    "publishedAt": "2026-11-30T00:41:41.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "资讯",
+      "嬴彻科技"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "3年20倍自动驾驶卡车开始收复利"
+  },
+  {
+    "id": "e55c2de96f74d7d5",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "失业了，经济下行，整了个套圈游戏玩玩，欢迎各位厉评",
+    "summary": "- 失业了，闲着没事，继续做自嗨游戏，看微信的套圈游戏有点粗糙，自己弄一个，也说不算好，但自我感觉良好吧。",
+    "url": "https://www.v2ex.com/t/1260803",
+    "canonicalUrl": "https://www.v2ex.com/t/1260803",
+    "publishedAt": "2026-11-30T00:27:56.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 77
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "失业了经济下行整了个套圈游戏玩玩欢迎各位厉评"
+  },
+  {
+    "id": "2c2ea29df62b5568",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+    "summary": "",
+    "url": "https://health.clevelandclinic.org/ozempic-babies",
+    "canonicalUrl": "https://health.clevelandclinic.org/ozempic-babies",
+    "publishedAt": "2026-11-29T23:42:42.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 175,
+      "comments": 129
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "ozempicindirectlyboostsfertilitycausingsurprisepregnancies"
+  },
+  {
+    "id": "af41960bd49acb84",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Claude and I found a dwarf planet candidate",
+    "summary": "",
+    "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "canonicalUrl": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+    "publishedAt": "2026-11-29T23:39:37.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 323,
+      "comments": 136
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "claudeandifoundadwarfplanetcandidate"
+  },
+  {
+    "id": "b50ebf359b82006d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Cyanobacterium can adapt to simulated Martian conditions",
+    "summary": "",
+    "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+    "canonicalUrl": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions",
+    "publishedAt": "2026-11-29T23:36:54.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 88,
+      "comments": 25
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "cyanobacteriumcanadapttosimulatedmartianconditions"
+  },
+  {
+    "id": "39df2c10abc9b533",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Self-hosted software development factory",
+    "summary": "",
+    "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+    "canonicalUrl": "https://kudmitry.com/articles/self-hosted-software-development-factory",
+    "publishedAt": "2026-11-29T23:36:19.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 155,
+      "comments": 62
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "selfhostedsoftwaredevelopmentfactory"
+  },
+  {
+    "id": "cf87b5052430aec6",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Post-quantum encryption adoption",
+    "summary": "",
+    "url": "https://radar.cloudflare.com/post-quantum",
+    "canonicalUrl": "https://radar.cloudflare.com/post-quantum",
+    "publishedAt": "2026-11-29T23:31:48.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 234,
+      "comments": 109
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "postquantumencryptionadoption"
+  },
+  {
     "id": "ad681ce86f86684f",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +1029,84 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "估值430亿明年1月量产何小鹏详谈人形机器人何以反向颠覆车企"
+  },
+  {
+    "id": "3c8e6c8ac5bdefe6",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
+    "summary": "“My wife stopped working outside the home in 1970.”",
+    "url": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-29T19:15:00.000Z",
+    "fetchedAt": "2026-11-24T09:50:52.947Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "ivebeenmarriedfor58yearsitsourmoneynothisandherswhydosomanycoupleskeeptheirfinancesseparate"
+  },
+  {
+    "id": "626e09af5b55086c",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
+    "summary": "Doing nothing and maintaining an even temperament is often the work of gods.",
+    "url": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
+    "publishedAt": "2026-11-29T19:00:00.000Z",
+    "fetchedAt": "2026-11-26T08:12:44.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "ihatethatjensenhuangisbackatnvidiabutilovewhatitsdoneformy401kamiahypocrite"
+  },
+  {
+    "id": "bd767f9ae5dde775",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Nearly 2B credentials exposed in a publicly accessible database",
+    "summary": "",
+    "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+    "canonicalUrl": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+    "publishedAt": "2026-11-29T17:26:09.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 236,
+      "comments": 116
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "nearly2bcredentialsexposedinapubliclyaccessibledatabase"
+  },
+  {
+    "id": "367653a8f3f0912c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "If you want failover to work well, use it often",
+    "summary": "",
+    "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+    "canonicalUrl": "https://bencane.com/posts/2026-11-25-failover-often",
+    "publishedAt": "2026-11-29T17:02:54.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 388,
+      "comments": 89
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "ifyouwantfailovertoworkwelluseitoften"
   },
   {
     "id": "43e410b83b855c8d",
@@ -39,6 +1131,25 @@
     "titleKey": "spectralimagingthroughtimeeladorbach"
   },
   {
+    "id": "73e70e9768b1ee67",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Termexo v0.18.1 与 Fleet v0.1.1 发布，支持桌面悬浮监控和多机编排",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503887",
+    "canonicalUrl": "https://www.oschina.net/news/503887",
+    "publishedAt": "2026-11-29T16:35:57.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "termexov0181与fleetv011发布支持桌面悬浮监控和多机编排"
+  },
+  {
     "id": "593ae0a61a064455",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -59,6 +1170,25 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "salesforceturningafreescaledevboardintoamacintosh"
+  },
+  {
+    "id": "2ec0b5584bf61f99",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "XXL-AI v1.8.0 发布｜AI 应用开发平台（可观测、定时任务、长期记忆强化）",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503886",
+    "canonicalUrl": "https://www.oschina.net/news/503886",
+    "publishedAt": "2026-11-29T16:05:06.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "xxlaiv180发布ai应用开发平台可观测定时任务长期记忆强化"
   },
   {
     "id": "042f14aeab080a20",

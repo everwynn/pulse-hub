@@ -77,6 +77,33 @@
     "titleKey": "推广发码做了个ai阅读器我们想将ai和阅读器做深度结合而不仅仅是简单问答"
   },
   {
+    "id": "75eccd4c94a5672b",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "Codelab781/windows-clipboard-sync-manager",
+    "summary": "Free open-source clipboard manager for Windows with cross-device sync, clipboard…",
+    "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+    "canonicalUrl": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+    "publishedAt": "2026-11-27T15:29:52.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "C#",
+      "avalonia",
+      "clipboard",
+      "clipboard-history",
+      "clipboard-manager",
+      "clipboard-sharing"
+    ],
+    "signals": {
+      "stars": 1821,
+      "forks": 0
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "codelab781windowsclipboardsyncmanager"
+  },
+  {
     "id": "8411da2fe4622a3d",
     "sourceId": "github-trending",
     "sourceName": "GitHub 新晋热门",
@@ -96,8 +123,8 @@
       "desktop-app"
     ],
     "signals": {
-      "stars": 1808,
-      "forks": 0
+      "stars": 1890,
+      "forks": 1
     },
     "lang": "en",
     "weight": 90,
@@ -123,8 +150,8 @@
       "gtk3"
     ],
     "signals": {
-      "stars": 1777,
-      "forks": 0
+      "stars": 1843,
+      "forks": 1
     },
     "lang": "en",
     "weight": 90,
@@ -244,8 +271,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 93,
-      "comments": 51
+      "reactions": 94,
+      "comments": 54
     },
     "lang": "en",
     "weight": 60,
@@ -1764,6 +1791,33 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "middayneedtoknowaltriaeyesimperialbrandsenbridgepipelinedealandmore"
+  },
+  {
+    "id": "bc0fc4c1443e7400",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "gary23w/f-ck_data_brokers",
+    "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and…",
+    "url": "https://github.com/gary23w/f-ck_data_brokers",
+    "canonicalUrl": "https://github.com/gary23w/f-ck_data_brokers",
+    "publishedAt": "2026-11-26T17:53:07.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "Python",
+      "ccpa",
+      "cli",
+      "data-brokers",
+      "data-deletion",
+      "gdpr"
+    ],
+    "signals": {
+      "stars": 2496,
+      "forks": 277
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "gary23wfckdatabrokers"
   },
   {
     "id": "315107cb895e8535",

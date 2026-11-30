@@ -430,6 +430,33 @@
     "titleKey": "mateclaw310发布从执行架构升级到技能经验与长任务可靠性完善"
   },
   {
+    "id": "e8f8e8a888ea2e7d",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "ZigZagBoi1/ScarlettPort",
+    "summary": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on y…",
+    "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+    "canonicalUrl": "https://github.com/ZigZagBoi1/ScarlettPort",
+    "publishedAt": "2026-11-24T09:36:26.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "Rust",
+      "amd",
+      "compatibility-layer",
+      "d3d12",
+      "directx12",
+      "dxil"
+    ],
+    "signals": {
+      "stars": 1763,
+      "forks": 243
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "zigzagboi1scarlettport"
+  },
+  {
     "id": "7a0720bc89acdba0",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",

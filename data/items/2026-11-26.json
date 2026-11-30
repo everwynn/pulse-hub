@@ -742,6 +742,31 @@
     "titleKey": "极客公园创新大会2027全议程公布"
   },
   {
+    "id": "6da03062420efc09",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
+    "summary": "Today, I manually tested a project.",
+    "url": "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh",
+    "canonicalUrl": "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh",
+    "publishedAt": "2026-11-26T08:16:05.000Z",
+    "fetchedAt": "2026-11-30T08:13:14.748Z",
+    "tags": [
+      "discuss",
+      "testing",
+      "ai",
+      "watercooler"
+    ],
+    "signals": {
+      "reactions": 108,
+      "comments": 129
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "ibuiltaitestautomationtodayiwentbacktomanualtesting"
+  },
+  {
     "id": "08b995a28bbd90ae",
     "sourceId": "devto",
     "sourceName": "DEV Community",
@@ -759,8 +784,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 104,
-      "comments": 83
+      "reactions": 112,
+      "comments": 89
     },
     "lang": "en",
     "weight": 60,
@@ -1681,8 +1706,8 @@
       "nvidia"
     ],
     "signals": {
-      "stars": 8602,
-      "forks": 2718
+      "stars": 9911,
+      "forks": 3022
     },
     "lang": "en",
     "weight": 90,
@@ -1838,7 +1863,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "Reukix/Reloc",
-    "summary": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) · Swift · ★ 3088",
+    "summary": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) · Swift · ★ 3692",
     "url": "https://github.com/Reukix/Reloc",
     "canonicalUrl": "https://github.com/Reukix/Reloc",
     "publishedAt": "2026-11-25T17:29:48.000Z",
@@ -1847,8 +1872,8 @@
       "Swift"
     ],
     "signals": {
-      "stars": 3088,
-      "forks": 653
+      "stars": 3692,
+      "forks": 816
     },
     "lang": "en",
     "weight": 90,
