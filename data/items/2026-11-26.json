@@ -759,8 +759,8 @@
       "watercooler"
     ],
     "signals": {
-      "reactions": 108,
-      "comments": 129
+      "reactions": 116,
+      "comments": 137
     },
     "lang": "en",
     "weight": 60,
@@ -784,8 +784,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 112,
-      "comments": 89
+      "reactions": 119,
+      "comments": 102
     },
     "lang": "en",
     "weight": 60,
@@ -1706,8 +1706,8 @@
       "nvidia"
     ],
     "signals": {
-      "stars": 9911,
-      "forks": 3022
+      "stars": 10774,
+      "forks": 3192
     },
     "lang": "en",
     "weight": 90,
@@ -1863,7 +1863,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "Reukix/Reloc",
-    "summary": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) · Swift · ★ 3692",
+    "summary": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA) · Swift · ★ 3999",
     "url": "https://github.com/Reukix/Reloc",
     "canonicalUrl": "https://github.com/Reukix/Reloc",
     "publishedAt": "2026-11-25T17:29:48.000Z",
@@ -1872,8 +1872,8 @@
       "Swift"
     ],
     "signals": {
-      "stars": 3692,
-      "forks": 816
+      "stars": 3999,
+      "forks": 1016
     },
     "lang": "en",
     "weight": 90,

@@ -1,5 +1,49 @@
 [
   {
+    "id": "75889ef43bbefd11",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+    "summary": "",
+    "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "canonicalUrl": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+    "publishedAt": "2026-11-30T15:52:05.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 115,
+      "comments": 48
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "uspublicsectorcyberdefenderscanfindvulnerabilitieswithmythosingovcloud"
+  },
+  {
+    "id": "1e64021ad4e86cb0",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Cryptanalytic result from Anthropic: paper title leaked",
+    "summary": "",
+    "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+    "canonicalUrl": "https://twitter.com/justalexoki/status/2127397764250456277",
+    "publishedAt": "2026-11-30T15:41:36.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 361,
+      "comments": 479
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "cryptanalyticresultfromanthropicpapertitleleaked"
+  },
+  {
     "id": "dec17239c3bb1876",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +59,23 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "别再给老系统打补丁了shopify创始人一年内ai将把全球线上软件全部重写一遍"
+  },
+  {
+    "id": "b57a5c80440fa038",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Signal 将阻止 AI 助手通过屏幕读取消息",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86033",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86033",
+    "publishedAt": "2026-11-30T15:25:13.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "signal将阻止ai助手通过屏幕读取消息"
   },
   {
     "id": "52c98d416eb4d9cd",
@@ -34,6 +95,60 @@
     "titleKey": "被中国网友扒出偷数据77万星开源ai编程神器创始人当场破防今晚就闭源"
   },
   {
+    "id": "d8d706766f9dcef0",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+    "summary": "",
+    "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "canonicalUrl": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "publishedAt": "2026-11-30T15:10:01.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "granitedoclingv2compactvisionlanguagemodelsforendtoenddocumentconversion"
+  },
+  {
+    "id": "e2f075f1df9c4492",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "请以我的名字呼唤我，从这一年的变化追问商业的下一程丨WISE2026圆满落幕",
+    "summary": "11月28日，WISE2026商业之王大会在北京亦庄收官。",
+    "url": "https://www.qbitai.com/2026/11/513962.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513962.html",
+    "publishedAt": "2026-11-30T14:43:33.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "资讯",
+      "36氪"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "请以我的名字呼唤我从这一年的变化追问商业的下一程丨wise2026圆满落幕"
+  },
+  {
+    "id": "2ba90b32ff8e68e5",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "罕见基因突变对身高影响最多高达 17 厘米",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86032",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86032",
+    "publishedAt": "2026-11-30T14:40:02.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "罕见基因突变对身高影响最多高达17厘米"
+  },
+  {
     "id": "9fc946f64082bdf5",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -49,6 +164,23 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "让aiagent学会数据可视化15条设计规则与实战经验技术实践"
+  },
+  {
+    "id": "953622fcbdd95475",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "加纳金融系统在遭网络攻击后限制取款",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86031",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86031",
+    "publishedAt": "2026-11-30T14:33:21.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "加纳金融系统在遭网络攻击后限制取款"
   },
   {
     "id": "59c5305fdffd057c",
@@ -85,6 +217,84 @@
     "titleKey": "每个pod一台虚拟机亚马逊云科技用密度换隔离值得吗"
   },
   {
+    "id": "8f53e7a27c6f24f0",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "AutoFA: Towards Targeted AI Improvement",
+    "summary": "",
+    "url": "https://huggingface.co/blog/nvidia/autofa",
+    "canonicalUrl": "https://huggingface.co/blog/nvidia/autofa",
+    "publishedAt": "2026-11-30T13:56:10.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "autofatowardstargetedaiimprovement"
+  },
+  {
+    "id": "7928e89166f07ec7",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "We Must Pace the Frontier, Part 2",
+    "summary": "",
+    "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "canonicalUrl": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+    "publishedAt": "2026-11-30T13:35:52.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 235,
+      "comments": 404
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "wemustpacethefrontierpart2"
+  },
+  {
+    "id": "854e20f21b60bc0c",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "第三季度扣非由盈转亏后，中南文化转型按下加速键 | 并购一线",
+    "summary": "面对目前造血能力欠佳的主业，中南文化迫切需要新资产的注入",
+    "url": "https://www.tmtpost.com/8223562.html",
+    "canonicalUrl": "https://www.tmtpost.com/8223562.html",
+    "publishedAt": "2026-11-30T13:31:19.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "第三季度扣非由盈转亏后中南文化转型按下加速键并购一线"
+  },
+  {
+    "id": "e22eecc531bbf3b8",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+    "summary": "",
+    "url": "https://weights-as-code.pages.dev/",
+    "canonicalUrl": "https://weights-as-code.pages.dev/",
+    "publishedAt": "2026-11-30T13:00:19.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 431,
+      "comments": 144
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "ibuiltanllmwheregemini4wrotetheinitialweightsascode"
+  },
+  {
     "id": "1826d0752704db34",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -100,6 +310,123 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "unoplatform70押注统一渲染webgpu来了原生渲染退场"
+  },
+  {
+    "id": "ac321df63dca4743",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "美团与字节豆包必有一战",
+    "summary": "外卖战之后，在AI对话框里重开一局。",
+    "url": "https://www.tmtpost.com/8222323.html",
+    "canonicalUrl": "https://www.tmtpost.com/8222323.html",
+    "publishedAt": "2026-11-30T12:27:46.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "美团与字节豆包必有一战"
+  },
+  {
+    "id": "a711910614c501cb",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "牵手DeepSeek，知乎想通了：押注别人的未来，放低自己的姿态",
+    "summary": "AI 新故事，得借 DeepSeek 来圆。",
+    "url": "https://www.tmtpost.com/8222638.html",
+    "canonicalUrl": "https://www.tmtpost.com/8222638.html",
+    "publishedAt": "2026-11-30T12:27:42.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "牵手deepseek知乎想通了押注别人的未来放低自己的姿态"
+  },
+  {
+    "id": "4c820a894fe1bffa",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+    "summary": "",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "canonicalUrl": "https://github.com/QuixiAI/nvdriver",
+    "publishedAt": "2026-11-30T12:24:47.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 695,
+      "comments": 370
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "nvdriverisacleanroomopensourcerustlinuxkerneldriverfornvidiagpus"
+  },
+  {
+    "id": "b055cc168a8bbdcf",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "临床CRO：风何时来？",
+    "summary": "临床CRO的定价权终将回归。",
+    "url": "https://www.tmtpost.com/8222519.html",
+    "canonicalUrl": "https://www.tmtpost.com/8222519.html",
+    "publishedAt": "2026-11-30T12:22:15.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "临床cro风何时来"
+  },
+  {
+    "id": "5429976f81714ebf",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "腾讯发布语音助手，AI下半场，大家都不敲键盘了？",
+    "summary": "假如有一天，新的工具足以接住与人类自然思维流速相匹配的脑力，体验将大不一样。",
+    "url": "https://www.tmtpost.com/8222934.html",
+    "canonicalUrl": "https://www.tmtpost.com/8222934.html",
+    "publishedAt": "2026-11-30T12:17:50.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "腾讯发布语音助手ai下半场大家都不敲键盘了"
+  },
+  {
+    "id": "6c14a9cc49156544",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "从固态电池到换电生态，北汽在下一轮技术竞争中押注什么？",
+    "summary": "从固态电池到换电生态，北汽的技术布局折射出整车企业对产业主导权的争夺。",
+    "url": "https://www.tmtpost.com/8222896.html",
+    "canonicalUrl": "https://www.tmtpost.com/8222896.html",
+    "publishedAt": "2026-11-30T12:10:52.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "汽车行业"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "从固态电池到换电生态北汽在下一轮技术竞争中押注什么"
   },
   {
     "id": "6fd6c83210cf9f77",
@@ -119,6 +446,40 @@
     "titleKey": "禁止密码登录也不一定安全openssh漏洞已遭实际利用"
   },
   {
+    "id": "65b3cd61d9c3d88f",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Edge AI in wonderland",
+    "summary": "",
+    "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "canonicalUrl": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "publishedAt": "2026-11-30T11:16:32.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "edgeaiinwonderland"
+  },
+  {
+    "id": "a0b66e9a1a344785",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "新百伦日本逾 370 万客户信息泄露",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86030",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86030",
+    "publishedAt": "2026-11-30T11:14:09.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "新百伦日本逾370万客户信息泄露"
+  },
+  {
     "id": "3fb6063ab04a3c0a",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -134,6 +495,218 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "shopify推出remotedev协调ai驱动的移动应用开发"
+  },
+  {
+    "id": "a1beb00886cdd5ad",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "韩国交易所上市信息公示系统被入侵",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86029",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86029",
+    "publishedAt": "2026-11-30T10:58:24.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "韩国交易所上市信息公示系统被入侵"
+  },
+  {
+    "id": "1fb967bcb511c1bf",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "ext4 维护者将 4 万行新增代码提交到 rc5，Linus 骂完还是合并了",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503929/linus-torvalds-ext4-ai-big",
+    "canonicalUrl": "https://www.oschina.net/news/503929/linus-torvalds-ext4-ai-big",
+    "publishedAt": "2026-11-30T10:51:32.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "ext4维护者将4万行新增代码提交到rc5linus骂完还是合并了"
+  },
+  {
+    "id": "6a4c64f851851c8d",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "一个被遗漏的阈值，回补六个 PostgreSQL 版本：中国架构师如何把研发做进全球上游",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503928",
+    "canonicalUrl": "https://www.oschina.net/news/503928",
+    "publishedAt": "2026-11-30T10:18:02.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "一个被遗漏的阈值回补六个postgresql版本中国架构师如何把研发做进全球上游"
+  },
+  {
+    "id": "16a2be399729fb0a",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "70+机器人公司投出具身第一云：优化Ego视频位姿恢复，砍掉43%GPU用时",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/11/513919.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513919.html",
+    "publishedAt": "2026-11-30T08:52:41.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "资讯",
+      "AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "70机器人公司投出具身第一云优化ego视频位姿恢复砍掉43gpu用时"
+  },
+  {
+    "id": "3c410dd61733e2e3",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "微软将弃用其 Telnet 应用",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86028",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86028",
+    "publishedAt": "2026-11-30T08:45:09.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "微软将弃用其telnet应用"
+  },
+  {
+    "id": "8410ac886bac40d4",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级",
+    "summary": "覆盖山东全省各级医疗卫生机构的省级医疗人工智能公共服务平台，正式迎来核心循证底座模型。",
+    "url": "https://www.qbitai.com/2026/11/513915.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513915.html",
+    "publishedAt": "2026-11-30T08:37:57.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "资讯",
+      "百川智能"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "百川智能携手国家超算济南中心助力山东医疗健康数智化升级"
+  },
+  {
+    "id": "873b108370272c4b",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
+    "summary": "There's a lot of talk about how AI is changing the job market and how coding age…",
+    "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
+    "canonicalUrl": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
+    "publishedAt": "2026-11-30T08:33:45.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "discuss",
+      "career",
+      "leadership",
+      "beginners"
+    ],
+    "signals": {
+      "reactions": 97,
+      "comments": 34
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "everyonecancodenow8tipsforbecomingaseniordeveloperintheaiera"
+  },
+  {
+    "id": "d0f670866acff497",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "腾讯发布 AI 原生语音助手“Chatterfly”",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503925",
+    "canonicalUrl": "https://www.oschina.net/news/503925",
+    "publishedAt": "2026-11-30T08:33:39.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "腾讯发布ai原生语音助手chatterfly"
+  },
+  {
+    "id": "6b7ef3d54293d927",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "RuneScape 用户密码泄露",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86027",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86027",
+    "publishedAt": "2026-11-30T08:07:47.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "runescape用户密码泄露"
+  },
+  {
+    "id": "9c10a6e5276419ec",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence t…",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "canonicalUrl": "https://openai.com/business/customer-stories/netomi-2026",
+    "publishedAt": "2026-11-30T08:00:00.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "Startup"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "netomiunlockstheagenticwebfortheenterprise"
+  },
+  {
+    "id": "ef83c980e220d3f5",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "从”万物智行”迈向”智生万身”!2027中国AIoT 产业年会探索AIoT 3.0破局新路径",
+    "summary": "11月27日，由智次方·物联网智库主办的“2027中国AIoT产业年会暨创新私董会”在深圳柏悦酒店举行。",
+    "url": "https://www.qbitai.com/2026/11/513878.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513878.html",
+    "publishedAt": "2026-11-30T07:57:12.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "资讯",
+      "物联网智库"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "从万物智行迈向智生万身2027中国aiot产业年会探索aiot30破局新路径"
   },
   {
     "id": "f46c767c795a0a20",
@@ -230,6 +803,27 @@
     "titleKey": "残差连接改成按token动态路由google说训练快了三倍"
   },
   {
+    "id": "61465c4965a3f104",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "工作快十年了，才攒了不到 20 个，是不是拉完了",
+    "summary": "看到一个老哥，工作四五年攒了一百多个，想想自己工资一万出头，工作快十年了，才攒了不到 20 个。",
+    "url": "https://www.v2ex.com/t/1260954",
+    "canonicalUrl": "https://www.v2ex.com/t/1260954",
+    "publishedAt": "2026-11-30T07:05:53.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 135
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "工作快十年了才攒了不到20个是不是拉完了"
+  },
+  {
     "id": "fe7b50415eec21ed",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -247,6 +841,27 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "跟着做了一遍升级实测postgresql19最有用的改动只有三处"
+  },
+  {
+    "id": "e9f2af57dc7e8bf2",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "中国电信天翼云与无问芯穹合资公司揭牌，以国产推理引擎夯实国产AI算力底座",
+    "summary": "加速布局国产化推理服务新赛道",
+    "url": "https://www.qbitai.com/2026/11/513872.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/513872.html",
+    "publishedAt": "2026-11-30T07:03:30.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "资讯",
+      "中国电信",
+      "无问芯穹"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "中国电信天翼云与无问芯穹合资公司揭牌以国产推理引擎夯实国产ai算力底座"
   },
   {
     "id": "9457a421166193cb",
@@ -653,11 +1268,32 @@
       "发音"
     ],
     "signals": {
-      "replies": 88
+      "replies": 123
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "gemini怎么读"
+  },
+  {
+    "id": "2148ab564b6f68ac",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "[中转站福利] 自建中转站 BunnyClaude 推广福利来啦",
+    "summary": "- 站点: https://bunnyclaude.cc - 纯 claude 官方账号池,不掺水 - 1 人民币兑换 1 美元 token 额度，分组倍率 1…",
+    "url": "https://www.v2ex.com/t/1260880",
+    "canonicalUrl": "https://www.v2ex.com/t/1260880",
+    "publishedAt": "2026-11-30T03:32:18.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 82
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "中转站福利自建中转站bunnyclaude推广福利来啦"
   },
   {
     "id": "6c6d0b97a3ecbc3c",
@@ -691,7 +1327,7 @@
       "分享创造"
     ],
     "signals": {
-      "replies": 106
+      "replies": 183
     },
     "lang": "zh",
     "weight": 55,
@@ -731,7 +1367,7 @@
       "生活"
     ],
     "signals": {
-      "replies": 94
+      "replies": 115
     },
     "lang": "zh",
     "weight": 55,
@@ -773,7 +1409,7 @@
       "推广"
     ],
     "signals": {
-      "replies": 82
+      "replies": 115
     },
     "lang": "zh",
     "weight": 55,
@@ -856,7 +1492,7 @@
       "职场话题"
     ],
     "signals": {
-      "replies": 87
+      "replies": 105
     },
     "lang": "zh",
     "weight": 55,
@@ -897,11 +1533,47 @@
       "分享创造"
     ],
     "signals": {
-      "replies": 77
+      "replies": 89
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "失业了经济下行整了个套圈游戏玩玩欢迎各位厉评"
+  },
+  {
+    "id": "8a3df285263b373e",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "People must remain in control of the future",
+    "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure p…",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "canonicalUrl": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "Company"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "peoplemustremainincontrolofthefuture"
+  },
+  {
+    "id": "c7b0470127bcf2e0",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues…",
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "canonicalUrl": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+    "publishedAt": "2026-11-30T00:00:00.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "smartbizitbuildsacybercoachforsmallbusinesseswithdots"
   },
   {
     "id": "2c2ea29df62b5568",

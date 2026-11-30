@@ -56,6 +56,33 @@
     "titleKey": "文明的历史是小麦的历史"
   },
   {
+    "id": "29e02d6f88e913f6",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "Quill400/windows-image-viewer",
+    "summary": "Fast, free Windows image viewer with photo browsing, editing, folder management,…",
+    "url": "https://github.com/Quill400/windows-image-viewer",
+    "canonicalUrl": "https://github.com/Quill400/windows-image-viewer",
+    "publishedAt": "2026-11-27T15:36:56.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "C++",
+      "c-plus-plus",
+      "cross-platform",
+      "desktop-application",
+      "image-browser",
+      "image-editor"
+    ],
+    "signals": {
+      "stars": 1924,
+      "forks": 1
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "quill400windowsimageviewer"
+  },
+  {
     "id": "a1806ed6c7002f53",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -123,12 +150,39 @@
       "desktop-app"
     ],
     "signals": {
-      "stars": 1890,
+      "stars": 2058,
       "forks": 1
     },
     "lang": "en",
     "weight": 90,
     "titleKey": "leaf82770windowsmicabackdropcustomizer"
+  },
+  {
+    "id": "905667216ca026c8",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "hollow-445/windows-keyboard-manager",
+    "summary": "Free open-source keyboard remapping software for Windows with custom layouts, pr…",
+    "url": "https://github.com/hollow-445/windows-keyboard-manager",
+    "canonicalUrl": "https://github.com/hollow-445/windows-keyboard-manager",
+    "publishedAt": "2026-11-27T15:16:16.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [
+      "Haskell",
+      "automation",
+      "configuration",
+      "cross-platform",
+      "customization",
+      "desktop"
+    ],
+    "signals": {
+      "stars": 1932,
+      "forks": 1
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "hollow445windowskeyboardmanager"
   },
   {
     "id": "f97dc87869c82cbe",
@@ -150,7 +204,7 @@
       "gtk3"
     ],
     "signals": {
-      "stars": 1843,
+      "stars": 2027,
       "forks": 1
     },
     "lang": "en",
@@ -271,8 +325,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 94,
-      "comments": 54
+      "reactions": 104,
+      "comments": 56
     },
     "lang": "en",
     "weight": 60,
@@ -1812,8 +1866,8 @@
       "gdpr"
     ],
     "signals": {
-      "stars": 2496,
-      "forks": 277
+      "stars": 3253,
+      "forks": 327
     },
     "lang": "en",
     "weight": 90,
