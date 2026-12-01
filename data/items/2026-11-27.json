@@ -150,7 +150,7 @@
       "desktop-app"
     ],
     "signals": {
-      "stars": 2058,
+      "stars": 2134,
       "forks": 1
     },
     "lang": "en",
@@ -177,7 +177,7 @@
       "desktop"
     ],
     "signals": {
-      "stars": 1932,
+      "stars": 2033,
       "forks": 1
     },
     "lang": "en",
@@ -204,7 +204,7 @@
       "gtk3"
     ],
     "signals": {
-      "stars": 2027,
+      "stars": 2114,
       "forks": 1
     },
     "lang": "en",
@@ -325,8 +325,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 104,
-      "comments": 56
+      "reactions": 111,
+      "comments": 57
     },
     "lang": "en",
     "weight": 60,
@@ -1759,6 +1759,28 @@
     "titleKey": "aimadeselfhostingfunagain"
   },
   {
+    "id": "d27d8815cb7fed1a",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "readmet3xt-lab/foxhound",
+    "summary": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution…",
+    "url": "https://github.com/readmet3xt-lab/foxhound",
+    "canonicalUrl": "https://github.com/readmet3xt-lab/foxhound",
+    "publishedAt": "2026-11-26T21:26:45.000Z",
+    "fetchedAt": "2026-12-01T16:00:07.079Z",
+    "tags": [
+      "Rust"
+    ],
+    "signals": {
+      "stars": 2443,
+      "forks": 357
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "readmet3xtlabfoxhound"
+  },
+  {
     "id": "64e4d85dfca78a98",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1866,8 +1888,8 @@
       "gdpr"
     ],
     "signals": {
-      "stars": 3253,
-      "forks": 327
+      "stars": 3480,
+      "forks": 350
     },
     "lang": "en",
     "weight": 90,

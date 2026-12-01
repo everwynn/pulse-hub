@@ -242,6 +242,31 @@
     "titleKey": "astockmarketbottomcouldbeformingbutthefedremainsawildcard"
   },
   {
+    "id": "b9a77daeb4a57623",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "🍲 Welcome to the OSS Potluck Party! 🎉",
+    "summary": "Hoi hoi! 👋 It's event week at Necoz, so we're taking a little break from our usu…",
+    "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
+    "canonicalUrl": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
+    "publishedAt": "2026-11-29T13:42:07.000Z",
+    "fetchedAt": "2026-12-01T16:00:07.079Z",
+    "tags": [
+      "opensource",
+      "discuss",
+      "watercooler",
+      "necoz"
+    ],
+    "signals": {
+      "reactions": 98,
+      "comments": 134
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "welcometotheosspotluckparty"
+  },
+  {
     "id": "d8f07989bfe913aa",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -1179,6 +1204,28 @@
     "titleKey": "theimportanceofunderstandingwhatthefuckisgoingon"
   },
   {
+    "id": "9317414414756990",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Roald Dahl's contribution to neurosurgery: the Wade-Dahl-Till shunt",
+    "summary": "",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661/",
+    "canonicalUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3029661",
+    "publishedAt": "2026-11-28T20:26:46.000Z",
+    "fetchedAt": "2026-12-01T16:00:07.079Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 44,
+      "comments": 5
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "roalddahlscontributiontoneurosurgerythewadedahltillshunt"
+  },
+  {
     "id": "ddc27d93f5565fc6",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1259,6 +1306,28 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "americanairlinesplanesclipwingsatreaganairportbeforetakeoff"
+  },
+  {
+    "id": "1a4dbb76a9ed8f2f",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "'Big fat lady' hawk who ate too many chickens to fly soars free once again",
+    "summary": "",
+    "url": "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
+    "canonicalUrl": "https://www.cbc.ca/radio/asithappens/hefty-hawk-released-9.7439479",
+    "publishedAt": "2026-11-28T18:17:16.000Z",
+    "fetchedAt": "2026-12-01T16:00:07.079Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 99,
+      "comments": 30
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "bigfatladyhawkwhoatetoomanychickenstoflysoarsfreeonceagain"
   },
   {
     "id": "be02a2bdafdea340",
