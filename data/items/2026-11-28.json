@@ -731,6 +731,33 @@
     "titleKey": "十年谷歌更新sre著作拥抱ai时代"
   },
   {
+    "id": "71ff886bedefc290",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "Nwflower/Reims-Go",
+    "summary": "Portable GPU-accelerated macOS VM launcher for Windows.",
+    "url": "https://github.com/Nwflower/Reims-Go",
+    "canonicalUrl": "https://github.com/Nwflower/Reims-Go",
+    "publishedAt": "2026-11-28T10:38:22.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "Go",
+      "golang",
+      "gpu-acceleration",
+      "macos",
+      "qemu",
+      "reims-vgpu"
+    ],
+    "signals": {
+      "stars": 1754,
+      "forks": 160
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "nwflowerreimsgo"
+  },
+  {
     "id": "252708889dba1748",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -850,6 +877,31 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "指纹浏览器这个词是什么时候开始出现的好奇怪的叫法"
+  },
+  {
+    "id": "ad11bb1ed58110ba",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "30 minutes, they said 😅",
+    "summary": "The DEV newsletter landed in my inbox.",
+    "url": "https://dev.to/necoz/30-minutes-they-said-1h0h",
+    "canonicalUrl": "https://dev.to/necoz/30-minutes-they-said-1h0h",
+    "publishedAt": "2026-11-28T08:27:17.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "devlife",
+      "humor",
+      "community",
+      "discuss"
+    ],
+    "signals": {
+      "reactions": 69,
+      "comments": 30
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "30minutestheysaid"
   },
   {
     "id": "bf98a40826fa53d6",
@@ -1091,6 +1143,28 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "半年亏5亿自有品牌销售占36大润发凭什么留住顾客"
+  },
+  {
+    "id": "97aa35ea578f0d79",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "lobomfz/VIctory-xmem",
+    "summary": "Rust · ★ 1493",
+    "url": "https://github.com/lobomfz/VIctory-xmem",
+    "canonicalUrl": "https://github.com/lobomfz/VIctory-xmem",
+    "publishedAt": "2026-11-28T02:16:43.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "Rust"
+    ],
+    "signals": {
+      "stars": 1493,
+      "forks": 331
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "lobomfzvictoryxmem"
   },
   {
     "id": "0956f53ff78aa40f",

@@ -306,6 +306,26 @@
     "titleKey": "bloomenergysstockissurgingasinvestorscheerapossiblespacexdeal"
   },
   {
+    "id": "3ad8e34228b3084b",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
+    "summary": "“造车不是主要瓶颈了”",
+    "url": "https://www.qbitai.com/2026/12/514312.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514312.html",
+    "publishedAt": "2026-12-01T15:03:19.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "智能车参考",
+      "九识智能"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "万台无人车集体变身老司机九识世界模型vla上车专治马路鬼探头"
+  },
+  {
     "id": "3294044da2774d1d",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -1762,6 +1782,31 @@
     "titleKey": "a5090hasmoretransistorsthanexistedontheplanetin1972"
   },
   {
+    "id": "b242d3a571702943",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "What to do when users create multiple accounts to abuse your AI",
+    "summary": "Someone made six Google accounts to keep playing my AI game for free.",
+    "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
+    "canonicalUrl": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
+    "publishedAt": "2026-11-30T18:12:02.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "ai",
+      "webdev",
+      "security",
+      "privacy"
+    ],
+    "signals": {
+      "reactions": 59,
+      "comments": 80
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "whattodowhenuserscreatemultipleaccountstoabuseyourai"
+  },
+  {
     "id": "59a2686049a7fd96",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1852,5 +1897,32 @@
     "lang": "en",
     "weight": 85,
     "titleKey": "introducingolmicrosmallefficienthybridmodelsbuiltintheopen"
+  },
+  {
+    "id": "9d9bbf66a1b65120",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "Wangdev0/ebti",
+    "summary": "Open-source market event engine.",
+    "url": "https://github.com/Wangdev0/ebti",
+    "canonicalUrl": "https://github.com/Wangdev0/ebti",
+    "publishedAt": "2026-11-30T16:12:36.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "TypeScript",
+      "blockchain",
+      "cli",
+      "cryptocurrency",
+      "defi",
+      "ethereum"
+    ],
+    "signals": {
+      "stars": 1161,
+      "forks": 132
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "wangdev0ebti"
   }
 ]

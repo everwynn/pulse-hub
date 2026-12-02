@@ -667,6 +667,31 @@
     "titleKey": "艾滋病疫苗终于触手可及"
   },
   {
+    "id": "13201ed175aa3935",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "On reviewing AI-generated code",
+    "summary": "I see a lot of posts from developers who insist on reviewing every single line o…",
+    "url": "https://dev.to/nfrankel/on-reviewing-ai-generated-code-3olj",
+    "canonicalUrl": "https://dev.to/nfrankel/on-reviewing-ai-generated-code-3olj",
+    "publishedAt": "2026-11-26T09:02:00.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "ai",
+      "codereview",
+      "opinion",
+      "codingassistants"
+    ],
+    "signals": {
+      "reactions": 54,
+      "comments": 50
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "onreviewingaigeneratedcode"
+  },
+  {
     "id": "5655a58f35dc5d8a",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -703,6 +728,28 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "图库平台充斥着生成式ai图像"
+  },
+  {
+    "id": "fe32d4eea5a993ab",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "DoubleGhosty/cool_fox",
+    "summary": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wi…",
+    "url": "https://github.com/DoubleGhosty/cool_fox",
+    "canonicalUrl": "https://github.com/DoubleGhosty/cool_fox",
+    "publishedAt": "2026-11-26T08:48:31.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "Rust"
+    ],
+    "signals": {
+      "stars": 1276,
+      "forks": 525
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "doubleghostycoolfox"
   },
   {
     "id": "d02ef16741527e32",
@@ -759,8 +806,8 @@
       "watercooler"
     ],
     "signals": {
-      "reactions": 116,
-      "comments": 137
+      "reactions": 122,
+      "comments": 146
     },
     "lang": "en",
     "weight": 60,
@@ -784,8 +831,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 131,
-      "comments": 105
+      "reactions": 142,
+      "comments": 111
     },
     "lang": "en",
     "weight": 60,

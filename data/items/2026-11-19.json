@@ -2150,6 +2150,23 @@
     "titleKey": "introducinggemini4neon"
   },
   {
+    "id": "3c27bcc1d2250737",
+    "sourceId": "deepmind-blog",
+    "sourceName": "Google DeepMind",
+    "channel": "ai",
+    "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+    "summary": "",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+    "canonicalUrl": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+    "publishedAt": "2026-11-18T21:35:43.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "introducinggemini4livegemini4livetranslate"
+  },
+  {
     "id": "7d59219fa2d6b49d",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",

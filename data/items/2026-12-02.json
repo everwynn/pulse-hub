@@ -1,5 +1,867 @@
 [
   {
+    "id": "132605ffada1421c",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "summary": "",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "canonicalUrl": "https://huggingface.co/blog/allenai/molmoweb2",
+    "publishedAt": "2026-12-02T15:59:23.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "introducingmolmoweb2advancingopenvisualwebagentswithreinforcementlearning"
+  },
+  {
+    "id": "800127c7e150142c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "NSA advises immediate transition to post-quantum cryptography",
+    "summary": "",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+    "canonicalUrl": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
+    "publishedAt": "2026-12-02T15:52:27.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 1247,
+      "comments": 736
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "nsaadvisesimmediatetransitiontopostquantumcryptography"
+  },
+  {
+    "id": "56fd0ac92c4fd858",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "黑粉头子都表示“Gemini真香”，DeepMind 后训练掌门人揭秘：10 万人肉实战喂出的谷歌翻身仗",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/SA6Z38zWz6WxFIzmdoO5?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/SA6Z38zWz6WxFIzmdoO5",
+    "publishedAt": "2026-12-02T15:49:12.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "黑粉头子都表示gemini真香deepmind后训练掌门人揭秘10万人肉实战喂出的谷歌翻身仗"
+  },
+  {
+    "id": "ab5d4f386361cf65",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
+    "summary": "",
+    "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+    "canonicalUrl": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+    "publishedAt": "2026-12-02T15:41:51.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 184,
+      "comments": 531
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "nvidiapartnerswithspacextolaunchdatacentersintospace"
+  },
+  {
+    "id": "ee407312dc3edb05",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86057",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86057",
+    "publishedAt": "2026-12-02T15:21:00.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "全球暖化让当前超强厄尔尼诺事件的发生频率六倍于工业化前"
+  },
+  {
+    "id": "e085b53b148e821d",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "summary": "",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "canonicalUrl": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "publishedAt": "2026-12-02T15:06:47.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "evabenchgoesmultilingualwhatenglishscoresdonttellyou"
+  },
+  {
+    "id": "b3133be3f367b6b8",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "教师在帮助学生解难题上优于 AI",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86056",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86056",
+    "publishedAt": "2026-12-02T14:58:23.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "教师在帮助学生解难题上优于ai"
+  },
+  {
+    "id": "4eda4b3d95a4b250",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "在 Steam 取消明年 2 月的新品节后，独立游戏商店 itch.io 宣布举办自己的新品节",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86055",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86055",
+    "publishedAt": "2026-12-02T13:08:29.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "在steam取消明年2月的新品节后独立游戏商店itchio宣布举办自己的新品节"
+  },
+  {
+    "id": "b7c1d289d758b765",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "13% 的肺癌患者从未吸过烟",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86054",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86054",
+    "publishedAt": "2026-12-02T12:47:46.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "13的肺癌患者从未吸过烟"
+  },
+  {
+    "id": "2891bf25b446fdce",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "英伟达余波加大中国反制风险，以下是需要关注的要点",
+    "summary": "英伟达事件的余波加剧了中国采取报复措施的风险。",
+    "url": "https://www.tmtpost.com/8226602.html",
+    "canonicalUrl": "https://www.tmtpost.com/8226602.html",
+    "publishedAt": "2026-12-02T11:31:01.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "英伟达余波加大中国反制风险以下是需要关注的要点"
+  },
+  {
+    "id": "65671817933af037",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "在两条利好消息推动下，这只医疗科技股持续走高",
+    "summary": "Tempus在行业中的竞争优势愈发明显。",
+    "url": "https://www.tmtpost.com/8226599.html",
+    "canonicalUrl": "https://www.tmtpost.com/8226599.html",
+    "publishedAt": "2026-12-02T11:28:10.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "在两条利好消息推动下这只医疗科技股持续走高"
+  },
+  {
+    "id": "6a3e26ec4dc21f1c",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "谷歌 DeepMind 开源细胞反应预测模型“CellGemma”",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504003/google-deepmind-cellgemma",
+    "canonicalUrl": "https://www.oschina.net/news/504003/google-deepmind-cellgemma",
+    "publishedAt": "2026-12-02T11:14:28.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "谷歌deepmind开源细胞反应预测模型cellgemma"
+  },
+  {
+    "id": "070ba8b19ca9644a",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "阳光电源估值逻辑再审视：储能溢价退潮，大象转身待新锚",
+    "summary": "市场不再按“储能高增长确定性”给溢价，而是按“海外政策风险＋储能竞争格局＋AIDC兑现节奏”重新定价。",
+    "url": "https://www.tmtpost.com/8226316.html",
+    "canonicalUrl": "https://www.tmtpost.com/8226316.html",
+    "publishedAt": "2026-12-02T10:49:25.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "能源电力",
+      "新能源",
+      "公司研究",
+      "研究",
+      "深度"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "阳光电源估值逻辑再审视储能溢价退潮大象转身待新锚"
+  },
+  {
+    "id": "589516a15496b5da",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "通用电梯拟2.31亿控股凡贤电子，主业连亏下跨界电感设备，四成股权质押担保业绩补偿",
+    "summary": "通用电梯拟收购凡贤电子，跨界布局电感设备。",
+    "url": "https://www.tmtpost.com/8225911.html",
+    "canonicalUrl": "https://www.tmtpost.com/8225911.html",
+    "publishedAt": "2026-12-02T10:41:09.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "通用电梯拟231亿控股凡贤电子主业连亏下跨界电感设备四成股权质押担保业绩补偿"
+  },
+  {
+    "id": "d3f884cde8923336",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "2026 年美国人口预计历史上首次减少",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86053",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86053",
+    "publishedAt": "2026-12-02T10:37:25.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "2026年美国人口预计历史上首次减少"
+  },
+  {
+    "id": "7299dfd215d6bb61",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "试水付费会员，TikTok Shop走向传统电商腹地",
+    "summary": "向老客要增长。",
+    "url": "https://www.tmtpost.com/8225708.html",
+    "canonicalUrl": "https://www.tmtpost.com/8225708.html",
+    "publishedAt": "2026-12-02T10:20:45.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "试水付费会员tiktokshop走向传统电商腹地"
+  },
+  {
+    "id": "2accbc0eca0d20a9",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "刘强东不下牌桌",
+    "summary": "京东和美团殊途同归。",
+    "url": "https://www.tmtpost.com/8225024.html",
+    "canonicalUrl": "https://www.tmtpost.com/8225024.html",
+    "publishedAt": "2026-12-02T10:20:40.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "刘强东不下牌桌"
+  },
+  {
+    "id": "b4d6e4819f7018a4",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "这款编程 Agent 为了优化体验，专门开发“定制”字体 OpenMono",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504002",
+    "canonicalUrl": "https://www.oschina.net/news/504002",
+    "publishedAt": "2026-12-02T09:59:41.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "这款编程agent为了优化体验专门开发定制字体openmono"
+  },
+  {
+    "id": "4bcb78039917072c",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "11 月成为有记录以来首个升温突破 2℃ 的月份",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86052",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86052",
+    "publishedAt": "2026-12-02T09:35:02.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "11月成为有记录以来首个升温突破2的月份"
+  },
+  {
+    "id": "eb75d5c6eb85a5c9",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "百度开源 0.5B 参数的小模型，能把任何图片重画成可编辑的 SVG 矢量图",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504000",
+    "canonicalUrl": "https://www.oschina.net/news/504000",
+    "publishedAt": "2026-12-02T08:59:25.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "百度开源05b参数的小模型能把任何图片重画成可编辑的svg矢量图"
+  },
+  {
+    "id": "4f44d0ddf7294033",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Steam 用户中使用 Linux 比例达到 4.18%",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86051",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86051",
+    "publishedAt": "2026-12-02T08:45:00.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "steam用户中使用linux比例达到418"
+  },
+  {
+    "id": "935e5b0f0f0f51ee",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Cappy Agent 正式发布：让企业数据分析更简单、更智能",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503998",
+    "canonicalUrl": "https://www.oschina.net/news/503998",
+    "publishedAt": "2026-12-02T08:06:05.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "cappyagent正式发布让企业数据分析更简单更智能"
+  },
+  {
+    "id": "6edc56ec399bbae5",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "所有人都用 AI 作弊，这家公司干脆要求技术面试时必须用 AI",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503996",
+    "canonicalUrl": "https://www.oschina.net/news/503996",
+    "publishedAt": "2026-12-02T07:27:27.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "所有人都用ai作弊这家公司干脆要求技术面试时必须用ai"
+  },
+  {
+    "id": "573e0a3e4e185061",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "亚马逊发布其首个开放权重模型 Ergo",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86048",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86048",
+    "publishedAt": "2026-12-02T07:13:10.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "亚马逊发布其首个开放权重模型ergo"
+  },
+  {
+    "id": "136b2eb3c3fc5b9c",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "🔥Jync v2.5.0 · 用户管理、ETL 批次写入方式与克隆、原生 uuid、CDC 部分列更新",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503994",
+    "canonicalUrl": "https://www.oschina.net/news/503994",
+    "publishedAt": "2026-12-02T07:04:17.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "jyncv250用户管理etl批次写入方式与克隆原生uuidcdc部分列更新"
+  },
+  {
+    "id": "d2dd3c1794fa9a94",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "ty 1.0 正式发布：Rust 编写的 Python 类型检查器、已被 OpenAI 广泛部署使用",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503991/astral-ty-1-0",
+    "canonicalUrl": "https://www.oschina.net/news/503991/astral-ty-1-0",
+    "publishedAt": "2026-12-02T07:03:23.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "ty10正式发布rust编写的python类型检查器已被openai广泛部署使用"
+  },
+  {
+    "id": "72d1bd6d033f22a5",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "沃伦·巴菲特去世，享年 96 岁",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86047",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86047",
+    "publishedAt": "2026-12-02T06:38:47.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "沃伦巴菲特去世享年96岁"
+  },
+  {
+    "id": "529fe9d3fac9039e",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "独立开发者创造的“开源PS”，在 Photoshop 兼容性上测出了六个程序里的最高分",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503990/patchy-image-editor",
+    "canonicalUrl": "https://www.oschina.net/news/503990/patchy-image-editor",
+    "publishedAt": "2026-12-02T06:38:45.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "独立开发者创造的开源ps在photoshop兼容性上测出了六个程序里的最高分"
+  },
+  {
+    "id": "0500becf6a8f5d1f",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+    "summary": "万亿参数，2200 Token/s",
+    "url": "https://www.qbitai.com/2026/12/514404.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514404.html",
+    "publishedAt": "2026-12-02T06:22:10.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "AWS",
+      "re:Invent 2026",
+      "云计算",
+      "亚马逊云科技"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "刚刚云计算一哥首个开源大模型发布有美版deepseek那味儿了"
+  },
+  {
+    "id": "b86321b336e0d4cd",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "B 站 UP 主发现技嘉 GCC 应用导致游戏性能下降，反馈后官方称已解散团队",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503989",
+    "canonicalUrl": "https://www.oschina.net/news/503989",
+    "publishedAt": "2026-12-02T06:18:04.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "b站up主发现技嘉gcc应用导致游戏性能下降反馈后官方称已解散团队"
+  },
+  {
+    "id": "9252011aab1cc487",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+    "summary": "OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地",
+    "url": "https://www.qbitai.com/2026/12/514400.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514400.html",
+    "publishedAt": "2026-12-02T06:04:44.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "资讯",
+      "OmAI联汇"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "omai联汇再获资本青睐完成新一轮融资加速领跑物理ai基础模型"
+  },
+  {
+    "id": "e3d81ca1efa00097",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "31 克的最轻 iOS 设备：把 iOS 10 塞进 2012 年的 iPod nano",
+    "summary": "",
+    "url": "https://www.oschina.net/news/503977/ios-on-ipod-nano",
+    "canonicalUrl": "https://www.oschina.net/news/503977/ios-on-ipod-nano",
+    "publishedAt": "2026-12-02T03:55:04.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "31克的最轻ios设备把ios10塞进2012年的ipodnano"
+  },
+  {
+    "id": "4aeff39da5e85383",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "[送码] emby、nas 视频播放器 Vidzer v1.2.2 发布，送码活动持续到 12 月 4 日 12 点",
+    "summary": "## 前言 支持的平台：macOS、Windows、Android / Android TV 支持的媒体源：Emby、Jellyfin、Plex、WebDAV、…",
+    "url": "https://www.v2ex.com/t/1261517",
+    "canonicalUrl": "https://www.v2ex.com/t/1261517",
+    "publishedAt": "2026-12-02T03:20:28.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 126
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "送码embynas视频播放器vidzerv122发布送码活动持续到12月4日12点"
+  },
+  {
+    "id": "55c8ec47bc92395e",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "倒计时7天！一年一度的AI年度大戏，不要错过！",
+    "summary": "12月9日，锁定MEET2027智能未来大会",
+    "url": "https://www.qbitai.com/2026/12/514391.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514391.html",
+    "publishedAt": "2026-12-02T03:17:08.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "活动",
+      "资讯",
+      "MEET2027"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "倒计时7天一年一度的ai年度大戏不要错过"
+  },
+  {
+    "id": "10668622aa7a9120",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "3、2、1 晒出你右下角的托盘软件！看看有哪些软件沉淀在你的电脑里面了？",
+    "summary": "推荐大家直接截图，然后交给 AI 生成 https://i.imgur.com/0lbL3GF.png 1.电脑灵动岛，快速提醒电量天气提醒我喝水站起来活动 2…",
+    "url": "https://www.v2ex.com/t/1261504",
+    "canonicalUrl": "https://www.v2ex.com/t/1261504",
+    "publishedAt": "2026-12-02T03:01:55.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "分享发现"
+    ],
+    "signals": {
+      "replies": 60
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "321晒出你右下角的托盘软件看看有哪些软件沉淀在你的电脑里面了"
+  },
+  {
+    "id": "a67c24c47064960c",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "国模要不是自己用 我差点就信了 Deepseek 能胜 grok??",
+    "summary": "刷到 grok 比不过 deepseek 的帖子 让 ai 装系统 deepseek v4 pro 折腾了好几个小时 ，中间频繁提问 ，最后安装失败 grok …",
+    "url": "https://www.v2ex.com/t/1261485",
+    "canonicalUrl": "https://www.v2ex.com/t/1261485",
+    "publishedAt": "2026-12-02T02:28:57.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "人工智能"
+    ],
+    "signals": {
+      "replies": 88
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "国模要不是自己用我差点就信了deepseek能胜grok"
+  },
+  {
+    "id": "e58955e7ac9c1221",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
+    "summary": "李斌：蔚来在国内还有翻倍空间",
+    "url": "https://www.qbitai.com/2026/12/514369.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514369.html",
+    "publishedAt": "2026-12-02T02:10:47.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "智能车参考",
+      "蔚来"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "蔚来盈利不再是新闻但这季度投资长鑫多赚了84亿"
+  },
+  {
+    "id": "8a1e28012f60abea",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "AI 带来平权还是极权？",
+    "summary": "**比尔盖茨曾言：“In terms of equity, AI will either be the greatest equaliser ever inve…",
+    "url": "https://www.v2ex.com/t/1261465",
+    "canonicalUrl": "https://www.v2ex.com/t/1261465",
+    "publishedAt": "2026-12-02T01:57:55.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "人工智能"
+    ],
+    "signals": {
+      "replies": 94
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "ai带来平权还是极权"
+  },
+  {
+    "id": "95a0502915dcbb3c",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "假如现在我刚毕业的那一年，我会持续这些什么事情让我过得好一点",
+    "summary": "前段时间有一个小伙伴私信问我，自己计算机专业，感觉现在 AI 可以完全代替他们的作业和论文，问我这个行业还有没有前景，以及对未来的一些建议。",
+    "url": "https://www.v2ex.com/t/1261442",
+    "canonicalUrl": "https://www.v2ex.com/t/1261442",
+    "publishedAt": "2026-12-02T01:12:38.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 69
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "假如现在我刚毕业的那一年我会持续这些什么事情让我过得好一点"
+  },
+  {
+    "id": "787be750cffb81a2",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "资产太分散每次都要翻好几个 App，自己写了个本地资产管理工具，想请教下大家做这个有意义吗？",
+    "summary": "RT，最近断断续续写了个开源的个人资产管理工具（叫 Mokubo / 默簿），覆盖 **Web、桌面 App 和手机 App** 多端，现在雏形已经能跑了，但越…",
+    "url": "https://www.v2ex.com/t/1261435",
+    "canonicalUrl": "https://www.v2ex.com/t/1261435",
+    "publishedAt": "2026-12-02T01:00:27.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 94
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "资产太分散每次都要翻好几个app自己写了个本地资产管理工具想请教下大家做这个有意义吗"
+  },
+  {
+    "id": "dbfb7fc766e86779",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "codex 额度要重置了",
+    "summary": "充值时间：(2026 年 12 月 3 日，周四)上午 8:00 Tibo: 全球重置将于明天太平洋标准时间下午 4 点左右进行。",
+    "url": "https://www.v2ex.com/t/1261433",
+    "canonicalUrl": "https://www.v2ex.com/t/1261433",
+    "publishedAt": "2026-12-02T00:56:38.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 54
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "codex额度要重置了"
+  },
+  {
+    "id": "72c6afe5b71d3e06",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "全开源的纯 Go 渲染的轻量不弱的代码编辑器 - Huncrow，支持三端，毫秒级启动、低内存，LSP、Git 等均支持（评论回复随机抽 50 名回复用户送 50$V2EX）",
+    "summary": "## 介绍 Huncrow 是一款为 macOS、Windows 与 Linux 打造的纯原生代码编辑器。",
+    "url": "https://www.v2ex.com/t/1261432",
+    "canonicalUrl": "https://www.v2ex.com/t/1261432",
+    "publishedAt": "2026-12-02T00:45:06.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 181
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "全开源的纯go渲染的轻量不弱的代码编辑器huncrow支持三端毫秒级启动低内存lspgit等均支持评论回复随机抽50名回复用户送50v2ex"
+  },
+  {
+    "id": "7431b0f565eb5bad",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent",
+    "summary": "明年要把72颗Rubin送进太空",
+    "url": "https://www.qbitai.com/2026/12/514331.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514331.html",
+    "publishedAt": "2026-12-02T00:05:16.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "GTC",
+      "开源模型",
+      "英伟达"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "黄仁勋缺席gtc英伟达照样放开源大招旗舰开源模型更新主攻coding和agent"
+  },
+  {
+    "id": "80e5a6a38430df61",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Bringing dots to more people in ChatGPT",
+    "summary": "Dots are now available with ChatGPT Plus worldwide.",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "canonicalUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "Product"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "bringingdotstomorepeopleinchatgpt"
+  },
+  {
+    "id": "8de1b796aff7a53e",
+    "sourceId": "cnbc-earnings",
+    "sourceName": "CNBC · 财报",
+    "channel": "finance",
+    "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+    "summary": "Okta and cybersecurity shares have surged this year as businesses rush to secure…",
+    "url": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+    "canonicalUrl": "https://www.cnbc.com/2026/12/01/okta-okta-earnings-q3-2027-.html",
+    "publishedAt": "2026-12-01T21:33:05.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 82,
+    "titleKey": "oktasinks8asq3earningsbeatbutguidancecomesinlight"
+  },
+  {
     "id": "53b940c994dbbe83",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -17,6 +879,40 @@
     "titleKey": "ai产品上线后第一批用户从哪里来"
   },
   {
+    "id": "37c12f8061374959",
+    "sourceId": "deepmind-blog",
+    "sourceName": "Google DeepMind",
+    "channel": "ai",
+    "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+    "summary": "",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "canonicalUrl": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+    "publishedAt": "2026-12-01T17:01:46.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "cellgemmapredictingcellresponsestohelpacceleratecancerresearch"
+  },
+  {
+    "id": "394a0fa00aa28056",
+    "sourceId": "deepmind-blog",
+    "sourceName": "Google DeepMind",
+    "channel": "ai",
+    "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+    "summary": "New Scientific Literature customizations to turn papers into datasets and verifi…",
+    "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+    "canonicalUrl": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+    "publishedAt": "2026-12-01T16:58:29.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "accuratescientificdatacurationandcitationverificationwithgoogleantigravity"
+  },
+  {
     "id": "80004303fa947970",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -32,5 +928,46 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "万人奔赴大会的台前幕后极客邦开放日"
+  },
+  {
+    "id": "176268b6709ef053",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cy…",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "canonicalUrl": "https://openai.com/index/openai-aws-reinvent-2026",
+    "publishedAt": "2026-12-01T16:30:00.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "Company"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "openaiandawsexpandpartnershipatreinvent"
+  },
+  {
+    "id": "8b2c2a2efaa36e77",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ask HN: Who is hiring? (December 2026)",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50716606",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=50716606",
+    "publishedAt": "2026-12-01T16:01:40.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 130,
+      "comments": 185
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "askhnwhoishiringdecember2026"
   }
 ]

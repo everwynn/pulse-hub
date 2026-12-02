@@ -325,8 +325,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 111,
-      "comments": 57
+      "reactions": 114,
+      "comments": 59
     },
     "lang": "en",
     "weight": 60,
@@ -685,6 +685,33 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "qdata数据中台开源版v169发布修复数据集成任务克隆问题优化数据查询提示保护"
+  },
+  {
+    "id": "a582ae0971de5fc9",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "gokayfem/glsl-studies",
+    "summary": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and…",
+    "url": "https://github.com/gokayfem/glsl-studies",
+    "canonicalUrl": "https://github.com/gokayfem/glsl-studies",
+    "publishedAt": "2026-11-27T09:15:43.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "GLSL",
+      "computer-graphics",
+      "fragment-shader",
+      "glsl",
+      "procedural-generation",
+      "procedural-materials"
+    ],
+    "signals": {
+      "stars": 1115,
+      "forks": 111
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "gokayfemglslstudies"
   },
   {
     "id": "dbb8275af7f8f19d",
@@ -1764,7 +1791,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "readmet3xt-lab/foxhound",
-    "summary": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution…",
+    "summary": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: consol…",
     "url": "https://github.com/readmet3xt-lab/foxhound",
     "canonicalUrl": "https://github.com/readmet3xt-lab/foxhound",
     "publishedAt": "2026-11-26T21:26:45.000Z",
@@ -1773,8 +1800,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 2443,
-      "forks": 357
+      "stars": 3234,
+      "forks": 485
     },
     "lang": "en",
     "weight": 90,
@@ -1888,8 +1915,8 @@
       "gdpr"
     ],
     "signals": {
-      "stars": 3480,
-      "forks": 350
+      "stars": 4044,
+      "forks": 392
     },
     "lang": "en",
     "weight": 90,
@@ -2035,6 +2062,33 @@
     "titleKey": "youtubeadpunisherautoreloadsyoutubepageswhenanadplays"
   },
   {
+    "id": "449424fc4edc95c6",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "sol1560/Captae",
+    "summary": "Local media downloader and library for macOS, Windows and Linux, with a browser …",
+    "url": "https://github.com/sol1560/Captae",
+    "canonicalUrl": "https://github.com/sol1560/Captae",
+    "publishedAt": "2026-11-26T17:28:47.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "Rust",
+      "browser-extension",
+      "downloader",
+      "mcp",
+      "media-library",
+      "rust"
+    ],
+    "signals": {
+      "stars": 1767,
+      "forks": 224
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "sol1560captae"
+  },
+  {
     "id": "8a1ec107ed740a37",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -2099,6 +2153,33 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "amdspecificforkofllamacpp"
+  },
+  {
+    "id": "23c28c161fa291a5",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "beautifulrem/tdl-next",
+    "summary": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust.",
+    "url": "https://github.com/beautifulrem/tdl-next",
+    "canonicalUrl": "https://github.com/beautifulrem/tdl-next",
+    "publishedAt": "2026-11-26T17:00:03.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [
+      "Rust",
+      "cli",
+      "downloader",
+      "file-transfer",
+      "mtproto",
+      "ratatui"
+    ],
+    "signals": {
+      "stars": 1745,
+      "forks": 35
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "beautifulremtdlnext"
   },
   {
     "id": "24923c3a9e3dfde4",
