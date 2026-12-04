@@ -1,5 +1,1190 @@
 [
   {
+    "id": "b6c9e855befdcf78",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "HN Jobs Trends",
+    "summary": "",
+    "url": "https://hnjobs.mathieularose.com/",
+    "canonicalUrl": "https://hnjobs.mathieularose.com/",
+    "publishedAt": "2026-12-04T15:57:57.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 58,
+      "comments": 27
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "hnjobstrends"
+  },
+  {
+    "id": "3cbacf3ee96e66f6",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "男子在吃了牛排芝士三明治后疑因 AGS 过敏反应死亡",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86082",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86082",
+    "publishedAt": "2026-12-04T15:55:49.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "男子在吃了牛排芝士三明治后疑因ags过敏反应死亡"
+  },
+  {
+    "id": "6ec1544e7e1d9a3f",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "summary": "",
+    "url": "https://cleanyour.tv",
+    "canonicalUrl": "https://cleanyour.tv/",
+    "publishedAt": "2026-12-04T15:44:29.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 52,
+      "comments": 18
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "cleanyourtvremoveadsandbloatfromandroidtvandgoogletv"
+  },
+  {
+    "id": "69c6221f975bd0b1",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "summary": "",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "canonicalUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "publishedAt": "2026-12-04T15:30:06.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "ashaleadingphysicalaimodelbuiltfortheedge"
+  },
+  {
+    "id": "0e5dc3b15dad391a",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "全球暖化增加闪电的频率",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86081",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86081",
+    "publishedAt": "2026-12-04T15:17:22.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "全球暖化增加闪电的频率"
+  },
+  {
+    "id": "52d13921ada68bcf",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "从固定编排到自进化蜂群：EvoMap 如何让 Agent 继承经验",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/sv3K1cqbPgtwBoPfdAyL",
+    "publishedAt": "2026-12-04T15:17:03.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "从固定编排到自进化蜂群evomap如何让agent继承经验"
+  },
+  {
+    "id": "b55ea0e70c73d76a",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+    "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+    "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-04T15:15:00.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "ihavea700000investmentaccountmyadviserwantsmetosellmymutualfundsandstarttaxlossharvestingisthatwise"
+  },
+  {
+    "id": "d967feeda2e648f5",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+    "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
+    "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-04T15:15:00.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imappalledwhywerepeoplesomeantothis66yearoldnursewithjust500tohername"
+  },
+  {
+    "id": "b99909e324c4dbbf",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Wax: A User-Friendly Syntax for WebAssembly",
+    "summary": "",
+    "url": "https://tarides.com/blog/2026-11-26-wax/",
+    "canonicalUrl": "https://tarides.com/blog/2026-11-26-wax",
+    "publishedAt": "2026-12-04T15:12:21.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 54,
+      "comments": 13
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "waxauserfriendlysyntaxforwebassembly"
+  },
+  {
+    "id": "17d2a1e81b54cbd5",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI’s finances",
+    "summary": "A report from the Wall Street Journal says that the ChatGPT creator has fallen b…",
+    "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-04T15:03:00.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "nvidiaoracleandotheraistocksfallasnewquestionsemergeaboutopenaisfinances"
+  },
+  {
+    "id": "f856d51b85153fed",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+    "summary": "",
+    "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+    "canonicalUrl": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+    "publishedAt": "2026-12-04T14:37:23.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 251,
+      "comments": 158
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "richest001ofamericansnowholdtheirlargestshareofwealthinushistory"
+  },
+  {
+    "id": "554fe7c4f8e8be12",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "英国 AI 大臣建议英国人开设两个银行账号",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86080",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86080",
+    "publishedAt": "2026-12-04T14:17:16.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "英国ai大臣建议英国人开设两个银行账号"
+  },
+  {
+    "id": "d4597bf0d7b71fc3",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Agoda 借助模块化架构将 API 代码评审时长缩短 64%",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/tUCLKSBhEe0g6vxGgbOp?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/tUCLKSBhEe0g6vxGgbOp",
+    "publishedAt": "2026-12-04T14:00:00.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "agoda借助模块化架构将api代码评审时长缩短64"
+  },
+  {
+    "id": "f14c6bcbafc61074",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "What was your win this week?",
+    "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of?",
+    "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
+    "canonicalUrl": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
+    "publishedAt": "2026-12-04T14:00:00.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "weeklyretro"
+    ],
+    "signals": {
+      "reactions": 54,
+      "comments": 36
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "whatwasyourwinthisweek"
+  },
+  {
+    "id": "aaaf2db45f5b2993",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "summary": "",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "canonicalUrl": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai",
+    "publishedAt": "2026-12-04T13:35:38.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 351,
+      "comments": 170
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "googlesentmetocollectionsgcps20minaialertfired10hlate76kbill"
+  },
+  {
+    "id": "96ca1b504de7dc4c",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "字节何以多女将",
+    "summary": "一家企业能够成就一两个杰出人物，或许有时代和机遇的因素；能够持续产生一批突破年龄、性别和资历限制的管理者，则体现了某种组织能力。",
+    "url": "https://www.tmtpost.com/8227972.html",
+    "canonicalUrl": "https://www.tmtpost.com/8227972.html",
+    "publishedAt": "2026-12-04T13:24:11.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "字节何以多女将"
+  },
+  {
+    "id": "92623b9aaeda3f4c",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "谷歌发布 Agent Compute Engine，用于安全运行 AI 智能体",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/rgfVjeeVZC3SWmwoZyF3",
+    "publishedAt": "2026-12-04T13:00:00.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "谷歌发布agentcomputeengine用于安全运行ai智能体"
+  },
+  {
+    "id": "7cf911d4cdd41531",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+    "summary": "",
+    "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+    "canonicalUrl": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit",
+    "publishedAt": "2026-12-04T12:37:52.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 307,
+      "comments": 101
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "usbanksaresharingsocialsecuritynumberswithadvertisinggiantsredditx"
+  },
+  {
+    "id": "1d41c079521f11bc",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "孙洁掌舵十年，携程不要诸侯了",
+    "summary": "给梁建章搭的增长机器换零件。",
+    "url": "https://www.tmtpost.com/8228276.html",
+    "canonicalUrl": "https://www.tmtpost.com/8228276.html",
+    "publishedAt": "2026-12-04T12:31:29.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "孙洁掌舵十年携程不要诸侯了"
+  },
+  {
+    "id": "7060132b15eb426d",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "特斯拉FSD在华开推，6.4万元的生意还好做吗？",
+    "summary": "传闻已久的特斯拉FSD入华，随着新版辅助驾驶开启推送，终于迎来实质性进展。",
+    "url": "https://www.tmtpost.com/8229695.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229695.html",
+    "publishedAt": "2026-12-04T12:28:35.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "主编精选文章",
+      "自动驾驶",
+      "特斯拉",
+      "无人与自动驾驶应用"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "特斯拉fsd在华开推64万元的生意还好做吗"
+  },
+  {
+    "id": "3c77c1d1fcb2de00",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "剑桥科技光芯片“保供”代价：并购标的一年估值涨逾10倍，遭上交所闪电问询 | 并购一线",
+    "summary": "2026年前8个月营收不足5000万的苏州鼎芯，2027年的营收目标是12亿。",
+    "url": "https://www.tmtpost.com/8229664.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229664.html",
+    "publishedAt": "2026-12-04T12:27:21.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "剑桥科技光芯片保供代价并购标的一年估值涨逾10倍遭上交所闪电问询并购一线"
+  },
+  {
+    "id": "976a8811f8773f23",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "AWS Lambda 提供 GPU 推理，支持 48 个并发调用，共享同一个 GPU 模型",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/keBc1W1jA3yC3lf48Zt2",
+    "publishedAt": "2026-12-04T12:00:00.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "awslambda提供gpu推理支持48个并发调用共享同一个gpu模型"
+  },
+  {
+    "id": "15e46d3eca259788",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "雪榕生物4500万跨界增资、标的成立刚“满月”，董事会3:2投票撕开内部分歧",
+    "summary": "新旧阵营的又一次公开对撞。",
+    "url": "https://www.tmtpost.com/8229452.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229452.html",
+    "publishedAt": "2026-12-04T11:58:41.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "算力",
+      "芯片",
+      "大健康",
+      "农业",
+      "食品工业"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "雪榕生物4500万跨界增资标的成立刚满月董事会32投票撕开内部分歧"
+  },
+  {
+    "id": "da9fef7afd5fcdb8",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Got PQC?",
+    "summary": "",
+    "url": "https://www.gotpqc.com",
+    "canonicalUrl": "https://www.gotpqc.com/",
+    "publishedAt": "2026-12-04T11:50:20.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 193,
+      "comments": 100
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "gotpqc"
+  },
+  {
+    "id": "8b1b0e4de106cba0",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "代码不再是瓶颈，那真正稀缺的是什么？",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504073",
+    "canonicalUrl": "https://www.oschina.net/news/504073",
+    "publishedAt": "2026-12-04T11:38:41.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "代码不再是瓶颈那真正稀缺的是什么"
+  },
+  {
+    "id": "160fe14258481ae1",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "QuotaPanel v0.4.0 支持自定义额度源，界面支持俄语",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504072",
+    "canonicalUrl": "https://www.oschina.net/news/504072",
+    "publishedAt": "2026-12-04T11:30:13.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "quotapanelv040支持自定义额度源界面支持俄语"
+  },
+  {
+    "id": "4012e9fa3fc0b6ff",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Claude Code 被曝其“不再询问”功能会泄露密钥",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/OequZ00OwqBQwNlcaJgz",
+    "publishedAt": "2026-12-04T11:00:00.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "claudecode被曝其不再询问功能会泄露密钥"
+  },
+  {
+    "id": "ad8f31793a3c073e",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "吉利汽车前11月出口破百万辆；霸王茶姬海外GMV增长105.1%；比亚迪匈牙利工厂拟2027年投产 ｜ 出海参考",
+    "summary": "一文看遍本周大公司出海动态。",
+    "url": "https://www.tmtpost.com/8229216.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229216.html",
+    "publishedAt": "2026-12-04T10:54:53.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "出海参考",
+      "出海",
+      "全球化"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "吉利汽车前11月出口破百万辆霸王茶姬海外gmv增长1051比亚迪匈牙利工厂拟2027年投产出海参考"
+  },
+  {
+    "id": "2f7fc898f238980e",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "phimint：Rust 写的终端 AI 编程 agent — v0.16.0 发布：doctor 探针裁决、模型降级链与发布签名校验",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504071",
+    "canonicalUrl": "https://www.oschina.net/news/504071",
+    "publishedAt": "2026-12-04T10:25:37.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "phimintrust写的终端ai编程agentv0160发布doctor探针裁决模型降级链与发布签名校验"
+  },
+  {
+    "id": "ff9a1fafcf5134cd",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "世界最大野生动物通道在加州启用",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86078",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86078",
+    "publishedAt": "2026-12-04T10:17:02.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "世界最大野生动物通道在加州启用"
+  },
+  {
+    "id": "b03685865129f1b2",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "An OS with no threads: The Actor Model",
+    "summary": "",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "canonicalUrl": "https://www.timdbg.com/posts/dbgos-actor-model",
+    "publishedAt": "2026-12-04T09:34:13.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 218,
+      "comments": 106
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "anoswithnothreadstheactormodel"
+  },
+  {
+    "id": "b9dd955c61dda985",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "亚马逊限制销售 AI 玩具",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86077",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86077",
+    "publishedAt": "2026-12-04T09:31:26.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "亚马逊限制销售ai玩具"
+  },
+  {
+    "id": "5da1d672e48325b8",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "How I almost found the eMudhra d=4 Private Key",
+    "summary": "",
+    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "canonicalUrl": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+    "publishedAt": "2026-12-04T09:15:31.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 283,
+      "comments": 47
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "howialmostfoundtheemudhrad4privatekey"
+  },
+  {
+    "id": "3a99e2c12a37f75d",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "qData 开源数据中台 v1.6.10 发布：新增数据同步字段映射，优化 MySQL 兼容性与 ETL 权限管理",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504069",
+    "canonicalUrl": "https://www.oschina.net/news/504069",
+    "publishedAt": "2026-12-04T09:11:43.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "qdata开源数据中台v1610发布新增数据同步字段映射优化mysql兼容性与etl权限管理"
+  },
+  {
+    "id": "7259837b2990f472",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Mastodon 5.0 释出",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86076",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86076",
+    "publishedAt": "2026-12-04T08:26:55.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "mastodon50释出"
+  },
+  {
+    "id": "c7b91e08335fd74b",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "比特币币值跌至 5 万美元",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86075",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86075",
+    "publishedAt": "2026-12-04T07:53:51.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "比特币币值跌至5万美元"
+  },
+  {
+    "id": "3026bd7700355edd",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "qData 主数据平台（qData-mdm）开源版 v1.0.3 发布：新增主数据状态配置，升级批量导入审批与质量任务管控",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504067",
+    "canonicalUrl": "https://www.oschina.net/news/504067",
+    "publishedAt": "2026-12-04T07:48:25.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "qdata主数据平台qdatamdm开源版v103发布新增主数据状态配置升级批量导入审批与质量任务管控"
+  },
+  {
+    "id": "635ccb8ebff436a3",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Orin v1.7.0 正式发布 向专业音乐播放器迈进",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504066",
+    "canonicalUrl": "https://www.oschina.net/news/504066",
+    "publishedAt": "2026-12-04T07:38:44.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "orinv170正式发布向专业音乐播放器迈进"
+  },
+  {
+    "id": "584999565d907a50",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "工信部起草人形机器人人机关系伦理标准",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86074",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86074",
+    "publishedAt": "2026-12-04T07:33:24.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "工信部起草人形机器人人机关系伦理标准"
+  },
+  {
+    "id": "b391fa8162048a75",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "今年冬季中国气温总体偏高",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86073",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86073",
+    "publishedAt": "2026-12-04T06:51:24.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "今年冬季中国气温总体偏高"
+  },
+  {
+    "id": "502cebd2fc4fd5c9",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Chrome 计划停止信任使用 ECDSA P-256 算法的 CA 密钥",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504065",
+    "canonicalUrl": "https://www.oschina.net/news/504065",
+    "publishedAt": "2026-12-04T06:49:12.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "chrome计划停止信任使用ecdsap256算法的ca密钥"
+  },
+  {
+    "id": "7649b3e2f38382c5",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "鬣蜥的一种免疫蛋白能抑制多种蚊媒病毒",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86072",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86072",
+    "publishedAt": "2026-12-04T06:43:09.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "鬣蜥的一种免疫蛋白能抑制多种蚊媒病毒"
+  },
+  {
+    "id": "5d683808a352b515",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "奥特曼马斯克握手言和！Grok Build重获全系GPT-6",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/12/515018.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515018.html",
+    "publishedAt": "2026-12-04T06:37:47.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "奥特曼马斯克握手言和grokbuild重获全系gpt6"
+  },
+  {
+    "id": "84216c671d3b39bc",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "workbuddy 这种中转产品的优势在哪？",
+    "summary": "办公室新来的领导迷上了 workbuddy，这种东西我个人感觉本身就是个模型中转套皮。",
+    "url": "https://www.v2ex.com/t/1262166",
+    "canonicalUrl": "https://www.v2ex.com/t/1262166",
+    "publishedAt": "2026-12-04T06:31:27.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 75
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "workbuddy这种中转产品的优势在哪"
+  },
+  {
+    "id": "952fd1b9eca27726",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
+    "summary": "全组共用一个AI同事，超丝滑！",
+    "url": "https://www.qbitai.com/2026/12/514978.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514978.html",
+    "publishedAt": "2026-12-04T06:30:35.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "豆包工作ai同事来了进通讯录走审批团队共用的领先形态长这样"
+  },
+  {
+    "id": "efdfaf80d14a06b2",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
+    "summary": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行",
+    "url": "https://www.qbitai.com/2026/12/514970.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514970.html",
+    "publishedAt": "2026-12-04T06:29:50.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "资讯",
+      "投资界"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "superlink2026千位一线投资人齐聚北京链接创投生态新机遇"
+  },
+  {
+    "id": "f2cce59b6c9436b3",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "面壁智能周树峰：密度定律推动智能从云端走向端侧",
+    "summary": "2026企业家博鳌论坛系列活动在海南博鳌举行",
+    "url": "https://www.qbitai.com/2026/12/514935.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514935.html",
+    "publishedAt": "2026-12-04T06:24:02.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "资讯",
+      "新华网"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "面壁智能周树峰密度定律推动智能从云端走向端侧"
+  },
+  {
+    "id": "6702b1aaca4ae46f",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Qwen4-35B-A3B 开源发布：持百万上下文、可自托管部署",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504062",
+    "canonicalUrl": "https://www.oschina.net/news/504062",
+    "publishedAt": "2026-12-04T06:23:02.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "qwen435ba3b开源发布持百万上下文可自托管部署"
+  },
+  {
+    "id": "f193b104a2ce6ee1",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "开源中国D轮融资完成 穿越周期筑牢开发者底座",
+    "summary": "近日，国内头部科技创新基础设施服务商开源中国完成D轮融资",
+    "url": "https://www.qbitai.com/2026/12/514932.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514932.html",
+    "publishedAt": "2026-12-04T06:17:48.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "资讯",
+      "开源中国"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "开源中国d轮融资完成穿越周期筑牢开发者底座"
+  },
+  {
+    "id": "1476bdce06e0f977",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "DeepSeek 发布开源 AI 风险管控文件",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504061",
+    "canonicalUrl": "https://www.oschina.net/news/504061",
+    "publishedAt": "2026-12-04T06:11:38.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "deepseek发布开源ai风险管控文件"
+  },
+  {
+    "id": "1db8e6dbcdca9562",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "🔥Jync v2.6.0 · 多实例集群、ETL 运行监控与统一变更日志",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504060",
+    "canonicalUrl": "https://www.oschina.net/news/504060",
+    "publishedAt": "2026-12-04T06:04:33.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "jyncv260多实例集群etl运行监控与统一变更日志"
+  },
+  {
+    "id": "91f0c049bedd29f3",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "假如公司要求程序员签团播协议，每天直播写代码 8 小时，合法吗",
+    "summary": "如题，程序员签团播协议，每天直播写代码 8 小时，然后有个摄像头对着员工和屏幕，如果直播干和写代码无关的事情或者长时间没在工位上直播，直播间人气值会掉，超管还会…",
+    "url": "https://www.v2ex.com/t/1262138",
+    "canonicalUrl": "https://www.v2ex.com/t/1262138",
+    "publishedAt": "2026-12-04T05:27:34.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 50
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "假如公司要求程序员签团播协议每天直播写代码8小时合法吗"
+  },
+  {
+    "id": "07e4d6c4600e3546",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Keeping HTTPS Connections Safe in Chrome",
+    "summary": "",
+    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+    "canonicalUrl": "https://blog.google/security/keeping-https-connections-safe-in-chrome",
+    "publishedAt": "2026-12-04T05:16:56.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 433,
+      "comments": 232
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "keepinghttpsconnectionssafeinchrome"
+  },
+  {
+    "id": "7e7d475f771a8010",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "年轻人的第一套房交作业！",
+    "summary": "# 前情提要 https://www.v2ex.com/t/1205734 # 序 小弟的第一套房历时五个月终于收尾了，接下来和 v 站的大佬做出一些分享。",
+    "url": "https://www.v2ex.com/t/1262135",
+    "canonicalUrl": "https://www.v2ex.com/t/1262135",
+    "publishedAt": "2026-12-04T05:02:10.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 187
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "年轻人的第一套房交作业"
+  },
+  {
+    "id": "e95cc3b147bc67c3",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "曾经的朋友都渐行渐远了",
+    "summary": "让我觉得算得上朋友的就三个阶段 1.",
+    "url": "https://www.v2ex.com/t/1262118",
+    "canonicalUrl": "https://www.v2ex.com/t/1262118",
+    "publishedAt": "2026-12-04T04:00:04.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 60
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "曾经的朋友都渐行渐远了"
+  },
+  {
+    "id": "4d7fe0190a374e73",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "AICon 北京 2026 开幕在即｜当 AI 开始承担工作，13 大专题、58 场演讲回答 Agent 落地生产的真问题",
+    "summary": "AICon 北京 2026 ：一张 Agent 进入企业生产系统的完整工程地图",
+    "url": "https://www.qbitai.com/2026/12/514926.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514926.html",
+    "publishedAt": "2026-12-04T03:57:24.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "资讯",
+      "infoq"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "aicon北京2026开幕在即当ai开始承担工作13大专题58场演讲回答agent落地生产的真问题"
+  },
+  {
+    "id": "38e032f9aee9a6f6",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Token 滞销，领福利啦！",
+    "summary": "✨ 站点亮点 - ✅ Grok 倍率低至 0.02x - ✅ GPT 倍率低至 0.04x - ✅ Claude 倍率低至 0.06x - ✅ DeepSeek…",
+    "url": "https://www.v2ex.com/t/1262104",
+    "canonicalUrl": "https://www.v2ex.com/t/1262104",
+    "publishedAt": "2026-12-04T03:27:43.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 89
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "token滞销领福利啦"
+  },
+  {
+    "id": "4ca46f40d83e8822",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "登顶Robocurve具身模型实测榜，来自破壳机器人的Poke-Aurora",
+    "summary": "许华哲创业最新交卷",
+    "url": "https://www.qbitai.com/2026/12/514914.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514914.html",
+    "publishedAt": "2026-12-04T03:23:36.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "资讯",
+      "破壳机器人",
+      "许华哲"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "登顶robocurve具身模型实测榜来自破壳机器人的pokeaurora"
+  },
+  {
+    "id": "01752df83f5cd1ae",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "又要到周末了，大家周末又啥安排",
+    "summary": "周六找女朋友游湖 周日刷一天 AI 短剧剧，《持械入宋》真令人上头",
+    "url": "https://www.v2ex.com/t/1262079",
+    "canonicalUrl": "https://www.v2ex.com/t/1262079",
+    "publishedAt": "2026-12-04T02:07:09.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 82
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "又要到周末了大家周末又啥安排"
+  },
+  {
+    "id": "84684c95d709617e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "登录反重力要验证身份信息",
+    "summary": "昨天还正常使用，今早登录直接跳出身份验证。",
+    "url": "https://www.v2ex.com/t/1262069",
+    "canonicalUrl": "https://www.v2ex.com/t/1262069",
+    "publishedAt": "2026-12-04T01:51:02.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "Google"
+    ],
+    "signals": {
+      "replies": 68
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "登录反重力要验证身份信息"
+  },
+  {
+    "id": "6135b688fa92f234",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "认知成本降低74%，长程任务成功率达95%！腾讯具身智能最新成果Apexio-1.0发布",
+    "summary": "让认知与“感知行动”高效协作",
+    "url": "https://www.qbitai.com/2026/12/514888.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514888.html",
+    "publishedAt": "2026-12-04T01:39:44.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "资讯",
+      "具身智能",
+      "腾讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "认知成本降低74长程任务成功率达95腾讯具身智能最新成果apexio10发布"
+  },
+  {
     "id": "9d16f0d2292a0c91",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -22,6 +1207,27 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "oilfuturesfallasfocusreturnstoglobalglutrisingusinventories"
+  },
+  {
+    "id": "65c4bdfbe658526e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "记一件路上看见的小事",
+    "summary": "上班路上骑着我的电马儿，走的辅道。",
+    "url": "https://www.v2ex.com/t/1262039",
+    "canonicalUrl": "https://www.v2ex.com/t/1262039",
+    "publishedAt": "2026-12-04T00:48:05.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "成都"
+    ],
+    "signals": {
+      "replies": 48
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "记一件路上看见的小事"
   },
   {
     "id": "c049fb33fcbd8dc4",
@@ -156,6 +1362,23 @@
     "titleKey": "torridforecasts926m931mfiscal2026netsalesasdigitalmarketingdrivescustomerfilegrowth"
   },
   {
+    "id": "24f0de28ce00fe11",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+    "summary": "",
+    "url": "https://huggingface.co/blog/qwen4",
+    "canonicalUrl": "https://huggingface.co/blog/qwen4",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "welcomeqwen4cuttingedgeintelligenceondevice"
+  },
+  {
     "id": "712f462c8fe75484",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -232,23 +1455,6 @@
     "titleKey": "钛晨报ai破解加密传言吓跌比特币八巨头急推pqc伯克利教授批量子威胁论香港交易所不排除日后推行近全天候交易的可能性美国初请失业金人数降至1969年以来最低水平"
   },
   {
-    "id": "47b03953f4710daa",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-    "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-    "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-03T23:15:00.000Z",
-    "fetchedAt": "2026-12-04T01:02:57.535Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "itwas8yearsoftorturemysisteremptiedmyparents18millionestateshediditsoeasily"
-  },
-  {
     "id": "cd6bab4f99d40e31",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -286,23 +1492,6 @@
     "titleKey": "iusedairmilestopurchaseflightsformypartnerandmeheinsiststhatsfreemoneywhosright"
   },
   {
-    "id": "d967feeda2e648f5",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-    "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-    "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-03T22:46:00.000Z",
-    "fetchedAt": "2026-12-04T01:02:57.535Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "imappalledwhywerepeoplesomeantothis66yearoldnursewithjust500tohername"
-  },
-  {
     "id": "ad7e5146ebac999e",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -335,23 +1524,6 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "ataleoftwochinesebusmakersinoverseasmarkets"
-  },
-  {
-    "id": "5f22ac3134581ae6",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-    "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to fin…",
-    "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-03T22:33:00.000Z",
-    "fetchedAt": "2026-12-04T01:02:57.535Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "warrenbuffettfound3magicbeanstogrowyourwealthifindtheminvaluable"
   },
   {
     "id": "d20e6cbb6e228853",

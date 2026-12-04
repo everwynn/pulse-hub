@@ -617,7 +617,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "paipiange/uncensored-nsfw-ai-zh",
-    "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） · HTML · ★ 1089",
+    "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） · HTML · ★ 1204",
     "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
     "canonicalUrl": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
     "publishedAt": "2026-12-01T11:45:03.000Z",
@@ -626,8 +626,8 @@
       "HTML"
     ],
     "signals": {
-      "stars": 1089,
-      "forks": 225
+      "stars": 1204,
+      "forks": 248
     },
     "lang": "en",
     "weight": 90,
@@ -1678,8 +1678,8 @@
       "programming"
     ],
     "signals": {
-      "reactions": 58,
-      "comments": 13
+      "reactions": 67,
+      "comments": 14
     },
     "lang": "en",
     "weight": 60,
@@ -1828,8 +1828,8 @@
       "privacy"
     ],
     "signals": {
-      "reactions": 77,
-      "comments": 111
+      "reactions": 92,
+      "comments": 136
     },
     "lang": "en",
     "weight": 60,
@@ -1947,7 +1947,7 @@
       "ethereum"
     ],
     "signals": {
-      "stars": 1160,
+      "stars": 1159,
       "forks": 132
     },
     "lang": "en",

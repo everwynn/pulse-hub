@@ -129,8 +129,8 @@
       "programming"
     ],
     "signals": {
-      "reactions": 112,
-      "comments": 27
+      "reactions": 116,
+      "comments": 28
     },
     "lang": "en",
     "weight": 60,
@@ -512,8 +512,8 @@
       "baidunetdisk"
     ],
     "signals": {
-      "stars": 792,
-      "forks": 235
+      "stars": 928,
+      "forks": 258
     },
     "lang": "en",
     "weight": 90,
@@ -700,8 +700,8 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 208,
-      "comments": 134
+      "reactions": 239,
+      "comments": 144
     },
     "lang": "en",
     "weight": 60,
@@ -1501,7 +1501,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "EchoStretch/kstuff-ng",
-    "summary": "C · ★ 1048",
+    "summary": "C · ★ 1089",
     "url": "https://github.com/EchoStretch/kstuff-ng",
     "canonicalUrl": "https://github.com/EchoStretch/kstuff-ng",
     "publishedAt": "2026-11-30T01:52:39.000Z",
@@ -1510,8 +1510,8 @@
       "C"
     ],
     "signals": {
-      "stars": 1048,
-      "forks": 41
+      "stars": 1089,
+      "forks": 42
     },
     "lang": "en",
     "weight": 90,

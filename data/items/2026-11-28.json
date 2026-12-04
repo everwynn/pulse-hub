@@ -750,8 +750,8 @@
       "reims-vgpu"
     ],
     "signals": {
-      "stars": 2030,
-      "forks": 184
+      "stars": 2263,
+      "forks": 199
     },
     "lang": "en",
     "weight": 90,
@@ -836,6 +836,33 @@
     "titleKey": "diabloii"
   },
   {
+    "id": "c1b76ff88f8d780d",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "DEEIX-AI/cpui",
+    "summary": "Native desktop apps in Rust, rendered on the CPU.",
+    "url": "https://github.com/DEEIX-AI/cpui",
+    "canonicalUrl": "https://github.com/DEEIX-AI/cpui",
+    "publishedAt": "2026-11-28T09:44:59.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "Rust",
+      "cpui",
+      "framework",
+      "gui",
+      "icons",
+      "immediate-mode"
+    ],
+    "signals": {
+      "stars": 895,
+      "forks": 44
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "deeixaicpui"
+  },
+  {
     "id": "05d297cdf4dbc24d",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -896,8 +923,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 70,
-      "comments": 35
+      "reactions": 74,
+      "comments": 40
     },
     "lang": "en",
     "weight": 60,
@@ -1150,7 +1177,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "lobomfz/VIctory-xmem",
-    "summary": "Rust · ★ 1866",
+    "summary": "Rust · ★ 2025",
     "url": "https://github.com/lobomfz/VIctory-xmem",
     "canonicalUrl": "https://github.com/lobomfz/VIctory-xmem",
     "publishedAt": "2026-11-28T02:16:43.000Z",
@@ -1159,8 +1186,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 1866,
-      "forks": 425
+      "stars": 2025,
+      "forks": 463
     },
     "lang": "en",
     "weight": 90,

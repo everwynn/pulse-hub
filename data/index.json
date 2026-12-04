@@ -1,23 +1,32 @@
 {
   "timeZone": "Asia/Shanghai",
-  "updatedAt": "2026-12-04T01:02:57.535Z",
+  "updatedAt": "2026-12-04T16:57:54.535Z",
   "dates": [
     {
-      "date": "2026-12-04",
-      "count": 38,
+      "date": "2026-12-05",
+      "count": 17,
       "channels": {
-        "finance": 20,
-        "tech": 17,
-        "ai": 1
+        "tech": 4,
+        "finance": 11,
+        "ai": 2
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "count": 98,
+      "channels": {
+        "tech": 61,
+        "ai": 11,
+        "finance": 26
       }
     },
     {
       "date": "2026-12-03",
-      "count": 83,
+      "count": 84,
       "channels": {
         "ai": 15,
-        "tech": 50,
-        "finance": 18
+        "tech": 52,
+        "finance": 17
       }
     },
     {
@@ -58,18 +67,18 @@
     },
     {
       "date": "2026-11-28",
-      "count": 81,
+      "count": 82,
       "channels": {
         "finance": 29,
-        "tech": 45,
+        "tech": 46,
         "ai": 7
       }
     },
     {
       "date": "2026-11-27",
-      "count": 108,
+      "count": 107,
       "channels": {
-        "tech": 76,
+        "tech": 75,
         "ai": 13,
         "finance": 19
       }

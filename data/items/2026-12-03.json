@@ -39,6 +39,28 @@
     "titleKey": "minimaxm4anopenweightnativelymultimodalmixtureofexpertsmodel"
   },
   {
+    "id": "2b009f22674fa316",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Examining a vintage RAM chip, I find a counterfeit with a different die (2017)",
+    "summary": "",
+    "url": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+    "canonicalUrl": "https://www.righto.com/2017/08/inside-fake-ram-chip-i-found-something.html",
+    "publishedAt": "2026-12-03T15:11:15.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 53,
+      "comments": 7
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "examiningavintageramchipifindacounterfeitwithadifferentdie2017"
+  },
+  {
     "id": "08fc7c8ae1e9278b",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -1066,6 +1088,28 @@
     "titleKey": "manhooksuphis1994jeepcherokeetochatgpt"
   },
   {
+    "id": "a5f0f5c0b7b747eb",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "luka0x12/Lyra",
+    "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens us…",
+    "url": "https://github.com/luka0x12/Lyra",
+    "canonicalUrl": "https://github.com/luka0x12/Lyra",
+    "publishedAt": "2026-12-02T20:52:39.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "Python"
+    ],
+    "signals": {
+      "stars": 1249,
+      "forks": 131
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "luka0x12lyra"
+  },
+  {
     "id": "1529e24a03acb3e4",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -1229,23 +1273,6 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "云计算的客户正在从人变成agent"
-  },
-  {
-    "id": "b55ea0e70c73d76a",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-    "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-    "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-02T19:30:00.000Z",
-    "fetchedAt": "2026-12-02T21:31:28.745Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "ihavea700000investmentaccountmyadviserwantsmetosellmymutualfundsandstarttaxlossharvestingisthatwise"
   },
   {
     "id": "a22185280acf14af",
@@ -1428,8 +1455,8 @@
       "gltf"
     ],
     "signals": {
-      "stars": 5127,
-      "forks": 409
+      "stars": 7168,
+      "forks": 586
     },
     "lang": "en",
     "weight": 90,
@@ -1475,8 +1502,8 @@
       "frontend"
     ],
     "signals": {
-      "reactions": 104,
-      "comments": 32
+      "reactions": 123,
+      "comments": 37
     },
     "lang": "en",
     "weight": 60,
