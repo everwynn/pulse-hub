@@ -750,8 +750,8 @@
       "reims-vgpu"
     ],
     "signals": {
-      "stars": 1754,
-      "forks": 160
+      "stars": 2030,
+      "forks": 184
     },
     "lang": "en",
     "weight": 90,
@@ -896,8 +896,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 69,
-      "comments": 30
+      "reactions": 70,
+      "comments": 35
     },
     "lang": "en",
     "weight": 60,
@@ -1150,7 +1150,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "lobomfz/VIctory-xmem",
-    "summary": "Rust · ★ 1493",
+    "summary": "Rust · ★ 1866",
     "url": "https://github.com/lobomfz/VIctory-xmem",
     "canonicalUrl": "https://github.com/lobomfz/VIctory-xmem",
     "publishedAt": "2026-11-28T02:16:43.000Z",
@@ -1159,8 +1159,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 1493,
-      "forks": 331
+      "stars": 1866,
+      "forks": 425
     },
     "lang": "en",
     "weight": 90,

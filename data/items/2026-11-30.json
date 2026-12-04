@@ -112,6 +112,31 @@
     "titleKey": "granitedoclingv2compactvisionlanguagemodelsforendtoenddocumentconversion"
   },
   {
+    "id": "263278cb5fd72178",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "🗓️ Monthly Dev Report: November 2026",
+    "summary": "Hey everyone!",
+    "url": "https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml",
+    "canonicalUrl": "https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml",
+    "publishedAt": "2026-11-30T14:47:45.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "discuss",
+      "community",
+      "devjournal",
+      "programming"
+    ],
+    "signals": {
+      "reactions": 112,
+      "comments": 27
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "️monthlydevreportnovember2026"
+  },
+  {
     "id": "e2f075f1df9c4492",
     "sourceId": "qbitai",
     "sourceName": "量子位",
@@ -468,6 +493,33 @@
     "titleKey": "禁止密码登录也不一定安全openssh漏洞已遭实际利用"
   },
   {
+    "id": "ff80dcd15a99df2d",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "Futureppo/fuck_baidunetdisk",
+    "summary": "去你妈的限速，百度网盘不限速下载！",
+    "url": "https://github.com/Futureppo/fuck_baidunetdisk",
+    "canonicalUrl": "https://github.com/Futureppo/fuck_baidunetdisk",
+    "publishedAt": "2026-11-30T11:52:19.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "Go",
+      "baidu",
+      "baidu-api",
+      "baidu-netdisk",
+      "baidu-pan",
+      "baidunetdisk"
+    ],
+    "signals": {
+      "stars": 792,
+      "forks": 235
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "futureppofuckbaidunetdisk"
+  },
+  {
     "id": "65b3cd61d9c3d88f",
     "sourceId": "huggingface-blog",
     "sourceName": "Hugging Face Blog",
@@ -648,8 +700,8 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 184,
-      "comments": 111
+      "reactions": 208,
+      "comments": 134
     },
     "lang": "en",
     "weight": 60,
@@ -709,6 +761,33 @@
     "lang": "en",
     "weight": 95,
     "titleKey": "netomiunlockstheagenticwebfortheenterprise"
+  },
+  {
+    "id": "728d2c506d9215d1",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "antfu/img-auto-parallax",
+    "summary": "An drop-in WebComponent that brings any photo to life with depth and parallax ef…",
+    "url": "https://github.com/antfu/img-auto-parallax",
+    "canonicalUrl": "https://github.com/antfu/img-auto-parallax",
+    "publishedAt": "2026-11-30T07:59:14.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "TypeScript",
+      "depth-estimation",
+      "photo-gallery",
+      "vgpu",
+      "webcomponents",
+      "webgl"
+    ],
+    "signals": {
+      "stars": 835,
+      "forks": 30
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "antfuimgautoparallax"
   },
   {
     "id": "ef83c980e220d3f5",
@@ -1417,6 +1496,28 @@
     "titleKey": "关于婚姻和性义务"
   },
   {
+    "id": "2f2d473c3e78bc1a",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "EchoStretch/kstuff-ng",
+    "summary": "C · ★ 1048",
+    "url": "https://github.com/EchoStretch/kstuff-ng",
+    "canonicalUrl": "https://github.com/EchoStretch/kstuff-ng",
+    "publishedAt": "2026-11-30T01:52:39.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "C"
+    ],
+    "signals": {
+      "stars": 1048,
+      "forks": 41
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "echostretchkstuffng"
+  },
+  {
     "id": "d97c069aa75acb4c",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -1723,6 +1824,28 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "估值430亿明年1月量产何小鹏详谈人形机器人何以反向颠覆车企"
+  },
+  {
+    "id": "64097eb603d86b94",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "wespreadjam/openaeo",
+    "summary": "Python · ★ 817",
+    "url": "https://github.com/wespreadjam/openaeo",
+    "canonicalUrl": "https://github.com/wespreadjam/openaeo",
+    "publishedAt": "2026-11-29T19:24:32.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "Python"
+    ],
+    "signals": {
+      "stars": 817,
+      "forks": 86
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "wespreadjamopenaeo"
   },
   {
     "id": "3c8e6c8ac5bdefe6",

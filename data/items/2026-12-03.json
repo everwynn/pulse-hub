@@ -1,5 +1,846 @@
 [
   {
+    "id": "3bec34d31ea951ed",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "summary": "",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "canonicalUrl": "https://huggingface.co/blog/allenai/molmo3",
+    "publishedAt": "2026-12-03T15:55:32.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "molmo3bringing3dunderstandingandgroundingtoanopenvisionlanguagemodel"
+  },
+  {
+    "id": "1f940ac0f3c53b47",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+    "summary": "",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "canonicalUrl": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "publishedAt": "2026-12-03T15:52:34.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 396,
+      "comments": 144
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "minimaxm4anopenweightnativelymultimodalmixtureofexpertsmodel"
+  },
+  {
+    "id": "08fc7c8ae1e9278b",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "水熊虫如何在无水条件下存活 30 年",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86071",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86071",
+    "publishedAt": "2026-12-03T14:16:25.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "水熊虫如何在无水条件下存活30年"
+  },
+  {
+    "id": "105bba3bc9426af0",
+    "sourceId": "cnbc-earnings",
+    "sourceName": "CNBC · 财报",
+    "channel": "finance",
+    "title": "We’re cutting our Salesforce price target after good, but not perfect guidance",
+    "summary": "What makes Salesforce stock so incredibly frustrating is that the quarter was ac…",
+    "url": "https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html",
+    "canonicalUrl": "https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html",
+    "publishedAt": "2026-12-03T14:07:48.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 82,
+    "titleKey": "werecuttingoursalesforcepricetargetaftergoodbutnotperfectguidance"
+  },
+  {
+    "id": "0e44cbbdc8d8b331",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "DARPA 测试轨道装配和制造",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86070",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86070",
+    "publishedAt": "2026-12-03T14:00:58.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "darpa测试轨道装配和制造"
+  },
+  {
+    "id": "4aedb5ffbe600947",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities …",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "canonicalUrl": "https://openai.com/business/customer-stories/intuit",
+    "publishedAt": "2026-12-03T14:00:00.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "intuitandopenaibuildnightfalcontosecurecomplexworkflows"
+  },
+  {
+    "id": "caa964b67876dc07",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/12/514860.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514860.html",
+    "publishedAt": "2026-12-03T13:41:53.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "资讯",
+      "AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "claude又攻克数十年数学悬案希尔伯特空间不变子空间问题告破"
+  },
+  {
+    "id": "31054c2a587798d2",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "顶级黑客认输：AI现在比我更聪明，梁文锋会是这个时代的英雄",
+    "summary": "奇点真的存在",
+    "url": "https://www.qbitai.com/2026/12/514845.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514845.html",
+    "publishedAt": "2026-12-03T13:39:44.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "资讯",
+      "AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "顶级黑客认输ai现在比我更聪明梁文锋会是这个时代的英雄"
+  },
+  {
+    "id": "d2ab5c6119101687",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "美国男性的睾酮水平过去十年略有上升",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86069",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86069",
+    "publishedAt": "2026-12-03T13:25:53.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "美国男性的睾酮水平过去十年略有上升"
+  },
+  {
+    "id": "f709c8e8fde17e1c",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "亚马逊与 Blue Origin 签订 120 次发射合同",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86068",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86068",
+    "publishedAt": "2026-12-03T13:09:46.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "亚马逊与blueorigin签订120次发射合同"
+  },
+  {
+    "id": "2ae77b4c04255a95",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "小鹏用世界模型搭建了一座虚拟城市：有时空记忆",
+    "summary": "小鹏图灵世界模型完成重要升级",
+    "url": "https://www.qbitai.com/2026/12/514773.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514773.html",
+    "publishedAt": "2026-12-03T12:28:22.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "世界模型",
+      "小鹏",
+      "虚拟城市"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "小鹏用世界模型搭建了一座虚拟城市有时空记忆"
+  },
+  {
+    "id": "1b245232c8a19648",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Cloudflare will be fully post-quantum in 2027",
+    "summary": "",
+    "url": "https://blog.cloudflare.com/project-quantum-leap/",
+    "canonicalUrl": "https://blog.cloudflare.com/project-quantum-leap",
+    "publishedAt": "2026-12-03T12:26:38.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 744,
+      "comments": 404
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "cloudflarewillbefullypostquantumin2027"
+  },
+  {
+    "id": "2ed962bf290fb35b",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "How we measure alignment",
+    "summary": "We measure alignment through static evals, monitoring during training and deploy…",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "canonicalUrl": "https://openai.com/index/how-we-measure-alignment",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "Safety and Alignment"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "howwemeasurealignment"
+  },
+  {
+    "id": "d59c75038949531c",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "即梦再上SOTA模型！SeedAudio 1.5你把电影录音棚塞进模型里了吧…",
+    "summary": "配乐、音效、对话全拿捏",
+    "url": "https://www.qbitai.com/2026/12/514731.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514731.html",
+    "publishedAt": "2026-12-03T11:41:19.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "资讯",
+      "即梦"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "即梦再上sota模型seedaudio15你把电影录音棚塞进模型里了吧"
+  },
+  {
+    "id": "9415575cdf0efeb8",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "中国游戏市场收入今年预计突破 3700 亿",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86067",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86067",
+    "publishedAt": "2026-12-03T10:06:45.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "中国游戏市场收入今年预计突破3700亿"
+  },
+  {
+    "id": "69ae722d11e12cc9",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Steam 11 月发行游戏逾半数使用生成式 AI",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86066",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86066",
+    "publishedAt": "2026-12-03T09:41:36.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "steam11月发行游戏逾半数使用生成式ai"
+  },
+  {
+    "id": "b264f79eba3cad32",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504039/amazon-ergo",
+    "canonicalUrl": "https://www.oschina.net/news/504039/amazon-ergo",
+    "publishedAt": "2026-12-03T09:27:54.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "亚马逊发布开放权重模型amazonergo专为长时程任务设计拥有11万亿参数"
+  },
+  {
+    "id": "6bed4b89a90c4756",
+    "sourceId": "cnbc-earnings",
+    "sourceName": "CNBC · 财报",
+    "channel": "finance",
+    "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+    "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast …",
+    "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+    "canonicalUrl": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+    "publishedAt": "2026-12-03T09:16:06.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 82,
+    "titleKey": "salesforcestocksinks10onweakearningsandrevenueforecast"
+  },
+  {
+    "id": "5b7e0a7ff1cfe9a8",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "通用代码生成器光船，特默尔尝鲜版三，人工智能和伪人工智能生成示例二",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504038",
+    "canonicalUrl": "https://www.oschina.net/news/504038",
+    "publishedAt": "2026-12-03T09:10:24.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "通用代码生成器光船特默尔尝鲜版三人工智能和伪人工智能生成示例二"
+  },
+  {
+    "id": "e9fb1b69a6eaf9b4",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "科学家发现能抑制食欲的新物质",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86065",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86065",
+    "publishedAt": "2026-12-03T08:58:48.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "科学家发现能抑制食欲的新物质"
+  },
+  {
+    "id": "2d1cfaafeb9dcdaf",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "《堡垒之夜》支持 Linux",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86064",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86064",
+    "publishedAt": "2026-12-03T08:47:51.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "堡垒之夜支持linux"
+  },
+  {
+    "id": "e811f24a452e512b",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm…",
+    "url": "https://openai.com/business/customer-stories/pillsbury",
+    "canonicalUrl": "https://openai.com/business/customer-stories/pillsbury",
+    "publishedAt": "2026-12-03T08:00:00.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "pillsburyisrethinkingaccesstoitscollectivelegalknowledge"
+  },
+  {
+    "id": "cb99643c54963d6e",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "登顶全国人气榜第一！盘一盘亦庄 OPC 超级派现场六大高光时刻",
+    "summary": "北京亦庄OPC超级派暨iCAN2026全国总决赛圆满收官",
+    "url": "https://www.qbitai.com/2026/12/514618.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514618.html",
+    "publishedAt": "2026-12-03T07:58:57.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "资讯",
+      "奈势AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "登顶全国人气榜第一盘一盘亦庄opc超级派现场六大高光时刻"
+  },
+  {
+    "id": "856c8010ccb6ed91",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "OpenAI 基金会拥有 1670 亿美元资产，为美国资产最雄厚的慈善机构",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86063",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86063",
+    "publishedAt": "2026-12-03T07:52:47.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "openai基金会拥有1670亿美元资产为美国资产最雄厚的慈善机构"
+  },
+  {
+    "id": "7f1c3acf38642490",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "超40亿融资创纪录！OceanBase要破企业AI最难的「数据关」",
+    "summary": "投后总估值有望超240亿元",
+    "url": "https://www.qbitai.com/2026/12/514561.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514561.html",
+    "publishedAt": "2026-12-03T07:43:33.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "AI",
+      "数据库",
+      "融资"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "超40亿融资创纪录oceanbase要破企业ai最难的数据关"
+  },
+  {
+    "id": "249982dbbc9c4c2f",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "两天内连发 Go 和 Rust 版，Laravel 押注 AI 写代码的未来",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504036/laravel-for-rust-golang",
+    "canonicalUrl": "https://www.oschina.net/news/504036/laravel-for-rust-golang",
+    "publishedAt": "2026-12-03T07:39:08.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "两天内连发go和rust版laravel押注ai写代码的未来"
+  },
+  {
+    "id": "9adda703a61ed60c",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "币安律师通过小额比特币支付向黑客递交法庭命令",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86062",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86062",
+    "publishedAt": "2026-12-03T07:05:41.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "币安律师通过小额比特币支付向黑客递交法庭命令"
+  },
+  {
+    "id": "4149283dec6f8d06",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "OpenAI 和 SpaceX 达成协议，Grok Build 可接入 GPT 模型",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504024/openai-models-stay-grok-build-after-spacex",
+    "canonicalUrl": "https://www.oschina.net/news/504024/openai-models-stay-grok-build-after-spacex",
+    "publishedAt": "2026-12-03T06:55:25.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "openai和spacex达成协议grokbuild可接入gpt模型"
+  },
+  {
+    "id": "32ca153a31115df8",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "开源版 qOntology 本体工程平台 v1.1.5 发布：新增智能问答，支持自然语言查询知识图谱",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504023",
+    "canonicalUrl": "https://www.oschina.net/news/504023",
+    "publishedAt": "2026-12-03T06:50:17.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "开源版qontology本体工程平台v115发布新增智能问答支持自然语言查询知识图谱"
+  },
+  {
+    "id": "b727f15c9e1d076e",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "对标200亿美元独角兽Mercor，高阶数据被中国玩家做成了“10倍增长”",
+    "summary": "AI数据行业的游戏规则变了",
+    "url": "https://www.qbitai.com/2026/12/514545.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514545.html",
+    "publishedAt": "2026-12-03T06:41:33.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "资讯",
+      "沐晨科技",
+      "高阶数据"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "对标200亿美元独角兽mercor高阶数据被中国玩家做成了10倍增长"
+  },
+  {
+    "id": "3561dd70df59b310",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "魏牌三车齐发！首款纯电旗舰开启预订，混合固液电池5分钟补能260km",
+    "summary": "魏牌迈向全动力布局",
+    "url": "https://www.qbitai.com/2026/12/514540.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/514540.html",
+    "publishedAt": "2026-12-03T06:05:26.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "智能车参考",
+      "魏牌"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "魏牌三车齐发首款纯电旗舰开启预订混合固液电池5分钟补能260km"
+  },
+  {
+    "id": "d1a504e2aa615e43",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "summary": "",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "canonicalUrl": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "publishedAt": "2026-12-03T05:01:31.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "visionpsy2pushingthesub1bfrontierforondevicevlms"
+  },
+  {
+    "id": "ddeeb5c56d5ab097",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "WireGuard v2 开始规划开发，因为 AI 可能正在攻破密码学",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504011",
+    "canonicalUrl": "https://www.oschina.net/news/504011",
+    "publishedAt": "2026-12-03T03:46:10.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "wireguardv2开始规划开发因为ai可能正在攻破密码学"
+  },
+  {
+    "id": "031e987008b1ecc5",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "AI 撼动密码学安全体系？后量子加密技术仍然安全",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504010/post-quantum-cryptography-is-still-safe",
+    "canonicalUrl": "https://www.oschina.net/news/504010/post-quantum-cryptography-is-still-safe",
+    "publishedAt": "2026-12-03T03:28:34.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "ai撼动密码学安全体系后量子加密技术仍然安全"
+  },
+  {
+    "id": "247d8aa278682a02",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "还有未来吗？",
+    "summary": "今年 33，老婆同岁 2022 年领证买房，今年中旬提前还完了房贷，家里重新简单装修了一下，现在也没什么存款 老婆现在做民事案子的律师，主要做电商侵权相关的一年…",
+    "url": "https://www.v2ex.com/t/1261839",
+    "canonicalUrl": "https://www.v2ex.com/t/1261839",
+    "publishedAt": "2026-12-03T03:13:16.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 107
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "还有未来吗"
+  },
+  {
+    "id": "c9ad9e27cb41987f",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "现在失业人数这么多，有没有想法大家失业的组建个团队，去碰瓷点中大型项目吗？",
+    "summary": "投了大半个月简历了，今天正式挂牌“失业”了。",
+    "url": "https://www.v2ex.com/t/1261828",
+    "canonicalUrl": "https://www.v2ex.com/t/1261828",
+    "publishedAt": "2026-12-03T03:00:04.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "创业组队"
+    ],
+    "signals": {
+      "replies": 95
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "现在失业人数这么多有没有想法大家失业的组建个团队去碰瓷点中大型项目吗"
+  },
+  {
+    "id": "973f63113e6d468c",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "谷歌就误封开发者账号公开道歉，称与 AI 使用无关",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504009",
+    "canonicalUrl": "https://www.oschina.net/news/504009",
+    "publishedAt": "2026-12-03T02:55:51.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "谷歌就误封开发者账号公开道歉称与ai使用无关"
+  },
+  {
+    "id": "241c2fadcbc8d838",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "AI 与开源，正在破圈",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504008",
+    "canonicalUrl": "https://www.oschina.net/news/504008",
+    "publishedAt": "2026-12-03T02:54:04.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "ai与开源正在破圈"
+  },
+  {
+    "id": "06bdfbf7b4973258",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "去年末借给表哥 1 万，说的是周转一个月后还，结果隔一段时间还 1，2 千，还了一年，结果到年末最后一次还，我一算还少还 500，这种情况要怎么办，还要吗？",
+    "summary": "",
+    "url": "https://www.v2ex.com/t/1261796",
+    "canonicalUrl": "https://www.v2ex.com/t/1261796",
+    "publishedAt": "2026-12-03T02:02:24.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 77
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "去年末借给表哥1万说的是周转一个月后还结果隔一段时间还12千还了一年结果到年末最后一次还我一算还少还500这种情况要怎么办还要吗"
+  },
+  {
+    "id": "5f3d8edd259c4d13",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "给孩子买的衣服，可能是狗穿过的...",
+    "summary": "https://i.imgur.com/Czr9ahN.png 昨天刷到这个事儿，感觉好愤怒，这帮人真的太坏了。",
+    "url": "https://www.v2ex.com/t/1261793",
+    "canonicalUrl": "https://www.v2ex.com/t/1261793",
+    "publishedAt": "2026-12-03T01:47:55.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 95
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "给孩子买的衣服可能是狗穿过的"
+  },
+  {
+    "id": "239fec9764c4efd3",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "菊花一紧！千万别随便退登你的谷歌老号！",
+    "summary": "转： 千万别随便退登你的谷歌老号！",
+    "url": "https://www.v2ex.com/t/1261776",
+    "canonicalUrl": "https://www.v2ex.com/t/1261776",
+    "publishedAt": "2026-12-03T01:29:31.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 85
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "菊花一紧千万别随便退登你的谷歌老号"
+  },
+  {
+    "id": "807d3f851e76d65c",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "是否要离婚",
+    "summary": "需要老哥的指点。 结婚多年了，之前非常相爱，但是后面由于有了孩子，老人帮忙带孩子引发了很多家庭矛盾，最近几年我又在异地工作，周末回家，有时候她的情绪接不住。 去…",
+    "url": "https://www.v2ex.com/t/1261774",
+    "canonicalUrl": "https://www.v2ex.com/t/1261774",
+    "publishedAt": "2026-12-03T01:25:14.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 491
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "是否要离婚"
+  },
+  {
+    "id": "0e24682866c61824",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "uu 远程平替有了吗，会自动打洞的那种？",
+    "summary": "20 天后头顶就要装摄像头了，还能摸鱼 20 天，uu 付费一整年感觉有点亏，月付不让用卷。",
+    "url": "https://www.v2ex.com/t/1261769",
+    "canonicalUrl": "https://www.v2ex.com/t/1261769",
+    "publishedAt": "2026-12-03T01:19:35.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 83
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "uu远程平替有了吗会自动打洞的那种"
+  },
+  {
+    "id": "a8ac559051fa51cc",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "公务员原来不能编程接私活啊",
+    "summary": "前妻的亲弟一线大厂多年，然后上岸公务员，但是嫌薪资低，又重操旧业，然后被举报，私活+偷税漏税，大会批斗，刑不刑事不确定，但是目前不太好，问我怎么办，我的第一反应…",
+    "url": "https://www.v2ex.com/t/1261765",
+    "canonicalUrl": "https://www.v2ex.com/t/1261765",
+    "publishedAt": "2026-12-03T01:02:22.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 109
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "公务员原来不能编程接私活啊"
+  },
+  {
     "id": "ced2221efd157bbf",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +856,42 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "picospacepro让我相信mr设备终于等到了一个好时代"
+  },
+  {
+    "id": "307354fbbfbc49bb",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Verre 0.5.3 发布，新增额度总览与会话选项记忆",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504004",
+    "canonicalUrl": "https://www.oschina.net/news/504004",
+    "publishedAt": "2026-12-02T22:54:25.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "verre053发布新增额度总览与会话选项记忆"
+  },
+  {
+    "id": "f327b32e12054ded",
+    "sourceId": "cnbc-earnings",
+    "sourceName": "CNBC · 财报",
+    "channel": "finance",
+    "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
+    "summary": "Snowflake is expanding in artificial intelligence, and it's bringing its softwar…",
+    "url": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+    "canonicalUrl": "https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html",
+    "publishedAt": "2026-12-02T21:37:38.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 82,
+    "titleKey": "snowflakepops10onq3revenuebeatstrongforecast"
   },
   {
     "id": "24fedd4acff5e657",
@@ -150,23 +1027,6 @@
     "titleKey": "salesforcesstocksinksasearningsstokewallstreetsfearsaboutaigrowth"
   },
   {
-    "id": "6bed4b89a90c4756",
-    "sourceId": "cnbc-earnings",
-    "sourceName": "CNBC · 财报",
-    "channel": "finance",
-    "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-    "summary": "Salesforce beat on the top and bottom lines but issued a disappointing forecast …",
-    "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-    "canonicalUrl": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-    "publishedAt": "2026-12-02T21:12:07.000Z",
-    "fetchedAt": "2026-12-02T21:31:28.745Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 82,
-    "titleKey": "salesforcestocksinks10onweakearningsandrevenueforecast"
-  },
-  {
     "id": "03d1a121b1e35b8f",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -182,6 +1042,28 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "snowflakesstockpopsasblowoutsalesforecastoutweighsearningsmiss"
+  },
+  {
+    "id": "30e614e97aee897b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+    "summary": "",
+    "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+    "canonicalUrl": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+    "publishedAt": "2026-12-02T21:04:24.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 155,
+      "comments": 95
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "manhooksuphis1994jeepcherokeetochatgpt"
   },
   {
     "id": "1529e24a03acb3e4",
@@ -274,6 +1156,23 @@
     "lang": "en",
     "weight": 95,
     "titleKey": "thedemandforfrontierintelligence"
+  },
+  {
+    "id": "4ba01a327c574632",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide.",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "canonicalUrl": "https://openai.com/business/customer-stories/leave-a-nest",
+    "publishedAt": "2026-12-02T20:00:00.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "howleaveanestsciocaughtanoutdatedslidewithhisdot"
   },
   {
     "id": "23e5bb2724d6bc6c",
@@ -510,6 +1409,33 @@
     "titleKey": "aiadoptionisanorgdesignproblem"
   },
   {
+    "id": "c1f239763ba1e26a",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "wrong-nebula/forma",
+    "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo…",
+    "url": "https://github.com/wrong-nebula/forma",
+    "canonicalUrl": "https://github.com/wrong-nebula/forma",
+    "publishedAt": "2026-12-02T18:09:07.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "Rust",
+      "3d",
+      "3mf",
+      "ai-agents",
+      "cad",
+      "gltf"
+    ],
+    "signals": {
+      "stars": 5127,
+      "forks": 409
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "wrongnebulaforma"
+  },
+  {
     "id": "6d8e0a3406dc0591",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -530,6 +1456,31 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "subminuteci"
+  },
+  {
+    "id": "b0461b5eb20691a6",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "is-kit Reached 200 Stars ⭐🎉 It's No Longer Just My Project!",
+    "summary": "Hoi hoi!👋 YAAAAAY!!!",
+    "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
+    "canonicalUrl": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
+    "publishedAt": "2026-12-02T17:50:13.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "typescript",
+      "opensource",
+      "webdev",
+      "frontend"
+    ],
+    "signals": {
+      "reactions": 104,
+      "comments": 32
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "iskitreached200starsitsnolongerjustmyproject"
   },
   {
     "id": "2ae5028f1c86513f",

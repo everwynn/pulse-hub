@@ -221,23 +221,6 @@
     "titleKey": "cerebrassstocksoarstowardbestdayeverfollowingnvidiapartnership"
   },
   {
-    "id": "00511e8a711849dc",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-    "summary": "“Since I didn’t spend any real money on the flights, he said I should split the …",
-    "url": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-01T15:20:00.000Z",
-    "fetchedAt": "2026-12-01T16:00:07.079Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "iusedairmilestopurchaseflightsformypartnerandmeheinsiststhatsfreemoneywhosright"
-  },
-  {
     "id": "ed775b5784ca0c0e",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -627,6 +610,28 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "bagginsend"
+  },
+  {
+    "id": "80b9a5fe58340bae",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "paipiange/uncensored-nsfw-ai-zh",
+    "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） · HTML · ★ 1089",
+    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+    "canonicalUrl": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+    "publishedAt": "2026-12-01T11:45:03.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "HTML"
+    ],
+    "signals": {
+      "stars": 1089,
+      "forks": 225
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "paipiangeuncensorednsfwaizh"
   },
   {
     "id": "0a2a35684abfb661",
@@ -1657,6 +1662,30 @@
     "titleKey": "behringershutsdownitsgermandevelopmentcenterafter37years"
   },
   {
+    "id": "faad4876762f1345",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "2026 Developer Advent Calendars.",
+    "summary": "Tomorrow is the first of December.",
+    "url": "https://dev.to/jarvisscript/2026-developer-advent-calendars-djd",
+    "canonicalUrl": "https://dev.to/jarvisscript/2026-developer-advent-calendars-djd",
+    "publishedAt": "2026-11-30T20:29:53.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "coding",
+      "learning",
+      "programming"
+    ],
+    "signals": {
+      "reactions": 58,
+      "comments": 13
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "2026developeradventcalendars"
+  },
+  {
     "id": "534d5aa2d82240ab",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -1799,8 +1828,8 @@
       "privacy"
     ],
     "signals": {
-      "reactions": 59,
-      "comments": 80
+      "reactions": 77,
+      "comments": 111
     },
     "lang": "en",
     "weight": 60,
@@ -1918,7 +1947,7 @@
       "ethereum"
     ],
     "signals": {
-      "stars": 1161,
+      "stars": 1160,
       "forks": 132
     },
     "lang": "en",

@@ -383,6 +383,28 @@
     "titleKey": "steam用户中使用linux比例达到418"
   },
   {
+    "id": "64da53cbc8a9f81b",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "mxhm11cr/WSM",
+    "summary": "Run macOS applications on your Windows desktop, with a background runtime and in…",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "canonicalUrl": "https://github.com/mxhm11cr/WSM",
+    "publishedAt": "2026-12-02T08:36:55.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "C++"
+    ],
+    "signals": {
+      "stars": 2207,
+      "forks": 140
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "mxhm11crwsm"
+  },
+  {
     "id": "935e5b0f0f0f51ee",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -400,6 +422,25 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "cappyagent正式发布让企业数据分析更简单更智能"
+  },
+  {
+    "id": "95e80efa246bc5f4",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back…",
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "canonicalUrl": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "publishedAt": "2026-12-02T08:00:00.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "Security"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "jointstatementontransitiontopostquantumcryptography"
   },
   {
     "id": "6edc56ec399bbae5",
@@ -740,6 +781,25 @@
     "titleKey": "假如现在我刚毕业的那一年我会持续这些什么事情让我过得好一点"
   },
   {
+    "id": "196cfcf192718b66",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and re…",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "canonicalUrl": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "publishedAt": "2026-12-02T01:05:00.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [
+      "Company"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "openaiandsalesforceexpandpartnershiptobringsalesforceworkflowstochatgptanddots"
+  },
+  {
     "id": "787be750cffb81a2",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -826,6 +886,23 @@
     "titleKey": "黄仁勋缺席gtc英伟达照样放开源大招旗舰开源模型更新主攻coding和agent"
   },
   {
+    "id": "dcce7efb7eadd2e5",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage,…",
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "canonicalUrl": "https://openai.com/business/customer-stories/godaddy",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "howgodaddybringsopenaidaybreakintoeverydaysecuritywork"
+  },
+  {
     "id": "80e5a6a38430df61",
     "sourceId": "openai-news",
     "sourceName": "OpenAI News",
@@ -843,6 +920,23 @@
     "lang": "en",
     "weight": 95,
     "titleKey": "bringingdotstomorepeopleinchatgpt"
+  },
+  {
+    "id": "b597a7345ed7bd94",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Voice Code Bench joins the Open ASR Leaderboard",
+    "summary": "",
+    "url": "https://huggingface.co/blog/voice-code-bench",
+    "canonicalUrl": "https://huggingface.co/blog/voice-code-bench",
+    "publishedAt": "2026-12-02T00:00:00.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "voicecodebenchjoinstheopenasrleaderboard"
   },
   {
     "id": "8de1b796aff7a53e",
