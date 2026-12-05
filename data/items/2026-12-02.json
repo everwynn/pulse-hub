@@ -397,8 +397,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 3378,
-      "forks": 209
+      "stars": 3604,
+      "forks": 224
     },
     "lang": "en",
     "weight": 90,
@@ -954,6 +954,33 @@
     "lang": "en",
     "weight": 82,
     "titleKey": "oktasinks8asq3earningsbeatbutguidancecomesinlight"
+  },
+  {
+    "id": "1d76e987951f0520",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "seeARMS/keystone",
+    "summary": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English …",
+    "url": "https://github.com/seeARMS/keystone",
+    "canonicalUrl": "https://github.com/seeARMS/keystone",
+    "publishedAt": "2026-12-01T19:40:17.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "Python",
+      "ai-key",
+      "computer-vision",
+      "home-assistant",
+      "homelab",
+      "local-ai"
+    ],
+    "signals": {
+      "stars": 978,
+      "forks": 110
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "seearmskeystone"
   },
   {
     "id": "53b940c994dbbe83",

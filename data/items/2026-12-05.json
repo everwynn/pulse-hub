@@ -1,5 +1,419 @@
 [
   {
+    "id": "2e61ca3a553c005c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "summary": "",
+    "url": "https://mistral.ai/products/vibe/",
+    "canonicalUrl": "https://mistral.ai/products/vibe",
+    "publishedAt": "2026-12-05T15:38:36.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 29,
+      "comments": 3
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "mistralvibethecodingagentforchonkycodebases"
+  },
+  {
+    "id": "5e1c4d7ac3cf534b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Pond – A Linux Operating System",
+    "summary": "",
+    "url": "https://www.butterfly.so/pond",
+    "canonicalUrl": "https://www.butterfly.so/pond",
+    "publishedAt": "2026-12-05T15:08:20.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 38,
+      "comments": 19
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "pondalinuxoperatingsystem"
+  },
+  {
+    "id": "5e8b7b53e4ef53ae",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Notable analyst calls this week: P&G, Micron and Moderna among top picks",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679704-notable-analyst-calls-this-week-p-and-g-micron-and-moderna-among-top-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679704-notable-analyst-calls-this-week-p-and-g-micron-and-moderna-among-top-picks?feed_item_type=news",
+    "publishedAt": "2026-12-05T15:05:23.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "amgn",
+      "gild",
+      "tgt",
+      "mrna",
+      "pg",
+      "mu"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "notableanalystcallsthisweekpgmicronandmodernaamongtoppicks"
+  },
+  {
+    "id": "d61f6a447466b388",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+    "summary": "",
+    "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+    "canonicalUrl": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+    "publishedAt": "2026-12-05T14:34:08.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 69,
+      "comments": 11
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "exercisemayincreasemusclesizeprimarilybyreducingproteinbreakdown"
+  },
+  {
+    "id": "02ad3ac9d87e4de6",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "summary": "",
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "canonicalUrl": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "publishedAt": "2026-12-05T14:23:49.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 15,
+      "comments": 0
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "aidrivenscameconomypersuasionknowledgeconsumervulnerabilityempowerment"
+  },
+  {
+    "id": "e450647393e3f6b8",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+    "summary": "",
+    "url": "https://rlvrbook.com/",
+    "canonicalUrl": "https://rlvrbook.com/",
+    "publishedAt": "2026-12-05T14:18:04.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 21,
+      "comments": 1
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "reinforcementlearningfromverifiablerewardsebook"
+  },
+  {
+    "id": "5a311aa7faad3f57",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "比特币币值跌至 4.1 万美元左右",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86088",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86088",
+    "publishedAt": "2026-12-05T14:02:35.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "比特币币值跌至41万美元左右"
+  },
+  {
+    "id": "b74583e75ebbb79a",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+    "summary": "",
+    "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+    "canonicalUrl": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe",
+    "publishedAt": "2026-12-05T14:00:02.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 27,
+      "comments": 9
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "areyourhardwarekeysstillsafesteelmanningthensapanic"
+  },
+  {
+    "id": "f42a6c9676923e72",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+    "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one mo…",
+    "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T13:31:00.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "tiredofaiwhiplashbuythese4chokepointstocksinsteadaccordingtoonefundmanager"
+  },
+  {
+    "id": "0514f0fc59a31854",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "天问二号完成首次小行星采样",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86087",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86087",
+    "publishedAt": "2026-12-05T13:30:48.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "天问二号完成首次小行星采样"
+  },
+  {
+    "id": "5f76ee7afaf06492",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
+    "summary": "A new study that found moderate drinkers have a lower risk of death hasn’t ended…",
+    "url": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T13:30:00.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "moderatedrinkerslivelongeranewstudyshowsbutitmighthavemoretodowithwealththanwine"
+  },
+  {
+    "id": "27339fef5e21c5d4",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+    "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and d…",
+    "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T13:24:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "hereswhatliesaheadforberkshirehathawayafterthepassingofwarrenbuffettlegendaryinvestorandmarketwatchfan"
+  },
+  {
+    "id": "40ae92d3e55a9b49",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
+    "summary": "The trust funds that support Social Security are expected to run out of money wi…",
+    "url": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T13:16:00.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "socialsecuritysfullretirementageisnow67foreveryoneanditmayneedtochangeagain"
+  },
+  {
+    "id": "892618605dff6d5d",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+    "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents,…",
+    "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T13:16:00.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "housingcostsarentjustagenzproblemtheirparentsalsopayapricewhenyoungadultsbuyhomes"
+  },
+  {
+    "id": "eb39b61081f2eadc",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "加州居民有权要求与大公司的真人客服对话",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86086",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86086",
+    "publishedAt": "2026-12-05T13:13:29.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "加州居民有权要求与大公司的真人客服对话"
+  },
+  {
+    "id": "ac3a5dfafc7c760c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "summary": "",
+    "url": "https://github.com/openai/mcpfs",
+    "canonicalUrl": "https://github.com/openai/mcpfs",
+    "publishedAt": "2026-12-05T13:06:08.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 53,
+      "comments": 25
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openaimcpfsmcpfilesystemtools"
+  },
+  {
+    "id": "14f0edac558a059e",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86085",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86085",
+    "publishedAt": "2026-12-05T12:52:41.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "椭圆曲线加密标准eccp256确认存在弱点"
+  },
+  {
+    "id": "7704be3edb748cb1",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "summary": "",
+    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "canonicalUrl": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "publishedAt": "2026-12-05T12:51:07.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 254,
+      "comments": 119
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "opensshswitchdefaultkeytypegeneratedtoecdsanistp384"
+  },
+  {
+    "id": "96b09d89ba008418",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+    "summary": "",
+    "url": "https://github.com/microtun/microtun-boot",
+    "canonicalUrl": "https://github.com/microtun/microtun-boot",
+    "publishedAt": "2026-12-05T12:50:49.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 41,
+      "comments": 13
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnpostquantumsecurebootfortheesp32andpico2"
+  },
+  {
+    "id": "41290f5feb63c745",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenEMR Electronic Health Record Platform Under Siege",
+    "summary": "",
+    "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+    "canonicalUrl": "https://www.vulncheck.com/blog/openemr-under-siege",
+    "publishedAt": "2026-12-05T12:37:21.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 71,
+      "comments": 11
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openemrelectronichealthrecordplatformundersiege"
+  },
+  {
+    "id": "0562a2f0c0021a88",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Meta 允许美国青少年退出 Instagram 算法推荐信息流",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86084",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86084",
+    "publishedAt": "2026-12-05T11:21:36.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "meta允许美国青少年退出instagram算法推荐信息流"
+  },
+  {
     "id": "69225c4130313294",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -34,6 +448,155 @@
     "titleKey": "连评判ai的ai都不可靠如何将天生不确定的大模型装进金融级生产系统"
   },
   {
+    "id": "44ff953198a61d42",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "50万人一夜爆仓！比特币跌破4.3万美元",
+    "summary": "AI砸出来的坑，谁来填?",
+    "url": "https://www.tmtpost.com/8230137.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230137.html",
+    "publishedAt": "2026-12-05T10:55:48.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "50万人一夜爆仓比特币跌破43万美元"
+  },
+  {
+    "id": "74e19ebec072d3ff",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
+    "summary": "从 Google Pay 被薅到 2026 年春节 AI 红包，补贴拉来的新用户里，有多少本来就会来？",
+    "url": "https://www.tmtpost.com/8230048.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230048.html",
+    "publishedAt": "2026-12-05T10:44:38.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "从硅谷到春晚拉新补贴到底有多少钱白花了"
+  },
+  {
+    "id": "ddfcfebcb54dd8b7",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Your Attention Costs $100k",
+    "summary": "",
+    "url": "https://tornikeo.com/your-attention-costs-100k/",
+    "canonicalUrl": "https://tornikeo.com/your-attention-costs-100k",
+    "publishedAt": "2026-12-05T10:41:53.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 782,
+      "comments": 361
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "yourattentioncosts100k"
+  },
+  {
+    "id": "f9209ec745ad7703",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "具身智能“数据”生意：百亿资本押注，商业化待解",
+    "summary": "人形机器人整机尚未跑通商业化，460亿元融资已涌入数据赛道，跨本体复用、标准化与闭环能力，持续考验商业可持续性",
+    "url": "https://www.tmtpost.com/8229966.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229966.html",
+    "publishedAt": "2026-12-05T10:39:16.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "具身智能数据生意百亿资本押注商业化待解"
+  },
+  {
+    "id": "abc1a0abaf731466",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "超过去年全年！250亿元特高压设备招标，谁能接住电网投资的大单？",
+    "summary": "电网又要花一笔大钱了。",
+    "url": "https://www.tmtpost.com/8230083.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230083.html",
+    "publishedAt": "2026-12-05T10:38:37.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "超过去年全年250亿元特高压设备招标谁能接住电网投资的大单"
+  },
+  {
+    "id": "5f675b3eddda70a1",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "花上万元找“求职教练”，我被坑惨了",
+    "summary": "求职路上的另一笔学费。",
+    "url": "https://www.tmtpost.com/8230129.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230129.html",
+    "publishedAt": "2026-12-05T10:38:34.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "花上万元找求职教练我被坑惨了"
+  },
+  {
+    "id": "755dc5e7cf7ba8fa",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "口红效应过时了？《经济学人》认为，SPA效应正在兴起",
+    "summary": "SPA效应正在兴起",
+    "url": "https://www.tmtpost.com/8229942.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229942.html",
+    "publishedAt": "2026-12-05T10:38:33.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "口红效应过时了经济学人认为spa效应正在兴起"
+  },
+  {
+    "id": "601c2831b9889063",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "便宜没好货！慎用.xyz 域名",
+    "summary": "6 位数字的.xyz 域名，用了几年了，不停的写博客，google 和 bing 基本不收录。",
+    "url": "https://www.v2ex.com/t/1262423",
+    "canonicalUrl": "https://www.v2ex.com/t/1262423",
+    "publishedAt": "2026-12-05T10:05:09.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 25
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "便宜没好货慎用xyz域名"
+  },
+  {
     "id": "cc3855912ff5ca8a",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -66,6 +629,151 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "claudecode新增实验性代码模式使用javascript编排工具调用"
+  },
+  {
+    "id": "71312882b25a7985",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+    "summary": "循环放进编码器，真的更有用吗？",
+    "url": "https://www.qbitai.com/2026/12/515552.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515552.html",
+    "publishedAt": "2026-12-05T09:22:59.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯",
+      "Deepseek"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "deepseek爆改成循环transformer4张gpu就能循环8轮"
+  },
+  {
+    "id": "7a635ec7d7ef4d1a",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+    "summary": "Anthropic公开历代Claude训练底牌",
+    "url": "https://www.qbitai.com/2026/12/515539.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515539.html",
+    "publishedAt": "2026-12-05T09:19:34.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯",
+      "Claude"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "claude预训练loss曲线公开烧掉的算力远低预期"
+  },
+  {
+    "id": "1746255571dc578a",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+    "summary": "1999年，Agent就得有记忆了",
+    "url": "https://www.qbitai.com/2026/12/515519.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515519.html",
+    "publishedAt": "2026-12-05T09:13:19.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯",
+      "Agent"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "上世纪国产agent论文火了满篇当今ai热词武汉理工出品"
+  },
+  {
+    "id": "4cd650bc91bbc5db",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+    "summary": "两条技术路线，寻找四维空间的反例",
+    "url": "https://www.qbitai.com/2026/12/515507.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515507.html",
+    "publishedAt": "2026-12-05T09:05:18.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯",
+      "数学猜想"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "刚刚openai宣称证伪四维光滑庞加莱猜想"
+  },
+  {
+    "id": "c220c94a1f92ccd6",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "[聊感情] 和另一半关于周末出不出门带来的矛盾",
+    "summary": "周末无事，来请各位老哥们帮忙分析点拨 我今年 30，在大城市和女友同居，在一起大概一年半，是通过相亲平台认识的，虽然认识的比较晚，但是觉得一见如故，感觉很对，也…",
+    "url": "https://www.v2ex.com/t/1262406",
+    "canonicalUrl": "https://www.v2ex.com/t/1262406",
+    "publishedAt": "2026-12-05T08:34:13.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "上海"
+    ],
+    "signals": {
+      "replies": 37
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "聊感情和另一半关于周末出不出门带来的矛盾"
+  },
+  {
+    "id": "70b81c062ffdc106",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+    "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+    "url": "https://www.qbitai.com/2026/12/515458.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515458.html",
+    "publishedAt": "2026-12-05T07:43:14.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "MiniCPM",
+      "端侧模型",
+      "面壁智能"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "刚刚奥数金牌正式进入15b模型时代国产开源手机就能跑"
+  },
+  {
+    "id": "a9999cb319634bae",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "我有个朋友感觉对男的有感觉怎么办",
+    "summary": "我朋友他前面二十多年都喜欢女的，也谈过女的，但是最近出了点事情，不知道是不是太久没手动了，还是喝了点的原因，跟他一起吃饭，他说对女的不感兴趣了，然后一直感谢我这…",
+    "url": "https://www.v2ex.com/t/1262395",
+    "canonicalUrl": "https://www.v2ex.com/t/1262395",
+    "publishedAt": "2026-12-05T07:37:10.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 35
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "我有个朋友感觉对男的有感觉怎么办"
   },
   {
     "id": "3c34d17395565e7f",
@@ -140,6 +848,27 @@
     "titleKey": "openai被困在增长里"
   },
   {
+    "id": "6b89c93e1bf5e3c4",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "uu 远程有简单的替代产品推荐么?",
+    "summary": "免费的画质完全看不清文字了..",
+    "url": "https://www.v2ex.com/t/1262392",
+    "canonicalUrl": "https://www.v2ex.com/t/1262392",
+    "publishedAt": "2026-12-05T07:09:58.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 31
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "uu远程有简单的替代产品推荐么"
+  },
+  {
     "id": "da793a56bf853826",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",
@@ -176,6 +905,132 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "华住把出差降级的钱赚了"
+  },
+  {
+    "id": "4c91578d837aed6e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "用纯 SwiftUI Canvas 给家里画了一本离线 2.5D 收纳手帐「纸上小屋 / TinyNook」（无账号、端侧 Vision 抠图、首周 $2.99 买断，评论抽送 15 个永久解锁码）",
+    "summary": "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— **纸上小屋（TinyNook）**。",
+    "url": "https://www.v2ex.com/t/1262387",
+    "canonicalUrl": "https://www.v2ex.com/t/1262387",
+    "publishedAt": "2026-12-05T06:54:55.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 27
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "用纯swiftuicanvas给家里画了一本离线25d收纳手帐纸上小屋tinynook无账号端侧vision抠图首周299买断评论抽送15个永久解锁码"
+  },
+  {
+    "id": "b0820c5ce78150d3",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "summary": "",
+    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "canonicalUrl": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "publishedAt": "2026-12-05T06:44:19.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 578,
+      "comments": 262
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "googleplayintegritylocksoutalternativeoperatingsystems"
+  },
+  {
+    "id": "b16a8d953dfc97eb",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "做了一个签证照片处理网站",
+    "summary": "开始弄着玩，结果越搞越深入，这行水太深了。",
+    "url": "https://www.v2ex.com/t/1262378",
+    "canonicalUrl": "https://www.v2ex.com/t/1262378",
+    "publishedAt": "2026-12-05T06:03:27.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 26
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "做了一个签证照片处理网站"
+  },
+  {
+    "id": "5dcd307e49b1fedd",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "最新研究：失眠怕不是缺维D了",
+    "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+    "url": "https://www.qbitai.com/2026/12/515422.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515422.html",
+    "publishedAt": "2026-12-05T05:18:55.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "最新研究失眠怕不是缺维d了"
+  },
+  {
+    "id": "e2717c61026ce97c",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "Claude之父：黄仁勋是个贪婪的人",
+    "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+    "url": "https://www.qbitai.com/2026/12/515393.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515393.html",
+    "publishedAt": "2026-12-05T05:16:43.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯",
+      "Anthropic",
+      "英伟达"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "claude之父黄仁勋是个贪婪的人"
+  },
+  {
+    "id": "7b488db1ca12ddb9",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+    "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+    "url": "https://www.qbitai.com/2026/12/515122.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515122.html",
+    "publishedAt": "2026-12-05T05:13:53.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯",
+      "具身智能",
+      "机器人",
+      "逐际动力"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "给机器人算时薪给skill建工厂逐际动力又爆非共识了"
   },
   {
     "id": "7d36a2e1d426cdec",
@@ -237,6 +1092,27 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "whynvidiasceosayshecutoffcontactwithalicehuangandothertakeawaysfromhishousetestimony"
+  },
+  {
+    "id": "dc5d5e8399e482d6",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "大家在 PC 端的语音输入法用的哪个?",
+    "summary": "之前尝试过 typeless 和 lazytyper.",
+    "url": "https://www.v2ex.com/t/1262345",
+    "canonicalUrl": "https://www.v2ex.com/t/1262345",
+    "publishedAt": "2026-12-05T02:34:31.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 32
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "大家在pc端的语音输入法用的哪个"
   },
   {
     "id": "305addce2309d0b1",
@@ -390,7 +1266,7 @@
       "Claude"
     ],
     "signals": {
-      "replies": 22
+      "replies": 25
     },
     "lang": "zh",
     "weight": 55,
@@ -537,23 +1413,6 @@
     "titleKey": "nvidiasstockfallsfurtheras10qfilingisdelayedduetomaterialweaknessesinitsprotocols"
   },
   {
-    "id": "27339fef5e21c5d4",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
-    "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and d…",
-    "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-04T23:07:00.000Z",
-    "fetchedAt": "2026-12-05T07:40:45.436Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "hereswhatliesaheadforberkshirehathawayafterthepassingofwarrenbuffettlegendaryinvestorandmarketwatchfan"
-  },
-  {
     "id": "5837c95f53546bc7",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -571,23 +1430,6 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "barrickreportsattackatrekodiqcopperprojectinpakistan"
-  },
-  {
-    "id": "80754db01be1fb8f",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-    "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-    "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-04T23:01:00.000Z",
-    "fetchedAt": "2026-12-04T16:57:54.535Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "hewantstoplaygolfmyhusbandbrokehispromisetoretirebytheoceandoigotobattleoverthis"
   },
   {
     "id": "796d2864a9e15594",
@@ -713,7 +1555,7 @@
       "resources"
     ],
     "signals": {
-      "reactions": 78,
+      "reactions": 82,
       "comments": 15
     },
     "lang": "en",
@@ -794,8 +1636,8 @@
       "community"
     ],
     "signals": {
-      "reactions": 66,
-      "comments": 3
+      "reactions": 72,
+      "comments": 4
     },
     "lang": "en",
     "weight": 60,
@@ -968,23 +1810,6 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "treasuryyieldsarefallingfridaybutdontblametheuglyjobsreport"
-  },
-  {
-    "id": "09c2fc41a6f2a3af",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘We have $4,000 a month in interest we don’t even touch’: I’m 66 and financially secure. Why is it so hard to spend money?",
-    "summary": "“We live on a pension and Social Security, which is more than enough.”",
-    "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-04T16:15:00.000Z",
-    "fetchedAt": "2026-12-04T16:57:54.535Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "wehave4000amonthininterestwedonteventouchim66andfinanciallysecurewhyisitsohardtospendmoney"
   },
   {
     "id": "60c6cf9a560fe982",
