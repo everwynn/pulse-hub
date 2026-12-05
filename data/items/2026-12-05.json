@@ -1,5 +1,726 @@
 [
   {
+    "id": "69225c4130313294",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq",
+    "publishedAt": "2026-12-05T11:09:13.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "再吹安全就不礼貌了连rust都没兜住大厂抢卖ai修复生意"
+  },
+  {
+    "id": "24d58dffc66ae856",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN",
+    "publishedAt": "2026-12-05T11:00:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "连评判ai的ai都不可靠如何将天生不确定的大模型装进金融级生产系统"
+  },
+  {
+    "id": "cc3855912ff5ca8a",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm",
+    "publishedAt": "2026-12-05T10:00:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "电商广告模型的生成式演进与后训练实践aicon北京"
+  },
+  {
+    "id": "4528a89ae6bd42ba",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh",
+    "publishedAt": "2026-12-05T10:00:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "claudecode新增实验性代码模式使用javascript编排工具调用"
+  },
+  {
+    "id": "3c34d17395565e7f",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "美的陷入方洪波的冠军起跑线",
+    "summary": "白电龙头也要跃龙门。",
+    "url": "https://www.tmtpost.com/8229344.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229344.html",
+    "publishedAt": "2026-12-05T07:28:11.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "美的陷入方洪波的冠军起跑线"
+  },
+  {
+    "id": "f24ad603310cbbbb",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "地平线硬扛BIS新规",
+    "summary": "一纸公告，逼地平线重新做生意。",
+    "url": "https://www.tmtpost.com/8229521.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229521.html",
+    "publishedAt": "2026-12-05T07:28:09.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "地平线硬扛bis新规"
+  },
+  {
+    "id": "3bb65c4f9c4364fa",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "孟京辉把AI请进剧场，现场还成立吗？",
+    "summary": "现场正在被重新发明",
+    "url": "https://www.tmtpost.com/8229508.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229508.html",
+    "publishedAt": "2026-12-05T07:28:02.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "孟京辉把ai请进剧场现场还成立吗"
+  },
+  {
+    "id": "ace0b39226766b47",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "OpenAI被困在增长里",
+    "summary": "三天三条坏消息。",
+    "url": "https://www.tmtpost.com/8230054.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230054.html",
+    "publishedAt": "2026-12-05T07:14:20.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "openai被困在增长里"
+  },
+  {
+    "id": "da793a56bf853826",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "国际货币霸权的五层结构",
+    "summary": "一边是“黄金超过美债”，一边是“美元储备份额上升”。",
+    "url": "https://www.tmtpost.com/8228411.html",
+    "canonicalUrl": "https://www.tmtpost.com/8228411.html",
+    "publishedAt": "2026-12-05T07:08:59.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "国际货币霸权的五层结构"
+  },
+  {
+    "id": "69c460e0910aa84f",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "华住把出差降级的钱赚了",
+    "summary": "追风口最敏锐的玩家",
+    "url": "https://www.tmtpost.com/8229446.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229446.html",
+    "publishedAt": "2026-12-05T07:08:57.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "华住把出差降级的钱赚了"
+  },
+  {
+    "id": "7d36a2e1d426cdec",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "summary": "",
+    "url": "https://bspicesim.com/",
+    "canonicalUrl": "https://bspicesim.com/",
+    "publishedAt": "2026-12-05T04:52:49.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 58,
+      "comments": 20
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "betterspiceisafreeopensourcespicecircuitsimulator"
+  },
+  {
+    "id": "8158d2f709e83793",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "What broke when I enabled PQC for Git and SSH",
+    "summary": "",
+    "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "canonicalUrl": "https://nordlenord.github.io/my-shared-notes?id=f86ed9e6f4ac17225617717a5a14255f",
+    "publishedAt": "2026-12-05T04:34:53.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 69,
+      "comments": 19
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "whatbrokewhenienabledpqcforgitandssh"
+  },
+  {
+    "id": "a0ba6259573a602d",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
+    "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged del…",
+    "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T03:07:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "whynvidiasceosayshecutoffcontactwithalicehuangandothertakeawaysfromhishousetestimony"
+  },
+  {
+    "id": "305addce2309d0b1",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Zigup targets £25M simplification savings by FY '28 while setting £200M steady-state cash goal",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679763-zigup-targets-25m-simplification-savings-by-fy-28-while-setting-200m-steady-state-cash-goal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679763-zigup-targets-25m-simplification-savings-by-fy-28-while-setting-200m-steady-state-cash-goal?feed_item_type=news",
+    "publishedAt": "2026-12-05T02:02:34.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "ziguf"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "ziguptargets25msimplificationsavingsbyfy28whilesetting200msteadystatecashgoal"
+  },
+  {
+    "id": "d12b4b763baf04e7",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+    "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours…",
+    "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T02:02:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "youwillsoonbeabletotradestocksalmostalldaylongwhattoknowaboutthenew235trading"
+  },
+  {
+    "id": "729c03f9ca7219be",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "summary": "",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "canonicalUrl": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "publishedAt": "2026-12-05T01:56:13.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 172,
+      "comments": 92
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openaismoothfourdimensionalpoincaréconjecturedisprovedpdf"
+  },
+  {
+    "id": "005a913aee907e59",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "summary": "",
+    "url": "https://tinybrowser.ericc.ch/",
+    "canonicalUrl": "https://tinybrowser.ericc.ch/",
+    "publishedAt": "2026-12-05T01:48:41.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 95,
+      "comments": 42
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "tinybrowserabrowserrunningdirectlyinthebrowser"
+  },
+  {
+    "id": "b55ea0e70c73d76a",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+    "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+    "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T01:45:00.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "ihavea700000investmentaccountmyadviserwantsmetosellmymutualfundsandstarttaxlossharvestingisthatwise"
+  },
+  {
+    "id": "1e3663246612a3a5",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679762-boeing-s-737-production-threatened-by-factory-delays-in-kansas-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679762-boeing-s-737-production-threatened-by-factory-delays-in-kansas-bloomberg?feed_item_type=news",
+    "publishedAt": "2026-12-05T01:30:04.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "ba"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "boeings737productionthreatenedbyfactorydelaysinkansasbloomberg"
+  },
+  {
+    "id": "8e95b05ab1a16a87",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "哪种 windows 触屏电脑支持从 iso 安装系统？",
+    "summary": "平板几乎都是厂商定制好的刷机包，可能夹带私货， 如果可以从 iso 装系统就好了， 有这样的触屏电脑么？",
+    "url": "https://www.v2ex.com/t/1262337",
+    "canonicalUrl": "https://www.v2ex.com/t/1262337",
+    "publishedAt": "2026-12-05T01:29:38.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 18
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "哪种windows触屏电脑支持从iso安装系统"
+  },
+  {
+    "id": "ee728ac4d242e337",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "这是被封了吗？You can find the next step in the Anthropic Verification Portal:",
+    "summary": "iOS 订阅用了一个月昨天突然提示这个 API Error: Your account can't receive replies from Claude ri…",
+    "url": "https://www.v2ex.com/t/1262332",
+    "canonicalUrl": "https://www.v2ex.com/t/1262332",
+    "publishedAt": "2026-12-05T01:03:36.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 22
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "这是被封了吗youcanfindthenextstepintheanthropicverificationportal"
+  },
+  {
+    "id": "bb259f52e508a12e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "summary": "",
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "canonicalUrl": "https://andonlabs.com/evals/mmm-bench",
+    "publishedAt": "2026-12-05T01:02:50.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 65,
+      "comments": 48
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "makemeamillionbenchabenchmarkwhereaisbuildcompaniesintherealworld"
+  },
+  {
+    "id": "25bc45288f1c597b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "summary": "",
+    "url": "https://echo.ls/dots-cwc/",
+    "canonicalUrl": "https://echo.ls/dots-cwc",
+    "publishedAt": "2026-12-05T00:32:42.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 490,
+      "comments": 204
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "myopenaidotmadeadiscoverywithoutmeasking"
+  },
+  {
+    "id": "94f5d343be7abfe6",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679761-crude-oil-adds-to-losses-on-strong-supply-outlook-weak-us-jobs-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679761-crude-oil-adds-to-losses-on-strong-supply-outlook-weak-us-jobs-data?feed_item_type=news",
+    "publishedAt": "2026-12-05T00:30:15.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "uso",
+      "uco",
+      "cl1:com",
+      "co1:com",
+      "xle",
+      "xop"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "crudeoiladdstolossesonstrongsupplyoutlookweakusjobsdata"
+  },
+  {
+    "id": "be8ecf5f96dcf69b",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+    "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec.",
+    "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-04T23:38:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thesp500isshakingupitsranksaddingthesestocksfromtheenergyandhealthcaresectors"
+  },
+  {
+    "id": "47b03953f4710daa",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+    "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+    "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-04T23:30:00.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "itwas8yearsoftorturemysisteremptiedmyparents18millionestateshediditsoeasily"
+  },
+  {
+    "id": "980997cc12ef0b23",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "一觉醒来，掉到 4.4+了。",
+    "summary": "感觉还不是底。",
+    "url": "https://www.v2ex.com/t/1262327",
+    "canonicalUrl": "https://www.v2ex.com/t/1262327",
+    "publishedAt": "2026-12-04T23:17:51.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "Bitcoin"
+    ],
+    "signals": {
+      "replies": 20
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "一觉醒来掉到44了"
+  },
+  {
+    "id": "5bd5363d721136fb",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+    "summary": "The company says senior leaders “failed to set an appropriate tone.”",
+    "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-04T23:08:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "nvidiasstockfallsfurtheras10qfilingisdelayedduetomaterialweaknessesinitsprotocols"
+  },
+  {
+    "id": "27339fef5e21c5d4",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+    "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and d…",
+    "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-04T23:07:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "hereswhatliesaheadforberkshirehathawayafterthepassingofwarrenbuffettlegendaryinvestorandmarketwatchfan"
+  },
+  {
+    "id": "5837c95f53546bc7",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Barrick reports 'attack' at Reko Diq copper project in Pakistan",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679760-barrick-reports-attack-at-reko-diq-copper-project-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679760-barrick-reports-attack-at-reko-diq-copper-project-in-pakistan?feed_item_type=news",
+    "publishedAt": "2026-12-04T23:06:05.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "b"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "barrickreportsattackatrekodiqcopperprojectinpakistan"
+  },
+  {
+    "id": "80754db01be1fb8f",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+    "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
+    "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-04T23:01:00.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "hewantstoplaygolfmyhusbandbrokehispromisetoretirebytheoceandoigotobattleoverthis"
+  },
+  {
+    "id": "796d2864a9e15594",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Cassiar Gold prices private placement worth $3.53M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679759-cassiar-gold-prices-private-placement-worth-353m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679759-cassiar-gold-prices-private-placement-worth-353m?feed_item_type=news",
+    "publishedAt": "2026-12-04T23:00:58.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "gldc:ca"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "cassiargoldpricesprivateplacementworth353m"
+  },
+  {
+    "id": "5aa292ccdbd84d15",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "WISeQey enters into ATM offering agreement for up to US$17M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679758-wiseqey-enters-into-atm-offering-agreement-for-up-to-us17m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679758-wiseqey-enters-into-atm-offering-agreement-for-up-to-us17m?feed_item_type=news",
+    "publishedAt": "2026-12-04T22:54:34.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "wqey"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "wiseqeyentersintoatmofferingagreementforuptous17m"
+  },
+  {
+    "id": "7c2db3122c399831",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "summary": "",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "canonicalUrl": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "publishedAt": "2026-12-04T22:28:51.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 226,
+      "comments": 91
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "howtofindandupgradesshandpgpkeysusingp256ed25519andcurve25519"
+  },
+  {
+    "id": "40b24799dccb20bf",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "summary": "",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "canonicalUrl": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+    "publishedAt": "2026-12-04T22:01:24.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 169,
+      "comments": 25
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openaismatrixmultiplicationpapersolvedaharderproblemincomputerscience"
+  },
+  {
+    "id": "6463a9a236e4a61a",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
+    "summary": "November's MLH x DEV Writing Challenge is a wrap!",
+    "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
+    "canonicalUrl": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
+    "publishedAt": "2026-12-04T19:19:45.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "devchallenge",
+      "mlhacks",
+      "hackathon"
+    ],
+    "signals": {
+      "reactions": 64,
+      "comments": 7
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "congratstonovembersmlhxdevwritingchallengewinner"
+  },
+  {
+    "id": "74ba1e52e4af9715",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
+    "summary": "TL;DR Welcome back to Dev Opportunity Radar!",
+    "url": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
+    "canonicalUrl": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
+    "publishedAt": "2026-12-04T18:28:40.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "discuss",
+      "community",
+      "opportunities",
+      "resources"
+    ],
+    "signals": {
+      "reactions": 78,
+      "comments": 15
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "devopportunityradar281mequityfreestartupgrantsopenaifoundationfellowshipandfreegoogleplayxunitygamedeveloperprogram"
+  },
+  {
     "id": "f10814a1184b4071",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -17,6 +738,28 @@
     "titleKey": "openai和anthropic底层架构接近kimi后训练全靠30人熬夜打补丁前核心研究员万字揭秘"
   },
   {
+    "id": "465108af38d5323b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "summary": "",
+    "url": "https://blesswrong.com",
+    "canonicalUrl": "https://blesswrong.com/",
+    "publishedAt": "2026-12-04T17:48:54.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 456,
+      "comments": 342
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "intowhichtrinitarianheresyhathyefallen"
+  },
+  {
     "id": "826f62f14ca48a43",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -32,6 +775,48 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "数据治理aiagent系统安全如何协同演进观测未来大会给出新答案"
+  },
+  {
+    "id": "1ecd7b2d14bff064",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+    "summary": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio.",
+    "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+    "canonicalUrl": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+    "publishedAt": "2026-12-04T17:14:11.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "ai",
+      "womenintech",
+      "arduino",
+      "community"
+    ],
+    "signals": {
+      "reactions": 66,
+      "comments": 3
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "heraistudiosyearendfundraiserisliveandwedloveyourhelp"
+  },
+  {
+    "id": "1f4a8727f1f4fe8a",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Bernie Sanders 呼吁对亿万富翁征税",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86083",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86083",
+    "publishedAt": "2026-12-04T17:06:06.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "berniesanders呼吁对亿万富翁征税"
   },
   {
     "id": "e001643cae27b4a4",
@@ -151,23 +936,6 @@
     "titleKey": "usstocksstruggleintheredaitradedipsasopenaidragsmarkets"
   },
   {
-    "id": "80754db01be1fb8f",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-    "summary": "“He said I’m treating a conversation we had 10 years ago as a contract.”",
-    "url": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-04T16:30:00.000Z",
-    "fetchedAt": "2026-12-04T16:57:54.535Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "hewantstoplaygolfmyhusbandbrokehispromisetoretirebytheoceandoigotobattleoverthis"
-  },
-  {
     "id": "47a13570e7f70ff2",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -200,23 +968,6 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "treasuryyieldsarefallingfridaybutdontblametheuglyjobsreport"
-  },
-  {
-    "id": "47b03953f4710daa",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-    "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-    "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-04T16:15:00.000Z",
-    "fetchedAt": "2026-12-04T01:02:57.535Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "itwas8yearsoftorturemysisteremptiedmyparents18millionestateshediditsoeasily"
   },
   {
     "id": "09c2fc41a6f2a3af",
@@ -271,8 +1022,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 122,
-      "comments": 71
+      "points": 859,
+      "comments": 596
     },
     "lang": "en",
     "weight": 92,

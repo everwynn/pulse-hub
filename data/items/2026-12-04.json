@@ -53,8 +53,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 52,
-      "comments": 18
+      "points": 497,
+      "comments": 169
     },
     "lang": "en",
     "weight": 92,
@@ -110,23 +110,6 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "从固定编排到自进化蜂群evomap如何让agent继承经验"
-  },
-  {
-    "id": "b55ea0e70c73d76a",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-    "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-    "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-04T15:15:00.000Z",
-    "fetchedAt": "2026-12-02T21:31:28.745Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "ihavea700000investmentaccountmyadviserwantsmetosellmymutualfundsandstarttaxlossharvestingisthatwise"
   },
   {
     "id": "d967feeda2e648f5",
@@ -255,8 +238,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 54,
-      "comments": 36
+      "reactions": 87,
+      "comments": 45
     },
     "lang": "en",
     "weight": 60,
@@ -501,6 +484,27 @@
     "titleKey": "quotapanelv040支持自定义额度源界面支持俄语"
   },
   {
+    "id": "ce7e9d8586f9d86a",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "大佬们，你们用的是什么信用卡来订阅 AI 的？",
+    "summary": "我之前用的是民生的万事达卡，以前都可以正常订阅的，直到前几天我发现不能订阅了，只要订阅就报\"您的银行卡被拒绝了。",
+    "url": "https://www.v2ex.com/t/1262273",
+    "canonicalUrl": "https://www.v2ex.com/t/1262273",
+    "publishedAt": "2026-12-04T11:19:03.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "🤖Vibe Coding"
+    ],
+    "signals": {
+      "replies": 18
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "大佬们你们用的是什么信用卡来订阅ai的"
+  },
+  {
     "id": "4012e9fa3fc0b6ff",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -573,6 +577,27 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "世界最大野生动物通道在加州启用"
+  },
+  {
+    "id": "06895ddd67c80e8d",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Claude ultra 被封了，Codex 和反重力哪个更能平替啊",
+    "summary": "用了半年的 Claude 被封了，Max 一直用都没事，最近蹬的太猛了就升级了 Ultra，结果寄了。",
+    "url": "https://www.v2ex.com/t/1262254",
+    "canonicalUrl": "https://www.v2ex.com/t/1262254",
+    "publishedAt": "2026-12-04T10:00:13.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 19
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "claudeultra被封了codex和反重力哪个更能平替啊"
   },
   {
     "id": "b03685865129f1b2",
@@ -655,6 +680,27 @@
     "titleKey": "qdata开源数据中台v1610发布新增数据同步字段映射优化mysql兼容性与etl权限管理"
   },
   {
+    "id": "5249cc5c301a5788",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "现金 100 个，房贷还有 75 个，能买 20 多万的车吗？买个 der",
+    "summary": "车是五年免息，首付也就六七万，单未来可能失业，纠结能不能买。",
+    "url": "https://www.v2ex.com/t/1262221",
+    "canonicalUrl": "https://www.v2ex.com/t/1262221",
+    "publishedAt": "2026-12-04T08:28:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 28
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "现金100个房贷还有75个能买20多万的车吗买个der"
+  },
+  {
     "id": "7259837b2990f472",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -670,6 +716,48 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "mastodon50释出"
+  },
+  {
+    "id": "edac2a770ad75569",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "求美区苹果官网礼品卡带下单",
+    "summary": "我自己的卡一直被拒付，求代下单 一单给 30 辛苦费，可以走咸鱼 v: eWRrMTIzNA==",
+    "url": "https://www.v2ex.com/t/1262216",
+    "canonicalUrl": "https://www.v2ex.com/t/1262216",
+    "publishedAt": "2026-12-04T08:06:45.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "Apple"
+    ],
+    "signals": {
+      "replies": 21
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "求美区苹果官网礼品卡带下单"
+  },
+  {
+    "id": "2a428132a598434e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Gemini Jio Pro 突然被终止了",
+    "summary": "突然收到邮件，说 Jio Pro 终止了，然后还让我找 Jio review。",
+    "url": "https://www.v2ex.com/t/1262211",
+    "canonicalUrl": "https://www.v2ex.com/t/1262211",
+    "publishedAt": "2026-12-04T08:03:21.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 24
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "geminijiopro突然被终止了"
   },
   {
     "id": "c7b91e08335fd74b",
@@ -1360,6 +1448,25 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "torridforecasts926m931mfiscal2026netsalesasdigitalmarketingdrivescustomerfilegrowth"
+  },
+  {
+    "id": "5c91c72e7c01fa69",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employee…",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "canonicalUrl": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "publishedAt": "2026-12-04T00:00:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "Startup"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "sierracompletes3monthsofworkin2dayswithcodex"
   },
   {
     "id": "24f0de28ce00fe11",

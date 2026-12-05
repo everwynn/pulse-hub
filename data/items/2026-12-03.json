@@ -61,6 +61,28 @@
     "titleKey": "examiningavintageramchipifindacounterfeitwithadifferentdie2017"
   },
   {
+    "id": "a1d86cf1b6883652",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The IceCube Neutrino Observatory",
+    "summary": "",
+    "url": "https://icecube.wisc.edu/science/icecube/",
+    "canonicalUrl": "https://icecube.wisc.edu/science/icecube",
+    "publishedAt": "2026-12-03T14:35:33.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 6,
+      "comments": 0
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "theicecubeneutrinoobservatory"
+  },
+  {
     "id": "08fc7c8ae1e9278b",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -1102,8 +1124,8 @@
       "Python"
     ],
     "signals": {
-      "stars": 1249,
-      "forks": 131
+      "stars": 1495,
+      "forks": 157
     },
     "lang": "en",
     "weight": 90,
@@ -1455,8 +1477,8 @@
       "gltf"
     ],
     "signals": {
-      "stars": 7168,
-      "forks": 586
+      "stars": 8191,
+      "forks": 665
     },
     "lang": "en",
     "weight": 90,
@@ -1502,8 +1524,8 @@
       "frontend"
     ],
     "signals": {
-      "reactions": 123,
-      "comments": 37
+      "reactions": 129,
+      "comments": 41
     },
     "lang": "en",
     "weight": 60,
