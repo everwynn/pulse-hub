@@ -419,8 +419,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 3891,
-      "forks": 247
+      "stars": 4226,
+      "forks": 271
     },
     "lang": "en",
     "weight": 90,
@@ -959,6 +959,28 @@
     "lang": "en",
     "weight": 85,
     "titleKey": "voicecodebenchjoinstheopenasrleaderboard"
+  },
+  {
+    "id": "43476c4a6407be1c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+    "summary": "",
+    "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+    "canonicalUrl": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+    "publishedAt": "2026-12-01T22:32:34.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 338,
+      "comments": 60
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "snakescancartwheelhilariousnewslowmotionfootageshows"
   },
   {
     "id": "8de1b796aff7a53e",

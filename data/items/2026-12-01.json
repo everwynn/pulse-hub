@@ -1,5 +1,27 @@
 [
   {
+    "id": "67a67dd9e891ac3b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "How Hot Are Mitochondria?",
+    "summary": "",
+    "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+    "canonicalUrl": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+    "publishedAt": "2026-12-01T15:58:51.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 186,
+      "comments": 49
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "howhotaremitochondria"
+  },
+  {
     "id": "73977165299045f3",
     "sourceId": "huggingface-blog",
     "sourceName": "Hugging Face Blog",
@@ -600,7 +622,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "paipiange/uncensored-nsfw-ai-zh",
-    "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） · HTML · ★ 1271",
+    "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） · HTML · ★ 1285",
     "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
     "canonicalUrl": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
     "publishedAt": "2026-12-01T11:45:03.000Z",
@@ -609,8 +631,8 @@
       "HTML"
     ],
     "signals": {
-      "stars": 1271,
-      "forks": 261
+      "stars": 1285,
+      "forks": 264
     },
     "lang": "en",
     "weight": 90,
@@ -1812,7 +1834,7 @@
     ],
     "signals": {
       "reactions": 110,
-      "comments": 159
+      "comments": 160
     },
     "lang": "en",
     "weight": 60,

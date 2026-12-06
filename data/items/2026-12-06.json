@@ -1,5 +1,246 @@
 [
   {
+    "id": "3ccf98faa7e5228d",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "AI hiring boom rewards experience as entry-level opportunities shrink",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679789-ai-hiring-boom-rewards-experience-as-entry-level-opportunities-shrink?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679789-ai-hiring-boom-rewards-experience-as-entry-level-opportunities-shrink?feed_item_type=news",
+    "publishedAt": "2026-12-06T15:58:56.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "aihiringboomrewardsexperienceasentrylevelopportunitiesshrink"
+  },
+  {
+    "id": "922baae3b47344d5",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Linux 5.x 系列内核终止支持",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86089",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86089",
+    "publishedAt": "2026-12-06T15:46:29.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "linux5x系列内核终止支持"
+  },
+  {
+    "id": "aed35b4b5001c6af",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+    "summary": "",
+    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "canonicalUrl": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "publishedAt": "2026-12-06T14:46:23.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 126,
+      "comments": 53
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openaiscforeveals3badrunratewasannualizedoffoneday"
+  },
+  {
+    "id": "aa6586d9bf4a34af",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Mt. Gox still hasn't finished paying creditors, 12 years on",
+    "summary": "",
+    "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
+    "canonicalUrl": "https://blog.everstrike.io/mt-gox-repayment-timeline",
+    "publishedAt": "2026-12-06T14:28:54.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 50,
+      "comments": 16
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "mtgoxstillhasntfinishedpayingcreditors12yearson"
+  },
+  {
+    "id": "a13432220a6979fa",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+    "summary": "AI’s giant role in markets and the economy mean it has big implications on the j…",
+    "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-06T14:00:00.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "stocksfacetwobigheadachesfreshaidoubtsandthefedsnextdecisiononinterestrates"
+  },
+  {
+    "id": "3304a546df2a3287",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ❤️",
+    "summary": "🎉 Try DEV Wrapped 2026: DEV Wrapped 2026 TL;DR I built DEV Wrapped 2026, a littl…",
+    "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
+    "canonicalUrl": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
+    "publishedAt": "2026-12-06T13:50:17.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "discuss",
+      "community",
+      "showdev",
+      "devto"
+    ],
+    "signals": {
+      "reactions": 75,
+      "comments": 21
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "devwrapped2026alittleyearendsurpriseforourcommunity️"
+  },
+  {
+    "id": "2c5e3244fe66c225",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "LLM UI Smells and How to Avoid Them",
+    "summary": "",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "canonicalUrl": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "publishedAt": "2026-12-06T13:36:11.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 244,
+      "comments": 115
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "llmuismellsandhowtoavoidthem"
+  },
+  {
+    "id": "52f001578ef50dc7",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
+    "summary": "The dollar is at its highest level since March 2025.",
+    "url": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-06T13:00:00.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "usdollarrallyfacesamajortestasthefedandakeyinflationreportloom"
+  },
+  {
+    "id": "301f4b795900bdec",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "An Antikythera Field Trip",
+    "summary": "",
+    "url": "https://analogue.press/p/an-antikythera-field-trip",
+    "canonicalUrl": "https://analogue.press/p/an-antikythera-field-trip",
+    "publishedAt": "2026-12-06T12:57:20.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 37,
+      "comments": 7
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "anantikytherafieldtrip"
+  },
+  {
+    "id": "280e21635c6f1628",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Local models are good enough now",
+    "summary": "",
+    "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+    "canonicalUrl": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+    "publishedAt": "2026-12-06T12:32:50.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 306,
+      "comments": 240
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "localmodelsaregoodenoughnow"
+  },
+  {
+    "id": "6225be27836d6b16",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate growth.",
+    "summary": "Earnings are due from Adobe and Broadcom this week.",
+    "url": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/analysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth-c9c6e263?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-06T12:00:00.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "analystsseerecordsp500earningsnextyearbuthistoryshowstheytendtooverestimategrowth"
+  },
+  {
+    "id": "56d692e5ce2ce80a",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
+    "summary": "在国产大模型算力受限的当下，MiniMax与DeepSeek、Kimi等模型厂商正在采取不同的技术路线。",
+    "url": "https://www.tmtpost.com/8230850.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230850.html",
+    "publishedAt": "2026-12-06T11:55:03.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "AGI",
+      "大模型",
+      "芯片"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "minimax的加减法ceo闫俊杰首谈m4背后技术经验及工程优化"
+  },
+  {
     "id": "c6ebd8326a2c0259",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +256,91 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "deepmind推出geminirobotics25打造更安全更灵巧学习速度更快的机器人"
+  },
+  {
+    "id": "66fad087ee071bf6",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "公募基金市场近期关注",
+    "summary": "根据国家统计局发布的最新数据显示，11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，表明制造业生产活动较上月扩张。",
+    "url": "https://www.tmtpost.com/8230841.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230841.html",
+    "publishedAt": "2026-12-06T10:55:47.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "公募基金市场近期关注"
+  },
+  {
+    "id": "929218183dbca524",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "辽宁产业转型的多条路径：装备制造、电子与医药健康如何形成新支撑？",
+    "summary": "本次辽宁71家样本中，AAA企业0家、AA企业1家、A企业12家，A及以上共13家，占18.3%%；BBB、BB、B合计42家，占59.2%%；CCC及以下共1…",
+    "url": "https://www.tmtpost.com/8230834.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230834.html",
+    "publishedAt": "2026-12-06T10:55:32.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "辽宁产业转型的多条路径装备制造电子与医药健康如何形成新支撑"
+  },
+  {
+    "id": "17192c2f26bce3cc",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "从行业分类与层级偏离度视角，看A股行业市盈率梯队",
+    "summary": "综合三个层级的排名，行业中位数PE（整体法）是暴露行业困境的诚实标尺，层级偏离度则把\"谁被高估、谁被低估\"转化为可按图索骥的结构化坐标；在剔除亏损干扰后，A股估…",
+    "url": "https://www.tmtpost.com/8230831.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230831.html",
+    "publishedAt": "2026-12-06T10:55:15.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "从行业分类与层级偏离度视角看a股行业市盈率梯队"
+  },
+  {
+    "id": "0cb4f7284d0fa983",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "价值判断：涨停板的机会与风险（12月4日）｜上市公司观察",
+    "summary": "本期5只标的分处两端：2只首板折价、收盘价落在济安定价63%至67%，合百集团受社零数据回暖与参股科创预期推动，山东威达受拟收购航宇九天切入特种电机领域推动；3…",
+    "url": "https://www.tmtpost.com/8230823.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230823.html",
+    "publishedAt": "2026-12-06T10:55:00.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "价值判断涨停板的机会与风险12月4日上市公司观察"
+  },
+  {
+    "id": "c066f52f829d69e3",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "巴菲特之后，普通投资者该如何理解价值投资？",
+    "summary": "从投资机制和收益来源来看，价值投资实际上存在两条不同的路径：一条是以数学模型、统计规律和机械纪律为基础的量化规则型价值投资；另一条是以商业理解、企业研判和长期资…",
+    "url": "https://www.tmtpost.com/8230811.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230811.html",
+    "publishedAt": "2026-12-06T10:54:05.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "巴菲特之后普通投资者该如何理解价值投资"
   },
   {
     "id": "2b40eb3994b2799f",
@@ -51,6 +377,27 @@
     "titleKey": "大模型后训练areno训推一体架构设计aicon北京"
   },
   {
+    "id": "7d603e780fe5b76b",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "京东已不是之前的京东，弃坑",
+    "summary": "之前在京东和拼多多购买的内存和硬盘。",
+    "url": "https://www.v2ex.com/t/1262526",
+    "canonicalUrl": "https://www.v2ex.com/t/1262526",
+    "publishedAt": "2026-12-06T07:28:55.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "京东"
+    ],
+    "signals": {
+      "replies": 56
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "京东已不是之前的京东弃坑"
+  },
+  {
     "id": "3a43e9fd134484e3",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -65,8 +412,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 54,
-      "comments": 11
+      "points": 333,
+      "comments": 103
     },
     "lang": "en",
     "weight": 92,
@@ -112,6 +459,27 @@
     "titleKey": "msra全新开源agent框架一个bash跑赢御三家官方harness"
   },
   {
+    "id": "022d0e21b6ec2d7c",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "AI 时代独立开发者如何找到产品方向？",
+    "summary": "现在软件开发成本和复刻难度都降到了极低的水平，中轻度应用难以构建护城河，重度应用成本大头不在开发上，那么独立开发者该如何找到合适的方向切入？",
+    "url": "https://www.v2ex.com/t/1262503",
+    "canonicalUrl": "https://www.v2ex.com/t/1262503",
+    "publishedAt": "2026-12-06T04:12:37.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "独立开发者 👨‍💻"
+    ],
+    "signals": {
+      "replies": 31
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "ai时代独立开发者如何找到产品方向"
+  },
+  {
     "id": "b0592ab7f2a99d1f",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -126,8 +494,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 162,
-      "comments": 36
+      "points": 350,
+      "comments": 112
     },
     "lang": "en",
     "weight": 92,
@@ -197,6 +565,27 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "gaiaunveilstwobillionstarmapofourgalaxyandbeyond"
+  },
+  {
+    "id": "daeb462aa38ba212",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Apple 公司正在对礼品卡业务进行审核，期间暂停新卡销售与发行",
+    "summary": "Apple 公司正在对礼品卡业务进行审核，期间暂停新卡销售与发行 目前官网 也增加了帐单地址审核可能需要多试几次 https://www.apple.com/s…",
+    "url": "https://www.v2ex.com/t/1262488",
+    "canonicalUrl": "https://www.v2ex.com/t/1262488",
+    "publishedAt": "2026-12-06T02:05:33.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 25
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "apple公司正在对礼品卡业务进行审核期间暂停新卡销售与发行"
   },
   {
     "id": "280885649a13b55d",
@@ -338,6 +727,27 @@
     "titleKey": "美国大模型为何再度领先从蒸馏到rsi中美ai模型竞争可能迈入新阶段"
   },
   {
+    "id": "08f6698775ceaa44",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "没想到我这个对苹果软件无感的人，居然买了两台二手的苹果电脑",
+    "summary": "主要是他家的硬件实在是太好了。",
+    "url": "https://www.v2ex.com/t/1262482",
+    "canonicalUrl": "https://www.v2ex.com/t/1262482",
+    "publishedAt": "2026-12-06T01:20:51.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "Apple"
+    ],
+    "signals": {
+      "replies": 31
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "没想到我这个对苹果软件无感的人居然买了两台二手的苹果电脑"
+  },
+  {
     "id": "0f5315c90a65b705",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -374,7 +784,7 @@
       "教育"
     ],
     "signals": {
-      "replies": 36
+      "replies": 46
     },
     "lang": "zh",
     "weight": 55,
@@ -403,6 +813,27 @@
     "titleKey": "thebitterlessonforagentmemory"
   },
   {
+    "id": "67f34ae4e72156e2",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "大家是怎么治疗游戏阳痿的？",
+    "summary": "买了一堆主机掌机手柄，各类游戏下了一箩筐，最后拿着玩的时间屈指可数，老吃灰感觉不行啊。",
+    "url": "https://www.v2ex.com/t/1262475",
+    "canonicalUrl": "https://www.v2ex.com/t/1262475",
+    "publishedAt": "2026-12-05T23:49:57.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "游戏"
+    ],
+    "signals": {
+      "replies": 32
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "大家是怎么治疗游戏阳痿的"
+  },
+  {
     "id": "f72cba25147cc9a5",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -417,7 +848,7 @@
       "NAS"
     ],
     "signals": {
-      "replies": 41
+      "replies": 64
     },
     "lang": "zh",
     "weight": 55,
@@ -460,28 +891,33 @@
       "Google"
     ],
     "signals": {
-      "replies": 20
+      "replies": 29
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "antigravity周活突破500万全员重置额度"
   },
   {
-    "id": "00924910389a5436",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
-    "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
-    "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-05T22:00:00.000Z",
-    "fetchedAt": "2026-12-06T07:27:23.479Z",
-    "tags": [],
-    "signals": {},
+    "id": "32570e5efe594dd6",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Mountain Lion Killsite Forensics: Identify Predation Scavenging Kleptoparasitism",
+    "summary": "",
+    "url": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism/",
+    "canonicalUrl": "https://mountainlion.org/2020/11/03/mountain-lion-kill-site-forensics-identifying-predation-scavenging-and-kleptoparasitism",
+    "publishedAt": "2026-12-05T21:46:45.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 13,
+      "comments": 4
+    },
     "lang": "en",
-    "weight": 68,
-    "titleKey": "jensenhuangssenateperformancewasrevealingbutnotbecauseofhisanswers"
+    "weight": 92,
+    "titleKey": "mountainlionkillsiteforensicsidentifypredationscavengingkleptoparasitism"
   },
   {
     "id": "dec00bfd01627603",
@@ -815,23 +1251,6 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "insidertradesalphabetconocophillipsandtaketwointeractiveamongnotablenames"
-  },
-  {
-    "id": "09c2fc41a6f2a3af",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-    "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market i…",
-    "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-05T16:01:00.000Z",
-    "fetchedAt": "2026-12-04T16:57:54.535Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "weliveonapensionandsocialsecuritymywifeandiarefinanciallysecurebutwereafraidtotouchournesteggwhatswrongwithus"
   },
   {
     "id": "f05746cc92e7831d",

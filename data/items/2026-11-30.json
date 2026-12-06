@@ -512,8 +512,8 @@
       "baidunetdisk"
     ],
     "signals": {
-      "stars": 1201,
-      "forks": 317
+      "stars": 1263,
+      "forks": 324
     },
     "lang": "en",
     "weight": 90,
@@ -700,7 +700,7 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 253,
+      "reactions": 254,
       "comments": 161
     },
     "lang": "en",
@@ -725,6 +725,29 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "腾讯发布ai原生语音助手chatterfly"
+  },
+  {
+    "id": "318d65001fc349cc",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "ibelick/skills",
+    "summary": "Making things with agents.",
+    "url": "https://github.com/ibelick/skills",
+    "canonicalUrl": "https://github.com/ibelick/skills",
+    "publishedAt": "2026-11-30T08:15:42.000Z",
+    "fetchedAt": "2026-12-06T17:05:12.384Z",
+    "tags": [
+      "Markdown",
+      "skills"
+    ],
+    "signals": {
+      "stars": 1403,
+      "forks": 50
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "ibelickskills"
   },
   {
     "id": "6b7ef3d54293d927",

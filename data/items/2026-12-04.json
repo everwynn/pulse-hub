@@ -97,8 +97,8 @@
       "blender-automation"
     ],
     "signals": {
-      "stars": 1209,
-      "forks": 3
+      "stars": 1489,
+      "forks": 4
     },
     "lang": "en",
     "weight": 90,
@@ -137,23 +137,6 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "从固定编排到自进化蜂群evomap如何让agent继承经验"
-  },
-  {
-    "id": "d967feeda2e648f5",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-    "summary": "“The paucity of her personal details makes it impossible to stand in judgment.”",
-    "url": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-04T15:15:00.000Z",
-    "fetchedAt": "2026-12-04T01:02:57.535Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "imappalledwhywerepeoplesomeantothis66yearoldnursewithjust500tohername"
   },
   {
     "id": "b99909e324c4dbbf",
@@ -214,8 +197,8 @@
       "claude"
     ],
     "signals": {
-      "stars": 1227,
-      "forks": 26
+      "stars": 1521,
+      "forks": 32
     },
     "lang": "en",
     "weight": 90,
@@ -292,8 +275,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 99,
-      "comments": 60
+      "reactions": 108,
+      "comments": 71
     },
     "lang": "en",
     "weight": 60,
