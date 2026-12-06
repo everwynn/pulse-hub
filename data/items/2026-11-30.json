@@ -512,8 +512,8 @@
       "baidunetdisk"
     ],
     "signals": {
-      "stars": 1087,
-      "forks": 284
+      "stars": 1201,
+      "forks": 317
     },
     "lang": "en",
     "weight": 90,
@@ -700,8 +700,8 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 252,
-      "comments": 160
+      "reactions": 253,
+      "comments": 161
     },
     "lang": "en",
     "weight": 60,
@@ -1501,7 +1501,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "EchoStretch/kstuff-ng",
-    "summary": "C · ★ 1148",
+    "summary": "C · ★ 1183",
     "url": "https://github.com/EchoStretch/kstuff-ng",
     "canonicalUrl": "https://github.com/EchoStretch/kstuff-ng",
     "publishedAt": "2026-11-30T01:52:39.000Z",
@@ -1510,8 +1510,8 @@
       "C"
     ],
     "signals": {
-      "stars": 1148,
-      "forks": 43
+      "stars": 1183,
+      "forks": 44
     },
     "lang": "en",
     "weight": 90,

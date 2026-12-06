@@ -1,5 +1,697 @@
 [
   {
+    "id": "c6ebd8326a2c0259",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD",
+    "publishedAt": "2026-12-06T11:00:00.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "deepmind推出geminirobotics25打造更安全更灵巧学习速度更快的机器人"
+  },
+  {
+    "id": "2b40eb3994b2799f",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Vercel 推出实验性看板，实现人类与代码智能体协同任务调度",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g",
+    "publishedAt": "2026-12-06T10:00:00.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "vercel推出实验性看板实现人类与代码智能体协同任务调度"
+  },
+  {
+    "id": "ccbd15a1c3a0ad46",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "大模型后训练：AReno 训推一体架构设计｜AICon北京",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva",
+    "publishedAt": "2026-12-06T10:00:00.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "大模型后训练areno训推一体架构设计aicon北京"
+  },
+  {
+    "id": "3a43e9fd134484e3",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+    "summary": "",
+    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "canonicalUrl": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+    "publishedAt": "2026-12-06T05:37:18.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 54,
+      "comments": 11
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "opensshaddssupportforcompositemldsa87ecdsap384"
+  },
+  {
+    "id": "e465997543ab7e94",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "RSI来了，AGI还远吗？",
+    "summary": "RSI正在成为AI创业的新风口。",
+    "url": "https://www.tmtpost.com/8223773.html",
+    "canonicalUrl": "https://www.tmtpost.com/8223773.html",
+    "publishedAt": "2026-12-06T04:16:43.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "2026 T-EDGE 创新大会·双城记"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "rsi来了agi还远吗"
+  },
+  {
+    "id": "509be5ba4361e96c",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness",
+    "summary": "Agent框架也有苦涩的教训",
+    "url": "https://www.qbitai.com/2026/12/515599.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515599.html",
+    "publishedAt": "2026-12-06T04:13:24.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "资讯",
+      "Agent框架"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "msra全新开源agent框架一个bash跑赢御三家官方harness"
+  },
+  {
+    "id": "b0592ab7f2a99d1f",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "summary": "",
+    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+    "canonicalUrl": "https://microsoft.ai/news/mai-transcribe-2-5",
+    "publishedAt": "2026-12-06T04:03:56.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 162,
+      "comments": 36
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "maitranscribe25thenewfrontierofspeechrecognition"
+  },
+  {
+    "id": "cc41f881927bb834",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "黄仁勋，硅谷最后的古典CEO，站在二次出局路口",
+    "summary": "皮衣换成了夹克，没变的是面临的危机。",
+    "url": "https://www.qbitai.com/2026/12/515585.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515585.html",
+    "publishedAt": "2026-12-06T04:01:42.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "资讯",
+      "英伟达",
+      "黄仁勋"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "黄仁勋硅谷最后的古典ceo站在二次出局路口"
+  },
+  {
+    "id": "d65e7c45b0bd628f",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+    "summary": "",
+    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "canonicalUrl": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+    "publishedAt": "2026-12-06T02:30:00.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 55,
+      "comments": 4
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "platoskeyarotationandaglobalscaleletanllmuseothersrepresentations"
+  },
+  {
+    "id": "cb1a4553a9ed261d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "summary": "",
+    "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "canonicalUrl": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "publishedAt": "2026-12-06T02:14:12.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 102,
+      "comments": 34
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "gaiaunveilstwobillionstarmapofourgalaxyandbeyond"
+  },
+  {
+    "id": "280885649a13b55d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Open Music Theory",
+    "summary": "",
+    "url": "https://viva.pressbooks.pub/openmusictheory/",
+    "canonicalUrl": "https://viva.pressbooks.pub/openmusictheory",
+    "publishedAt": "2026-12-06T02:03:12.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 115,
+      "comments": 22
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openmusictheory"
+  },
+  {
+    "id": "711b056b6c869f09",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "Edge AI Daily 早报（12月6日）",
+    "summary": "前沿AI竞争从用户入口争夺转向收入质量与安全治理的双重验证。",
+    "url": "https://www.tmtpost.com/8230339.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230339.html",
+    "publishedAt": "2026-12-06T01:47:01.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "edgeaidaily早报12月6日"
+  },
+  {
+    "id": "c0dc2232b16e74b9",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Eight killed after militants take hostages at Barrick mine in Pakistan",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679776-eight-killed-after-militants-take-hostages-at-barrick-mine-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679776-eight-killed-after-militants-take-hostages-at-barrick-mine-in-pakistan?feed_item_type=news",
+    "publishedAt": "2026-12-06T01:44:47.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "b"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "eightkilledaftermilitantstakehostagesatbarrickmineinpakistan"
+  },
+  {
+    "id": "98503b19bdfb8103",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "从追问垄断到自证忠诚：六场听证里的硅谷28年",
+    "summary": "一部科技权力交接史。",
+    "url": "https://www.tmtpost.com/8229054.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229054.html",
+    "publishedAt": "2026-12-06T01:39:00.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "投稿",
+      "AGI",
+      "硅谷",
+      "微软",
+      "比尔·盖茨",
+      "黄仁勋"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "从追问垄断到自证忠诚六场听证里的硅谷28年"
+  },
+  {
+    "id": "2838748cdd3f334f",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "关店潮之后：摸索三年，超市是否摸出一条新路？",
+    "summary": "三年出清，超市走出低谷。",
+    "url": "https://www.tmtpost.com/8230211.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230211.html",
+    "publishedAt": "2026-12-06T01:25:49.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "关店潮之后摸索三年超市是否摸出一条新路"
+  },
+  {
+    "id": "9769557116a27dfb",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "短剧放慢，不是惩罚，是补考",
+    "summary": "广电整治之后，短剧还是字节的天下。",
+    "url": "https://www.tmtpost.com/8230254.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230254.html",
+    "publishedAt": "2026-12-06T01:25:44.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "短剧放慢不是惩罚是补考"
+  },
+  {
+    "id": "16542ab8d72320f8",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "美国大模型为何再度领先？从蒸馏到RSI，中美AI模型竞争可能迈入新阶段",
+    "summary": "从最新榜单变化切入，复盘国产大模型此前依靠工程优化、蒸馏快速追赶的历程，剖析算力受限、蒸馏通道收窄等挑战，重点解读 RSI 递归自改进带来的新竞争逻辑，提出中国…",
+    "url": "https://www.tmtpost.com/8230262.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230262.html",
+    "publishedAt": "2026-12-06T01:25:38.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "美国大模型为何再度领先从蒸馏到rsi中美ai模型竞争可能迈入新阶段"
+  },
+  {
+    "id": "0f5315c90a65b705",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+    "summary": "",
+    "url": "https://github.com/ActionRetro/nugget-linux",
+    "canonicalUrl": "https://github.com/ActionRetro/nugget-linux",
+    "publishedAt": "2026-12-06T00:37:45.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 111,
+      "comments": 31
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "linux73onastock4mbmacintoshplus"
+  },
+  {
+    "id": "3a0d2b094756d59e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "程序员的你，会教自己的孩子编程吗",
+    "summary": "现在 ai 发展太快了，我觉得晚教和少教都没啥问题，但老婆看到其他小孩在学，想让我早点教，看我一直拖着，她想报个班。",
+    "url": "https://www.v2ex.com/t/1262476",
+    "canonicalUrl": "https://www.v2ex.com/t/1262476",
+    "publishedAt": "2026-12-06T00:06:39.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "教育"
+    ],
+    "signals": {
+      "replies": 36
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "程序员的你会教自己的孩子编程吗"
+  },
+  {
+    "id": "e9168f50a4862747",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The bitter lesson for agent memory",
+    "summary": "",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "canonicalUrl": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "publishedAt": "2026-12-06T00:06:28.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 258,
+      "comments": 85
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "thebitterlessonforagentmemory"
+  },
+  {
+    "id": "f72cba25147cc9a5",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "NAS 这玩意怎么感觉是和现在互联网发展趋势背道而行的东西？",
+    "summary": "现在个人 NAS 市场，绝大多数推荐的都是什么？",
+    "url": "https://www.v2ex.com/t/1262474",
+    "canonicalUrl": "https://www.v2ex.com/t/1262474",
+    "publishedAt": "2026-12-05T23:41:31.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "NAS"
+    ],
+    "signals": {
+      "replies": 41
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "nas这玩意怎么感觉是和现在互联网发展趋势背道而行的东西"
+  },
+  {
+    "id": "ab10a0564a2d3f24",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "I gave Claude a $100 drone and some instructions",
+    "summary": "",
+    "url": "https://oleksgorpynich.com/blog/claude-drone",
+    "canonicalUrl": "https://oleksgorpynich.com/blog/claude-drone",
+    "publishedAt": "2026-12-05T23:13:03.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 152,
+      "comments": 48
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "igaveclaudea100droneandsomeinstructions"
+  },
+  {
+    "id": "dd9bb87e30279dc1",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Antigravity 周活突破 500 万，全员重置额度",
+    "summary": "Varun Mohan 宣布 Antigravity 周活跃用户达到 500 万，并为此向所有用户重置 Gemini 配额。",
+    "url": "https://www.v2ex.com/t/1262473",
+    "canonicalUrl": "https://www.v2ex.com/t/1262473",
+    "publishedAt": "2026-12-05T22:38:15.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "Google"
+    ],
+    "signals": {
+      "replies": 20
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "antigravity周活突破500万全员重置额度"
+  },
+  {
+    "id": "00924910389a5436",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+    "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+    "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T22:00:00.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "jensenhuangssenateperformancewasrevealingbutnotbecauseofhisanswers"
+  },
+  {
+    "id": "dec00bfd01627603",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenBridge, a modern standard for industrial UIs",
+    "summary": "",
+    "url": "https://www.openbridge.no",
+    "canonicalUrl": "https://www.openbridge.no/",
+    "publishedAt": "2026-12-05T21:31:51.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 273,
+      "comments": 52
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openbridgeamodernstandardforindustrialuis"
+  },
+  {
+    "id": "a75f802e068923c3",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Key deals this week: HSY, TRGP, SSNLF and more",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?feed_item_type=news",
+    "publishedAt": "2026-12-05T20:15:42.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "mod",
+      "ssnlf",
+      "cpxwf",
+      "apo",
+      "cnm",
+      "hsy"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "keydealsthisweekhsytrgpssnlfandmore"
+  },
+  {
+    "id": "c2e2adc8450c5a92",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?feed_item_type=news",
+    "publishedAt": "2026-12-05T20:05:32.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "xlu",
+      "ceg",
+      "cnp",
+      "d",
+      "eix",
+      "es"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "utilitiessectorpostsmodestnovembergainaspgeralliesandvistraslides"
+  },
+  {
+    "id": "b55ea0e70c73d76a",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+    "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
+    "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T20:00:00.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "ihavea700000investmentaccountmyadviserwantsmetosellmymutualfundsandstarttaxlossharvestingisthatwise"
+  },
+  {
+    "id": "b578e86341916bb9",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679775-trump-media-pays-25m-blockchaincom-margin-call?feed_item_type=news",
+    "publishedAt": "2026-12-05T19:44:24.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "djt",
+      "btc-usd"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "trumpmediapays25mtocoverblockchaincommargincallreuters"
+  },
+  {
+    "id": "67d72acf6e9ee19a",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Mercedes to invest over €7B in Germany as part of five-year labor deal",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679774-mercedes-to-invest-over-7b-under-german-labor-deal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679774-mercedes-to-invest-over-7b-under-german-labor-deal?feed_item_type=news",
+    "publishedAt": "2026-12-05T19:04:47.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "mbgaf",
+      "mbgyy",
+      "benz:ca"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "mercedestoinvestover7bingermanyaspartoffiveyearlabordeal"
+  },
+  {
+    "id": "1855c2b07b6f52f7",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "SA Asks: What are the most attractive biotech stocks right now?",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679698-sa-asks-what-are-the-most-attractive-biotech-stocks-right-now?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679698-sa-asks-what-are-the-most-attractive-biotech-stocks-right-now?feed_item_type=news",
+    "publishedAt": "2026-12-05T19:00:38.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "xbi",
+      "ibb",
+      "bbh",
+      "jnj",
+      "nvs",
+      "rdy"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "saaskswhatarethemostattractivebiotechstocksrightnow"
+  },
+  {
+    "id": "ed775b5784ca0c0e",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+    "summary": "“His sister, 50, still lives at home and has never paid for rent, utilities or g…",
+    "url": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T19:00:00.000Z",
+    "fetchedAt": "2026-11-30T21:25:39.903Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "myhusbandcovershisdadshousingcostswhilehissisterlivesthererentfreecanweevictherwhentheirfatherdies"
+  },
+  {
+    "id": "47b03953f4710daa",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+    "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+    "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T18:00:00.000Z",
+    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "itwas8yearsoftorturemysisteremptiedmyparents18millionestateshediditsoeasily"
+  },
+  {
+    "id": "d4ade125dbfd3979",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "summary": "",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "canonicalUrl": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "publishedAt": "2026-12-05T17:22:31.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 1057,
+      "comments": 719
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "jointstatementfromanthropicandopenaionrecentadvancesincryptography"
+  },
+  {
     "id": "26d9aad3093b6326",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",

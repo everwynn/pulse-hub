@@ -311,6 +311,28 @@
     "titleKey": "刘强东不下牌桌"
   },
   {
+    "id": "45f6666ea7fa13ca",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Two-Photon Mesoscope",
+    "summary": "",
+    "url": "https://github.com/benkrasnow/Two_photon_mesoscope",
+    "canonicalUrl": "https://github.com/benkrasnow/Two_photon_mesoscope",
+    "publishedAt": "2026-12-02T10:05:16.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 40,
+      "comments": 3
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "twophotonmesoscope"
+  },
+  {
     "id": "b4d6e4819f7018a4",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -397,8 +419,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 3604,
-      "forks": 224
+      "stars": 3891,
+      "forks": 247
     },
     "lang": "en",
     "weight": 90,
@@ -1015,6 +1037,28 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "cellgemmapredictingcellresponsestohelpacceleratecancerresearch"
+  },
+  {
+    "id": "d207b5f21faa28f0",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+    "summary": "",
+    "url": "https://github.com/baidu/Unlimited-SVG/",
+    "canonicalUrl": "https://github.com/baidu/Unlimited-SVG",
+    "publishedAt": "2026-12-01T16:59:41.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 57,
+      "comments": 1
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "unlimitedsvgworksprojectionofvisualworldsintosvganything"
   },
   {
     "id": "394a0fa00aa28056",

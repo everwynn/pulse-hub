@@ -331,6 +331,27 @@
     "titleKey": "椭圆曲线加密标准eccp256确认存在弱点"
   },
   {
+    "id": "777d760a41bf74fa",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "claude pro 被封过程记录，帮排坑",
+    "summary": "估计有很多人要进来吐槽说 claude 🐢 送钱之类的，先叠甲澄清 我有如下订阅 - gpt 200 美元订阅 x2 - gemini 200 美元订阅 x1 …",
+    "url": "https://www.v2ex.com/t/1262442",
+    "canonicalUrl": "https://www.v2ex.com/t/1262442",
+    "publishedAt": "2026-12-05T12:52:28.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 23
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "claudepro被封过程记录帮排坑"
+  },
+  {
     "id": "7704be3edb748cb1",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -412,6 +433,28 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "meta允许美国青少年退出instagram算法推荐信息流"
+  },
+  {
+    "id": "e0275d377d0d8eb5",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "gamingwithhomie/larp",
+    "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l…",
+    "url": "https://github.com/gamingwithhomie/larp",
+    "canonicalUrl": "https://github.com/gamingwithhomie/larp",
+    "publishedAt": "2026-12-05T11:09:19.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "HLSL"
+    ],
+    "signals": {
+      "stars": 3127,
+      "forks": 543
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "gamingwithhomielarp"
   },
   {
     "id": "69225c4130313294",
@@ -711,6 +754,46 @@
     "titleKey": "刚刚openai宣称证伪四维光滑庞加莱猜想"
   },
   {
+    "id": "c9c8cf6ef1586276",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "翻译插件到了重新选择的时候",
+    "summary": "我使用了一年 Trancy 会员，现在在想是否可以换一下，购买会员其实更适合平时英语学习积累 Bob 翻译很多人在推荐，很好用，但是好像不支持油管视频字幕翻译 …",
+    "url": "https://www.v2ex.com/t/1262408",
+    "canonicalUrl": "https://www.v2ex.com/t/1262408",
+    "publishedAt": "2026-12-05T09:02:41.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "macOS"
+    ],
+    "signals": {
+      "replies": 20
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "翻译插件到了重新选择的时候"
+  },
+  {
+    "id": "9c2986f04d7583d1",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and supp…",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "canonicalUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "publishedAt": "2026-12-05T09:00:00.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "Security"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "jointstatementfromopenaiandanthropiconrecentadvancesincryptography"
+  },
+  {
     "id": "c220c94a1f92ccd6",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -725,11 +808,32 @@
       "上海"
     ],
     "signals": {
-      "replies": 37
+      "replies": 46
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "聊感情和另一半关于周末出不出门带来的矛盾"
+  },
+  {
+    "id": "428bdfadaa1b7eb8",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "做了一个免拆机、免采集棒把旧 5K iMac 变身 Mac 外接显示器的工具 BoltDisplay（5K 60Hz + 4:4:4 清晰文字）",
+    "summary": "家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target …",
+    "url": "https://www.v2ex.com/t/1262405",
+    "canonicalUrl": "https://www.v2ex.com/t/1262405",
+    "publishedAt": "2026-12-05T07:58:58.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 26
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "做了一个免拆机免采集棒把旧5kimac变身mac外接显示器的工具boltdisplay5k60hz444清晰文字"
   },
   {
     "id": "70b81c062ffdc106",
@@ -769,7 +873,7 @@
       "生活"
     ],
     "signals": {
-      "replies": 35
+      "replies": 50
     },
     "lang": "zh",
     "weight": 55,
@@ -1195,23 +1299,6 @@
     "titleKey": "tinybrowserabrowserrunningdirectlyinthebrowser"
   },
   {
-    "id": "b55ea0e70c73d76a",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-    "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-    "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-05T01:45:00.000Z",
-    "fetchedAt": "2026-12-02T21:31:28.745Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "ihavea700000investmentaccountmyadviserwantsmetosellmymutualfundsandstarttaxlossharvestingisthatwise"
-  },
-  {
     "id": "1e3663246612a3a5",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -1356,23 +1443,6 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "thesp500isshakingupitsranksaddingthesestocksfromtheenergyandhealthcaresectors"
-  },
-  {
-    "id": "47b03953f4710daa",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-    "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
-    "url": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-04T23:30:00.000Z",
-    "fetchedAt": "2026-12-04T01:02:57.535Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "itwas8yearsoftorturemysisteremptiedmyparents18millionestateshediditsoeasily"
   },
   {
     "id": "980997cc12ef0b23",
@@ -1530,7 +1600,7 @@
       "hackathon"
     ],
     "signals": {
-      "reactions": 64,
+      "reactions": 67,
       "comments": 7
     },
     "lang": "en",

@@ -78,6 +78,33 @@
     "titleKey": "ashaleadingphysicalaimodelbuiltfortheedge"
   },
   {
+    "id": "e959479e62161ea2",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "okimesem1983/blender-ai-mcp-addon",
+    "summary": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent w…",
+    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+    "canonicalUrl": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+    "publishedAt": "2026-12-04T15:18:15.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "ai-agents",
+      "ai-assistant",
+      "blender",
+      "blender-addon",
+      "blender-ai",
+      "blender-automation"
+    ],
+    "signals": {
+      "stars": 1209,
+      "forks": 3
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "okimesem1983blenderaimcpaddon"
+  },
+  {
     "id": "0e5dc3b15dad391a",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -168,6 +195,33 @@
     "titleKey": "nvidiaoracleandotheraistocksfallasnewquestionsemergeaboutopenaisfinances"
   },
   {
+    "id": "a8114a204f12b2e5",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "rinbayconra1977/mit-institute-free-ai-api",
+    "summary": "Massachusetts Institute of Technology - Institute of AI.",
+    "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+    "canonicalUrl": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+    "publishedAt": "2026-12-04T15:01:52.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "ai-api",
+      "ai-models",
+      "api-gateway",
+      "artificial-intelligence",
+      "chatbot",
+      "claude"
+    ],
+    "signals": {
+      "stars": 1227,
+      "forks": 26
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "rinbayconra1977mitinstitutefreeaiapi"
+  },
+  {
     "id": "f856d51b85153fed",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -238,8 +292,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 92,
-      "comments": 53
+      "reactions": 99,
+      "comments": 60
     },
     "lang": "en",
     "weight": 60,
@@ -463,6 +517,31 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "代码不再是瓶颈那真正稀缺的是什么"
+  },
+  {
+    "id": "2fd7b742f7531402",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+    "summary": "Here's a simplified look at what happens behind the scenes when an AI agent work…",
+    "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+    "canonicalUrl": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+    "publishedAt": "2026-12-04T11:36:26.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "ai",
+      "opensource",
+      "productivity",
+      "agents"
+    ],
+    "signals": {
+      "reactions": 108,
+      "comments": 109
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "ibuiltavscodeextensiontoreplacepaidaicodingagentsbyexploitingfreechatbots"
   },
   {
     "id": "160fe14258481ae1",
