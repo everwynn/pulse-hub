@@ -419,8 +419,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 4658,
-      "forks": 293
+      "stars": 5009,
+      "forks": 322
     },
     "lang": "en",
     "weight": 90,
@@ -1013,14 +1013,14 @@
     "tags": [
       "Python",
       "ai-key",
+      "ai-port",
       "computer-vision",
-      "home-assistant",
-      "homelab",
-      "local-ai"
+      "face-recognition",
+      "home-assistant"
     ],
     "signals": {
-      "stars": 1227,
-      "forks": 137
+      "stars": 1310,
+      "forks": 143
     },
     "lang": "en",
     "weight": 90,

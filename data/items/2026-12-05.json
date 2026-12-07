@@ -432,8 +432,8 @@
       "HLSL"
     ],
     "signals": {
-      "stars": 6928,
-      "forks": 1250
+      "stars": 9035,
+      "forks": 1576
     },
     "lang": "en",
     "weight": 90,
@@ -1059,6 +1059,28 @@
     "titleKey": "googleplayintegritylocksoutalternativeoperatingsystems"
   },
   {
+    "id": "cf9c1ad490fbabd0",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "MiniMax-AI/MFlashKV",
+    "summary": "C++ · ★ 1367",
+    "url": "https://github.com/MiniMax-AI/MFlashKV",
+    "canonicalUrl": "https://github.com/MiniMax-AI/MFlashKV",
+    "publishedAt": "2026-12-05T06:13:39.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "C++"
+    ],
+    "signals": {
+      "stars": 1367,
+      "forks": 111
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "minimaxaimflashkv"
+  },
+  {
     "id": "b16a8d953dfc97eb",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -1605,8 +1627,8 @@
       "hackathon"
     ],
     "signals": {
-      "reactions": 73,
-      "comments": 10
+      "reactions": 77,
+      "comments": 11
     },
     "lang": "en",
     "weight": 60,
@@ -1630,8 +1652,8 @@
       "resources"
     ],
     "signals": {
-      "reactions": 95,
-      "comments": 20
+      "reactions": 100,
+      "comments": 24
     },
     "lang": "en",
     "weight": 60,
@@ -1711,8 +1733,8 @@
       "community"
     ],
     "signals": {
-      "reactions": 75,
-      "comments": 5
+      "reactions": 81,
+      "comments": 6
     },
     "lang": "en",
     "weight": 60,

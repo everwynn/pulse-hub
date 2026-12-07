@@ -244,6 +244,31 @@
     "titleKey": "英国ai大臣建议英国人开设两个银行账号"
   },
   {
+    "id": "c818cf6941391462",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+    "summary": "Hi friends! 👋 Raise your hand if an AI agent has ever done something to your dat…",
+    "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
+    "canonicalUrl": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
+    "publishedAt": "2026-12-04T14:10:23.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "codenewbie",
+      "ai",
+      "beginners",
+      "database"
+    ],
+    "signals": {
+      "reactions": 25,
+      "comments": 11
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "hasanaiagenteverdeletedyourdatatelluswhathappened"
+  },
+  {
     "id": "d4597bf0d7b71fc3",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -275,8 +300,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 112,
-      "comments": 76
+      "reactions": 121,
+      "comments": 79
     },
     "lang": "en",
     "weight": 60,
@@ -541,8 +566,8 @@
       "agents"
     ],
     "signals": {
-      "reactions": 108,
-      "comments": 109
+      "reactions": 126,
+      "comments": 135
     },
     "lang": "en",
     "weight": 60,
@@ -1355,6 +1380,28 @@
     "lang": "zh",
     "weight": 74,
     "titleKey": "认知成本降低74长程任务成功率达95腾讯具身智能最新成果apexio10发布"
+  },
+  {
+    "id": "cdb30fe258080681",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "xikhar/pixelcore",
+    "summary": "An Agent Skill for making pixel art games and animations · JavaScript · ★ 1430",
+    "url": "https://github.com/xikhar/pixelcore",
+    "canonicalUrl": "https://github.com/xikhar/pixelcore",
+    "publishedAt": "2026-12-04T00:52:37.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "JavaScript"
+    ],
+    "signals": {
+      "stars": 1430,
+      "forks": 128
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "xikharpixelcore"
   },
   {
     "id": "9d16f0d2292a0c91",

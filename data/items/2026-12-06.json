@@ -112,8 +112,8 @@
       "devto"
     ],
     "signals": {
-      "reactions": 128,
-      "comments": 46
+      "reactions": 166,
+      "comments": 65
     },
     "lang": "en",
     "weight": 60,
@@ -496,8 +496,8 @@
       "game-based-learning"
     ],
     "signals": {
-      "stars": 1225,
-      "forks": 129
+      "stars": 2245,
+      "forks": 218
     },
     "lang": "en",
     "weight": 90,
@@ -830,6 +830,28 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "没想到我这个对苹果软件无感的人居然买了两台二手的苹果电脑"
+  },
+  {
+    "id": "f8551a26594b2018",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+    "summary": "",
+    "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+    "canonicalUrl": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+    "publishedAt": "2026-12-06T00:55:53.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 27,
+      "comments": 6
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openrouterhasgpt4andgpt35endpointsbuttheygotogpt41mini4o"
   },
   {
     "id": "0f5315c90a65b705",

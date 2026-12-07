@@ -34,6 +34,23 @@
     "titleKey": "ai写代码越来越快真正的交付到底卡在哪里直播回顾"
   },
   {
+    "id": "08875526ab5fc82b",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "巨细胞病毒感染后会终生留在大脑",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86104",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86104",
+    "publishedAt": "2026-12-07T15:50:23.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "巨细胞病毒感染后会终生留在大脑"
+  },
+  {
     "id": "de00f9f7c2cb0033",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -85,6 +102,23 @@
     "titleKey": "印度码农神话破灭ai逼停20年免学费包分配软件学院他们找不到工作了"
   },
   {
+    "id": "d2f83e61c3a736e6",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "AI 订阅服务的留存率较低",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86103",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86103",
+    "publishedAt": "2026-12-07T15:08:02.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "ai订阅服务的留存率较低"
+  },
+  {
     "id": "5483b0b6637811a6",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -100,6 +134,23 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "给智能体换模型不如让更强的ai来找错微软让ai提修改建议人来决定能否上线"
+  },
+  {
+    "id": "0b5ea1251e4c6e2f",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Wireshark 5.0 发布",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86102",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86102",
+    "publishedAt": "2026-12-07T14:08:26.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "wireshark50发布"
   },
   {
     "id": "cfb8ca114aa22f5e",
@@ -134,6 +185,321 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "1400万token上下文怎么训练谷歌给maxtext加了四种并行策略"
+  },
+  {
+    "id": "012bf9fe41f26636",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "主业增长疲软，春晖智控押注春晖仪表“并表救业绩”|并购一线",
+    "summary": "前两次并购表现不佳，此次春晖智控押注春晖仪表",
+    "url": "https://www.tmtpost.com/8231888.html",
+    "canonicalUrl": "https://www.tmtpost.com/8231888.html",
+    "publishedAt": "2026-12-07T12:40:44.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "主业增长疲软春晖智控押注春晖仪表并表救业绩并购一线"
+  },
+  {
+    "id": "3bba256f4bea9a72",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Critical Vulnerability Chain in TeamViewer Clients",
+    "summary": "",
+    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "canonicalUrl": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017",
+    "publishedAt": "2026-12-07T11:35:17.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 493,
+      "comments": 133
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "criticalvulnerabilitychaininteamviewerclients"
+  },
+  {
+    "id": "07e4ecbbac140137",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "Mini LED背光技术救不了电视行业",
+    "summary": "电视越做越好，观众越走越远",
+    "url": "https://www.tmtpost.com/8231643.html",
+    "canonicalUrl": "https://www.tmtpost.com/8231643.html",
+    "publishedAt": "2026-12-07T11:01:12.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "miniled背光技术救不了电视行业"
+  },
+  {
+    "id": "b2314ba134159362",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "人类终于找到红斑狼疮的“命门”",
+    "summary": "“一成一败”两种结果，被渤健寄予厚望的抗BDCA2单抗Litifilimab交出了一份“尴尬”的成绩单。",
+    "url": "https://www.tmtpost.com/8231625.html",
+    "canonicalUrl": "https://www.tmtpost.com/8231625.html",
+    "publishedAt": "2026-12-07T10:53:54.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "人类终于找到红斑狼疮的命门"
+  },
+  {
+    "id": "e83c4aa3c3f2c0a8",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "三大门户的AI避险记",
+    "summary": "26年后，搜狐、网易与新浪彻底走散在AI时代。",
+    "url": "https://www.tmtpost.com/8231640.html",
+    "canonicalUrl": "https://www.tmtpost.com/8231640.html",
+    "publishedAt": "2026-12-07T10:53:52.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "三大门户的ai避险记"
+  },
+  {
+    "id": "5bb8f8f5e237aa31",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "古腾堡项目下线两周后重新上线",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86101",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86101",
+    "publishedAt": "2026-12-07T10:52:56.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "古腾堡项目下线两周后重新上线"
+  },
+  {
+    "id": "40149158fb16999c",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "技术为刃、巅峰突围：2026 CANN挑战赛收官亮底牌",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504116",
+    "canonicalUrl": "https://www.oschina.net/news/504116",
+    "publishedAt": "2026-12-07T10:51:34.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "技术为刃巅峰突围2026cann挑战赛收官亮底牌"
+  },
+  {
+    "id": "f1357da3378a00d9",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "五年前拼命买，现在排队卖：全球CXO集体做减法",
+    "summary": "瘦身不是退场。",
+    "url": "https://www.tmtpost.com/8231518.html",
+    "canonicalUrl": "https://www.tmtpost.com/8231518.html",
+    "publishedAt": "2026-12-07T10:43:49.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "五年前拼命买现在排队卖全球cxo集体做减法"
+  },
+  {
+    "id": "a3f236fc1e44d45f",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "OpenAI失速、Anthropic破发，钱却疯狂涌入AI制药",
+    "summary": "AI制药的热钱从哪来",
+    "url": "https://www.tmtpost.com/8231521.html",
+    "canonicalUrl": "https://www.tmtpost.com/8231521.html",
+    "publishedAt": "2026-12-07T10:43:48.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "openai失速anthropic破发钱却疯狂涌入ai制药"
+  },
+  {
+    "id": "7c2929f6e6e9cdf7",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "LibreOffice 过去半年周平均下载量逾百万",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86100",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86100",
+    "publishedAt": "2026-12-07T10:29:55.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "libreoffice过去半年周平均下载量逾百万"
+  },
+  {
+    "id": "09611faabf67105b",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？",
+    "summary": "20万用户验证、覆盖29省招录库",
+    "url": "https://www.qbitai.com/2026/12/515849.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515849.html",
+    "publishedAt": "2026-12-07T10:21:18.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "资讯",
+      "Agent",
+      "纸鸢AI志愿填报助理",
+      "高考志愿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "高考志愿填报进入ai助理时代一个ai如何串起升学规划全流程"
+  },
+  {
+    "id": "caa0313380269bd4",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "一张显卡即可实现实时证明，蚂蚁链开源零知识证明虚拟机",
+    "summary": "蚂蚁数科旗下蚂蚁链宣布开源其自主研发的零知识证明虚拟机zkDTVM",
+    "url": "https://www.qbitai.com/2026/12/515845.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515845.html",
+    "publishedAt": "2026-12-07T09:22:45.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "资讯",
+      "蚂蚁"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "一张显卡即可实现实时证明蚂蚁链开源零知识证明虚拟机"
+  },
+  {
+    "id": "cecc063b429da8e9",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "IvorySQL 6.0 发布：15 天跟进 PG 19，实时分析新突破，Oracle 兼容再进阶",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504115",
+    "canonicalUrl": "https://www.oschina.net/news/504115",
+    "publishedAt": "2026-12-07T09:19:00.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "ivorysql60发布15天跟进pg19实时分析新突破oracle兼容再进阶"
+  },
+  {
+    "id": "d15b0b0037e19e0e",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "LG 新能源因勒索软件攻击停产",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86098",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86098",
+    "publishedAt": "2026-12-07T09:14:25.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "lg新能源因勒索软件攻击停产"
+  },
+  {
+    "id": "26ef63458fb936f1",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "微软开源 Freehand，把 Agent 运行框架砍到只剩一个 bash",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504114",
+    "canonicalUrl": "https://www.oschina.net/news/504114",
+    "publishedAt": "2026-12-07T08:59:04.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "微软开源freehand把agent运行框架砍到只剩一个bash"
+  },
+  {
+    "id": "de92bd349b821bee",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "DBCart V5.0.0 多语言跨境商城发布｜一家独立站，经营多个海外市场",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504113",
+    "canonicalUrl": "https://www.oschina.net/news/504113",
+    "publishedAt": "2026-12-07T08:49:53.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "dbcartv500多语言跨境商城发布一家独立站经营多个海外市场"
+  },
+  {
+    "id": "000c485a20394a8d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "评测，正在成为端侧AI的“最后一公里”",
+    "summary": "评测已经从研发流程末端的一道工序，变成与算力、模型并列的第三种产能",
+    "url": "https://www.qbitai.com/2026/12/515814.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515814.html",
+    "publishedAt": "2026-12-07T08:03:39.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "资讯",
+      "中兴通讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "评测正在成为端侧ai的最后一公里"
   },
   {
     "id": "4e2fae7f4ea74ff5",
@@ -233,6 +599,65 @@
     "titleKey": "israeliseisenkotformsnewgovernmenttochallengenetanyahu"
   },
   {
+    "id": "e4d1198a04e0bf7d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "无问芯穹亮相2026腾冲科学家论坛：算力基础设施的下一站是自进化",
+    "summary": "算力基础设施发展迎来基于RSI的第三次跃迁",
+    "url": "https://www.qbitai.com/2026/12/515803.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515803.html",
+    "publishedAt": "2026-12-07T07:47:59.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "资讯",
+      "无问芯穹",
+      "腾冲科学家论坛"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "无问芯穹亮相2026腾冲科学家论坛算力基础设施的下一站是自进化"
+  },
+  {
+    "id": "bdab1f893aef8d8e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "未来丁克能有出路吗？",
+    "summary": "我和我老婆备孕了两年，一直没怀上。",
+    "url": "https://www.v2ex.com/t/1262802",
+    "canonicalUrl": "https://www.v2ex.com/t/1262802",
+    "publishedAt": "2026-12-07T07:46:53.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 124
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "未来丁克能有出路吗"
+  },
+  {
+    "id": "fa10af8ee1e9765c",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "FreeCAD 26.3 发布，将每年发布 3 个版本",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86096",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86096",
+    "publishedAt": "2026-12-07T07:42:57.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "freecad263发布将每年发布3个版本"
+  },
+  {
     "id": "973af217baf81281",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -272,6 +697,27 @@
     "titleKey": "brighthousefinancialscraps41baquariandeal"
   },
   {
+    "id": "9a5e5365bffc9486",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "就在周三！MEET2027就要来了！",
+    "summary": "抓紧时间，AI圈一年一度绝对不容错过的科技盛宴这周三就要来了！",
+    "url": "https://www.qbitai.com/2026/12/515731.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515731.html",
+    "publishedAt": "2026-12-07T07:26:50.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "活动",
+      "资讯",
+      "MEET2027"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "就在周三meet2027就要来了"
+  },
+  {
     "id": "9bc2cacd9c1c7eca",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -289,6 +735,29 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "linux5x系列内核退役但遗留了两千多个cve"
+  },
+  {
+    "id": "9ba74b5116ec8450",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "中国电信的285B大模型正式发布！我们一口气测了7个场景",
+    "summary": "还有福利可以领取",
+    "url": "https://www.qbitai.com/2026/12/515753.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515753.html",
+    "publishedAt": "2026-12-07T07:21:56.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "Xing4.1-Preview",
+      "中国电信",
+      "大模型"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "中国电信的285b大模型正式发布我们一口气测了7个场景"
   },
   {
     "id": "8ac60c913419de02",
@@ -330,6 +799,23 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "space42amazonleopartnertobringhighspeedsatellitebroadbandtouaebyq42027"
+  },
+  {
+    "id": "5ff88d61d84da64c",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "腾讯用开放权重模型解决 65 道数学开放问题",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86095",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86095",
+    "publishedAt": "2026-12-07T07:05:16.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "腾讯用开放权重模型解决65道数学开放问题"
   },
   {
     "id": "d11fb8c47ed7174f",
@@ -534,7 +1020,7 @@
       "生活"
     ],
     "signals": {
-      "replies": 107
+      "replies": 195
     },
     "lang": "zh",
     "weight": 55,
@@ -822,11 +1308,32 @@
       "生活"
     ],
     "signals": {
-      "replies": 84
+      "replies": 121
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "大家目前旅游国内最满意的top城市是哪里"
+  },
+  {
+    "id": "e5336bd2c5f8e0bd",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "美股同学看过来，需要犀牛哥 vip 视频的可以留下联系方式",
+    "summary": "本站点已收录 3 位知名美股投资博主内容，需要的留下 email，我会逐个回邮件免费试用",
+    "url": "https://www.v2ex.com/t/1262626",
+    "canonicalUrl": "https://www.v2ex.com/t/1262626",
+    "publishedAt": "2026-12-07T01:29:55.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 104
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "美股同学看过来需要犀牛哥vip视频的可以留下联系方式"
   },
   {
     "id": "970660de2125407c",
@@ -864,7 +1371,7 @@
       "游戏"
     ],
     "signals": {
-      "replies": 67
+      "replies": 87
     },
     "lang": "zh",
     "weight": 55,
@@ -885,7 +1392,7 @@
       "职场话题"
     ],
     "signals": {
-      "replies": 101
+      "replies": 107
     },
     "lang": "zh",
     "weight": 55,
@@ -906,7 +1413,7 @@
       "程序员"
     ],
     "signals": {
-      "replies": 77
+      "replies": 91
     },
     "lang": "zh",
     "weight": 55,
@@ -927,45 +1434,28 @@
       "推广"
     ],
     "signals": {
-      "replies": 89
+      "replies": 117
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "震荡行情开个银河免5定投纳指或者etf吧股票也有免5抽键盘迈从ace68v2"
   },
   {
-    "id": "5f22ac3134581ae6",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
-    "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to fin…",
-    "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-06T23:30:00.000Z",
-    "fetchedAt": "2026-12-04T01:02:57.535Z",
+    "id": "4067f2928cafa114",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Harness Adapters for All, Now!",
+    "summary": "",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "canonicalUrl": "https://huggingface.co/blog/harness-adapters-for-all",
+    "publishedAt": "2026-12-07T00:00:00.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
     "tags": [],
     "signals": {},
     "lang": "en",
-    "weight": 68,
-    "titleKey": "warrenbuffettfound3magicbeanstogrowyourwealthifindtheminvaluable"
-  },
-  {
-    "id": "09c2fc41a6f2a3af",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
-    "summary": "“Combined, our accounts generate about $4,000 a month in bond and money-market i…",
-    "url": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-06T23:15:00.000Z",
-    "fetchedAt": "2026-12-04T16:57:54.535Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "weliveonapensionandsocialsecuritymywifeandiarefinanciallysecurebutwereafraidtotouchournesteggwhatswrongwithus"
+    "weight": 85,
+    "titleKey": "harnessadaptersforallnow"
   },
   {
     "id": "b55ea0e70c73d76a",

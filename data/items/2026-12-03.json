@@ -270,6 +270,28 @@
     "titleKey": "cloudflarewillbefullypostquantumin2027"
   },
   {
+    "id": "53c1ec1af48ea700",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Xbox CLI",
+    "summary": "",
+    "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
+    "canonicalUrl": "https://github.com/xbox/cli/blob/main/docs/README.md",
+    "publishedAt": "2026-12-03T12:13:29.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 108,
+      "comments": 43
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "xboxcli"
+  },
+  {
     "id": "2ed962bf290fb35b",
     "sourceId": "openai-news",
     "sourceName": "OpenAI News",
@@ -1124,8 +1146,8 @@
       "Python"
     ],
     "signals": {
-      "stars": 1749,
-      "forks": 200
+      "stars": 1806,
+      "forks": 211
     },
     "lang": "en",
     "weight": 90,
@@ -1458,6 +1480,33 @@
     "titleKey": "aiadoptionisanorgdesignproblem"
   },
   {
+    "id": "1daddc89084472e6",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "wrong-nebula/sculta",
+    "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep mo…",
+    "url": "https://github.com/wrong-nebula/sculta",
+    "canonicalUrl": "https://github.com/wrong-nebula/sculta",
+    "publishedAt": "2026-12-02T18:09:07.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "Rust",
+      "3d",
+      "3mf",
+      "ai-agents",
+      "cad",
+      "gltf"
+    ],
+    "signals": {
+      "stars": 12602,
+      "forks": 1010
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "wrongnebulasculta"
+  },
+  {
     "id": "c1f239763ba1e26a",
     "sourceId": "github-trending",
     "sourceName": "GitHub 新晋热门",
@@ -1524,8 +1573,8 @@
       "frontend"
     ],
     "signals": {
-      "reactions": 150,
-      "comments": 56
+      "reactions": 165,
+      "comments": 59
     },
     "lang": "en",
     "weight": 60,
