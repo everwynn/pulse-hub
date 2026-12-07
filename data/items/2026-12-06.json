@@ -112,8 +112,8 @@
       "devto"
     ],
     "signals": {
-      "reactions": 75,
-      "comments": 21
+      "reactions": 128,
+      "comments": 46
     },
     "lang": "en",
     "weight": 60,
@@ -159,6 +159,25 @@
     "titleKey": "usdollarrallyfacesamajortestasthefedandakeyinflationreportloom"
   },
   {
+    "id": "a4c81bb903a1c58d",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Termexo v0.21.5 发布，新增手机远程终端图片粘贴与上传进度",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504085",
+    "canonicalUrl": "https://www.oschina.net/news/504085",
+    "publishedAt": "2026-12-06T12:59:45.000Z",
+    "fetchedAt": "2026-12-07T08:01:44.411Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "termexov0215发布新增手机远程终端图片粘贴与上传进度"
+  },
+  {
     "id": "301f4b795900bdec",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -179,6 +198,25 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "anantikytherafieldtrip"
+  },
+  {
+    "id": "ff356fbec7153b98",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "星甘StarGantt上线自定义日历：排期终于按自己的日子算了",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504084",
+    "canonicalUrl": "https://www.oschina.net/news/504084",
+    "publishedAt": "2026-12-06T12:56:40.000Z",
+    "fetchedAt": "2026-12-07T08:01:44.411Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "星甘stargantt上线自定义日历排期终于按自己的日子算了"
   },
   {
     "id": "280e21635c6f1628",
@@ -343,6 +381,25 @@
     "titleKey": "巴菲特之后普通投资者该如何理解价值投资"
   },
   {
+    "id": "531d13054084b7af",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Apache Casbin 发布 AI Agent 零信任授权白皮书",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504081",
+    "canonicalUrl": "https://www.oschina.net/news/504081",
+    "publishedAt": "2026-12-06T10:48:22.000Z",
+    "fetchedAt": "2026-12-07T08:01:44.411Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "apachecasbin发布aiagent零信任授权白皮书"
+  },
+  {
     "id": "2b40eb3994b2799f",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -418,6 +475,33 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "opensshaddssupportforcompositemldsa87ecdsap384"
+  },
+  {
+    "id": "00787076851e6691",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "HKUDS/Game-Anything",
+    "summary": "Game-Anything: Play Games.",
+    "url": "https://github.com/HKUDS/Game-Anything",
+    "canonicalUrl": "https://github.com/HKUDS/Game-Anything",
+    "publishedAt": "2026-12-06T05:12:35.000Z",
+    "fetchedAt": "2026-12-07T08:01:44.411Z",
+    "tags": [
+      "JavaScript",
+      "agentic-ai",
+      "ai-agents",
+      "browser-games",
+      "edtech",
+      "game-based-learning"
+    ],
+    "signals": {
+      "stars": 1225,
+      "forks": 129
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "hkudsgameanything"
   },
   {
     "id": "e465997543ab7e94",
@@ -990,23 +1074,6 @@
     "titleKey": "utilitiessectorpostsmodestnovembergainaspgeralliesandvistraslides"
   },
   {
-    "id": "b55ea0e70c73d76a",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-    "summary": "“I’ve read that this strategy is not always as successful as it sounds.”",
-    "url": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-05T20:00:00.000Z",
-    "fetchedAt": "2026-12-02T21:31:28.745Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "ihavea700000investmentaccountmyadviserwantsmetosellmymutualfundsandstarttaxlossharvestingisthatwise"
-  },
-  {
     "id": "b578e86341916bb9",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -1150,6 +1217,27 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "realestatestocksgaininnovemberdespitesharpselloffinbroadermarkets"
+  },
+  {
+    "id": "63b839adfafd177a",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "在一起，向未来！总台2026《鸿蒙星光盛典》祝福中国科技“明天会更好”",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/12/515577.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515577.html",
+    "publishedAt": "2026-12-05T16:56:54.000Z",
+    "fetchedAt": "2026-12-07T08:01:44.411Z",
+    "tags": [
+      "资讯",
+      "华为",
+      "鸿蒙"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "在一起向未来总台2026鸿蒙星光盛典祝福中国科技明天会更好"
   },
   {
     "id": "80754db01be1fb8f",

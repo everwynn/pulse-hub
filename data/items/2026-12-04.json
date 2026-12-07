@@ -97,8 +97,8 @@
       "blender-automation"
     ],
     "signals": {
-      "stars": 1489,
-      "forks": 4
+      "stars": 1580,
+      "forks": 5
     },
     "lang": "en",
     "weight": 90,
@@ -275,12 +275,34 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 108,
-      "comments": 71
+      "reactions": 112,
+      "comments": 76
     },
     "lang": "en",
     "weight": 60,
     "titleKey": "whatwasyourwinthisweek"
+  },
+  {
+    "id": "65910d128b3f4a2b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Visited Links Are Purple",
+    "summary": "",
+    "url": "https://dbushell.com/2026/11/16/visited-links/",
+    "canonicalUrl": "https://dbushell.com/2026/11/16/visited-links",
+    "publishedAt": "2026-12-04T13:40:08.000Z",
+    "fetchedAt": "2026-12-07T08:01:44.411Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 44,
+      "comments": 21
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "visitedlinksarepurple"
   },
   {
     "id": "aaaf2db45f5b2993",
@@ -1587,6 +1609,28 @@
     "titleKey": "chargepointoutlinesq4fy2027revenueof110m120masexpresssoloproductionisexpectedtosellout"
   },
   {
+    "id": "3a9a141f5ddde701",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Hardware design rules you should never break",
+    "summary": "",
+    "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+    "canonicalUrl": "https://predictabledesigns.com/hardware-design-rules-never-break",
+    "publishedAt": "2026-12-03T23:23:49.000Z",
+    "fetchedAt": "2026-12-07T08:01:44.411Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 125,
+      "comments": 36
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "hardwaredesignrulesyoushouldneverbreak"
+  },
+  {
     "id": "a98c7f37c7de4a0d",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -1871,6 +1915,28 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "postquantumkeyexchangeintailscalev1106"
+  },
+  {
+    "id": "f674b6d2b84cbe49",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The software industry was built on a capability gap that no longer exists",
+    "summary": "",
+    "url": "https://blog.con.rs/2026/12/02/capability-gap.html",
+    "canonicalUrl": "https://blog.con.rs/2026/12/02/capability-gap.html",
+    "publishedAt": "2026-12-03T18:14:30.000Z",
+    "fetchedAt": "2026-12-07T08:01:44.411Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 81,
+      "comments": 70
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "thesoftwareindustrywasbuiltonacapabilitygapthatnolongerexists"
   },
   {
     "id": "9b8077441c829e9a",

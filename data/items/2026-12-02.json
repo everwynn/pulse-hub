@@ -419,8 +419,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 4226,
-      "forks": 271
+      "stars": 4658,
+      "forks": 293
     },
     "lang": "en",
     "weight": 90,
@@ -1019,8 +1019,8 @@
       "local-ai"
     ],
     "signals": {
-      "stars": 978,
-      "forks": 110
+      "stars": 1227,
+      "forks": 137
     },
     "lang": "en",
     "weight": 90,
@@ -1134,6 +1134,28 @@
     "lang": "en",
     "weight": 95,
     "titleKey": "openaiandawsexpandpartnershipatreinvent"
+  },
+  {
+    "id": "ae27628a063fb800",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "I randomly started caring about coconut water",
+    "summary": "",
+    "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+    "canonicalUrl": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+    "publishedAt": "2026-12-01T16:14:11.000Z",
+    "fetchedAt": "2026-12-07T08:01:44.411Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 419,
+      "comments": 286
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "irandomlystartedcaringaboutcoconutwater"
   },
   {
     "id": "8b2c2a2efaa36e77",
