@@ -112,8 +112,8 @@
       "devto"
     ],
     "signals": {
-      "reactions": 166,
-      "comments": 65
+      "reactions": 202,
+      "comments": 85
     },
     "lang": "en",
     "weight": 60,
@@ -277,6 +277,28 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "minimax的加减法ceo闫俊杰首谈m4背后技术经验及工程优化"
+  },
+  {
+    "id": "b6b4ce564a7ba89e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Clx 0.6.0: Lua native compiler passes Lua 5.5.1 test suite",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50782864",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=50782864",
+    "publishedAt": "2026-12-06T11:01:42.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 17,
+      "comments": 2
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "clx060luanativecompilerpasseslua551testsuite"
   },
   {
     "id": "c6ebd8326a2c0259",
@@ -496,8 +518,8 @@
       "game-based-learning"
     ],
     "signals": {
-      "stars": 2245,
-      "forks": 218
+      "stars": 3136,
+      "forks": 325
     },
     "lang": "en",
     "weight": 90,
@@ -605,6 +627,33 @@
     "lang": "zh",
     "weight": 74,
     "titleKey": "黄仁勋硅谷最后的古典ceo站在二次出局路口"
+  },
+  {
+    "id": "dfdbf842f3cd0716",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "atomsprout/vphone-windows",
+    "summary": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on …",
+    "url": "https://github.com/atomsprout/vphone-windows",
+    "canonicalUrl": "https://github.com/atomsprout/vphone-windows",
+    "publishedAt": "2026-12-06T02:37:02.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "PowerShell",
+      "arm64",
+      "emulator",
+      "ios",
+      "iphone",
+      "metal"
+    ],
+    "signals": {
+      "stars": 1156,
+      "forks": 115
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "atomsproutvphonewindows"
   },
   {
     "id": "d65e7c45b0bd628f",

@@ -68,6 +68,28 @@
     "titleKey": "把ai编程智能体装进同一个工作台开源多agent调度平台milletcode实践"
   },
   {
+    "id": "850d8dd4a7612497",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50796504",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=50796504",
+    "publishedAt": "2026-12-07T15:39:06.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 375,
+      "comments": 338
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "askhnisaiskillirrelevant"
+  },
+  {
     "id": "cc7c1cdce0278c65",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -100,6 +122,31 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "印度码农神话破灭ai逼停20年免学费包分配软件学院他们找不到工作了"
+  },
+  {
+    "id": "bfb9b3552f69a895",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
+    "summary": "Hello everyone!",
+    "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
+    "canonicalUrl": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
+    "publishedAt": "2026-12-07T15:10:45.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "discuss",
+      "community",
+      "css",
+      "showdev"
+    ],
+    "signals": {
+      "reactions": 94,
+      "comments": 14
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "devengerspushingtothetheoreticallimitswithexclusiveearlyaccessorganizationfeaturesondev"
   },
   {
     "id": "d2f83e61c3a736e6",

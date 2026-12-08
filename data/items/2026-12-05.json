@@ -207,6 +207,28 @@
     "titleKey": "天问二号完成首次小行星采样"
   },
   {
+    "id": "b1fe1fb56662de64",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+    "summary": "",
+    "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+    "canonicalUrl": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years",
+    "publishedAt": "2026-12-05T13:28:06.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 59,
+      "comments": 27
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "wikipediapageviewsinrstatisticsarticleslost50ofreadersin4years"
+  },
+  {
     "id": "27339fef5e21c5d4",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -432,8 +454,8 @@
       "HLSL"
     ],
     "signals": {
-      "stars": 9035,
-      "forks": 1576
+      "stars": 10439,
+      "forks": 1784
     },
     "lang": "en",
     "weight": 90,
@@ -1064,7 +1086,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "MiniMax-AI/MFlashKV",
-    "summary": "C++ · ★ 1367",
+    "summary": "C++ · ★ 2086",
     "url": "https://github.com/MiniMax-AI/MFlashKV",
     "canonicalUrl": "https://github.com/MiniMax-AI/MFlashKV",
     "publishedAt": "2026-12-05T06:13:39.000Z",
@@ -1073,8 +1095,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 1367,
-      "forks": 111
+      "stars": 2086,
+      "forks": 171
     },
     "lang": "en",
     "weight": 90,
@@ -1627,7 +1649,7 @@
       "hackathon"
     ],
     "signals": {
-      "reactions": 77,
+      "reactions": 79,
       "comments": 11
     },
     "lang": "en",
@@ -1652,7 +1674,7 @@
       "resources"
     ],
     "signals": {
-      "reactions": 100,
+      "reactions": 101,
       "comments": 24
     },
     "lang": "en",
@@ -1716,6 +1738,28 @@
     "titleKey": "数据治理aiagent系统安全如何协同演进观测未来大会给出新答案"
   },
   {
+    "id": "899245b845980a3c",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "google-deepmind/formal-papers",
+    "summary": "Open collection of machine-checked mathematical and computer science formalizati…",
+    "url": "https://github.com/google-deepmind/formal-papers",
+    "canonicalUrl": "https://github.com/google-deepmind/formal-papers",
+    "publishedAt": "2026-12-04T17:14:54.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "Lean"
+    ],
+    "signals": {
+      "stars": 1353,
+      "forks": 157
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "googledeepmindformalpapers"
+  },
+  {
     "id": "1ecd7b2d14bff064",
     "sourceId": "devto",
     "sourceName": "DEV Community",
@@ -1733,8 +1777,8 @@
       "community"
     ],
     "signals": {
-      "reactions": 81,
-      "comments": 6
+      "reactions": 87,
+      "comments": 7
     },
     "lang": "en",
     "weight": 60,

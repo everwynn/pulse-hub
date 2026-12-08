@@ -1,5 +1,1153 @@
 [
   {
+    "id": "2d21701c2a8a03c1",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU",
+    "publishedAt": "2026-12-08T15:37:47.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "坦承m3失利m4只打50分闫俊杰复盘minimax五个月的自我重构"
+  },
+  {
+    "id": "0ab43b3313cf9822",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "RBB Bancorp reports Q3 results",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4680248-rbb-bancorp-reports-q3-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4680248-rbb-bancorp-reports-q3-results?feed_item_type=news",
+    "publishedAt": "2026-12-08T10:36:26.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "rbb"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "rbbbancorpreportsq3results"
+  },
+  {
+    "id": "116dd69770cd072e",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Nuclear Diamond Batteries reports FY results",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4680247-nuclear-diamond-batteries-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4680247-nuclear-diamond-batteries-reports-fy-results?feed_item_type=news",
+    "publishedAt": "2026-12-08T10:34:16.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "ndbi"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "nucleardiamondbatteriesreportsfyresults"
+  },
+  {
+    "id": "1d9dff0318555c3e",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Micware reports 1H results",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4680246-micware-reports-1h-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4680246-micware-reports-1h-results?feed_item_type=news",
+    "publishedAt": "2026-12-08T10:30:06.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "mwc"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "micwarereports1hresults"
+  },
+  {
+    "id": "f83edd6663ab9178",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "K-TECH Solutions Company reports FY results",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4680245-k-tech-solutions-company-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4680245-k-tech-solutions-company-reports-fy-results?feed_item_type=news",
+    "publishedAt": "2026-12-08T10:27:33.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "kmrk"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "ktechsolutionscompanyreportsfyresults"
+  },
+  {
+    "id": "ed6693987c9b8e1d",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "FreeCAD 26.3 正式发布，未来将每年推出三个版本",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504145/freecad-26-3",
+    "canonicalUrl": "https://www.oschina.net/news/504145/freecad-26-3",
+    "publishedAt": "2026-12-08T10:26:19.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "freecad263正式发布未来将每年推出三个版本"
+  },
+  {
+    "id": "80b0581767cca310",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The world’s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+    "summary": "While JPMorgan remains ‘constructive’ on the global AI cycle, it acknowledges th…",
+    "url": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-08T10:18:00.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "theworldshotteststockmarkethaslostnearlyhalfitsvaluenowjpmorganisfinallycuttingitstarget"
+  },
+  {
+    "id": "20c806d891378c04",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "IXICO plc reports FY results",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4680244-ixico-plc-reports-fy-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4680244-ixico-plc-reports-fy-results?feed_item_type=news",
+    "publishedAt": "2026-12-08T10:17:17.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "phyof"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "ixicoplcreportsfyresults"
+  },
+  {
+    "id": "ad356caebac0f864",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "USANA shares rise as company expects $180M in proceeds from Built Brands sale to Hershey",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4680243-usana-shares-rise-as-company-expects-180m-in-proceeds-from-built-brands-sale-to-hershey?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4680243-usana-shares-rise-as-company-expects-180m-in-proceeds-from-built-brands-sale-to-hershey?feed_item_type=news",
+    "publishedAt": "2026-12-08T10:10:03.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "usna",
+      "hsy"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "usanasharesriseascompanyexpects180minproceedsfrombuiltbrandssaletohershey"
+  },
+  {
+    "id": "200242f3605ff99b",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The real reason ‘Sister, Sister’ star Tamera Mowry-Housley is building her dream farm in Napa Valley",
+    "summary": "“Sister, Sister” star Tamera Mowry-Housley is in the midst of a major home proje…",
+    "url": "https://www.marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-real-reason-sister-sister-star-tamera-mowry-housley-is-building-her-dream-farm-in-napa-valley-d6544d5f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-08T10:04:00.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "therealreasonsistersisterstartameramowryhousleyisbuildingherdreamfarminnapavalley"
+  },
+  {
+    "id": "376f4f99c8f91437",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Joe Jonas has sold his luxury condo in Brooklyn’s Olympia Dumbo tower for $6.5 million",
+    "summary": "Joe Jonas is saying goodbye to his speakeasy-inspired Brooklyn, N.Y., home after…",
+    "url": "https://www.marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/joe-jonas-has-sold-his-luxury-condo-in-brooklyns-olympia-dumbo-tower-for-6-5-million-a9275bd5?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-08T10:02:00.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "joejonashassoldhisluxurycondoinbrooklynsolympiadumbotowerfor65million"
+  },
+  {
+    "id": "b43cc26c519827e2",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "LibTV陈冕：“超越”贾跃亭",
+    "summary": "一种循环。",
+    "url": "https://www.tmtpost.com/8232989.html",
+    "canonicalUrl": "https://www.tmtpost.com/8232989.html",
+    "publishedAt": "2026-12-08T10:01:48.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "libtv陈冕超越贾跃亭"
+  },
+  {
+    "id": "443483d0b6b41ccd",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "大模型2026，谁在领跑谁在陪跑",
+    "summary": "轮番领先成常态。",
+    "url": "https://www.tmtpost.com/8233037.html",
+    "canonicalUrl": "https://www.tmtpost.com/8233037.html",
+    "publishedAt": "2026-12-08T09:51:58.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "大模型2026谁在领跑谁在陪跑"
+  },
+  {
+    "id": "a437299319d63f2f",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "阿里HappyWan45秒的胜利，和视频模型算不过来的账",
+    "summary": "Sora没能跨过的那道坎还在。",
+    "url": "https://www.tmtpost.com/8232971.html",
+    "canonicalUrl": "https://www.tmtpost.com/8232971.html",
+    "publishedAt": "2026-12-08T09:51:55.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "阿里happywan45秒的胜利和视频模型算不过来的账"
+  },
+  {
+    "id": "56de8efed1179029",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "活动预告 | 灵玑 OS 开源开发者线下沙龙将于 12 月 11 日举行",
+    "summary": "",
+    "url": "https://my.oschina.net/u/4806939/blog/19828603",
+    "canonicalUrl": "https://my.oschina.net/u/4806939/blog/19828603",
+    "publishedAt": "2026-12-08T09:46:37.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "活动预告灵玑os开源开发者线下沙龙将于12月11日举行"
+  },
+  {
+    "id": "537cfec8728d5dd9",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "调查显示八成科技从业者认为 AI 增加了工作量和工作压力",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86112",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86112",
+    "publishedAt": "2026-12-08T09:45:50.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "调查显示八成科技从业者认为ai增加了工作量和工作压力"
+  },
+  {
+    "id": "4c207a675ae6df99",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "如何面试成为大厂的公关总监",
+    "summary": "经济萧条，大厂招的不是公关总监，是一根保险丝。",
+    "url": "https://www.tmtpost.com/8232387.html",
+    "canonicalUrl": "https://www.tmtpost.com/8232387.html",
+    "publishedAt": "2026-12-08T09:45:45.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "如何面试成为大厂的公关总监"
+  },
+  {
+    "id": "33e391ea5569ddbe",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "即时零售和社区团购，开始互相「抄作业」",
+    "summary": "分工>替代。",
+    "url": "https://www.tmtpost.com/8232810.html",
+    "canonicalUrl": "https://www.tmtpost.com/8232810.html",
+    "publishedAt": "2026-12-08T09:45:37.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "即时零售和社区团购开始互相抄作业"
+  },
+  {
+    "id": "2876cea55f9cfbb7",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "M4给MiniMax续命",
+    "summary": "M4带回来的究竟是一次情绪修复，还是这家公司真正走出了困局？",
+    "url": "https://www.tmtpost.com/8232812.html",
+    "canonicalUrl": "https://www.tmtpost.com/8232812.html",
+    "publishedAt": "2026-12-08T09:45:32.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "m4给minimax续命"
+  },
+  {
+    "id": "82e5605e6a2c966f",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Linux 内核 TCP 端口被曝劫持漏洞，导致非特权用户也能接管",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504142/linux-kernel-tcp-port-hijack",
+    "canonicalUrl": "https://www.oschina.net/news/504142/linux-kernel-tcp-port-hijack",
+    "publishedAt": "2026-12-08T09:45:08.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "linux内核tcp端口被曝劫持漏洞导致非特权用户也能接管"
+  },
+  {
+    "id": "dd452eb430c7c0fe",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "LibreOffice 下载量和受赠资金迎来历史性暴涨",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504141/record-number-of-downloads-and-donations-for-libreoffice",
+    "canonicalUrl": "https://www.oschina.net/news/504141/record-number-of-downloads-and-donations-for-libreoffice",
+    "publishedAt": "2026-12-08T09:11:02.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "libreoffice下载量和受赠资金迎来历史性暴涨"
+  },
+  {
+    "id": "d0a69883a70cf441",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "微软允许用户通过 Google 或苹果账号登陆 Xbox",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86111",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86111",
+    "publishedAt": "2026-12-08T09:07:25.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "微软允许用户通过google或苹果账号登陆xbox"
+  },
+  {
+    "id": "38c093bc6a8a7bd2",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+    "summary": "The research service Citrini finds late filers subsequently see their stock stru…",
+    "url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-08T09:06:00.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "nvidiaisscramblingtobeatansecfilingdeadlinehistorysayslatefilersseetheirstocksstruggle"
+  },
+  {
+    "id": "a45711faec4486c3",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "有个朋友，已婚，分手十多年的前女友突然加好友诉苦婚姻，该如何对待",
+    "summary": "如题，朋友和前女友谈了几年，14 年买房买三金， 准备结婚，但是因为彩礼谈崩了，后来彻底分手，各种联系方式都删了，朋友回家相亲结婚生子，一切步入正轨。",
+    "url": "https://www.v2ex.com/t/1263104",
+    "canonicalUrl": "https://www.v2ex.com/t/1263104",
+    "publishedAt": "2026-12-08T08:43:00.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 68
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "有个朋友已婚分手十多年的前女友突然加好友诉苦婚姻该如何对待"
+  },
+  {
+    "id": "adc65beb3a6fdb61",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ten years ago I asked HN for help",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50805617",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=50805617",
+    "publishedAt": "2026-12-08T08:17:34.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 315,
+      "comments": 35
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "tenyearsagoiaskedhnforhelp"
+  },
+  {
+    "id": "2620fa8683e6d794",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "韩国支付服务 PAYCO 570 万用户信息泄露",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86110",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86110",
+    "publishedAt": "2026-12-08T08:16:46.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "韩国支付服务payco570万用户信息泄露"
+  },
+  {
+    "id": "82eb4a785604b0e8",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "芯片级抗量子安全底座来了！科技巨头呼吁的密码升级，国内已有公司跑通底层固件",
+    "summary": "守护从终端到边缘的核心数据资产",
+    "url": "https://www.qbitai.com/2026/12/515980.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515980.html",
+    "publishedAt": "2026-12-08T08:12:21.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "资讯",
+      "伊世智能",
+      "量子密码"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "芯片级抗量子安全底座来了科技巨头呼吁的密码升级国内已有公司跑通底层固件"
+  },
+  {
+    "id": "f30cd1e972719ba2",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+    "summary": "",
+    "url": "https://carol-lyh.github.io/Jeveration/",
+    "canonicalUrl": "https://carol-lyh.github.io/Jeveration",
+    "publishedAt": "2026-12-08T07:54:20.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 27,
+      "comments": 2
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "jeverationafrozenvisionlanguagemodel512pximageasonedecision"
+  },
+  {
+    "id": "cd4c0e7e09363a3e",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "英国禁止 16 岁以下青少年访问社媒禁令将于 2027 年 5 月生效",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86109",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86109",
+    "publishedAt": "2026-12-08T07:53:11.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "英国禁止16岁以下青少年访问社媒禁令将于2027年5月生效"
+  },
+  {
+    "id": "5ad1d756d157ddd7",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "美国可再生能源新增发电量十倍于化石燃料和核能",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86108",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86108",
+    "publishedAt": "2026-12-08T07:33:18.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "美国可再生能源新增发电量十倍于化石燃料和核能"
+  },
+  {
+    "id": "e63b69d05f88d903",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "qKnow 智能体构建平台开源版 v2.4.5 发布：上线可视化系统配置，支持站点信息与品牌资源自定义",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504135",
+    "canonicalUrl": "https://www.oschina.net/news/504135",
+    "publishedAt": "2026-12-08T07:05:25.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "qknow智能体构建平台开源版v245发布上线可视化系统配置支持站点信息与品牌资源自定义"
+  },
+  {
+    "id": "6e0bf079d6184b47",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "为什么大家都在用 Tailscale，而不是功能看起来差不多的 ZeroTier？",
+    "summary": "最近折腾异地组网，把 ZeroTier 和 Tailscale 都装了一遍。",
+    "url": "https://www.v2ex.com/t/1263051",
+    "canonicalUrl": "https://www.v2ex.com/t/1263051",
+    "publishedAt": "2026-12-08T06:33:47.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "宽带症候群"
+    ],
+    "signals": {
+      "replies": 55
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "为什么大家都在用tailscale而不是功能看起来差不多的zerotier"
+  },
+  {
+    "id": "4c8257a476edb40a",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "纽约时报收购 Letterboxd，承诺保持免费",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86107",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86107",
+    "publishedAt": "2026-12-08T06:24:30.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "纽约时报收购letterboxd承诺保持免费"
+  },
+  {
+    "id": "63dd6d867d891bb0",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "SQLite 最后一个“纯人类手搓”版本",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504134/the-last-human-release-of-sqlite",
+    "canonicalUrl": "https://www.oschina.net/news/504134/the-last-human-release-of-sqlite",
+    "publishedAt": "2026-12-08T06:22:29.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "sqlite最后一个纯人类手搓版本"
+  },
+  {
+    "id": "9cd1843be034f197",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "GPT-6.3和Sonnet 5.6双双偷跑！基模狂卷停不下来了",
+    "summary": "87美元搓出复杂3D大作",
+    "url": "https://www.qbitai.com/2026/12/515954.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515954.html",
+    "publishedAt": "2026-12-08T05:59:40.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "资讯",
+      "AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "gpt63和sonnet56双双偷跑基模狂卷停不下来了"
+  },
+  {
+    "id": "2c254487f1d0ec12",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "算得快不如不要算 - SonicBoom-0.1.0 发布",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86106",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86106",
+    "publishedAt": "2026-12-08T04:57:54.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "算得快不如不要算sonicboom010发布"
+  },
+  {
+    "id": "8acafb33a49d9474",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "🔥Jync 捷同 v2.7.0 发布：Kafka / RocketMQ 双向接入、ETL 工作流与开放集成",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504130",
+    "canonicalUrl": "https://www.oschina.net/news/504130",
+    "publishedAt": "2026-12-08T04:25:18.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "jync捷同v270发布kafkarocketmq双向接入etl工作流与开放集成"
+  },
+  {
+    "id": "7b6c5e4c5d1ad761",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "AI 时代下，看着那帮混子同事都能写出像模像样的代码了，很无力",
+    "summary": "以前，可能花了很多时间积累技术能力、理解底层原理、培养工程素养。",
+    "url": "https://www.v2ex.com/t/1263011",
+    "canonicalUrl": "https://www.v2ex.com/t/1263011",
+    "publishedAt": "2026-12-08T04:00:01.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 115
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "ai时代下看着那帮混子同事都能写出像模像样的代码了很无力"
+  },
+  {
+    "id": "ca0d0e6c19da3203",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "我们开源了 MDSS：让 AI 连续写几十个界面也不走样",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504129",
+    "canonicalUrl": "https://www.oschina.net/news/504129",
+    "publishedAt": "2026-12-08T03:48:58.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "我们开源了mdss让ai连续写几十个界面也不走样"
+  },
+  {
+    "id": "2c8a02a00fb3431f",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "AI 写的界面，为什么一眼就能认出来?",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504127/llm-ui-smell",
+    "canonicalUrl": "https://www.oschina.net/news/504127/llm-ui-smell",
+    "publishedAt": "2026-12-08T03:42:31.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "ai写的界面为什么一眼就能认出来"
+  },
+  {
+    "id": "43420a77833da6b3",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "AI 比我聪明了，然后呢？",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504125/ai-is-smarter-than-me",
+    "canonicalUrl": "https://www.oschina.net/news/504125/ai-is-smarter-than-me",
+    "publishedAt": "2026-12-08T03:21:06.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "ai比我聪明了然后呢"
+  },
+  {
+    "id": "50fad3e67d86580c",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "当算力狂奔，谁来调度数据中心的”算电热冷”？",
+    "summary": "光合智能物理 AI 引擎，重构算力基础设施“确定性”",
+    "url": "https://www.qbitai.com/2026/12/515936.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515936.html",
+    "publishedAt": "2026-12-08T02:58:28.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "资讯",
+      "西门子"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "当算力狂奔谁来调度数据中心的算电热冷"
+  },
+  {
+    "id": "18fa33d322382a1f",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "阿里视频合体首作给我看爽了！HappyWan实测准SOTA，LibTV联合首发",
+    "summary": "45秒直出、70个全模态参考",
+    "url": "https://www.qbitai.com/2026/12/515917.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515917.html",
+    "publishedAt": "2026-12-08T02:51:50.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "资讯",
+      "LibTV"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "阿里视频合体首作给我看爽了happywan实测准sotalibtv联合首发"
+  },
+  {
+    "id": "fe6ca8cfda7872a7",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+    "summary": "OmAI联汇正式发布全新端侧原生多模态模型——VLX-Decide",
+    "url": "https://www.qbitai.com/2026/12/515914.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515914.html",
+    "publishedAt": "2026-12-08T02:50:12.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "资讯",
+      "OmAI联汇"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "omai正式发布面向物理ai的vlxdecide决策模型构建完整端侧通用大脑底座"
+  },
+  {
+    "id": "129fd3c5dc0343c4",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔·彼得会面，深耕欧洲新能源产业布局",
+    "summary": "比亚迪将继续加大在匈牙利的投资与运营投入，深化本土产业链合作",
+    "url": "https://www.qbitai.com/2026/12/515904.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515904.html",
+    "publishedAt": "2026-12-08T02:39:47.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "资讯",
+      "比亚迪"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "比亚迪董事长兼总裁王传福与匈牙利总理毛焦尔彼得会面深耕欧洲新能源产业布局"
+  },
+  {
+    "id": "a396f0436cee0b26",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "比亚迪11月销量超50万辆创新高 连续7个月同比增长",
+    "summary": "比亚迪当月新能源汽车销量达500170辆，同比增长4.16%，连续7个月实现单月销量同比增长",
+    "url": "https://www.qbitai.com/2026/12/515899.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515899.html",
+    "publishedAt": "2026-12-08T02:34:04.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "资讯",
+      "比亚迪"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "比亚迪11月销量超50万辆创新高连续7个月同比增长"
+  },
+  {
+    "id": "ae2128e2fed02fff",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "为了放心下楼摸鱼，我做了一个 macOS 离席锁屏小工具 Slipout：锁屏不黑屏 + 支持展示 Claude Code / Codex / Gemini 工作进度（送 20 个激活码）",
+    "summary": "刚上班那会儿还不理解，为什么公司的老同志每天都要下楼转几圈；现在人到中年自己也成了老同志，总算理解了——坐时间长了腰疼、背疼、颈椎不舒服、还有眼酸，就想下去透透…",
+    "url": "https://www.v2ex.com/t/1262965",
+    "canonicalUrl": "https://www.v2ex.com/t/1262965",
+    "publishedAt": "2026-12-08T02:06:28.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 64
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "为了放心下楼摸鱼我做了一个macos离席锁屏小工具slipout锁屏不黑屏支持展示claudecodecodexgemini工作进度送20个激活码"
+  },
+  {
+    "id": "6c64dc19b542704c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+    "summary": "",
+    "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "canonicalUrl": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally",
+    "publishedAt": "2026-12-08T01:43:08.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 260,
+      "comments": 137
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "allstateceowidespreadtechoutagewasnecessaryanddoneintentionally"
+  },
+  {
+    "id": "dac95ff40bc28166",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "不知不觉来到 V 站这么久了",
+    "summary": "一次偶然的机会，得知了 V 站 https://i.imgur.com/hUii7ee.png 第一份好的工作也是在 V 站找的 好怀念那个时代 没想到已经过去…",
+    "url": "https://www.v2ex.com/t/1262949",
+    "canonicalUrl": "https://www.v2ex.com/t/1262949",
+    "publishedAt": "2026-12-08T01:39:03.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 71
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "不知不觉来到v站这么久了"
+  },
+  {
+    "id": "a5d3762294ad3bda",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "习惯用 cli 是原罪吗？",
+    "summary": "已经在 v 站看看到多次了，只要说到 cli 就要被扣上装逼的帽子。",
+    "url": "https://www.v2ex.com/t/1262948",
+    "canonicalUrl": "https://www.v2ex.com/t/1262948",
+    "publishedAt": "2026-12-08T01:37:50.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 102
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "习惯用cli是原罪吗"
+  },
+  {
+    "id": "704d692f74f3fb63",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "apple 真黑啊。 光上架 app 就要 688 了。一点都不给个人开发者活路啊",
+    "summary": "",
+    "url": "https://www.v2ex.com/t/1262946",
+    "canonicalUrl": "https://www.v2ex.com/t/1262946",
+    "publishedAt": "2026-12-08T01:33:21.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "Apple"
+    ],
+    "signals": {
+      "replies": 102
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "apple真黑啊光上架app就要688了一点都不给个人开发者活路啊"
+  },
+  {
+    "id": "74b163e7d128de3e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Finding a zero-day RCE in Zoom's custom video codec",
+    "summary": "",
+    "url": "https://mrbruh.com/zoom/",
+    "canonicalUrl": "https://mrbruh.com/zoom",
+    "publishedAt": "2026-12-08T01:32:55.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 213,
+      "comments": 36
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "findingazerodayrceinzoomscustomvideocodec"
+  },
+  {
+    "id": "3a3d2316acb07f6a",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "1万例未公开病例盲测第一！讯飞医疗影像大模型登顶哈佛ReXrank",
+    "summary": "做出“影像云平台+大模型”长期运营新模式",
+    "url": "https://www.qbitai.com/2026/12/515891.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515891.html",
+    "publishedAt": "2026-12-08T01:01:02.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "讯飞"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "1万例未公开病例盲测第一讯飞医疗影像大模型登顶哈佛rexrank"
+  },
+  {
+    "id": "873089a887c6c51e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活",
+    "summary": "身边有大龄女性么，55 岁以上未婚的，这样的女性退了休怎么生活，以后年纪更大了谁来照顾。",
+    "url": "https://www.v2ex.com/t/1262931",
+    "canonicalUrl": "https://www.v2ex.com/t/1262931",
+    "publishedAt": "2026-12-08T00:45:04.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 77
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "身边有大龄女性么55岁以上未婚的这样的女性退了休怎么生活"
+  },
+  {
+    "id": "aaa30bd5e10d1d96",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "How Apple’s stock earned the title of ‘super’ staple within your portfolio, according to an analyst",
+    "summary": "Apple is winning over investors with its steady upgrade cycle and share buybacks…",
+    "url": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-08T00:38:00.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "howapplesstockearnedthetitleofsuperstaplewithinyourportfolioaccordingtoananalyst"
+  },
+  {
+    "id": "14cffc02cabc9cad",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+    "summary": "It’s been a tough start to December for investors.",
+    "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-08T00:27:00.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "how235stocktradingisgoingasnasdaqandnysearcalaunchovernighthours"
+  },
+  {
+    "id": "bf81a990c547c656",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Post-quantum SSH on the Hub",
+    "summary": "",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "canonicalUrl": "https://huggingface.co/blog/ssh-post-quantum",
+    "publishedAt": "2026-12-08T00:00:00.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "postquantumsshonthehub"
+  },
+  {
+    "id": "117fd65637e2d394",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+    "summary": "",
+    "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "canonicalUrl": "https://twitter.com/__alpoge__/status/2130080183470411888",
+    "publishedAt": "2026-12-07T23:34:06.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 324,
+      "comments": 234
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "alpögeclaimsproofsforabcvojtaandothermajornumbertheoryconjectures"
+  },
+  {
+    "id": "a735c985b3eceda9",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+    "summary": "“We tried emailing his uncle to ask why we didn’t get our money, but he won’t ca…",
+    "url": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-07T23:15:00.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "myhusbandsfamilycutusoutofhisgrandmotherswillandghostedushowcanwegetjustice"
+  },
+  {
+    "id": "50e138171f03f89c",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Bitcoin’s doomsday clock is ticking again. Is the AI encryption scare just a blip, or something worse?",
+    "summary": "The crypto industry is no stranger to doomsday predictions.",
+    "url": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/bitcoins-doomsday-clock-is-ticking-again-is-the-ai-encryption-scare-just-a-blip-or-something-worse-588195dd?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-07T21:51:00.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "bitcoinsdoomsdayclockistickingagainistheaiencryptionscarejustabliporsomethingworse"
+  },
+  {
     "id": "531328aef4c259c8",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -193,7 +1341,7 @@
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
     "channel": "tech",
-    "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+    "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
     "summary": "",
     "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
     "canonicalUrl": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets",
@@ -203,8 +1351,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 16,
-      "comments": 2
+      "points": 286,
+      "comments": 91
     },
     "lang": "en",
     "weight": 92,
@@ -276,8 +1424,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 99,
-      "comments": 8
+      "points": 634,
+      "comments": 146
     },
     "lang": "en",
     "weight": 92,
@@ -393,8 +1541,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 392,
-      "comments": 57
+      "points": 1070,
+      "comments": 125
     },
     "lang": "en",
     "weight": 92,
@@ -433,6 +1581,28 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "叶军不穷的创业构思待办未来策略以及8个值得追的问题"
+  },
+  {
+    "id": "6958c02b00b7b309",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ask HN: Is learning a waste of time?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50797973",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=50797973",
+    "publishedAt": "2026-12-07T17:37:36.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 737,
+      "comments": 633
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "askhnislearningawasteoftime"
   },
   {
     "id": "c717ad3552cfac37",
