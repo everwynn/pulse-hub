@@ -134,6 +134,28 @@
     "titleKey": "reinforcementlearningfromverifiablerewardsebook"
   },
   {
+    "id": "e7919f76ae7d4500",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "Covex-Code/covex-neuron",
+    "summary": "Python · ★ 1260",
+    "url": "https://github.com/Covex-Code/covex-neuron",
+    "canonicalUrl": "https://github.com/Covex-Code/covex-neuron",
+    "publishedAt": "2026-12-05T14:06:06.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "Python"
+    ],
+    "signals": {
+      "stars": 1260,
+      "forks": 650
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "covexcodecovexneuron"
+  },
+  {
     "id": "5a311aa7faad3f57",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -454,8 +476,8 @@
       "HLSL"
     ],
     "signals": {
-      "stars": 10439,
-      "forks": 1784
+      "stars": 13089,
+      "forks": 2116
     },
     "lang": "en",
     "weight": 90,
@@ -962,6 +984,28 @@
     "titleKey": "孟京辉把ai请进剧场现场还成立吗"
   },
   {
+    "id": "827366c18b044505",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+    "summary": "",
+    "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+    "canonicalUrl": "https://twitter.com/paulmillr/status/2129049156719427881",
+    "publishedAt": "2026-12-05T07:26:42.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 152,
+      "comments": 29
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "chromeswitchedconfigsigningfromp256tohybridpostquantummldsaandp256"
+  },
+  {
     "id": "ace0b39226766b47",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",
@@ -1086,7 +1130,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "MiniMax-AI/MFlashKV",
-    "summary": "C++ · ★ 2086",
+    "summary": "C++ · ★ 2520",
     "url": "https://github.com/MiniMax-AI/MFlashKV",
     "canonicalUrl": "https://github.com/MiniMax-AI/MFlashKV",
     "publishedAt": "2026-12-05T06:13:39.000Z",
@@ -1095,8 +1139,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 2086,
-      "forks": 171
+      "stars": 2520,
+      "forks": 231
     },
     "lang": "en",
     "weight": 90,
@@ -1649,8 +1693,8 @@
       "hackathon"
     ],
     "signals": {
-      "reactions": 79,
-      "comments": 11
+      "reactions": 82,
+      "comments": 13
     },
     "lang": "en",
     "weight": 60,
@@ -1674,8 +1718,8 @@
       "resources"
     ],
     "signals": {
-      "reactions": 101,
-      "comments": 24
+      "reactions": 104,
+      "comments": 26
     },
     "lang": "en",
     "weight": 60,
@@ -1752,8 +1796,8 @@
       "Lean"
     ],
     "signals": {
-      "stars": 1353,
-      "forks": 157
+      "stars": 1430,
+      "forks": 167
     },
     "lang": "en",
     "weight": 90,
@@ -1777,7 +1821,7 @@
       "community"
     ],
     "signals": {
-      "reactions": 87,
+      "reactions": 91,
       "comments": 7
     },
     "lang": "en",

@@ -1,5 +1,26 @@
 [
   {
+    "id": "3e0dec93e037ce15",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+    "summary": "把中国智算实战经验带向全球",
+    "url": "https://www.qbitai.com/2026/12/516051.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516051.html",
+    "publishedAt": "2026-12-08T15:42:49.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "超会联"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "全球智算网络跑出杭州黑马95后团队手握超20万卡智算实战带智算网络全链路硬核亮相迪拜"
+  },
+  {
     "id": "2d21701c2a8a03c1",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +36,179 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "坦承m3失利m4只打50分闫俊杰复盘minimax五个月的自我重构"
+  },
+  {
+    "id": "093deae9148d917c",
+    "sourceId": "cnbc-earnings",
+    "sourceName": "CNBC · 财报",
+    "channel": "finance",
+    "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+    "summary": "The Swiss commodities trader declared $8.05 billion in dividends, with most of t…",
+    "url": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+    "canonicalUrl": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+    "publishedAt": "2026-12-08T15:27:32.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 82,
+    "titleKey": "trafiguratopay8billionto1400tradersexecutivesoniranwarwindfall"
+  },
+  {
+    "id": "92392e17ecb18b87",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "科学家发现一种隐藏生物钟与月球相关",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86116",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86116",
+    "publishedAt": "2026-12-08T14:57:02.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "科学家发现一种隐藏生物钟与月球相关"
+  },
+  {
+    "id": "dca539f60245480e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+    "summary": "",
+    "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "canonicalUrl": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+    "publishedAt": "2026-12-08T14:48:53.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 898,
+      "comments": 584
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "ondonaldknuthslectureclaudeandtheartofcomputerprogramming"
+  },
+  {
+    "id": "6cfe6bce860677ea",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "《战争雷霆》论坛关闭",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86115",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86115",
+    "publishedAt": "2026-12-08T14:25:06.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "战争雷霆论坛关闭"
+  },
+  {
+    "id": "e22db1945b0ec18c",
+    "sourceId": "deepmind-blog",
+    "sourceName": "Google DeepMind",
+    "channel": "ai",
+    "title": "Nano Banana 3 brings precise creative control to your images",
+    "summary": "",
+    "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "canonicalUrl": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+    "publishedAt": "2026-12-08T14:20:38.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "nanobanana3bringsprecisecreativecontroltoyourimages"
+  },
+  {
+    "id": "e88bf830a6a1f20f",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "32 岁，作为男人第一次收到女生送花，感觉很奇妙。",
+    "summary": "https://i.imgur.com/ULt8dtP.jpeg",
+    "url": "https://www.v2ex.com/t/1263185",
+    "canonicalUrl": "https://www.v2ex.com/t/1263185",
+    "publishedAt": "2026-12-08T14:15:29.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 82
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "32岁作为男人第一次收到女生送花感觉很奇妙"
+  },
+  {
+    "id": "a01425a8f354edef",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "大厂迎来大破解时代",
+    "summary": "RT，我司以及我知道的大厂，最近都在遭受攻击，xss、SQL 注入等等各种手段层出不穷，据我所知，腾讯、得物以及顺丰的一部分业务组，停止业务开发，全面投入安全修…",
+    "url": "https://www.v2ex.com/t/1263180",
+    "canonicalUrl": "https://www.v2ex.com/t/1263180",
+    "publishedAt": "2026-12-08T13:47:16.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "信息安全"
+    ],
+    "signals": {
+      "replies": 95
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "大厂迎来大破解时代"
+  },
+  {
+    "id": "ced31e716a5246a4",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Paradox 承认《Crusader Kings 3》DLC 包含 AI 辅助文本",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86114",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86114",
+    "publishedAt": "2026-12-08T13:03:59.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "paradox承认crusaderkings3dlc包含ai辅助文本"
+  },
+  {
+    "id": "993353284d0049d3",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "RitOnchain/awesome-claude-trading",
+    "summary": "Curated list of awesome Claude trading resources.",
+    "url": "https://github.com/RitOnchain/awesome-claude-trading",
+    "canonicalUrl": "https://github.com/RitOnchain/awesome-claude-trading",
+    "publishedAt": "2026-12-08T10:52:45.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "Python",
+      "algorithmic-trading",
+      "claude"
+    ],
+    "signals": {
+      "stars": 2285,
+      "forks": 336
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "ritonchainawesomeclaudetrading"
   },
   {
     "id": "0ab43b3313cf9822",
@@ -183,6 +377,23 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "therealreasonsistersisterstartameramowryhousleyisbuildingherdreamfarminnapavalley"
+  },
+  {
+    "id": "df041d3d0dc2e341",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Roman 望远镜发布首批图像",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86113",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86113",
+    "publishedAt": "2026-12-08T10:03:31.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "roman望远镜发布首批图像"
   },
   {
     "id": "376f4f99c8f91437",
@@ -505,6 +716,25 @@
     "titleKey": "芯片级抗量子安全底座来了科技巨头呼吁的密码升级国内已有公司跑通底层固件"
   },
   {
+    "id": "26785b120007c26f",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, …",
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "canonicalUrl": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "publishedAt": "2026-12-08T08:00:00.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "Startup"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "perplexitybuildsandsecuresaisearchwithcodexanddaybreak"
+  },
+  {
     "id": "f30cd1e972719ba2",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -601,6 +831,31 @@
     "titleKey": "为什么大家都在用tailscale而不是功能看起来差不多的zerotier"
   },
   {
+    "id": "76a635eda04bf1fc",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+    "summary": "Last week I went to a tech meetup in London.",
+    "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+    "canonicalUrl": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+    "publishedAt": "2026-12-08T06:24:53.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "discuss",
+      "ai",
+      "career",
+      "watercooler"
+    ],
+    "signals": {
+      "reactions": 122,
+      "comments": 88
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "behonesthowmuchofyourcodedidaiwritein2026iaskedaroomfullofdevelopersfirst"
+  },
+  {
     "id": "4c8257a476edb40a",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -655,6 +910,25 @@
     "lang": "zh",
     "weight": 74,
     "titleKey": "gpt63和sonnet56双双偷跑基模狂卷停不下来了"
+  },
+  {
+    "id": "f0fa96ee51f412b3",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.",
+    "url": "https://openai.com/index/millennium-expands-openai-access",
+    "canonicalUrl": "https://openai.com/index/millennium-expands-openai-access",
+    "publishedAt": "2026-12-08T05:00:00.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "Company"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "millenniumexpandsaccesstoopenaimodelsandexpertise"
   },
   {
     "id": "2c254487f1d0ec12",

@@ -141,8 +141,8 @@
       "showdev"
     ],
     "signals": {
-      "reactions": 94,
-      "comments": 14
+      "reactions": 113,
+      "comments": 25
     },
     "lang": "en",
     "weight": 60,
@@ -882,6 +882,28 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "dbpanel117发布支持git原子发布网站和dbcart50极速安装"
+  },
+  {
+    "id": "1d6f3bf67dc1b2f1",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "sai2fast/zword",
+    "summary": "The reverse engineering engine built for AI agents.",
+    "url": "https://github.com/sai2fast/zword",
+    "canonicalUrl": "https://github.com/sai2fast/zword",
+    "publishedAt": "2026-12-07T06:58:03.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "Rust"
+    ],
+    "signals": {
+      "stars": 1622,
+      "forks": 193
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "sai2fastzword"
   },
   {
     "id": "c0d569da05448d43",

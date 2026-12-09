@@ -300,8 +300,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 124,
-      "comments": 80
+      "reactions": 130,
+      "comments": 85
     },
     "lang": "en",
     "weight": 60,
@@ -612,6 +612,28 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "大佬们你们用的是什么信用卡来订阅ai的"
+  },
+  {
+    "id": "80efa29d6ef0b810",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "datawhalechina/how-agentic",
+    "summary": "📚 《从零开始设计智能体》 · Python · ★ 1297",
+    "url": "https://github.com/datawhalechina/how-agentic",
+    "canonicalUrl": "https://github.com/datawhalechina/how-agentic",
+    "publishedAt": "2026-12-04T11:00:47.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "Python"
+    ],
+    "signals": {
+      "stars": 1297,
+      "forks": 121
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "datawhalechinahowagentic"
   },
   {
     "id": "4012e9fa3fc0b6ff",
@@ -1387,7 +1409,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "xikhar/pixelcore",
-    "summary": "An Agent Skill for making pixel art games and animations · JavaScript · ★ 1716",
+    "summary": "An Agent Skill for making pixel art games and animations · JavaScript · ★ 2133",
     "url": "https://github.com/xikhar/pixelcore",
     "canonicalUrl": "https://github.com/xikhar/pixelcore",
     "publishedAt": "2026-12-04T00:52:37.000Z",
@@ -1396,8 +1418,8 @@
       "JavaScript"
     ],
     "signals": {
-      "stars": 1716,
-      "forks": 152
+      "stars": 2133,
+      "forks": 181
     },
     "lang": "en",
     "weight": 90,

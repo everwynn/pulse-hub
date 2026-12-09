@@ -34,6 +34,28 @@
     "titleKey": "linux5x系列内核终止支持"
   },
   {
+    "id": "8c556655f811c537",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Confessions of a Good Samaritan Coder",
+    "summary": "",
+    "url": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/",
+    "canonicalUrl": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder",
+    "publishedAt": "2026-12-06T15:14:05.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 8,
+      "comments": 2
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "confessionsofagoodsamaritancoder"
+  },
+  {
     "id": "aed35b4b5001c6af",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -112,8 +134,8 @@
       "devto"
     ],
     "signals": {
-      "reactions": 202,
-      "comments": 85
+      "reactions": 227,
+      "comments": 111
     },
     "lang": "en",
     "weight": 60,
@@ -518,8 +540,8 @@
       "game-based-learning"
     ],
     "signals": {
-      "stars": 3136,
-      "forks": 325
+      "stars": 3892,
+      "forks": 409
     },
     "lang": "en",
     "weight": 90,
@@ -629,6 +651,28 @@
     "titleKey": "黄仁勋硅谷最后的古典ceo站在二次出局路口"
   },
   {
+    "id": "b3a484c014205e8a",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The 10 Levels of Shader Math",
+    "summary": "",
+    "url": "https://fragcoord.xyz/t/tf1bv2g5",
+    "canonicalUrl": "https://fragcoord.xyz/t/tf1bv2g5",
+    "publishedAt": "2026-12-06T03:20:29.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 87,
+      "comments": 12
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "the10levelsofshadermath"
+  },
+  {
     "id": "dfdbf842f3cd0716",
     "sourceId": "github-trending",
     "sourceName": "GitHub 新晋热门",
@@ -648,8 +692,8 @@
       "metal"
     ],
     "signals": {
-      "stars": 1156,
-      "forks": 115
+      "stars": 1431,
+      "forks": 150
     },
     "lang": "en",
     "weight": 90,
@@ -1326,23 +1370,6 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "hewantstoplaygolfmyhusbandbrokehispromisetoretirebytheoceandoigotobattleoverthis"
-  },
-  {
-    "id": "c25545cdbc013e4d",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
-    "summary": "“Between my pension and Social Security, we have an income of about $7,600 a mon…",
-    "url": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-05T16:16:00.000Z",
-    "fetchedAt": "2026-12-05T17:11:16.916Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mywifeandihave4millioninatraditional401kafter50yearsofmarriagehowdoweavoidahugetaxbill"
   },
   {
     "id": "96d3ff031d630061",
