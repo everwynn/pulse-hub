@@ -300,8 +300,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 130,
-      "comments": 85
+      "reactions": 133,
+      "comments": 87
     },
     "lang": "en",
     "weight": 60,
@@ -1409,7 +1409,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "xikhar/pixelcore",
-    "summary": "An Agent Skill for making pixel art games and animations · JavaScript · ★ 2133",
+    "summary": "An Agent Skill for making pixel art games and animations · JavaScript · ★ 2359",
     "url": "https://github.com/xikhar/pixelcore",
     "canonicalUrl": "https://github.com/xikhar/pixelcore",
     "publishedAt": "2026-12-04T00:52:37.000Z",
@@ -1418,8 +1418,8 @@
       "JavaScript"
     ],
     "signals": {
-      "stars": 2133,
-      "forks": 181
+      "stars": 2359,
+      "forks": 198
     },
     "lang": "en",
     "weight": 90,

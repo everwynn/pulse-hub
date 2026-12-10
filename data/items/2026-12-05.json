@@ -139,7 +139,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "Covex-Code/covex-neuron",
-    "summary": "Python · ★ 1260",
+    "summary": "Python · ★ 2690",
     "url": "https://github.com/Covex-Code/covex-neuron",
     "canonicalUrl": "https://github.com/Covex-Code/covex-neuron",
     "publishedAt": "2026-12-05T14:06:06.000Z",
@@ -148,8 +148,8 @@
       "Python"
     ],
     "signals": {
-      "stars": 1260,
-      "forks": 650
+      "stars": 2690,
+      "forks": 1348
     },
     "lang": "en",
     "weight": 90,
@@ -476,8 +476,8 @@
       "HLSL"
     ],
     "signals": {
-      "stars": 13089,
-      "forks": 2116
+      "stars": 15236,
+      "forks": 2430
     },
     "lang": "en",
     "weight": 90,
@@ -1130,7 +1130,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "MiniMax-AI/MFlashKV",
-    "summary": "C++ · ★ 2520",
+    "summary": "C++ · ★ 2805",
     "url": "https://github.com/MiniMax-AI/MFlashKV",
     "canonicalUrl": "https://github.com/MiniMax-AI/MFlashKV",
     "publishedAt": "2026-12-05T06:13:39.000Z",
@@ -1139,8 +1139,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 2520,
-      "forks": 231
+      "stars": 2805,
+      "forks": 281
     },
     "lang": "en",
     "weight": 90,
@@ -1693,7 +1693,7 @@
       "hackathon"
     ],
     "signals": {
-      "reactions": 82,
+      "reactions": 85,
       "comments": 13
     },
     "lang": "en",
@@ -1718,7 +1718,7 @@
       "resources"
     ],
     "signals": {
-      "reactions": 104,
+      "reactions": 106,
       "comments": 26
     },
     "lang": "en",
@@ -1821,7 +1821,7 @@
       "community"
     ],
     "signals": {
-      "reactions": 91,
+      "reactions": 92,
       "comments": 7
     },
     "lang": "en",

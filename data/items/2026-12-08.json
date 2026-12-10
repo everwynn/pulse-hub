@@ -203,8 +203,8 @@
       "claude"
     ],
     "signals": {
-      "stars": 2285,
-      "forks": 336
+      "stars": 4130,
+      "forks": 607
     },
     "lang": "en",
     "weight": 90,
@@ -848,8 +848,8 @@
       "watercooler"
     ],
     "signals": {
-      "reactions": 122,
-      "comments": 88
+      "reactions": 142,
+      "comments": 168
     },
     "lang": "en",
     "weight": 60,
@@ -1855,6 +1855,28 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "叶军不穷的创业构思待办未来策略以及8个值得追的问题"
+  },
+  {
+    "id": "9ea9285af6553c70",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Raspberry Pi 5 sees suspend to RAM support",
+    "summary": "",
+    "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
+    "canonicalUrl": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support",
+    "publishedAt": "2026-12-07T17:43:00.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 63,
+      "comments": 15
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "raspberrypi5seessuspendtoramsupport"
   },
   {
     "id": "6958c02b00b7b309",

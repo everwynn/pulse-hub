@@ -1,5 +1,26 @@
 [
   {
+    "id": "60feacd5ffebe4e7",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "国产灵巧手赛道跑出黑马！成立半年，在迪拜爆火！",
+    "summary": "高端腱绳驱动灵巧手，至今仍是一门少数玩家才能做的生意。",
+    "url": "https://www.qbitai.com/2026/12/516225.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516225.html",
+    "publishedAt": "2026-12-09T15:49:30.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [
+      "资讯",
+      "中科慧思",
+      "灵巧手"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "国产灵巧手赛道跑出黑马成立半年在迪拜爆火"
+  },
+  {
     "id": "2edcd8d9c857e9a4",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -32,6 +53,25 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "从使用插件到创造插件体验jiuwenagentos的自我扩展能力"
+  },
+  {
+    "id": "e605418bf05dfeb4",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "抽卡自由了！15秒2K大片仅需2毛，秘塔把AI视频干到1分钱/秒",
+    "summary": "白菜价满血MiniMax H3",
+    "url": "https://www.qbitai.com/2026/12/516214.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516214.html",
+    "publishedAt": "2026-12-09T15:22:15.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "抽卡自由了15秒2k大片仅需2毛秘塔把ai视频干到1分钱秒"
   },
   {
     "id": "3934a6424e301288",
@@ -85,6 +125,23 @@
     "titleKey": "基于amazonbedrockagentcoresailpoint如何实现aiagent的身份安全治理"
   },
   {
+    "id": "656a5738dcecccfe",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Valve 更新 Steam 客户端支持后量子加密",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86128",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86128",
+    "publishedAt": "2026-12-09T14:06:19.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "valve更新steam客户端支持后量子加密"
+  },
+  {
     "id": "51cb1e2e2b5e9e4b",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -102,6 +159,65 @@
     "titleKey": "digitaloceanmicrovm正式可用通过隔离可恢复的虚拟机简化智能体工作流"
   },
   {
+    "id": "8616b8cc36245ce6",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "纽约时报起诉 SpaceX 以阻止 Grok 实时窃取其新闻",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86126",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86126",
+    "publishedAt": "2026-12-09T13:56:29.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "纽约时报起诉spacex以阻止grok实时窃取其新闻"
+  },
+  {
+    "id": "cf7c9b19e283139b",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "科学家发现炎症的隐蔽关闭开关",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86125",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86125",
+    "publishedAt": "2026-12-09T13:34:44.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "科学家发现炎症的隐蔽关闭开关"
+  },
+  {
+    "id": "97053647f222c423",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Every Experiment Led Me Here",
+    "summary": "Hey DEV community!",
+    "url": "https://dev.to/devengers/every-experiment-led-me-here-54mg",
+    "canonicalUrl": "https://dev.to/devengers/every-experiment-led-me-here-54mg",
+    "publishedAt": "2026-12-09T13:30:00.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [
+      "developers",
+      "learning",
+      "community",
+      "discuss"
+    ],
+    "signals": {
+      "reactions": 83,
+      "comments": 31
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "everyexperimentledmehere"
+  },
+  {
     "id": "084cb1c78a1da86c",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -117,6 +233,45 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "从xctest迁到swifttesting1万个测试depop让ai跑流程脚本做转换"
+  },
+  {
+    "id": "fde6c5c3e247234d",
+    "sourceId": "cnbc-earnings",
+    "sourceName": "CNBC · 财报",
+    "channel": "finance",
+    "title": "Lululemon says it will exit footwear category, reports declining sales",
+    "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off…",
+    "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+    "canonicalUrl": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+    "publishedAt": "2026-12-09T12:51:21.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 82,
+    "titleKey": "lululemonsaysitwillexitfootwearcategoryreportsdecliningsales"
+  },
+  {
+    "id": "fb9700f59da3e8a5",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Wonder where generic drug names come from? Two women in Chicago, that's where",
+    "summary": "",
+    "url": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+    "canonicalUrl": "https://www.latimes.com/business/lazarus/la-fi-lazarus-drug-names-20190719-story.html",
+    "publishedAt": "2026-12-09T12:09:04.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 17,
+      "comments": 3
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "wonderwheregenericdrugnamescomefromtwowomeninchicagothatswhere"
   },
   {
     "id": "0af38b4dcc41fc97",
@@ -211,6 +366,23 @@
     "titleKey": "tmtpostselect启航首批ai新物种登台亮相2026tedge"
   },
   {
+    "id": "9be54b7be7d1ef12",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "香港首次在 12 月录得雷暴",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86124",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86124",
+    "publishedAt": "2026-12-09T10:33:49.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "香港首次在12月录得雷暴"
+  },
+  {
     "id": "ced0175b9b26c70b",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -247,6 +419,27 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "canprtechnologyreportsfyandq1results"
+  },
+  {
+    "id": "6fd9ac733c282a34",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+    "summary": "技术闭环始终取决于核心业务场景。",
+    "url": "https://www.qbitai.com/2026/12/516191.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516191.html",
+    "publishedAt": "2026-12-09T10:24:25.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [
+      "资讯",
+      "AI",
+      "超算"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "ai4s升温传统超算与智算需要深度融合太初元碁meet2027"
   },
   {
     "id": "d92cbe0ba04567d3",
@@ -564,6 +757,25 @@
     "lang": "zh",
     "weight": 74,
     "titleKey": "信通院公布全球大模型评测结果前十席位中仅minimaxm4来自国内"
+  },
+  {
+    "id": "ace2175e03cf24bd",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "How much water and electricity does AI use?",
+    "summary": "New research estimates the energy, water and emissions used to answer ChatGPT an…",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "canonicalUrl": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "publishedAt": "2026-12-09T09:00:00.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [
+      "Global Affairs"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "howmuchwaterandelectricitydoesaiuse"
   },
   {
     "id": "3e67d69fce74a2ec",
@@ -1032,6 +1244,28 @@
     "titleKey": "mywifeandihave4millioninatraditional401kafter50yearsofmarriagehowdoweavoidahugetaxbill"
   },
   {
+    "id": "3689eddfacce06a3",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+    "summary": "",
+    "url": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+    "canonicalUrl": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327",
+    "publishedAt": "2026-12-09T01:34:33.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 159,
+      "comments": 70
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "vevoisendingoperationsbutthemusicvideoswillremain"
+  },
+  {
     "id": "0c2986b585a4f58c",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -1116,21 +1350,21 @@
     "titleKey": "昨晚开始antigravity已经写不动复杂的代码了你们也是这样吗"
   },
   {
-    "id": "fde6c5c3e247234d",
-    "sourceId": "cnbc-earnings",
-    "sourceName": "CNBC · 财报",
-    "channel": "finance",
-    "title": "Lululemon says it will exit footwear category, reports declining sales",
-    "summary": "Lululemon on Tuesday announced it's exiting the footwear category and laying off…",
-    "url": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-    "canonicalUrl": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-    "publishedAt": "2026-12-08T23:19:51.000Z",
-    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "id": "b7b116559fe2a4ce",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+    "summary": "",
+    "url": "https://huggingface.co/blog/recall-eval",
+    "canonicalUrl": "https://huggingface.co/blog/recall-eval",
+    "publishedAt": "2026-12-09T00:00:00.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
     "tags": [],
     "signals": {},
     "lang": "en",
-    "weight": 82,
-    "titleKey": "lululemonsaysitwillexitfootwearcategoryreportsdecliningsales"
+    "weight": 85,
+    "titleKey": "canyouragentsmemoryfindtheanswerintroducingrecalleval"
   },
   {
     "id": "f421239dc854359d",

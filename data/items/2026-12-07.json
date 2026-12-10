@@ -141,8 +141,8 @@
       "showdev"
     ],
     "signals": {
-      "reactions": 113,
-      "comments": 25
+      "reactions": 126,
+      "comments": 30
     },
     "lang": "en",
     "weight": 60,
@@ -898,8 +898,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 1622,
-      "forks": 193
+      "stars": 2021,
+      "forks": 247
     },
     "lang": "en",
     "weight": 90,

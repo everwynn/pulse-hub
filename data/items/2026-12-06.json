@@ -134,8 +134,8 @@
       "devto"
     ],
     "signals": {
-      "reactions": 227,
-      "comments": 111
+      "reactions": 244,
+      "comments": 116
     },
     "lang": "en",
     "weight": 60,
@@ -444,6 +444,28 @@
     "titleKey": "apachecasbin发布aiagent零信任授权白皮书"
   },
   {
+    "id": "7a92e93ec05a6ece",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "QwinkleTee/fastsh",
+    "summary": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in…",
+    "url": "https://github.com/QwinkleTee/fastsh",
+    "canonicalUrl": "https://github.com/QwinkleTee/fastsh",
+    "publishedAt": "2026-12-06T10:15:16.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [
+      "Rust"
+    ],
+    "signals": {
+      "stars": 1800,
+      "forks": 109
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "qwinkleteefastsh"
+  },
+  {
     "id": "2b40eb3994b2799f",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -540,8 +562,8 @@
       "game-based-learning"
     ],
     "signals": {
-      "stars": 3892,
-      "forks": 409
+      "stars": 5622,
+      "forks": 518
     },
     "lang": "en",
     "weight": 90,
