@@ -1,5 +1,75 @@
 [
   {
+    "id": "6e286fe21cdda663",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "很多现代犬源于千年前",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86137",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86137",
+    "publishedAt": "2026-12-10T15:51:59.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "很多现代犬源于千年前"
+  },
+  {
+    "id": "74f4a8182294b4b0",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "BepiColombo 项目的两个探测器成功分离",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86136",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86136",
+    "publishedAt": "2026-12-10T15:28:39.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "bepicolombo项目的两个探测器成功分离"
+  },
+  {
+    "id": "6ac522189200415a",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "summary": "",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "canonicalUrl": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "publishedAt": "2026-12-10T15:05:52.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "trainingthenextolmowithgooglecloudtpus"
+  },
+  {
+    "id": "973ed00be6d7b645",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Investing in San Francisco",
+    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund…",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "canonicalUrl": "https://openai.com/index/investing-in-san-francisco-housing",
+    "publishedAt": "2026-12-10T15:00:00.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "Global Affairs"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "investinginsanfrancisco"
+  },
+  {
     "id": "80bda39a5a051d61",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -430,6 +500,31 @@
     "titleKey": "上会前最后一道函瀚蓝环境2998亿收购粤丰环保剩余权益"
   },
   {
+    "id": "aa20ca22c1212326",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "You don't have to want to be a developer to build something anymore 🛠️",
+    "summary": "Hi friends! A few weeks ago, I shared that the podcast I learned to code with is…",
+    "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+    "canonicalUrl": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+    "publishedAt": "2026-12-10T12:21:02.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "vibecoding",
+      "ai",
+      "discuss",
+      "beginners"
+    ],
+    "signals": {
+      "reactions": 44,
+      "comments": 7
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "youdonthavetowanttobeadevelopertobuildsomethinganymore️"
+  },
+  {
     "id": "dcd2ce4ff7194a20",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",
@@ -532,6 +627,23 @@
     "titleKey": "业绩刚回暖的虎牙又双叒叕因直播内容违规吃罚单"
   },
   {
+    "id": "5faa90ddf9d88116",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Additional privacy information for Australian users",
+    "summary": "Learn what personal information OpenAI’s computer programs may use to manage acc…",
+    "url": "https://openai.com/policies/au-privacy-information",
+    "canonicalUrl": "https://openai.com/policies/au-privacy-information",
+    "publishedAt": "2026-12-10T12:00:00.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "additionalprivacyinformationforaustralianusers"
+  },
+  {
     "id": "67b4cba171a706a8",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -564,6 +676,28 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "一个端点开放整段cidrprivatelink是更方便了还是风险更大了"
+  },
+  {
+    "id": "1b6ba1fcf833b9d1",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "DeepSeek weighs $250B IPO, filing by February",
+    "summary": "",
+    "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+    "canonicalUrl": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10",
+    "publishedAt": "2026-12-10T11:40:19.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 266,
+      "comments": 355
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "deepseekweighs250bipofilingbyfebruary"
   },
   {
     "id": "a14c0a57b4356350",
@@ -622,6 +756,25 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "anthropicceodarioamodei亲自批准从影子图书馆bt下载盗版电子书"
+  },
+  {
+    "id": "c2c5ba6e6083de0a",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "21位AI一线大牛在北京分享的年度认知，已被300万人围观",
+    "summary": "激辩Agent时代",
+    "url": "https://www.qbitai.com/2026/12/516410.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516410.html",
+    "publishedAt": "2026-12-10T10:39:10.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "21位ai一线大牛在北京分享的年度认知已被300万人围观"
   },
   {
     "id": "fa1d4d0d42fe4bc2",
@@ -721,6 +874,48 @@
     "titleKey": "向chatgpt提问一次耗费多少水和电openai把两笔账算了一遍"
   },
   {
+    "id": "3dc6d638889d24d6",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了",
+    "summary": "奖金和新股票也暂停了",
+    "url": "https://www.qbitai.com/2026/12/516403.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516403.html",
+    "publishedAt": "2026-12-10T09:09:23.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "资讯",
+      "黄仁勋"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "突发黄仁勋年薪被降至1美元奖金停发新股票激励也没了"
+  },
+  {
+    "id": "9b3b2d21d671fa0d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "四大榜单登顶！国产触觉灵巧操作模型全栈开源，超越GPT-6 Astra与Fable 5.2",
+    "summary": "触觉训练数据暴涨近10倍",
+    "url": "https://www.qbitai.com/2026/12/516393.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516393.html",
+    "publishedAt": "2026-12-10T08:54:39.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "资讯",
+      "哈工大",
+      "破晓智能",
+      "触觉"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "四大榜单登顶国产触觉灵巧操作模型全栈开源超越gpt6astra与fable52"
+  },
+  {
     "id": "a23be4ea1a7bc106",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -755,6 +950,25 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "spaceballsthenewone将于2027年4月上映"
+  },
+  {
+    "id": "fba695c22e055c6d",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Reconstructing molecular structures with AI",
+    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM ta…",
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "canonicalUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "publishedAt": "2026-12-10T08:00:00.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "Research"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "reconstructingmolecularstructureswithai"
   },
   {
     "id": "c72b4189a5a97c80",
@@ -793,6 +1007,26 @@
     "titleKey": "toba超级火山部分区域有再次喷发的可能性"
   },
   {
+    "id": "6ce95ba80cccef77",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+    "summary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」在北京 798艺术区成功举办",
+    "url": "https://www.qbitai.com/2026/12/516330.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516330.html",
+    "publishedAt": "2026-12-10T07:23:45.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "资讯",
+      "极客公园"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "17年if依然是创新者的主场极客公园创新大会2027现场高光"
+  },
+  {
     "id": "94b9c35c8efebdef",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -812,6 +1046,26 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "真是离了大谱了我司要求redis挂了的情况下应用必须正常运行"
+  },
+  {
+    "id": "67e579c2156748ea",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "OmAI联汇正式发布VLX-X1 智算模组，完善端侧AI通用大脑底座布局！",
+    "summary": "Om AI 联汇于今日正式推出端侧多模态智算底座——VLX-X1 智算模组",
+    "url": "https://www.qbitai.com/2026/12/516326.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516326.html",
+    "publishedAt": "2026-12-10T07:10:13.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "资讯",
+      "OmAI联汇"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "omai联汇正式发布vlxx1智算模组完善端侧ai通用大脑底座布局"
   },
   {
     "id": "10e11de876b0b7eb",
@@ -869,6 +1123,26 @@
     "titleKey": "iotlinkv2首个正式版发布v106"
   },
   {
+    "id": "487462819c6b49c6",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "PPIO 闭门沙龙：别让沙箱的不稳定，变成模型后训练的噪声",
+    "summary": "「从模型训练场到真实世界：Agentic RL 的下半场」闭门沙龙在深圳南山成功举办",
+    "url": "https://www.qbitai.com/2026/12/516318.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516318.html",
+    "publishedAt": "2026-12-10T06:13:21.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "资讯",
+      "PPIO"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "ppio闭门沙龙别让沙箱的不稳定变成模型后训练的噪声"
+  },
+  {
     "id": "569f0bae557fa98d",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -886,6 +1160,26 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "jyncv271工作流内置节点邮件告警与多跳中继加固"
+  },
+  {
+    "id": "e00218f7cdb994b9",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "昆仑万维天工配音台上线，38种语言一键成片，低至2元/分钟",
+    "summary": "一句话，说给全世界听。",
+    "url": "https://www.qbitai.com/2026/12/516312.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516312.html",
+    "publishedAt": "2026-12-10T06:07:23.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "资讯",
+      "昆仑万维"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "昆仑万维天工配音台上线38种语言一键成片低至2元分钟"
   },
   {
     "id": "f588d23bee749a88",
@@ -944,6 +1238,27 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "runios27asanapponandroid"
+  },
+  {
+    "id": "54a1dcffc783e30f",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "考崩一众VLA！斯坦福联合出题难倒机器人，被这家清华系公司拿下第一",
+    "summary": "都是大模型，套上一层Agentic架构，机器人干活的水平就不一样了.",
+    "url": "https://www.qbitai.com/2026/12/516244.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516244.html",
+    "publishedAt": "2026-12-10T03:56:41.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "资讯",
+      "具身大脑",
+      "千诀科技"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "考崩一众vla斯坦福联合出题难倒机器人被这家清华系公司拿下第一"
   },
   {
     "id": "5123753c27271779",
@@ -1129,6 +1444,40 @@
     "titleKey": "北京高性价比干净早餐练薄肌"
   },
   {
+    "id": "fbbf0bcd4c20f4e5",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Phonon TTS now speaks 15 languages",
+    "summary": "",
+    "url": "https://huggingface.co/blog/phonon-15-languages",
+    "canonicalUrl": "https://huggingface.co/blog/phonon-15-languages",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "phononttsnowspeaks15languages"
+  },
+  {
+    "id": "ab50af7d956a3aef",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Accelerating Color’s beta development with open models",
+    "summary": "",
+    "url": "https://huggingface.co/blog/color-speech",
+    "canonicalUrl": "https://huggingface.co/blog/color-speech",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "acceleratingcolorsbetadevelopmentwithopenmodels"
+  },
+  {
     "id": "7821bc6f0d7927af",
     "sourceId": "huggingface-blog",
     "sourceName": "Hugging Face Blog",
@@ -1182,8 +1531,8 @@
       "quant-interview"
     ],
     "signals": {
-      "stars": 2162,
-      "forks": 513
+      "stars": 3250,
+      "forks": 740
     },
     "lang": "en",
     "weight": 90,

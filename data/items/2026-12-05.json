@@ -139,17 +139,22 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "Covex-Code/covex-neuron",
-    "summary": "Python · ★ 2690",
+    "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for …",
     "url": "https://github.com/Covex-Code/covex-neuron",
     "canonicalUrl": "https://github.com/Covex-Code/covex-neuron",
     "publishedAt": "2026-12-05T14:06:06.000Z",
     "fetchedAt": "2026-12-09T11:14:21.024Z",
     "tags": [
-      "Python"
+      "Python",
+      "aws-trainium",
+      "llm-inference",
+      "mixture-of-experts",
+      "neuron-sdk",
+      "nki"
     ],
     "signals": {
-      "stars": 2690,
-      "forks": 1348
+      "stars": 3217,
+      "forks": 1634
     },
     "lang": "en",
     "weight": 90,
@@ -467,7 +472,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "larpcity/larp",
-    "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l…",
+    "summary": "LarpCity main repository.",
     "url": "https://github.com/larpcity/larp",
     "canonicalUrl": "https://github.com/larpcity/larp",
     "publishedAt": "2026-12-05T11:09:19.000Z",
@@ -476,8 +481,8 @@
       "HLSL"
     ],
     "signals": {
-      "stars": 15236,
-      "forks": 2430
+      "stars": 15938,
+      "forks": 2523
     },
     "lang": "en",
     "weight": 90,
@@ -1130,7 +1135,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "MiniMax-AI/MFlashKV",
-    "summary": "C++ · ★ 2805",
+    "summary": "C++ · ★ 2971",
     "url": "https://github.com/MiniMax-AI/MFlashKV",
     "canonicalUrl": "https://github.com/MiniMax-AI/MFlashKV",
     "publishedAt": "2026-12-05T06:13:39.000Z",
@@ -1139,8 +1144,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 2805,
-      "forks": 281
+      "stars": 2971,
+      "forks": 300
     },
     "lang": "en",
     "weight": 90,
@@ -1718,8 +1723,8 @@
       "resources"
     ],
     "signals": {
-      "reactions": 106,
-      "comments": 26
+      "reactions": 107,
+      "comments": 29
     },
     "lang": "en",
     "weight": 60,
@@ -1822,7 +1827,7 @@
     ],
     "signals": {
       "reactions": 92,
-      "comments": 7
+      "comments": 8
     },
     "lang": "en",
     "weight": 60,

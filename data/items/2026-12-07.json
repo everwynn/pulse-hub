@@ -141,8 +141,8 @@
       "showdev"
     ],
     "signals": {
-      "reactions": 126,
-      "comments": 30
+      "reactions": 136,
+      "comments": 36
     },
     "lang": "en",
     "weight": 60,
@@ -1581,6 +1581,28 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "opensourcefirmwareformediatekmt7601uusbwificards"
+  },
+  {
+    "id": "9513915db68c4c28",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "skuza-oss/vodka",
+    "summary": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and deskt…",
+    "url": "https://github.com/skuza-oss/vodka",
+    "canonicalUrl": "https://github.com/skuza-oss/vodka",
+    "publishedAt": "2026-12-06T21:12:44.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "HLSL"
+    ],
+    "signals": {
+      "stars": 2671,
+      "forks": 223
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "skuzaossvodka"
   },
   {
     "id": "fa5611f4cebccf93",

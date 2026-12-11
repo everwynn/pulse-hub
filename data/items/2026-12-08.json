@@ -203,8 +203,8 @@
       "claude"
     ],
     "signals": {
-      "stars": 4130,
-      "forks": 607
+      "stars": 4306,
+      "forks": 640
     },
     "lang": "en",
     "weight": 90,
@@ -848,8 +848,8 @@
       "watercooler"
     ],
     "signals": {
-      "reactions": 142,
-      "comments": 168
+      "reactions": 158,
+      "comments": 213
     },
     "lang": "en",
     "weight": 60,
@@ -1765,6 +1765,28 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "disruptionwithgithubactions"
+  },
+  {
+    "id": "6ef9d5aee3397ad5",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "I'm Back to Daily-Driving a BlackBerry Kind Of",
+    "summary": "",
+    "url": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
+    "canonicalUrl": "https://www.scd31.com/posts/daily-driving-a-blackberry-again",
+    "publishedAt": "2026-12-07T19:03:04.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 59,
+      "comments": 21
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "imbacktodailydrivingablackberrykindof"
   },
   {
     "id": "99d8a97415b8de3b",

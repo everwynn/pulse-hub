@@ -210,7 +210,7 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 83,
+      "reactions": 87,
       "comments": 31
     },
     "lang": "en",
@@ -250,6 +250,33 @@
     "lang": "en",
     "weight": 82,
     "titleKey": "lululemonsaysitwillexitfootwearcategoryreportsdecliningsales"
+  },
+  {
+    "id": "a7b05e73f08963d4",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "Misakago/langcore-live2d-studio",
+    "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3,…",
+    "url": "https://github.com/Misakago/langcore-live2d-studio",
+    "canonicalUrl": "https://github.com/Misakago/langcore-live2d-studio",
+    "publishedAt": "2026-12-09T12:17:22.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [
+      "TypeScript",
+      "2d-animation",
+      "agent-skills",
+      "ai-agent",
+      "anime",
+      "arkit"
+    ],
+    "signals": {
+      "stars": 2454,
+      "forks": 258
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "misakagolangcorelive2dstudio"
   },
   {
     "id": "fb9700f59da3e8a5",
