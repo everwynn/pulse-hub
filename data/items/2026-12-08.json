@@ -187,6 +187,33 @@
     "titleKey": "paradox承认crusaderkings3dlc包含ai辅助文本"
   },
   {
+    "id": "ed99591a3295e4a2",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "anshpay/simbox",
+    "summary": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/…",
+    "url": "https://github.com/anshpay/simbox",
+    "canonicalUrl": "https://github.com/anshpay/simbox",
+    "publishedAt": "2026-12-08T11:49:20.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "Python",
+      "apple",
+      "devtools",
+      "ios-simulator",
+      "kvm",
+      "linux"
+    ],
+    "signals": {
+      "stars": 2632,
+      "forks": 238
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "anshpaysimbox"
+  },
+  {
     "id": "993353284d0049d3",
     "sourceId": "github-trending",
     "sourceName": "GitHub 新晋热门",
@@ -203,8 +230,8 @@
       "claude"
     ],
     "signals": {
-      "stars": 4306,
-      "forks": 640
+      "stars": 4400,
+      "forks": 653
     },
     "lang": "en",
     "weight": 90,
@@ -848,8 +875,8 @@
       "watercooler"
     ],
     "signals": {
-      "reactions": 158,
-      "comments": 213
+      "reactions": 175,
+      "comments": 251
     },
     "lang": "en",
     "weight": 60,

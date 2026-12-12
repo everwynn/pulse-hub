@@ -1,0 +1,854 @@
+[
+  {
+    "id": "f6b3f319b4d89f8f",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53",
+    "publishedAt": "2026-12-12T15:00:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "快手vision设计agent的多智能体与人机协同实践aicon北京"
+  },
+  {
+    "id": "0c946be84286e2fc",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+    "summary": "“We have been under a rate lock with a major car-insurance company for a couple …",
+    "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T14:30:00.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imtiredofbeinggougedbuyingansuvcouldbreakmyratelockanddoublemy1700carinsurancewhatcanido"
+  },
+  {
+    "id": "d8d12e78b5b77663",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Congress avoided a government shutdown — but get ready for new budget battles next year",
+    "summary": "Budget battles are on deck next year as Democrats take over Congress and prepare…",
+    "url": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T14:23:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "congressavoidedagovernmentshutdownbutgetreadyfornewbudgetbattlesnextyear"
+  },
+  {
+    "id": "38cc31bf977ccab7",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+    "summary": "Netflix is paying at least $3.5 billion for U.S.",
+    "url": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T14:22:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "netflixsworldcupdealshowsitsgettingseriousaboutsportsbutanalystsquestionthepayoff"
+  },
+  {
+    "id": "587f91bd754461f5",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+    "summary": "“I’ve been applying for jobs for the last year, but nothing has worked out.”",
+    "url": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T14:16:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "iwanttoragequitmyjobandliveoffmy401kisthisabadideaatage30"
+  },
+  {
+    "id": "3f357828a72be066",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+    "summary": "",
+    "url": "https://github.com/Azzurriii/egron",
+    "canonicalUrl": "https://github.com/Azzurriii/egron",
+    "publishedAt": "2026-12-12T14:06:24.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 5,
+      "comments": 0
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnegronanopensourcemacosfirewallinthespiritoflittlesnitch"
+  },
+  {
+    "id": "ff5734404f6c37f5",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+    "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T14:00:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "im55inheritedan850000iraandowe300000onmyhouseat55shouldipayoffmymortgage"
+  },
+  {
+    "id": "16a43e360d087f02",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Vanda announces FDA rejection of skin disorder drug",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4681908-vanda-gets-fda-rejection-skin-disorder-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4681908-vanda-gets-fda-rejection-skin-disorder-drug?feed_item_type=news",
+    "publishedAt": "2026-12-12T13:59:43.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "vnda",
+      "bhc"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "vandaannouncesfdarejectionofskindisorderdrug"
+  },
+  {
+    "id": "1ddb53f0f369cc00",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?",
+    "summary": "“I finally decided on two separate brokerage accounts.”",
+    "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T13:32:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imgivingmygrandkidsmoneywhentheyturn25andtherestwhenidieisthatwise"
+  },
+  {
+    "id": "6ace4da30a1e48bd",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Eli Lilly's Foundayo obesity pill approved in U.S. for diabetes",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4681907-eli-lillys-foundayo-approved-us-diabetes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4681907-eli-lillys-foundayo-approved-us-diabetes?feed_item_type=news",
+    "publishedAt": "2026-12-12T13:30:14.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "lly",
+      "nvo",
+      "azn"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "elilillysfoundayoobesitypillapprovedinusfordiabetes"
+  },
+  {
+    "id": "825ab09a28f8e2ec",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The next stock-market winners are already revealing themselves. Here’s where to look.",
+    "summary": "Three corners of the market are showing surprising strength during the technolog…",
+    "url": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-next-stock-market-winners-are-already-revealing-themselves-heres-where-to-look-4246d8f4?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T13:30:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thenextstockmarketwinnersarealreadyrevealingthemselveshereswheretolook"
+  },
+  {
+    "id": "45611e87bb0a3ad6",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "19 stocks that were up at least 5% as the S&P 500 sank this week",
+    "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and C…",
+    "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T13:17:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "19stocksthatwereupatleast5asthesp500sankthisweek"
+  },
+  {
+    "id": "b945c74efee13605",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "CrowdStrike, Palo Alto Networks among Jefferies' top cybersecurity stocks for 2027",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4681599-crowdstrike-palo-alto-networks-among-jefferies-top-cybersecurity-stocks-for-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4681599-crowdstrike-palo-alto-networks-among-jefferies-top-cybersecurity-stocks-for-2027?feed_item_type=news",
+    "publishedAt": "2026-12-12T13:00:45.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "crwd",
+      "panw",
+      "okta",
+      "rbrk",
+      "net"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "crowdstrikepaloaltonetworksamongjefferiestopcybersecuritystocksfor2027"
+  },
+  {
+    "id": "9addebaff2713eba",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Snowflake receives 'top pick' designation among software for 2027: BTIG",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4681295-snowflake-receives-top-pick-designation-among-software-for-2027-btig?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4681295-snowflake-receives-top-pick-designation-among-software-for-2027-btig?feed_item_type=news",
+    "publishedAt": "2026-12-12T13:00:10.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "snow",
+      "mdb",
+      "panw",
+      "crwd",
+      "sail",
+      "ntsk"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "snowflakereceivestoppickdesignationamongsoftwarefor2027btig"
+  },
+  {
+    "id": "8152daa90eec251e",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Anthropic to join Nasdaq 100 effective Dec. 21; CoreWeave to exit",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4681906-anthropic-join-nasdaq-100-coreweave-exit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4681906-anthropic-join-nasdaq-100-coreweave-exit?feed_item_type=news",
+    "publishedAt": "2026-12-12T12:55:28.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "ant",
+      "crwv",
+      "qqq",
+      "kmb",
+      "gm",
+      "mchp"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "anthropictojoinnasdaq100effectivedec21coreweavetoexit"
+  },
+  {
+    "id": "7d1f3b7be22ae3f1",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Which UK city leaves you with the most money after rent?",
+    "summary": "",
+    "url": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+    "canonicalUrl": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+    "publishedAt": "2026-12-12T12:44:34.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 18,
+      "comments": 20
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "whichukcityleavesyouwiththemostmoneyafterrent"
+  },
+  {
+    "id": "a77aa985dc2ec3f7",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Why Vegas casinos are betting on 3:2 blackjack again",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4681828-why-vegas-casinos-are-betting-on-32-blackjack-again?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4681828-why-vegas-casinos-are-betting-on-32-blackjack-again?feed_item_type=news",
+    "publishedAt": "2026-12-12T12:30:05.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "mgm",
+      "czr",
+      "wynn",
+      "rrr",
+      "byd",
+      "fll"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "whyvegascasinosarebettingon32blackjackagain"
+  },
+  {
+    "id": "5d8ab6a813c64f31",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "AI新时代 共建新生态，2026昇腾开源软件大会在京成功举办",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504237",
+    "canonicalUrl": "https://www.oschina.net/news/504237",
+    "publishedAt": "2026-12-12T12:19:37.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "ai新时代共建新生态2026昇腾开源软件大会在京成功举办"
+  },
+  {
+    "id": "d9e79b1f4326308d",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2",
+    "publishedAt": "2026-12-12T12:00:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "面向持续变化的长期工作数字员工agent的架构设计与落地实践aicon北京"
+  },
+  {
+    "id": "e52fc191d528d613",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "What the Old Internet Was and Why It Was Better",
+    "summary": "",
+    "url": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+    "canonicalUrl": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+    "publishedAt": "2026-12-12T11:29:24.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 39,
+      "comments": 27
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "whattheoldinternetwasandwhyitwasbetter"
+  },
+  {
+    "id": "c58aec0809677b8a",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C",
+    "publishedAt": "2026-12-12T11:00:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "我看着没问题评判ai输出需要你自身具备知识基础"
+  },
+  {
+    "id": "f4a7d212c42088bd",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: Building a Peer to Peer \"Internet\"",
+    "summary": "",
+    "url": "https://github.com/plainprince/pwb",
+    "canonicalUrl": "https://github.com/plainprince/pwb",
+    "publishedAt": "2026-12-12T10:35:10.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 60,
+      "comments": 29
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnbuildingapeertopeerinternet"
+  },
+  {
+    "id": "3cd07f63bca35627",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+    "summary": "",
+    "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+    "canonicalUrl": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+    "publishedAt": "2026-12-12T10:14:16.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 127,
+      "comments": 76
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "applestoreemployeessigncustomersupforautorenewingtrialwithoutconsent"
+  },
+  {
+    "id": "570dcd8064001d9b",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑",
+    "summary": "谁是具身智能中的“藤真”？",
+    "url": "https://www.tmtpost.com/8238148.html",
+    "canonicalUrl": "https://www.tmtpost.com/8238148.html",
+    "publishedAt": "2026-12-12T10:07:22.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "左手数据右手整机鹿明机器人数亿融资后的身份焦虑"
+  },
+  {
+    "id": "760687d6f6b80129",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "固态变压器赛道持续躁动，中科海奥最新拿下IGBT均压专利，SST的竞争到底在争什么？",
+    "summary": "中科海奥最新拿下IGBT均压专利。",
+    "url": "https://www.tmtpost.com/8238170.html",
+    "canonicalUrl": "https://www.tmtpost.com/8238170.html",
+    "publishedAt": "2026-12-12T10:06:59.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "固态变压器赛道持续躁动中科海奥最新拿下igbt均压专利sst的竞争到底在争什么"
+  },
+  {
+    "id": "a6709fd9b20b4970",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁",
+    "summary": "量子计算机还没来，AI先动手了。",
+    "url": "https://www.tmtpost.com/8238236.html",
+    "canonicalUrl": "https://www.tmtpost.com/8238236.html",
+    "publishedAt": "2026-12-12T10:06:56.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "全景复盘12月密码惊魂周从币圈大爆仓到全球基建换锁"
+  },
+  {
+    "id": "41a2d8b60d398db0",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY",
+    "publishedAt": "2026-12-12T10:00:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "面向企业agent规模化生产的沙箱运行时部署状态与成本治理实践aicon北京"
+  },
+  {
+    "id": "57ce106c035fc3ed",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "LinkedIn 如何为现代 iOS UI 架构构建了一个视图无关的分析系统",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/acuMLVWBhzNGc3Qj8k6Q?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/acuMLVWBhzNGc3Qj8k6Q",
+    "publishedAt": "2026-12-12T10:00:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "linkedin如何为现代iosui架构构建了一个视图无关的分析系统"
+  },
+  {
+    "id": "e4872fd77737badd",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "腾讯系MAU大跌7000万，但字节更想要能赚钱的音乐平台",
+    "summary": "字节接流量，腾讯挖存量。",
+    "url": "https://www.tmtpost.com/8237989.html",
+    "canonicalUrl": "https://www.tmtpost.com/8237989.html",
+    "publishedAt": "2026-12-12T09:55:14.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "腾讯系mau大跌7000万但字节更想要能赚钱的音乐平台"
+  },
+  {
+    "id": "ce3e0e96fce1bd13",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "2026年，打工人给AI烧了多少钱？",
+    "summary": "AI付费正在从个人消费变成生产成本。",
+    "url": "https://www.tmtpost.com/8238085.html",
+    "canonicalUrl": "https://www.tmtpost.com/8238085.html",
+    "publishedAt": "2026-12-12T09:55:09.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "2026年打工人给ai烧了多少钱"
+  },
+  {
+    "id": "f5e8890e581b4893",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "想不起扔在哪的机械硬盘，还有大批人在狂买",
+    "summary": "消费设备转向固态盘，数据中心却仍在为备份、媒体素材和AI训练数据扩充大容量近线盘。",
+    "url": "https://www.tmtpost.com/8238141.html",
+    "canonicalUrl": "https://www.tmtpost.com/8238141.html",
+    "publishedAt": "2026-12-12T09:55:04.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "想不起扔在哪的机械硬盘还有大批人在狂买"
+  },
+  {
+    "id": "fa270d44be3d3e18",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "看看你的咪咪，想看谁就发给谁。",
+    "summary": "做了个小网站 看看你的咪咪，想看谁就发给谁。",
+    "url": "https://www.v2ex.com/t/1264131",
+    "canonicalUrl": "https://www.v2ex.com/t/1264131",
+    "publishedAt": "2026-12-12T09:08:14.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 34
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "看看你的咪咪想看谁就发给谁"
+  },
+  {
+    "id": "525a66f25aa52f13",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "GPT-6.3 Astra 这一波 直接真正拉开了与国模的差距",
+    "summary": "完全不在一个段位了。 尾灯马上就看不到了。 哎。",
+    "url": "https://www.v2ex.com/t/1264108",
+    "canonicalUrl": "https://www.v2ex.com/t/1264108",
+    "publishedAt": "2026-12-12T06:31:16.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 36
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "gpt63astra这一波直接真正拉开了与国模的差距"
+  },
+  {
+    "id": "d0a3127d99850b59",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "summary": "",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "canonicalUrl": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
+    "publishedAt": "2026-12-12T06:09:21.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 366,
+      "comments": 112
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "searchsmugglingairigsitsresearchtoproveitspoint"
+  },
+  {
+    "id": "99ead4c86543600e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "何去，何从",
+    "summary": "1.谈恋爱时老婆说不想结婚，不想要孩子 2.谈了 3 年结婚了。",
+    "url": "https://www.v2ex.com/t/1264100",
+    "canonicalUrl": "https://www.v2ex.com/t/1264100",
+    "publishedAt": "2026-12-12T05:28:20.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 74
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "何去何从"
+  },
+  {
+    "id": "ec76eff4e4d09873",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Notes on the TRACE Act",
+    "summary": "",
+    "url": "https://neilmacintyre.com/posts/trace-act/",
+    "canonicalUrl": "https://neilmacintyre.com/posts/trace-act",
+    "publishedAt": "2026-12-12T05:16:54.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 198,
+      "comments": 68
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "notesonthetraceact"
+  },
+  {
+    "id": "d622e156796679c0",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "没有人觉得“数字游民”这个概念本身很骗局吗",
+    "summary": "我感觉“数字游民”这个概念很骗局啊 首先你要做“数字游民”他对你的限定就已经很死了，你基本只能做一些线上的能够 wfh 的工作，我感觉就算是做软件开发这样的工作…",
+    "url": "https://www.v2ex.com/t/1264097",
+    "canonicalUrl": "https://www.v2ex.com/t/1264097",
+    "publishedAt": "2026-12-12T05:08:23.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "数字游民"
+    ],
+    "signals": {
+      "replies": 30
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "没有人觉得数字游民这个概念本身很骗局吗"
+  },
+  {
+    "id": "0f7652d193f86937",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "从我被喝茶 到闲鱼正式不允许境外 AI 服务 还不到一周",
+    "summary": "前几天我被查水表的时候，是因为触发了苹果境外 id 的关键词，让我把苹果 id 相关的链接都删了。",
+    "url": "https://www.v2ex.com/t/1264095",
+    "canonicalUrl": "https://www.v2ex.com/t/1264095",
+    "publishedAt": "2026-12-12T04:52:36.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 25
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "从我被喝茶到闲鱼正式不允许境外ai服务还不到一周"
+  },
+  {
+    "id": "74bb7bcc0b72e37b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "How Diplomats See the World",
+    "summary": "",
+    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "canonicalUrl": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+    "publishedAt": "2026-12-12T01:09:04.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 399,
+      "comments": 89
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "howdiplomatsseetheworld"
+  },
+  {
+    "id": "964b7d9beb94e5b1",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "瘫坐！6.3 很好用！",
+    "summary": "用了会感觉出来的 沟通更自然，更容易理解用户意图 写代码不容易干到一半就停 前端视觉设计改善明显 额度非常耐等",
+    "url": "https://www.v2ex.com/t/1264049",
+    "canonicalUrl": "https://www.v2ex.com/t/1264049",
+    "publishedAt": "2026-12-12T00:44:40.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 57
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "瘫坐63很好用"
+  },
+  {
+    "id": "3562c4ce9c137f76",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Introducing GPT‑6.3 Astra",
+    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "canonicalUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "publishedAt": "2026-12-11T19:00:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "Product"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "introducinggpt63astra"
+  },
+  {
+    "id": "524c2e0ace7a9c70",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "为什么大家这么喜欢旁路由而不是二级路由",
+    "summary": "我一直很好奇，为什么大家这么喜欢旁路由，明明部署上它带来的问题并不少（非对称转发、IPv6 不受控等)。",
+    "url": "https://www.v2ex.com/t/1264032",
+    "canonicalUrl": "https://www.v2ex.com/t/1264032",
+    "publishedAt": "2026-12-11T17:20:20.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "路由器"
+    ],
+    "signals": {
+      "replies": 29
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "为什么大家这么喜欢旁路由而不是二级路由"
+  },
+  {
+    "id": "85e2dc4fa0e913e1",
+    "sourceId": "google-research",
+    "sourceName": "Google Research",
+    "channel": "ai",
+    "title": "10 years: From a landmark paper to one million AI eye screenings",
+    "summary": "Health & Bioscience",
+    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "canonicalUrl": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
+    "publishedAt": "2026-12-11T17:00:02.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "Health & Bioscience",
+      "Machine Intelligence"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 86,
+    "titleKey": "10yearsfromalandmarkpapertoonemillionaieyescreenings"
+  }
+]

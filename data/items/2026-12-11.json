@@ -34,6 +34,61 @@
     "titleKey": "业务都在自己搭agent技术团队该做什么一次quick共创实验"
   },
   {
+    "id": "e1790a6a4583defb",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Dario Amodei 想要杀死开放权重模型",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86148",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86148",
+    "publishedAt": "2026-12-11T15:23:29.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "darioamodei想要杀死开放权重模型"
+  },
+  {
+    "id": "edfe016895436fa0",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "我也做了一个爆火的网站",
+    "summary": "最近浏览 twitter，一个 two strangers 的网站火了是部署在 cloudflare 的，因为太火宕机了。",
+    "url": "https://www.v2ex.com/t/1264015",
+    "canonicalUrl": "https://www.v2ex.com/t/1264015",
+    "publishedAt": "2026-12-11T15:15:37.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 72
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "我也做了一个爆火的网站"
+  },
+  {
+    "id": "daba6d301da2943d",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "寒冷的天气有助于缓解忧郁症",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86147",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86147",
+    "publishedAt": "2026-12-11T15:10:28.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "寒冷的天气有助于缓解忧郁症"
+  },
+  {
     "id": "3858c30a8ae2b20d",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -167,6 +222,28 @@
     "titleKey": "abbottlaboratoriesraisesdividendby63to067"
   },
   {
+    "id": "c2e0e32834588f99",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+    "summary": "",
+    "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+    "canonicalUrl": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+    "publishedAt": "2026-12-11T14:46:17.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 33,
+      "comments": 3
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "phosphor3drendering3dinhtml5likeits1996"
+  },
+  {
     "id": "fafba885eb73cd8a",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -242,6 +319,23 @@
     "titleKey": "yourbossisbuyinglunchisitrudetoordera54lobstersalad"
   },
   {
+    "id": "b001fe580467afa3",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "NASA 火星轨道器燃料耗尽，结束 25 年的任务",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86146",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86146",
+    "publishedAt": "2026-12-11T14:31:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "nasa火星轨道器燃料耗尽结束25年的任务"
+  },
+  {
     "id": "80754db01be1fb8f",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -257,6 +351,27 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "hewantstoplaygolfmyhusbandbrokehispromisetoretirebytheoceandoigotobattleoverthis"
+  },
+  {
+    "id": "7eaee3bd846f0ef6",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+    "summary": "两款语音模型，一并放送",
+    "url": "https://www.qbitai.com/2026/12/516661.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516661.html",
+    "publishedAt": "2026-12-11T14:12:47.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "资讯",
+      "DeepMind",
+      "谷歌"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "谷歌新版alphafold模型发布但和deepmind还是各玩各玩的"
   },
   {
     "id": "dd6f55c005e2d184",
@@ -308,6 +423,30 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "iusedairmilestopurchaseflightsformypartnerandmeheinsiststhatsfreemoneywhosright"
+  },
+  {
+    "id": "f393cdd7364385bc",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
+    "summary": "SenseNova Realita",
+    "url": "https://www.qbitai.com/2026/12/516571.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516571.html",
+    "publishedAt": "2026-12-11T13:53:48.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "AI视频生成",
+      "SenseNova Realita",
+      "商汤科技",
+      "直播"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "刚刚国产ai视频模型实现24小时直播1分钟比离线生成1秒还便宜"
   },
   {
     "id": "5ef98672332043c0",
@@ -583,6 +722,29 @@
     "titleKey": "顺丰代收货款潜行1460天"
   },
   {
+    "id": "b947a2f07922955a",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
+    "summary": "“部分前沿研究能力超出预期”",
+    "url": "https://www.qbitai.com/2026/12/516558.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516558.html",
+    "publishedAt": "2026-12-11T10:59:39.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "MIM",
+      "MiniMax",
+      "前沿模型"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "minimax还有高手内部模型mim今起向科研机构分级开放"
+  },
+  {
     "id": "96586c0e1b125ef6",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -661,6 +823,47 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "openfaceapermanentarchiveforopensourceaimodels"
+  },
+  {
+    "id": "dedcf7200c3023cb",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
+    "summary": "网易有道CEO周枫在个人公众号发表《2026 年终观察：生产力 AI 的起点》",
+    "url": "https://www.qbitai.com/2026/12/516554.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516554.html",
+    "publishedAt": "2026-12-11T08:36:54.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "资讯",
+      "网易有道"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "网易有道ceo周枫2026年终观察生产力ai的起点"
+  },
+  {
+    "id": "6d28a46d96f6a073",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
+    "summary": "攻坚整机推理、端云协同与内生安全三道关",
+    "url": "https://www.qbitai.com/2026/12/516549.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516549.html",
+    "publishedAt": "2026-12-11T08:31:46.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "资讯",
+      "AIPC",
+      "无问芯穹"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "无问芯穹中标广东联通产互aipc项目以端云协同全栈技术加速端侧智能落地"
   },
   {
     "id": "fb2af3e9961bd5ba",
@@ -795,6 +998,31 @@
     "titleKey": "求助老公被裁后在家炒股一年"
   },
   {
+    "id": "7497adc76a9093d4",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
+    "summary": "Is TypeScript really a reliable tool that will protect us from all the evil in t…",
+    "url": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
+    "canonicalUrl": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
+    "publishedAt": "2026-12-11T07:08:23.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "typescript",
+      "javascript",
+      "webdev",
+      "beginners"
+    ],
+    "signals": {
+      "reactions": 109,
+      "comments": 65
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "typescriptisnotyourfriendtheillusionofsafety"
+  },
+  {
     "id": "26bd49a754b637fd",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -884,6 +1112,28 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "qdata主数据平台qdatamdm开源版v104发布新增文档直达入口升级任务日志与模型管理"
+  },
+  {
+    "id": "e349f5e9c01f3a30",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "刚刚，OpenAI被曝解散了数学团队",
+    "summary": "前脚还在冲击世纪猜想，后脚就传出「原地解散」，亏贼！",
+    "url": "https://www.qbitai.com/2026/12/516523.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516523.html",
+    "publishedAt": "2026-12-11T05:29:48.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "资讯",
+      "AI",
+      "OpenAI",
+      "数学"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "刚刚openai被曝解散了数学团队"
   },
   {
     "id": "e94ff4a508b3ceb1",
@@ -1028,6 +1278,25 @@
     "titleKey": "刚在x上看到一个话题你用的第一个代码编辑器是什么"
   },
   {
+    "id": "8a400526f2eccdec",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
+    "summary": "接入1.5万插件",
+    "url": "https://www.qbitai.com/2026/12/516515.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516515.html",
+    "publishedAt": "2026-12-11T02:50:22.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "刚刚claudeduet全量上线opus55原生自带云电脑还能指挥claudecode"
+  },
+  {
     "id": "8edcbda536f328ad",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -1066,6 +1335,26 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "下载开源模型要实名登记美国国会这个提案把社区点炸了"
+  },
+  {
+    "id": "175e1fa96216a729",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "超聚变亮相GITEX Global 2026：共建智能体时代，让智企走进全球企业现场",
+    "summary": "超聚变正携手区域伙伴、政府机构与企业，持续将本地化生产带到更贴近市场的区域",
+    "url": "https://www.qbitai.com/2026/12/516501.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516501.html",
+    "publishedAt": "2026-12-11T02:35:21.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "资讯",
+      "超聚变"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "超聚变亮相gitexglobal2026共建智能体时代让智企走进全球企业现场"
   },
   {
     "id": "4c21ad525f886cf8",
@@ -1187,6 +1476,23 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "orca很好但它太重了我做了轻量开源的原生appcove无webview套壳支持原生ios和android"
+  },
+  {
+    "id": "a66831d5e9ee3b2b",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with G…",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "canonicalUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "howmozillausedgpt6cybertofind146firefoxbugs"
   },
   {
     "id": "2c73bcf74c4d046e",
@@ -1393,8 +1699,8 @@
       "local-ai"
     ],
     "signals": {
-      "stars": 3743,
-      "forks": 368
+      "stars": 5522,
+      "forks": 559
     },
     "lang": "en",
     "weight": 90,

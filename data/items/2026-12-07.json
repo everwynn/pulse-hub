@@ -141,8 +141,8 @@
       "showdev"
     ],
     "signals": {
-      "reactions": 136,
-      "comments": 36
+      "reactions": 150,
+      "comments": 44
     },
     "lang": "en",
     "weight": 60,
@@ -898,8 +898,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 2021,
-      "forks": 247
+      "stars": 2620,
+      "forks": 323
     },
     "lang": "en",
     "weight": 90,
@@ -1597,8 +1597,8 @@
       "HLSL"
     ],
     "signals": {
-      "stars": 2671,
-      "forks": 223
+      "stars": 4787,
+      "forks": 470
     },
     "lang": "en",
     "weight": 90,
@@ -1676,6 +1676,31 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "mywealthybrotherandisplita6000billforourparentschristmasflightsandhotel5050isthatfair"
+  },
+  {
+    "id": "31b846254fda39ad",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
+    "summary": "Nobody wanted to ban it.",
+    "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+    "canonicalUrl": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
+    "publishedAt": "2026-12-06T18:28:42.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "ai",
+      "agents",
+      "civictech",
+      "discuss"
+    ],
+    "signals": {
+      "reactions": 107,
+      "comments": 83
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "shouldaiarguesmallclaimscases16aiagentswantedreceipts"
   },
   {
     "id": "0cff91fad21f170d",

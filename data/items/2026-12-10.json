@@ -245,6 +245,28 @@
     "titleKey": "playboyprices16mregistereddirectofferingwithinstitutionalinvestors"
   },
   {
+    "id": "5c5a654695eca6ae",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: I built a retro game console for my kids",
+    "summary": "",
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "canonicalUrl": "https://simedw.com/2026/12/10/skiva-retro-console",
+    "publishedAt": "2026-12-10T14:04:33.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 318,
+      "comments": 78
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnibuiltaretrogameconsoleformykids"
+  },
+  {
     "id": "f4a0490ca5618654",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -369,23 +391,6 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "iworkfulltimeim69havea4000amonthincomeand146000indebthowdoirecover"
-  },
-  {
-    "id": "0c946be84286e2fc",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
-    "summary": "“We have been under a rate lock with a major car-insurance company for a couple …",
-    "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-10T13:15:00.000Z",
-    "fetchedAt": "2026-12-10T14:26:07.261Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "imtiredofbeinggougedbuyingansuvcouldbreakmyratelockanddoublemy1700carinsurancewhatcanido"
   },
   {
     "id": "85113b77940a616f",
@@ -517,8 +522,8 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 44,
-      "comments": 7
+      "reactions": 49,
+      "comments": 13
     },
     "lang": "en",
     "weight": 60,
@@ -950,6 +955,31 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "spaceballsthenewone将于2027年4月上映"
+  },
+  {
+    "id": "3c553d94542bf3c6",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+    "summary": "Recently, I've seen a few posts about unit testing in the AI age, and I've also …",
+    "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+    "canonicalUrl": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+    "publishedAt": "2026-12-10T08:02:14.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "ai",
+      "testing",
+      "programming",
+      "discuss"
+    ],
+    "signals": {
+      "reactions": 104,
+      "comments": 103
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "moretestslessconfidenceunittestingintheaiage"
   },
   {
     "id": "fba695c22e055c6d",
@@ -1512,6 +1542,28 @@
     "titleKey": "broadcombeatsonearningsandissuesstrongguidanceasaichipsalessoar245"
   },
   {
+    "id": "17dda3b0457ccdf6",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Theorems That Scale",
+    "summary": "",
+    "url": "https://theorem.dev/blog/theorems-that-scale/",
+    "canonicalUrl": "https://theorem.dev/blog/theorems-that-scale",
+    "publishedAt": "2026-12-09T22:08:26.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 22,
+      "comments": 1
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "theoremsthatscale"
+  },
+  {
     "id": "69def62167ba1c9b",
     "sourceId": "github-trending",
     "sourceName": "GitHub 新晋热门",
@@ -1531,8 +1583,8 @@
       "quant-interview"
     ],
     "signals": {
-      "stars": 3250,
-      "forks": 740
+      "stars": 3611,
+      "forks": 812
     },
     "lang": "en",
     "weight": 90,
