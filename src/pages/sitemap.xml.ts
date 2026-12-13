@@ -14,6 +14,7 @@ export async function GET(context: APIContext) {
   const paths = [
     '',
     'daily',
+    'models',
     'sources',
     'about',
     'search',

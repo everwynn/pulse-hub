@@ -116,3 +116,30 @@ export interface EarningsCalendar {
   reason: string | null;
   events: EarningsEvent[];
 }
+
+/**
+ * 模型时间线条目。
+ * 只记录能从原始报道里核实的事实；参数量、上下文、价格现有信源没有，不收录。
+ */
+export interface ModelEntry {
+  id: string;
+  name: string;
+  org: string;
+  /** YYYY-MM-DD */
+  releasedAt: string;
+  openness: 'open-weights' | 'closed' | 'unknown';
+  modality: 'text' | 'image' | 'audio' | 'video' | 'agent' | 'embodied';
+  note: string;
+  url: string;
+  /** official=官方公告；media=媒体报道（官方链接缺失时如实标注，不冒充官方） */
+  sourceTier: 'official' | 'media';
+}
+
+export interface ModelFile {
+  /** 最近人工核实日期，YYYY-MM-DD */
+  checkedAt: string;
+  /** 收录窗口，YYYY-MM-DD */
+  windowFrom: string;
+  windowTo: string;
+  models: ModelEntry[];
+}

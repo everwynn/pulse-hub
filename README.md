@@ -35,7 +35,8 @@ pulse-hub/
 │  ├─ items/YYYY-MM-DD.json      按北京时间自然日归档的条目（滚动保留 90 天）
 │  ├─ index.json                 日期索引 + 每频道计数
 │  ├─ health.json                每源最近状态：ok/error/skipped、原因、最后成功时间
-│  └─ sources.json               源清单快照，供 /sources 页渲染
+│  ├─ sources.json               源清单快照，供 /sources 页渲染
+│  └─ models.json                模型时间线（人工维护，不参与每日抓取）
 ├─ scripts/
 │  ├─ sources.mjs                声明式源注册表（唯一需要改的文件）
 │  ├─ fetchers/{rss,hn,github,api}.mjs   每种通道一个 fetcher
@@ -43,12 +44,13 @@ pulse-hub/
 │  ├─ dedupe.mjs                 id → canonicalUrl → 频道内标题指纹 三层去重
 │  ├─ prune.mjs                  滚动清理保留期外的归档
 │  ├─ fetch.mjs                  编排：并发、单源超时、失败隔离、写盘、更新 health
-│  └─ lib/{http,files}.mjs       带重试的 fetch 封装、数据文件读写
+│  └─ lib/{http,files,models}.mjs 带重试的 fetch 封装、数据文件读写、模型数据校验
 ├─ src/
 │  ├─ lib/items.ts               构建期载入 data/*.json 并提供分组/排序/时间格式化
-│  ├─ pages/                     index / channel/[channel] / daily / sources / search / about / rss.xml / sitemap.xml / robots.txt
-│  └─ components/                ItemCard / ChannelNav / TagFilter / Header / Footer / ThemeToggle
-├─ tests/                        normalize / dedupe / rss 解析的离线单测
+│  ├─ lib/models.ts              模型时间线数据载入与分组
+│  ├─ pages/                     index / channel/[channel] / daily / models / sources / search / about / rss.xml / sitemap.xml / robots.txt
+│  └─ components/                ItemCard / ModelRow / ChannelNav / TagFilter / Header / Footer / ThemeToggle
+├─ tests/                        normalize / dedupe / rss / models 的离线单测
 ├─ docs/                         信息源探测记录、部署平台对比（本地保留，不随仓库提交）
 ├─ public/                       图标资源：favicon.svg + ICO/PNG 回退 + apple-touch-icon
 └─ astro.config.mjs              site + base（CI 下自动启用 /pulse-hub/）
@@ -105,6 +107,18 @@ node scripts/fetch.mjs --concurrency 2           # 降并发
 - 排序信号只用源站现成指标（HN points、GitHub stars），不自造热度分
 - 失败隔离：单源 15s 超时，单源异常全部收敛为 health 状态（`runSource` 内部 catch），失败只写 `health.json`，历史数据保留
 - 归档口径固定为 `Asia/Shanghai`
+
+模型时间线（`/models`）单独维护 `data/models.json`，不参与每日抓取：
+
+- 只收能从原文核实的新模型，字段：`id / name / org / releasedAt / openness / modality / note / url / sourceTier`
+- `openness` 只有 `open-weights | closed | unknown`，`modality` 只有 `text | image | audio | video | agent | embodied`
+- `sourceTier` 区分 `official`（官方公告）与 `media`（媒体报道），媒体条目如实标注，不冒充官方
+- 页面提供「按月份 / 按公司」两种分组：月份视图可按月切换，公司视图内按日期倒序且不再叠加月份筛选
+- 2026 年 1–9 月为人工回填：只收官方公告或媒体报道可核实的代表性发布，不追求覆盖每家公司全部小版本；10–11 月来自每日抓取后的逐条确认
+- 「当日日报」链接只在 `data/items` 有对应日期归档时渲染（`hasDaily`），回填的 1–9 月条目默认不显示
+- 参数量、上下文、价格多数信源没有，统一不收录也不编造
+- `checkedAt` 为最近人工核实日期，`windowFrom/windowTo` 记录收录窗口
+- 新条目插到数组顶部（按 `releasedAt` 倒序）；`npm test` 会校验倒序、id 唯一、日期合法与枚举边界
 
 ## 5. 信息源
 
@@ -244,4 +258,5 @@ node scripts/fetch.mjs --concurrency 2           # 降并发
 - **全站零框架运行时**：标签筛选、排序条、主题切换、移动菜单全部是 Astro 组件 + 内联脚本，
   `dist` 产物里没有任何 JS bundle，首屏 JS 只有几段内联脚本。服务端 HTML 完整保留，无脚本也能浏览全部内容。
 - **Pagefind 对中文不做词干还原**：`zh-cn` 下提示 "doesn't support stemming"，检索仍可用，但不会跨词根匹配。
+- **模型时间线靠人工确认，不做自动抽取**：42 天 AI 条目里“发布/开源/introducing”等关键词命中 49 条，人工核对后真正是模型发布的约 22 条（精确率 44%），其余是产品公告、合作、硬件与报告。自动生成会有一半噪音，因此 `data/models.json` 由人工按条目补录，`npm test` 只负责拦住格式与倒序错误。2026 年 1–9 月为人工回填，没有每日归档可做同样的关键词统计，覆盖率低于 10–11 月，页面已标注为“代表性发布”而非全集。
 - 首次上线时部分源可能失败（本机网络、区域限制），状态会显示在 `/sources`；连续失败先检查源地址是否变更。

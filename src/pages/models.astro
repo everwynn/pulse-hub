@@ -1,0 +1,236 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ModelRow from '../components/ModelRow.astro';
+import { groups, models, modelsFile, orgs } from '../lib/models';
+import { getDateEntries } from '../lib/items';
+import { href } from '../lib/url';
+
+const dailyDates = new Set(getDateEntries().map((entry) => entry.date));
+
+const months = groups.map((group) => ({ key: group.key, label: group.label }));
+const orgGroups = orgs.map(({ org, count }) => ({
+  org,
+  count,
+  models: models.filter((model) => model.org === org),
+}));
+
+const filterButton =
+  'shrink-0 rounded-full border border-gray-300 px-3 py-1 text-xs font-medium text-gray-600 transition-colors hover:border-accent hover:text-accent-dark aria-pressed:border-accent aria-pressed:bg-accent aria-pressed:text-white dark:border-slate-700 dark:text-slate-300 dark:hover:border-accent';
+---
+
+<BaseLayout
+  title="模型时间线"
+  description="按发布时间倒序整理的 AI 模型时间线，只收有原文出处的新模型，标注公司、开源状态与模态。"
+>
+  <section class="border-b border-gray-200 bg-white dark:border-slate-800 dark:bg-slate-900/30">
+    <div class="mx-auto max-w-6xl px-4 py-10 sm:px-6">
+      <nav class="text-xs text-gray-500 dark:text-slate-500">
+        <a href={href('/')} class="hover:text-accent">首页</a>
+        <span class="mx-2">/</span>
+        <span class="text-gray-700 dark:text-slate-300">模型时间线</span>
+      </nav>
+      <div class="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1">
+        <h1 class="text-2xl font-bold text-gray-900 dark:text-white md:text-3xl">AI 模型时间线</h1>
+        <span class="font-mono text-sm text-gray-500 dark:text-slate-500">
+          {models.length} 条 · {orgs.length} 家公司
+        </span>
+      </div>
+      <p class="mt-3 max-w-2xl text-sm leading-relaxed text-gray-600 dark:text-slate-400">
+        只收有原文出处的新模型：官方公告标「官方原文」，媒体转述标「媒体报道」，不替它们编造发布日期。
+        参数量、上下文与价格多数信源没有，统一不收录。
+        2026 年 1–9 月为人工回填，只收可核实的代表性发布；「当日日报」仅在有归档的日期显示。
+      </p>
+      {
+        modelsFile.checkedAt && (
+          <p class="mt-2 text-xs text-gray-500 dark:text-slate-500">
+            最近核实：<time datetime={modelsFile.checkedAt}>{modelsFile.checkedAt}</time>
+            {modelsFile.windowFrom && modelsFile.windowTo && (
+              <>
+                {' '}
+                · 收录窗口：{modelsFile.windowFrom} 至 {modelsFile.windowTo}
+              </>
+            )}
+          </p>
+        )
+      }
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-4 pt-6 sm:px-6">
+    <div class="flex flex-wrap items-center gap-2" role="group" aria-label="切换分组方式">
+      <button type="button" data-view="month" aria-pressed="true" class={filterButton}>
+        按月份
+      </button>
+      <button type="button" data-view="org" aria-pressed="false" class={filterButton}>
+        按公司
+      </button>
+      <span class="mx-1 hidden h-4 w-px bg-gray-200 dark:bg-slate-700 sm:inline-block"></span>
+      <div id="month-chips" class="w-full min-w-0 sm:w-auto">
+        <div class="flex flex-nowrap items-center gap-2 overflow-x-auto pb-1 sm:flex-wrap sm:overflow-visible">
+          <button type="button" data-month-filter="all" aria-pressed="true" class={filterButton}>
+            全部月份
+          </button>
+          {
+            months.map((item) => (
+              <button
+                type="button"
+                data-month-filter={item.key}
+                aria-pressed="false"
+                class={filterButton}
+              >
+                {item.label}
+              </button>
+            ))
+          }
+        </div>
+      </div>
+    </div>
+    <div class="mt-3 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+      <div class="flex flex-wrap items-center gap-2" role="group" aria-label="按开源状态筛选">
+        <button type="button" data-filter="openness" data-value="all" aria-pressed="true" class={filterButton}>
+          全部
+        </button>
+        <button type="button" data-filter="openness" data-value="open-weights" aria-pressed="false" class={filterButton}>
+          开源
+        </button>
+        <button type="button" data-filter="openness" data-value="closed" aria-pressed="false" class={filterButton}>
+          闭源
+        </button>
+      </div>
+      <div id="org-filter-wrap">
+        <label class="flex items-center gap-2 text-xs text-gray-500 dark:text-slate-500">
+          公司
+          <select
+            id="org-filter"
+            class="rounded-lg border border-gray-300 bg-white px-2 py-1 text-xs text-gray-700 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-300"
+          >
+            <option value="">全部</option>
+            {orgs.map(({ org, count }) => <option value={org}>{org}（{count}）</option>)}
+          </select>
+        </label>
+      </div>
+    </div>
+    <p class="mt-2 text-xs text-gray-500 dark:text-slate-500">
+      当前显示 <span id="model-count" class="font-mono">{models.length}</span> 条
+    </p>
+  </section>
+
+  <section class="mx-auto max-w-6xl px-4 pb-16 pt-4 sm:px-6" data-pagefind-body>
+    <div id="view-month">
+      {
+        groups.map((group) => (
+          <section class="mt-6 first:mt-0" data-group="month">
+            <h2 class="flex items-center gap-3 text-sm font-semibold text-gray-500 dark:text-slate-400">
+              <span>{group.label}</span>
+              <span class="h-px flex-1 bg-gray-200 dark:bg-slate-800" />
+              <span class="font-mono text-xs">{group.models.length}</span>
+            </h2>
+            <ul class="mt-1 divide-y divide-gray-100 dark:divide-slate-800">
+              {group.models.map((model) => <ModelRow model={model} hasDaily={dailyDates.has(model.releasedAt)} />)}
+            </ul>
+          </section>
+        ))
+      }
+    </div>
+    <div id="view-org" hidden>
+      {
+        orgGroups.map((group) => (
+          <section class="mt-6 first:mt-0" data-group="org">
+            <h2 class="flex items-center gap-3 text-sm font-semibold text-gray-500 dark:text-slate-400">
+              <span>{group.org}</span>
+              <span class="h-px flex-1 bg-gray-200 dark:bg-slate-800" />
+              <span class="font-mono text-xs">{group.count}</span>
+            </h2>
+            <ul class="mt-1 divide-y divide-gray-100 dark:divide-slate-800">
+              {group.models.map((model) => <ModelRow model={model} hasDaily={dailyDates.has(model.releasedAt)} />)}
+            </ul>
+          </section>
+        ))
+      }
+    </div>
+    <p
+      id="model-empty"
+      class="py-10 text-center text-sm text-gray-500 dark:text-slate-500"
+      hidden={models.length > 0}
+    >
+      没有符合筛选的模型。
+    </p>
+  </section>
+
+  <script>
+    const rows = Array.from(document.querySelectorAll<HTMLElement>('[data-model]'));
+    const groups = Array.from(document.querySelectorAll<HTMLElement>('[data-group]'));
+    const viewButtons = Array.from(document.querySelectorAll<HTMLButtonElement>('[data-view]'));
+    const monthButtons = Array.from(
+      document.querySelectorAll<HTMLButtonElement>('[data-month-filter]'),
+    );
+    const opennessButtons = Array.from(
+      document.querySelectorAll<HTMLButtonElement>('[data-filter="openness"]'),
+    );
+    const monthChips = document.getElementById('month-chips');
+    const orgWrap = document.getElementById('org-filter-wrap');
+    const monthView = document.getElementById('view-month');
+    const orgView = document.getElementById('view-org');
+    const orgSelect = document.getElementById('org-filter') as HTMLSelectElement | null;
+    const countEl = document.getElementById('model-count');
+    const emptyEl = document.getElementById('model-empty');
+    let view = 'month';
+    let openness = 'all';
+    let month = 'all';
+
+    function press(buttons: HTMLButtonElement[], active: HTMLButtonElement) {
+      for (const button of buttons) button.setAttribute('aria-pressed', String(button === active));
+    }
+
+    function apply() {
+      const org = orgSelect?.value ?? '';
+      let visible = 0;
+      for (const row of rows) {
+        const ok =
+          (openness === 'all' || row.dataset.openness === openness) &&
+          (!org || row.dataset.org === org) &&
+          // 按公司分组时不再叠月份筛选，否则会变成“某公司在某月”的窄视图
+          (view === 'org' || month === 'all' || row.dataset.month === month);
+        row.hidden = !ok;
+        // 月份视图与公司视图各渲染一份，计数只看当前视图，避免翻倍
+        const inView =
+          view === 'org' ? row.closest('#view-org') : row.closest('#view-month');
+        if (ok && inView) visible += 1;
+      }
+      // 分组内一条都不剩时连标题一起隐藏，避免留下空分组
+      for (const group of groups) {
+        group.hidden = !group.querySelector('[data-model]:not([hidden])');
+      }
+      if (monthView) monthView.hidden = view !== 'month';
+      if (orgView) orgView.hidden = view !== 'org';
+      if (monthChips) monthChips.hidden = view !== 'month';
+      if (orgWrap) orgWrap.hidden = view !== 'month';
+      if (countEl) countEl.textContent = String(visible);
+      if (emptyEl) emptyEl.hidden = visible > 0;
+    }
+
+    for (const button of viewButtons) {
+      button.addEventListener('click', () => {
+        view = button.dataset.view ?? 'month';
+        press(viewButtons, button);
+        apply();
+      });
+    }
+    for (const button of monthButtons) {
+      button.addEventListener('click', () => {
+        month = button.dataset.monthFilter ?? 'all';
+        press(monthButtons, button);
+        apply();
+      });
+    }
+    for (const button of opennessButtons) {
+      button.addEventListener('click', () => {
+        openness = button.dataset.value ?? 'all';
+        press(opennessButtons, button);
+        apply();
+      });
+    }
+    orgSelect?.addEventListener('change', apply);
+    apply();
+  </script>
+</BaseLayout>
