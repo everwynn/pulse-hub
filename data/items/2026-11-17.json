@@ -43,6 +43,31 @@
     "titleKey": "nsainternalnetworkdown"
   },
   {
+    "id": "77f733df7b5ee3e3",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "AI agents open 17 million pull requests a month. I built a gate that rejects the ones that lie.",
+    "summary": "AI agents now open pull requests on their own.",
+    "url": "https://dev.to/aws-builders/ai-agents-open-17-million-pull-requests-a-month-i-built-a-gate-that-rejects-the-ones-that-lie-46n7",
+    "canonicalUrl": "https://dev.to/aws-builders/ai-agents-open-17-million-pull-requests-a-month-i-built-a-gate-that-rejects-the-ones-that-lie-46n7",
+    "publishedAt": "2026-11-17T15:45:44.000Z",
+    "fetchedAt": "2026-11-23T20:11:47.640Z",
+    "tags": [
+      "ai",
+      "aws",
+      "devops",
+      "discuss"
+    ],
+    "signals": {
+      "reactions": 87,
+      "comments": 69
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "aiagentsopen17millionpullrequestsamonthibuiltagatethatrejectstheonesthatlie"
+  },
+  {
     "id": "c76fcfb8037965a5",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -220,6 +245,28 @@
     "titleKey": "whatisthebestharnessforeachmodel"
   },
   {
+    "id": "236e21c4185911ee",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "Lemxy/WinRust",
+    "summary": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task mana…",
+    "url": "https://github.com/Lemxy/WinRust",
+    "canonicalUrl": "https://github.com/Lemxy/WinRust",
+    "publishedAt": "2026-11-17T14:27:06.000Z",
+    "fetchedAt": "2026-11-23T07:32:29.352Z",
+    "tags": [
+      "Rust"
+    ],
+    "signals": {
+      "stars": 1352,
+      "forks": 79
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "lemxywinrust"
+  },
+  {
     "id": "48cf2626e5b2719e",
     "sourceId": "devto",
     "sourceName": "DEV Community",
@@ -237,7 +284,7 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 87,
+      "reactions": 99,
       "comments": 28
     },
     "lang": "en",
@@ -460,7 +507,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "gylive/google-ultra",
-    "summary": "Python · ★ 2573",
+    "summary": "Python · ★ 2673",
     "url": "https://github.com/gylive/google-ultra",
     "canonicalUrl": "https://github.com/gylive/google-ultra",
     "publishedAt": "2026-11-17T10:21:54.000Z",
@@ -469,8 +516,8 @@
       "Python"
     ],
     "signals": {
-      "stars": 2573,
-      "forks": 73
+      "stars": 2673,
+      "forks": 90
     },
     "lang": "en",
     "weight": 90,
@@ -1930,8 +1977,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 5687,
-      "forks": 477
+      "stars": 6056,
+      "forks": 509
     },
     "lang": "en",
     "weight": 90,
@@ -1979,8 +2026,8 @@
       "llm"
     ],
     "signals": {
-      "stars": 1435,
-      "forks": 130
+      "stars": 1892,
+      "forks": 177
     },
     "lang": "en",
     "weight": 90,
@@ -2323,23 +2370,6 @@
     "lang": "zh",
     "weight": 74,
     "titleKey": "黑石新近上市的数据中心收购平台收购了两家与亚马逊云服务aws共同持有的合资企业的多数股权交易估值约50亿美元bl"
-  },
-  {
-    "id": "9397bd218b7534e3",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "What’s the most tax-efficient way to donate to charity?",
-    "summary": "How to make your donations beneficial for both you and the recipient",
-    "url": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/whats-the-most-tax-efficient-way-to-donate-to-charity-3f5864bb?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-16T17:55:00.000Z",
-    "fetchedAt": "2026-11-14T15:02:15.630Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "whatsthemosttaxefficientwaytodonatetocharity"
   },
   {
     "id": "ccf8d92b3fd1a8d0",

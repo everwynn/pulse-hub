@@ -1,0 +1,2066 @@
+[
+  {
+    "id": "2e61ca3a553c005c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "summary": "",
+    "url": "https://mistral.ai/products/vibe/",
+    "canonicalUrl": "https://mistral.ai/products/vibe",
+    "publishedAt": "2026-12-05T15:38:36.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 29,
+      "comments": 3
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "mistralvibethecodingagentforchonkycodebases"
+  },
+  {
+    "id": "5e1c4d7ac3cf534b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Pond – A Linux Operating System",
+    "summary": "",
+    "url": "https://www.butterfly.so/pond",
+    "canonicalUrl": "https://www.butterfly.so/pond",
+    "publishedAt": "2026-12-05T15:08:20.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 38,
+      "comments": 19
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "pondalinuxoperatingsystem"
+  },
+  {
+    "id": "5e8b7b53e4ef53ae",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Notable analyst calls this week: P&G, Micron and Moderna among top picks",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679704-notable-analyst-calls-this-week-p-and-g-micron-and-moderna-among-top-picks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679704-notable-analyst-calls-this-week-p-and-g-micron-and-moderna-among-top-picks?feed_item_type=news",
+    "publishedAt": "2026-12-05T15:05:23.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "amgn",
+      "gild",
+      "tgt",
+      "mrna",
+      "pg",
+      "mu"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "notableanalystcallsthisweekpgmicronandmodernaamongtoppicks"
+  },
+  {
+    "id": "d61f6a447466b388",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
+    "summary": "",
+    "url": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+    "canonicalUrl": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
+    "publishedAt": "2026-12-05T14:34:08.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 69,
+      "comments": 11
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "exercisemayincreasemusclesizeprimarilybyreducingproteinbreakdown"
+  },
+  {
+    "id": "02ad3ac9d87e4de6",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+    "summary": "",
+    "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "canonicalUrl": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+    "publishedAt": "2026-12-05T14:23:49.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 15,
+      "comments": 0
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "aidrivenscameconomypersuasionknowledgeconsumervulnerabilityempowerment"
+  },
+  {
+    "id": "e450647393e3f6b8",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
+    "summary": "",
+    "url": "https://rlvrbook.com/",
+    "canonicalUrl": "https://rlvrbook.com/",
+    "publishedAt": "2026-12-05T14:18:04.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 21,
+      "comments": 1
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "reinforcementlearningfromverifiablerewardsebook"
+  },
+  {
+    "id": "e7919f76ae7d4500",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "Covex-Code/covex-neuron",
+    "summary": "Performance-engineered production LLM inference engine and NKI kernel stack for …",
+    "url": "https://github.com/Covex-Code/covex-neuron",
+    "canonicalUrl": "https://github.com/Covex-Code/covex-neuron",
+    "publishedAt": "2026-12-05T14:06:06.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "Python",
+      "aws-trainium",
+      "llm-inference",
+      "mixture-of-experts",
+      "neuron-sdk",
+      "nki"
+    ],
+    "signals": {
+      "stars": 3217,
+      "forks": 1634
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "covexcodecovexneuron"
+  },
+  {
+    "id": "5a311aa7faad3f57",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "比特币币值跌至 4.1 万美元左右",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86088",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86088",
+    "publishedAt": "2026-12-05T14:02:35.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "比特币币值跌至41万美元左右"
+  },
+  {
+    "id": "b74583e75ebbb79a",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
+    "summary": "",
+    "url": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
+    "canonicalUrl": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe",
+    "publishedAt": "2026-12-05T14:00:02.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 27,
+      "comments": 9
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "areyourhardwarekeysstillsafesteelmanningthensapanic"
+  },
+  {
+    "id": "f42a6c9676923e72",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Tired of AI whiplash? Buy these 4 ‘chokepoint’ stocks instead, according to one fund manager.",
+    "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one mo…",
+    "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T13:31:00.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "tiredofaiwhiplashbuythese4chokepointstocksinsteadaccordingtoonefundmanager"
+  },
+  {
+    "id": "0514f0fc59a31854",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "天问二号完成首次小行星采样",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86087",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86087",
+    "publishedAt": "2026-12-05T13:30:48.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "天问二号完成首次小行星采样"
+  },
+  {
+    "id": "b1fe1fb56662de64",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years",
+    "summary": "",
+    "url": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/",
+    "canonicalUrl": "https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years",
+    "publishedAt": "2026-12-05T13:28:06.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 59,
+      "comments": 27
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "wikipediapageviewsinrstatisticsarticleslost50ofreadersin4years"
+  },
+  {
+    "id": "27339fef5e21c5d4",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+    "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and d…",
+    "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T13:24:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "hereswhatliesaheadforberkshirehathawayafterthepassingofwarrenbuffettlegendaryinvestorandmarketwatchfan"
+  },
+  {
+    "id": "40ae92d3e55a9b49",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Social Security’s full retirement age is now 67 for everyone — and it may need to change again",
+    "summary": "The trust funds that support Social Security are expected to run out of money wi…",
+    "url": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/social-securitys-full-retirement-age-is-now-67-for-everyone-and-it-may-need-to-change-again-0c39a605?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T13:16:00.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "socialsecuritysfullretirementageisnow67foreveryoneanditmayneedtochangeagain"
+  },
+  {
+    "id": "892618605dff6d5d",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Housing costs aren’t just a Gen Z problem — their parents also pay a price when young adults buy homes",
+    "summary": "Unexpected home expenses, and their impact on both homebuyers and their parents,…",
+    "url": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T13:16:00.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "housingcostsarentjustagenzproblemtheirparentsalsopayapricewhenyoungadultsbuyhomes"
+  },
+  {
+    "id": "eb39b61081f2eadc",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "加州居民有权要求与大公司的真人客服对话",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86086",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86086",
+    "publishedAt": "2026-12-05T13:13:29.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "加州居民有权要求与大公司的真人客服对话"
+  },
+  {
+    "id": "ac3a5dfafc7c760c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenAI mcpfs: MCP Filesystem Tools",
+    "summary": "",
+    "url": "https://github.com/openai/mcpfs",
+    "canonicalUrl": "https://github.com/openai/mcpfs",
+    "publishedAt": "2026-12-05T13:06:08.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 53,
+      "comments": 25
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openaimcpfsmcpfilesystemtools"
+  },
+  {
+    "id": "14f0edac558a059e",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "椭圆曲线加密标准 ECC P-256 确认存在弱点",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86085",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86085",
+    "publishedAt": "2026-12-05T12:52:41.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "椭圆曲线加密标准eccp256确认存在弱点"
+  },
+  {
+    "id": "777d760a41bf74fa",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "claude pro 被封过程记录，帮排坑",
+    "summary": "估计有很多人要进来吐槽说 claude 🐢 送钱之类的，先叠甲澄清 我有如下订阅 - gpt 200 美元订阅 x2 - gemini 200 美元订阅 x1 …",
+    "url": "https://www.v2ex.com/t/1262442",
+    "canonicalUrl": "https://www.v2ex.com/t/1262442",
+    "publishedAt": "2026-12-05T12:52:28.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 23
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "claudepro被封过程记录帮排坑"
+  },
+  {
+    "id": "7704be3edb748cb1",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "summary": "",
+    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "canonicalUrl": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "publishedAt": "2026-12-05T12:51:07.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 254,
+      "comments": 119
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "opensshswitchdefaultkeytypegeneratedtoecdsanistp384"
+  },
+  {
+    "id": "96b09d89ba008418",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
+    "summary": "",
+    "url": "https://github.com/microtun/microtun-boot",
+    "canonicalUrl": "https://github.com/microtun/microtun-boot",
+    "publishedAt": "2026-12-05T12:50:49.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 41,
+      "comments": 13
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnpostquantumsecurebootfortheesp32andpico2"
+  },
+  {
+    "id": "41290f5feb63c745",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenEMR Electronic Health Record Platform Under Siege",
+    "summary": "",
+    "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+    "canonicalUrl": "https://www.vulncheck.com/blog/openemr-under-siege",
+    "publishedAt": "2026-12-05T12:37:21.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 71,
+      "comments": 11
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openemrelectronichealthrecordplatformundersiege"
+  },
+  {
+    "id": "0562a2f0c0021a88",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Meta 允许美国青少年退出 Instagram 算法推荐信息流",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86084",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86084",
+    "publishedAt": "2026-12-05T11:21:36.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "meta允许美国青少年退出instagram算法推荐信息流"
+  },
+  {
+    "id": "b0a0aa23c6080314",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "larpcity/larp",
+    "summary": "LarpCity main repository.",
+    "url": "https://github.com/larpcity/larp",
+    "canonicalUrl": "https://github.com/larpcity/larp",
+    "publishedAt": "2026-12-05T11:09:19.000Z",
+    "fetchedAt": "2026-12-07T08:01:44.411Z",
+    "tags": [
+      "HLSL"
+    ],
+    "signals": {
+      "stars": 15938,
+      "forks": 2523
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "larpcitylarp"
+  },
+  {
+    "id": "e0275d377d0d8eb5",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "gamingwithhomie/larp",
+    "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility l…",
+    "url": "https://github.com/gamingwithhomie/larp",
+    "canonicalUrl": "https://github.com/gamingwithhomie/larp",
+    "publishedAt": "2026-12-05T11:09:19.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "HLSL"
+    ],
+    "signals": {
+      "stars": 4657,
+      "forks": 846
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "gamingwithhomielarp"
+  },
+  {
+    "id": "69225c4130313294",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq",
+    "publishedAt": "2026-12-05T11:09:13.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "再吹安全就不礼貌了连rust都没兜住大厂抢卖ai修复生意"
+  },
+  {
+    "id": "24d58dffc66ae856",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN",
+    "publishedAt": "2026-12-05T11:00:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "连评判ai的ai都不可靠如何将天生不确定的大模型装进金融级生产系统"
+  },
+  {
+    "id": "44ff953198a61d42",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "50万人一夜爆仓！比特币跌破4.3万美元",
+    "summary": "AI砸出来的坑，谁来填?",
+    "url": "https://www.tmtpost.com/8230137.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230137.html",
+    "publishedAt": "2026-12-05T10:55:48.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "50万人一夜爆仓比特币跌破43万美元"
+  },
+  {
+    "id": "74e19ebec072d3ff",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
+    "summary": "从 Google Pay 被薅到 2026 年春节 AI 红包，补贴拉来的新用户里，有多少本来就会来？",
+    "url": "https://www.tmtpost.com/8230048.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230048.html",
+    "publishedAt": "2026-12-05T10:44:38.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "从硅谷到春晚拉新补贴到底有多少钱白花了"
+  },
+  {
+    "id": "ddfcfebcb54dd8b7",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Your Attention Costs $100k",
+    "summary": "",
+    "url": "https://tornikeo.com/your-attention-costs-100k/",
+    "canonicalUrl": "https://tornikeo.com/your-attention-costs-100k",
+    "publishedAt": "2026-12-05T10:41:53.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 782,
+      "comments": 361
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "yourattentioncosts100k"
+  },
+  {
+    "id": "f9209ec745ad7703",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "具身智能“数据”生意：百亿资本押注，商业化待解",
+    "summary": "人形机器人整机尚未跑通商业化，460亿元融资已涌入数据赛道，跨本体复用、标准化与闭环能力，持续考验商业可持续性",
+    "url": "https://www.tmtpost.com/8229966.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229966.html",
+    "publishedAt": "2026-12-05T10:39:16.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "具身智能数据生意百亿资本押注商业化待解"
+  },
+  {
+    "id": "abc1a0abaf731466",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "超过去年全年！250亿元特高压设备招标，谁能接住电网投资的大单？",
+    "summary": "电网又要花一笔大钱了。",
+    "url": "https://www.tmtpost.com/8230083.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230083.html",
+    "publishedAt": "2026-12-05T10:38:37.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "超过去年全年250亿元特高压设备招标谁能接住电网投资的大单"
+  },
+  {
+    "id": "5f675b3eddda70a1",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "花上万元找“求职教练”，我被坑惨了",
+    "summary": "求职路上的另一笔学费。",
+    "url": "https://www.tmtpost.com/8230129.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230129.html",
+    "publishedAt": "2026-12-05T10:38:34.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "花上万元找求职教练我被坑惨了"
+  },
+  {
+    "id": "755dc5e7cf7ba8fa",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "口红效应过时了？《经济学人》认为，SPA效应正在兴起",
+    "summary": "SPA效应正在兴起",
+    "url": "https://www.tmtpost.com/8229942.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229942.html",
+    "publishedAt": "2026-12-05T10:38:33.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "口红效应过时了经济学人认为spa效应正在兴起"
+  },
+  {
+    "id": "601c2831b9889063",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "便宜没好货！慎用.xyz 域名",
+    "summary": "6 位数字的.xyz 域名，用了几年了，不停的写博客，google 和 bing 基本不收录。",
+    "url": "https://www.v2ex.com/t/1262423",
+    "canonicalUrl": "https://www.v2ex.com/t/1262423",
+    "publishedAt": "2026-12-05T10:05:09.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 25
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "便宜没好货慎用xyz域名"
+  },
+  {
+    "id": "cc3855912ff5ca8a",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm",
+    "publishedAt": "2026-12-05T10:00:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "电商广告模型的生成式演进与后训练实践aicon北京"
+  },
+  {
+    "id": "4528a89ae6bd42ba",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh",
+    "publishedAt": "2026-12-05T10:00:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "claudecode新增实验性代码模式使用javascript编排工具调用"
+  },
+  {
+    "id": "71312882b25a7985",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "DeepSeek爆改成循环Transformer！4张GPU就能循环8轮",
+    "summary": "循环放进编码器，真的更有用吗？",
+    "url": "https://www.qbitai.com/2026/12/515552.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515552.html",
+    "publishedAt": "2026-12-05T09:22:59.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯",
+      "Deepseek"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "deepseek爆改成循环transformer4张gpu就能循环8轮"
+  },
+  {
+    "id": "7a635ec7d7ef4d1a",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+    "summary": "Anthropic公开历代Claude训练底牌",
+    "url": "https://www.qbitai.com/2026/12/515539.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515539.html",
+    "publishedAt": "2026-12-05T09:19:34.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯",
+      "Claude"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "claude预训练loss曲线公开烧掉的算力远低预期"
+  },
+  {
+    "id": "1746255571dc578a",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "上世纪国产Agent论文火了！满篇当今AI热词，武汉理工出品",
+    "summary": "1999年，Agent就得有记忆了",
+    "url": "https://www.qbitai.com/2026/12/515519.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515519.html",
+    "publishedAt": "2026-12-05T09:13:19.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯",
+      "Agent"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "上世纪国产agent论文火了满篇当今ai热词武汉理工出品"
+  },
+  {
+    "id": "4cd650bc91bbc5db",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "刚刚，OpenAI宣称证伪四维光滑庞加莱猜想！",
+    "summary": "两条技术路线，寻找四维空间的反例",
+    "url": "https://www.qbitai.com/2026/12/515507.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515507.html",
+    "publishedAt": "2026-12-05T09:05:18.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯",
+      "数学猜想"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "刚刚openai宣称证伪四维光滑庞加莱猜想"
+  },
+  {
+    "id": "c9c8cf6ef1586276",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "翻译插件到了重新选择的时候",
+    "summary": "我使用了一年 Trancy 会员，现在在想是否可以换一下，购买会员其实更适合平时英语学习积累 Bob 翻译很多人在推荐，很好用，但是好像不支持油管视频字幕翻译 …",
+    "url": "https://www.v2ex.com/t/1262408",
+    "canonicalUrl": "https://www.v2ex.com/t/1262408",
+    "publishedAt": "2026-12-05T09:02:41.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "macOS"
+    ],
+    "signals": {
+      "replies": 20
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "翻译插件到了重新选择的时候"
+  },
+  {
+    "id": "9c2986f04d7583d1",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and supp…",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "canonicalUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "publishedAt": "2026-12-05T09:00:00.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "Security"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "jointstatementfromopenaiandanthropiconrecentadvancesincryptography"
+  },
+  {
+    "id": "c220c94a1f92ccd6",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "[聊感情] 和另一半关于周末出不出门带来的矛盾",
+    "summary": "周末无事，来请各位老哥们帮忙分析点拨 我今年 30，在大城市和女友同居，在一起大概一年半，是通过相亲平台认识的，虽然认识的比较晚，但是觉得一见如故，感觉很对，也…",
+    "url": "https://www.v2ex.com/t/1262406",
+    "canonicalUrl": "https://www.v2ex.com/t/1262406",
+    "publishedAt": "2026-12-05T08:34:13.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "上海"
+    ],
+    "signals": {
+      "replies": 46
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "聊感情和另一半关于周末出不出门带来的矛盾"
+  },
+  {
+    "id": "428bdfadaa1b7eb8",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "做了一个免拆机、免采集棒把旧 5K iMac 变身 Mac 外接显示器的工具 BoltDisplay（5K 60Hz + 4:4:4 清晰文字）",
+    "summary": "家里/公司闲置着一台 2014–2020 款 27 寸 5K iMac，屏幕素质至今能打 Apple Studio Display，但苹果砍掉了 Target …",
+    "url": "https://www.v2ex.com/t/1262405",
+    "canonicalUrl": "https://www.v2ex.com/t/1262405",
+    "publishedAt": "2026-12-05T07:58:58.000Z",
+    "fetchedAt": "2026-12-06T07:27:23.479Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 26
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "做了一个免拆机免采集棒把旧5kimac变身mac外接显示器的工具boltdisplay5k60hz444清晰文字"
+  },
+  {
+    "id": "70b81c062ffdc106",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑",
+    "summary": "MiniCPM5-15B-A2.5B，了解一下~",
+    "url": "https://www.qbitai.com/2026/12/515458.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515458.html",
+    "publishedAt": "2026-12-05T07:43:14.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "MiniCPM",
+      "端侧模型",
+      "面壁智能"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "刚刚奥数金牌正式进入15b模型时代国产开源手机就能跑"
+  },
+  {
+    "id": "a9999cb319634bae",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "我有个朋友感觉对男的有感觉怎么办",
+    "summary": "我朋友他前面二十多年都喜欢女的，也谈过女的，但是最近出了点事情，不知道是不是太久没手动了，还是喝了点的原因，跟他一起吃饭，他说对女的不感兴趣了，然后一直感谢我这…",
+    "url": "https://www.v2ex.com/t/1262395",
+    "canonicalUrl": "https://www.v2ex.com/t/1262395",
+    "publishedAt": "2026-12-05T07:37:10.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 50
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "我有个朋友感觉对男的有感觉怎么办"
+  },
+  {
+    "id": "3c34d17395565e7f",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "美的陷入方洪波的冠军起跑线",
+    "summary": "白电龙头也要跃龙门。",
+    "url": "https://www.tmtpost.com/8229344.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229344.html",
+    "publishedAt": "2026-12-05T07:28:11.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "美的陷入方洪波的冠军起跑线"
+  },
+  {
+    "id": "f24ad603310cbbbb",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "地平线硬扛BIS新规",
+    "summary": "一纸公告，逼地平线重新做生意。",
+    "url": "https://www.tmtpost.com/8229521.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229521.html",
+    "publishedAt": "2026-12-05T07:28:09.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "地平线硬扛bis新规"
+  },
+  {
+    "id": "3bb65c4f9c4364fa",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "孟京辉把AI请进剧场，现场还成立吗？",
+    "summary": "现场正在被重新发明",
+    "url": "https://www.tmtpost.com/8229508.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229508.html",
+    "publishedAt": "2026-12-05T07:28:02.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "孟京辉把ai请进剧场现场还成立吗"
+  },
+  {
+    "id": "827366c18b044505",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+    "summary": "",
+    "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+    "canonicalUrl": "https://twitter.com/paulmillr/status/2129049156719427881",
+    "publishedAt": "2026-12-05T07:26:42.000Z",
+    "fetchedAt": "2026-12-09T11:14:21.024Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 152,
+      "comments": 29
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "chromeswitchedconfigsigningfromp256tohybridpostquantummldsaandp256"
+  },
+  {
+    "id": "ace0b39226766b47",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "OpenAI被困在增长里",
+    "summary": "三天三条坏消息。",
+    "url": "https://www.tmtpost.com/8230054.html",
+    "canonicalUrl": "https://www.tmtpost.com/8230054.html",
+    "publishedAt": "2026-12-05T07:14:20.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "openai被困在增长里"
+  },
+  {
+    "id": "6b89c93e1bf5e3c4",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "uu 远程有简单的替代产品推荐么?",
+    "summary": "免费的画质完全看不清文字了..",
+    "url": "https://www.v2ex.com/t/1262392",
+    "canonicalUrl": "https://www.v2ex.com/t/1262392",
+    "publishedAt": "2026-12-05T07:09:58.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 31
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "uu远程有简单的替代产品推荐么"
+  },
+  {
+    "id": "da793a56bf853826",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "国际货币霸权的五层结构",
+    "summary": "一边是“黄金超过美债”，一边是“美元储备份额上升”。",
+    "url": "https://www.tmtpost.com/8228411.html",
+    "canonicalUrl": "https://www.tmtpost.com/8228411.html",
+    "publishedAt": "2026-12-05T07:08:59.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "国际货币霸权的五层结构"
+  },
+  {
+    "id": "69c460e0910aa84f",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "华住把出差降级的钱赚了",
+    "summary": "追风口最敏锐的玩家",
+    "url": "https://www.tmtpost.com/8229446.html",
+    "canonicalUrl": "https://www.tmtpost.com/8229446.html",
+    "publishedAt": "2026-12-05T07:08:57.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "华住把出差降级的钱赚了"
+  },
+  {
+    "id": "4c91578d837aed6e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "用纯 SwiftUI Canvas 给家里画了一本离线 2.5D 收纳手帐「纸上小屋 / TinyNook」（无账号、端侧 Vision 抠图、首周 $2.99 买断，评论抽送 15 个永久解锁码）",
+    "summary": "大家好，来分享一下今天凌晨刚过审上架 App Store 的独立开发作品 —— **纸上小屋（TinyNook）**。",
+    "url": "https://www.v2ex.com/t/1262387",
+    "canonicalUrl": "https://www.v2ex.com/t/1262387",
+    "publishedAt": "2026-12-05T06:54:55.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 27
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "用纯swiftuicanvas给家里画了一本离线25d收纳手帐纸上小屋tinynook无账号端侧vision抠图首周299买断评论抽送15个永久解锁码"
+  },
+  {
+    "id": "b0820c5ce78150d3",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "summary": "",
+    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "canonicalUrl": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "publishedAt": "2026-12-05T06:44:19.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 578,
+      "comments": 262
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "googleplayintegritylocksoutalternativeoperatingsystems"
+  },
+  {
+    "id": "cf9c1ad490fbabd0",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "MiniMax-AI/MFlashKV",
+    "summary": "C++ · ★ 2971",
+    "url": "https://github.com/MiniMax-AI/MFlashKV",
+    "canonicalUrl": "https://github.com/MiniMax-AI/MFlashKV",
+    "publishedAt": "2026-12-05T06:13:39.000Z",
+    "fetchedAt": "2026-12-07T21:50:50.512Z",
+    "tags": [
+      "C++"
+    ],
+    "signals": {
+      "stars": 2971,
+      "forks": 300
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "minimaxaimflashkv"
+  },
+  {
+    "id": "b16a8d953dfc97eb",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "做了一个签证照片处理网站",
+    "summary": "开始弄着玩，结果越搞越深入，这行水太深了。",
+    "url": "https://www.v2ex.com/t/1262378",
+    "canonicalUrl": "https://www.v2ex.com/t/1262378",
+    "publishedAt": "2026-12-05T06:03:27.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 26
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "做了一个签证照片处理网站"
+  },
+  {
+    "id": "5dcd307e49b1fedd",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "最新研究：失眠怕不是缺维D了",
+    "summary": "想睡个好觉，原来咱还得关心下维D补的够不够。",
+    "url": "https://www.qbitai.com/2026/12/515422.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515422.html",
+    "publishedAt": "2026-12-05T05:18:55.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "最新研究失眠怕不是缺维d了"
+  },
+  {
+    "id": "e2717c61026ce97c",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "Claude之父：黄仁勋是个贪婪的人",
+    "summary": "CEO顶着面包来开会，员工在Slack上跟他吵架，这就是Anthropic。",
+    "url": "https://www.qbitai.com/2026/12/515393.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515393.html",
+    "publishedAt": "2026-12-05T05:16:43.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯",
+      "Anthropic",
+      "英伟达"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "claude之父黄仁勋是个贪婪的人"
+  },
+  {
+    "id": "7b488db1ca12ddb9",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "给机器人算时薪、给skill建工厂，逐际动力又爆非共识了",
+    "summary": "机器的身体可以被丢进火炉，但本事得留下来。",
+    "url": "https://www.qbitai.com/2026/12/515122.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/515122.html",
+    "publishedAt": "2026-12-05T05:13:53.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "资讯",
+      "具身智能",
+      "机器人",
+      "逐际动力"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "给机器人算时薪给skill建工厂逐际动力又爆非共识了"
+  },
+  {
+    "id": "7d36a2e1d426cdec",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "summary": "",
+    "url": "https://bspicesim.com/",
+    "canonicalUrl": "https://bspicesim.com/",
+    "publishedAt": "2026-12-05T04:52:49.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 58,
+      "comments": 20
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "betterspiceisafreeopensourcespicecircuitsimulator"
+  },
+  {
+    "id": "8158d2f709e83793",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "What broke when I enabled PQC for Git and SSH",
+    "summary": "",
+    "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "canonicalUrl": "https://nordlenord.github.io/my-shared-notes?id=f86ed9e6f4ac17225617717a5a14255f",
+    "publishedAt": "2026-12-05T04:34:53.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 69,
+      "comments": 19
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "whatbrokewhenienabledpqcforgitandssh"
+  },
+  {
+    "id": "a0ba6259573a602d",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Why Nvidia’s CEO says he cut off contact with Alice Huang — and other takeaways from his House testimony",
+    "summary": "Transcript of closed-door hearing released moments after Nvidia acknowledged del…",
+    "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T03:07:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "whynvidiasceosayshecutoffcontactwithalicehuangandothertakeawaysfromhishousetestimony"
+  },
+  {
+    "id": "dc5d5e8399e482d6",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "大家在 PC 端的语音输入法用的哪个?",
+    "summary": "之前尝试过 typeless 和 lazytyper.",
+    "url": "https://www.v2ex.com/t/1262345",
+    "canonicalUrl": "https://www.v2ex.com/t/1262345",
+    "publishedAt": "2026-12-05T02:34:31.000Z",
+    "fetchedAt": "2026-12-05T17:11:16.916Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 32
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "大家在pc端的语音输入法用的哪个"
+  },
+  {
+    "id": "305addce2309d0b1",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Zigup targets £25M simplification savings by FY '28 while setting £200M steady-state cash goal",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679763-zigup-targets-25m-simplification-savings-by-fy-28-while-setting-200m-steady-state-cash-goal?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679763-zigup-targets-25m-simplification-savings-by-fy-28-while-setting-200m-steady-state-cash-goal?feed_item_type=news",
+    "publishedAt": "2026-12-05T02:02:34.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "ziguf"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "ziguptargets25msimplificationsavingsbyfy28whilesetting200msteadystatecashgoal"
+  },
+  {
+    "id": "d12b4b763baf04e7",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "You will soon be able to trade stocks almost all day long. What to know about the new 23/5 trading.",
+    "summary": "Nasdaq, NYSE Arca will add an overnight session that expands trading to 23 hours…",
+    "url": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-05T02:02:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "youwillsoonbeabletotradestocksalmostalldaylongwhattoknowaboutthenew235trading"
+  },
+  {
+    "id": "729c03f9ca7219be",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "summary": "",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "canonicalUrl": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "publishedAt": "2026-12-05T01:56:13.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 172,
+      "comments": 92
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openaismoothfourdimensionalpoincaréconjecturedisprovedpdf"
+  },
+  {
+    "id": "005a913aee907e59",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "summary": "",
+    "url": "https://tinybrowser.ericc.ch/",
+    "canonicalUrl": "https://tinybrowser.ericc.ch/",
+    "publishedAt": "2026-12-05T01:48:41.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 95,
+      "comments": 42
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "tinybrowserabrowserrunningdirectlyinthebrowser"
+  },
+  {
+    "id": "1e3663246612a3a5",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Boeing’s 737 production threatened by factory delays in Kansas - Bloomberg",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679762-boeing-s-737-production-threatened-by-factory-delays-in-kansas-bloomberg?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679762-boeing-s-737-production-threatened-by-factory-delays-in-kansas-bloomberg?feed_item_type=news",
+    "publishedAt": "2026-12-05T01:30:04.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "ba"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "boeings737productionthreatenedbyfactorydelaysinkansasbloomberg"
+  },
+  {
+    "id": "8e95b05ab1a16a87",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "哪种 windows 触屏电脑支持从 iso 安装系统？",
+    "summary": "平板几乎都是厂商定制好的刷机包，可能夹带私货， 如果可以从 iso 装系统就好了， 有这样的触屏电脑么？",
+    "url": "https://www.v2ex.com/t/1262337",
+    "canonicalUrl": "https://www.v2ex.com/t/1262337",
+    "publishedAt": "2026-12-05T01:29:38.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 18
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "哪种windows触屏电脑支持从iso安装系统"
+  },
+  {
+    "id": "ee728ac4d242e337",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "这是被封了吗？You can find the next step in the Anthropic Verification Portal:",
+    "summary": "iOS 订阅用了一个月昨天突然提示这个 API Error: Your account can't receive replies from Claude ri…",
+    "url": "https://www.v2ex.com/t/1262332",
+    "canonicalUrl": "https://www.v2ex.com/t/1262332",
+    "publishedAt": "2026-12-05T01:03:36.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 25
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "这是被封了吗youcanfindthenextstepintheanthropicverificationportal"
+  },
+  {
+    "id": "bb259f52e508a12e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+    "summary": "",
+    "url": "https://andonlabs.com/evals/mmm-bench",
+    "canonicalUrl": "https://andonlabs.com/evals/mmm-bench",
+    "publishedAt": "2026-12-05T01:02:50.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 65,
+      "comments": 48
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "makemeamillionbenchabenchmarkwhereaisbuildcompaniesintherealworld"
+  },
+  {
+    "id": "25bc45288f1c597b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "summary": "",
+    "url": "https://echo.ls/dots-cwc/",
+    "canonicalUrl": "https://echo.ls/dots-cwc",
+    "publishedAt": "2026-12-05T00:32:42.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 490,
+      "comments": 204
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "myopenaidotmadeadiscoverywithoutmeasking"
+  },
+  {
+    "id": "94f5d343be7abfe6",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Crude oil adds to losses on strong supply outlook, weak U.S. jobs data",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679761-crude-oil-adds-to-losses-on-strong-supply-outlook-weak-us-jobs-data?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679761-crude-oil-adds-to-losses-on-strong-supply-outlook-weak-us-jobs-data?feed_item_type=news",
+    "publishedAt": "2026-12-05T00:30:15.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "uso",
+      "uco",
+      "cl1:com",
+      "co1:com",
+      "xle",
+      "xop"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "crudeoiladdstolossesonstrongsupplyoutlookweakusjobsdata"
+  },
+  {
+    "id": "be8ecf5f96dcf69b",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
+    "summary": "Cheniere Energy and Roivant Sciences will join the S&P 500 on Dec.",
+    "url": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-04T23:38:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thesp500isshakingupitsranksaddingthesestocksfromtheenergyandhealthcaresectors"
+  },
+  {
+    "id": "980997cc12ef0b23",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "一觉醒来，掉到 4.4+了。",
+    "summary": "感觉还不是底。",
+    "url": "https://www.v2ex.com/t/1262327",
+    "canonicalUrl": "https://www.v2ex.com/t/1262327",
+    "publishedAt": "2026-12-04T23:17:51.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "Bitcoin"
+    ],
+    "signals": {
+      "replies": 20
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "一觉醒来掉到44了"
+  },
+  {
+    "id": "5bd5363d721136fb",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
+    "summary": "The company says senior leaders “failed to set an appropriate tone.”",
+    "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-04T23:08:00.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "nvidiasstockfallsfurtheras10qfilingisdelayedduetomaterialweaknessesinitsprotocols"
+  },
+  {
+    "id": "5837c95f53546bc7",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Barrick reports 'attack' at Reko Diq copper project in Pakistan",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679760-barrick-reports-attack-at-reko-diq-copper-project-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679760-barrick-reports-attack-at-reko-diq-copper-project-in-pakistan?feed_item_type=news",
+    "publishedAt": "2026-12-04T23:06:05.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "b"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "barrickreportsattackatrekodiqcopperprojectinpakistan"
+  },
+  {
+    "id": "796d2864a9e15594",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Cassiar Gold prices private placement worth $3.53M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679759-cassiar-gold-prices-private-placement-worth-353m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679759-cassiar-gold-prices-private-placement-worth-353m?feed_item_type=news",
+    "publishedAt": "2026-12-04T23:00:58.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "gldc:ca"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "cassiargoldpricesprivateplacementworth353m"
+  },
+  {
+    "id": "5aa292ccdbd84d15",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "WISeQey enters into ATM offering agreement for up to US$17M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679758-wiseqey-enters-into-atm-offering-agreement-for-up-to-us17m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679758-wiseqey-enters-into-atm-offering-agreement-for-up-to-us17m?feed_item_type=news",
+    "publishedAt": "2026-12-04T22:54:34.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "wqey"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "wiseqeyentersintoatmofferingagreementforuptous17m"
+  },
+  {
+    "id": "7c2db3122c399831",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "summary": "",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "canonicalUrl": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "publishedAt": "2026-12-04T22:28:51.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 226,
+      "comments": 91
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "howtofindandupgradesshandpgpkeysusingp256ed25519andcurve25519"
+  },
+  {
+    "id": "40b24799dccb20bf",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "summary": "",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+    "canonicalUrl": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+    "publishedAt": "2026-12-04T22:01:24.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 169,
+      "comments": 25
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openaismatrixmultiplicationpapersolvedaharderproblemincomputerscience"
+  },
+  {
+    "id": "6463a9a236e4a61a",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
+    "summary": "November's MLH x DEV Writing Challenge is a wrap!",
+    "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
+    "canonicalUrl": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
+    "publishedAt": "2026-12-04T19:19:45.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "devchallenge",
+      "mlhacks",
+      "hackathon"
+    ],
+    "signals": {
+      "reactions": 85,
+      "comments": 13
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "congratstonovembersmlhxdevwritingchallengewinner"
+  },
+  {
+    "id": "74ba1e52e4af9715",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
+    "summary": "TL;DR Welcome back to Dev Opportunity Radar!",
+    "url": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
+    "canonicalUrl": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
+    "publishedAt": "2026-12-04T18:28:40.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "discuss",
+      "community",
+      "opportunities",
+      "resources"
+    ],
+    "signals": {
+      "reactions": 107,
+      "comments": 29
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "devopportunityradar281mequityfreestartupgrantsopenaifoundationfellowshipandfreegoogleplayxunitygamedeveloperprogram"
+  },
+  {
+    "id": "f10814a1184b4071",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr",
+    "publishedAt": "2026-12-04T18:11:03.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "openai和anthropic底层架构接近kimi后训练全靠30人熬夜打补丁前核心研究员万字揭秘"
+  },
+  {
+    "id": "465108af38d5323b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "summary": "",
+    "url": "https://blesswrong.com",
+    "canonicalUrl": "https://blesswrong.com/",
+    "publishedAt": "2026-12-04T17:48:54.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 456,
+      "comments": 342
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "intowhichtrinitarianheresyhathyefallen"
+  },
+  {
+    "id": "826f62f14ca48a43",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm",
+    "publishedAt": "2026-12-04T17:21:24.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "数据治理aiagent系统安全如何协同演进观测未来大会给出新答案"
+  },
+  {
+    "id": "899245b845980a3c",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "google-deepmind/formal-papers",
+    "summary": "Open collection of machine-checked mathematical and computer science formalizati…",
+    "url": "https://github.com/google-deepmind/formal-papers",
+    "canonicalUrl": "https://github.com/google-deepmind/formal-papers",
+    "publishedAt": "2026-12-04T17:14:54.000Z",
+    "fetchedAt": "2026-12-08T10:54:26.046Z",
+    "tags": [
+      "Lean"
+    ],
+    "signals": {
+      "stars": 1430,
+      "forks": 167
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "googledeepmindformalpapers"
+  },
+  {
+    "id": "1ecd7b2d14bff064",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+    "summary": "Back in June, @jenlooper announced a new nonprofit called Her AI Studio.",
+    "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+    "canonicalUrl": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+    "publishedAt": "2026-12-04T17:14:11.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [
+      "ai",
+      "womenintech",
+      "arduino",
+      "community"
+    ],
+    "signals": {
+      "reactions": 92,
+      "comments": 8
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "heraistudiosyearendfundraiserisliveandwedloveyourhelp"
+  },
+  {
+    "id": "1f4a8727f1f4fe8a",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Bernie Sanders 呼吁对亿万富翁征税",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86083",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86083",
+    "publishedAt": "2026-12-04T17:06:06.000Z",
+    "fetchedAt": "2026-12-05T07:40:45.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "berniesanders呼吁对亿万富翁征税"
+  },
+  {
+    "id": "e001643cae27b4a4",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Jazz posts early trial data showing potential of antiseizure drug added from Actio deal",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679663-jazz-posts-early-trial-data-antiseizure-drug?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679663-jazz-posts-early-trial-data-antiseizure-drug?feed_item_type=news",
+    "publishedAt": "2026-12-04T16:52:21.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "jazz"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "jazzpostsearlytrialdatashowingpotentialofantiseizuredrugaddedfromactiodeal"
+  },
+  {
+    "id": "a85925a495f71d85",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Stellantis faces leadership questions as Peugeot heir calls for management changes",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679658-stellantis-faces-leadership-questions-as-peugeot-heir-calls-for-management-changes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679658-stellantis-faces-leadership-questions-as-peugeot-heir-calls-for-management-changes?feed_item_type=news",
+    "publishedAt": "2026-12-04T16:51:56.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "stla"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "stellantisfacesleadershipquestionsaspeugeotheircallsformanagementchanges"
+  },
+  {
+    "id": "f55a34bd01fbbc1b",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "TeraWulf sinks 15% as crypto-linked stocks face renewed pressure",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679640-terawulf-sinks-15-percent-as-crypto-linked-stocks-face-renewed-pressure?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679640-terawulf-sinks-15-percent-as-crypto-linked-stocks-face-renewed-pressure?feed_item_type=news",
+    "publishedAt": "2026-12-04T16:49:46.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "wulf"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "terawulfsinks15ascryptolinkedstocksfacerenewedpressure"
+  },
+  {
+    "id": "6bac009b70ceb46c",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Bank of England tells lenders to adopt post-quantum cryptography ASAP - report",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679656-bank-of-england-tell-lenders-to-adopt-post-quantum-cryptography-asap---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679656-bank-of-england-tell-lenders-to-adopt-post-quantum-cryptography-asap---report?feed_item_type=news",
+    "publishedAt": "2026-12-04T16:49:26.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "bankofenglandtellslenderstoadoptpostquantumcryptographyasapreport"
+  },
+  {
+    "id": "2a25945213ca7a28",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Applied Digital slides 11% amid broad tech and AI-infrastructure pullback",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679610-applied-digital-slides-11-percent-amid-broad-tech-and-ai-infrastructure-pullback?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679610-applied-digital-slides-11-percent-amid-broad-tech-and-ai-infrastructure-pullback?feed_item_type=news",
+    "publishedAt": "2026-12-04T16:48:19.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "apld"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "applieddigitalslides11amidbroadtechandaiinfrastructurepullback"
+  },
+  {
+    "id": "87b5d2dbd0d4fe9b",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "U.S. stocks struggle in the red; AI trade dips as OpenAI drags markets",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4679549-sp500-nasdaq-composite-dow-jones-stock-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4679549-sp500-nasdaq-composite-dow-jones-stock-news?feed_item_type=news",
+    "publishedAt": "2026-12-04T16:44:06.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "comp:ind",
+      "dji",
+      "sp500",
+      "amd",
+      "nvda",
+      "mu"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "usstocksstruggleintheredaitradedipsasopenaidragsmarkets"
+  },
+  {
+    "id": "47a13570e7f70ff2",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "超越OpenRouter，百度盯上AI模型交易：不只比价格，还要给供应商算信用账",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/W0QrZuHl44D7W774UWLw",
+    "publishedAt": "2026-12-04T16:16:12.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "超越openrouter百度盯上ai模型交易不只比价格还要给供应商算信用账"
+  },
+  {
+    "id": "7737998f45279943",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+    "summary": "The recent selloff in the stock market “does some of the Fed’s tightening for it…",
+    "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-04T16:16:00.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "treasuryyieldsarefallingfridaybutdontblametheuglyjobsreport"
+  },
+  {
+    "id": "60c6cf9a560fe982",
+    "sourceId": "google-research",
+    "sourceName": "Google Research",
+    "channel": "ai",
+    "title": "Commitment tuning: Training reasoning models without annotated rationales",
+    "summary": "General Science",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "canonicalUrl": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+    "publishedAt": "2026-12-04T16:05:12.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "General Science",
+      "Machine Intelligence",
+      "Natural Language Process"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 86,
+    "titleKey": "commitmenttuningtrainingreasoningmodelswithoutannotatedrationales"
+  },
+  {
+    "id": "9a31b330e7c22f02",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "summary": "",
+    "url": "https://an.dywa.ng/ecc.html",
+    "canonicalUrl": "https://an.dywa.ng/ecc.html",
+    "publishedAt": "2026-12-04T16:00:11.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 859,
+      "comments": 596
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "didairediscoveracryptographicattacknsahadknownsince2015"
+  },
+  {
+    "id": "4f0d6f6a42bf427d",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Expanding AI access for California’s public servants",
+    "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no …",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "canonicalUrl": "https://openai.com/index/expanding-ai-access-california-government",
+    "publishedAt": "2026-12-04T16:00:00.000Z",
+    "fetchedAt": "2026-12-04T16:57:54.535Z",
+    "tags": [
+      "Global Affairs"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "expandingaiaccessforcaliforniaspublicservants"
+  }
+]

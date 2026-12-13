@@ -160,8 +160,8 @@
       "blender-automation"
     ],
     "signals": {
-      "stars": 1990,
-      "forks": 31
+      "stars": 2765,
+      "forks": 40
     },
     "lang": "en",
     "weight": 90,
@@ -399,6 +399,26 @@
     "titleKey": "开源项目pgvectorsearch为postgresql带来了更具可扩展性的向量搜索功能"
   },
   {
+    "id": "2192b32181339baf",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "MSNightmare/FastUnlock",
+    "summary": "FastUnlock : Windows Narrator LockScreen Bypass 0day Vulnerability · ★ 686",
+    "url": "https://github.com/MSNightmare/FastUnlock",
+    "canonicalUrl": "https://github.com/MSNightmare/FastUnlock",
+    "publishedAt": "2026-11-19T12:37:51.000Z",
+    "fetchedAt": "2026-11-23T07:32:29.352Z",
+    "tags": [],
+    "signals": {
+      "stars": 686,
+      "forks": 112
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "msnightmarefastunlock"
+  },
+  {
     "id": "caa27fa36794f8c1",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -606,8 +626,8 @@
       "gameplay-clipper"
     ],
     "signals": {
-      "stars": 1627,
-      "forks": 79
+      "stars": 2537,
+      "forks": 159
     },
     "lang": "en",
     "weight": 90,
@@ -1583,40 +1603,6 @@
     "titleKey": "人啊没个释放压力的出口是真难受大家都有什么可以释放压力的嗜好爱好或者癖好"
   },
   {
-    "id": "eb0177997287db06",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My husband is happily retired at 64 and thinks I should keep working. Is he being fair?",
-    "summary": "“I’m exhausted.",
-    "url": "https://www.marketwatch.com/story/my-husband-is-happily-retired-at-64-and-thinks-i-should-keep-working-is-he-being-fair-325c5f38?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-husband-is-happily-retired-at-64-and-thinks-i-should-keep-working-is-he-being-fair-325c5f38?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-19T03:45:00.000Z",
-    "fetchedAt": "2026-11-17T07:51:41.962Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "myhusbandishappilyretiredat64andthinksishouldkeepworkingishebeingfair"
-  },
-  {
-    "id": "01a42215d29efca9",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘It’s downright dirty’: My brother took over our ailing mother’s life and finances. What can I do?",
-    "summary": "“It is devastating when the people you should be able to trust become the very p…",
-    "url": "https://www.marketwatch.com/story/it-is-heartbreaking-exhausting-and-downright-dirty-my-brother-took-over-our-ailing-mothers-life-and-finances-what-can-i-do-b4d48817?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/it-is-heartbreaking-exhausting-and-downright-dirty-my-brother-took-over-our-ailing-mothers-life-and-finances-what-can-i-do-b4d48817?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-19T03:45:00.000Z",
-    "fetchedAt": "2026-11-17T17:37:39.442Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "itsdownrightdirtymybrothertookoverourailingmotherslifeandfinanceswhatcanido"
-  },
-  {
     "id": "9cd502dce6c57095",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -1971,25 +1957,6 @@
     "titleKey": "seeprscansinaction"
   },
   {
-    "id": "e35384defbc50b1a",
-    "sourceId": "openai-news",
-    "sourceName": "OpenAI News",
-    "channel": "ai",
-    "title": "Get started with Daybreak Blue",
-    "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the se…",
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "canonicalUrl": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
-    "publishedAt": "2026-11-19T00:00:00.000Z",
-    "fetchedAt": "2026-11-20T07:10:47.307Z",
-    "tags": [
-      "Demos"
-    ],
-    "signals": {},
-    "lang": "en",
-    "weight": 95,
-    "titleKey": "getstartedwithdaybreakblue"
-  },
-  {
     "id": "b11d8c62dccab3ae",
     "sourceId": "openai-news",
     "sourceName": "OpenAI News",
@@ -2007,6 +1974,25 @@
     "lang": "en",
     "weight": 95,
     "titleKey": "deployingdaybreakred"
+  },
+  {
+    "id": "e35384defbc50b1a",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Get started with Daybreak Blue",
+    "summary": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the se…",
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "canonicalUrl": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+    "publishedAt": "2026-11-19T00:00:00.000Z",
+    "fetchedAt": "2026-11-20T07:10:47.307Z",
+    "tags": [
+      "Demos"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "getstartedwithdaybreakblue"
   },
   {
     "id": "f662a22faab1ef4a",
@@ -2164,6 +2150,23 @@
     "titleKey": "introducinggemini4neon"
   },
   {
+    "id": "3c27bcc1d2250737",
+    "sourceId": "deepmind-blog",
+    "sourceName": "Google DeepMind",
+    "channel": "ai",
+    "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+    "summary": "",
+    "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
+    "canonicalUrl": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate",
+    "publishedAt": "2026-11-18T21:35:43.000Z",
+    "fetchedAt": "2026-12-02T21:31:28.745Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "introducinggemini4livegemini4livetranslate"
+  },
+  {
     "id": "7d59219fa2d6b49d",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -2310,8 +2313,8 @@
       "vibecoding"
     ],
     "signals": {
-      "reactions": 85,
-      "comments": 12
+      "reactions": 91,
+      "comments": 16
     },
     "lang": "en",
     "weight": 60,
@@ -2418,6 +2421,31 @@
     "lang": "en",
     "weight": 82,
     "titleKey": "targetsharesrise7asretailerpostsbestsalesgrowthinfiveyearshikesguidance"
+  },
+  {
+    "id": "925c8206aba29560",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Why I Rewrote type-tune from TypeScript to Rust 🦀",
+    "summary": "Hoi hoi! 👋 I'm @nyaomaru, a frontend engineer who loves TypeScript and gambas, n…",
+    "url": "https://dev.to/necoz/why-i-rewrote-type-tune-from-typescript-to-rust-1egg",
+    "canonicalUrl": "https://dev.to/necoz/why-i-rewrote-type-tune-from-typescript-to-rust-1egg",
+    "publishedAt": "2026-11-18T17:27:52.000Z",
+    "fetchedAt": "2026-11-23T07:32:29.352Z",
+    "tags": [
+      "typescript",
+      "rust",
+      "opensource",
+      "programming"
+    ],
+    "signals": {
+      "reactions": 141,
+      "comments": 41
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "whyirewrotetypetunefromtypescripttorust"
   },
   {
     "id": "1300d604df550c3f",

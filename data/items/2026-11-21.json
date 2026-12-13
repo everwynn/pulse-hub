@@ -41,40 +41,6 @@
     "titleKey": "micronandsandiskstocksmightlooklikebargainsbutanalystssaythatsactuallyaredflag"
   },
   {
-    "id": "23823bbe33308720",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘Nvidia’s turmoil has me spooked’: Is it time to sell my stocks?",
-    "summary": "If you are tempted to ditch stocks for property or CDs, take a deep breath befor…",
-    "url": "https://www.marketwatch.com/story/nvidia-spooked-me-should-i-sell-my-stocks-or-ride-out-the-market-turmoil-560583c6?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/nvidia-spooked-me-should-i-sell-my-stocks-or-ride-out-the-market-turmoil-560583c6?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-21T15:15:00.000Z",
-    "fetchedAt": "2026-11-18T07:23:59.360Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "nvidiasturmoilhasmespookedisittimetosellmystocks"
-  },
-  {
-    "id": "c66eed38e3b12bf5",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-    "summary": "“We have a house worth $450,000.",
-    "url": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-21T15:15:00.000Z",
-    "fetchedAt": "2026-11-19T17:21:58.016Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "imterrifiedofamarketcrashshouldiput400000ofmy1millionretirementsavingsintoanannuity"
-  },
-  {
     "id": "c0ce604fc1844ec2",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -157,23 +123,6 @@
     "titleKey": "bigbankscryptostocksneocloudsamonglosersweeksfinancialswrap"
   },
   {
-    "id": "10600c0acddb6d9b",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘Never too late to start’: Practical investing advice from some of the top women in finance",
-    "summary": "There are plenty of rich and influential women in the U.S.",
-    "url": "https://www.marketwatch.com/story/never-too-late-to-start-practical-investing-advice-from-some-of-the-top-women-in-finance-e01f0755?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/never-too-late-to-start-practical-investing-advice-from-some-of-the-top-women-in-finance-e01f0755?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-21T15:00:00.000Z",
-    "fetchedAt": "2026-11-21T16:08:15.035Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "nevertoolatetostartpracticalinvestingadvicefromsomeofthetopwomeninfinance"
-  },
-  {
     "id": "de2b8f71be13d0da",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -198,23 +147,6 @@
     "titleKey": "trumpthreatenstremendoustaxonusfirmsbuildingdatacentersabroad"
   },
   {
-    "id": "be02a2bdafdea340",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-    "summary": "“We have $2.9 million in retirement accounts.",
-    "url": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-21T14:42:00.000Z",
-    "fetchedAt": "2026-11-21T16:08:15.035Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "myhusbandspent80000onaboatyetsaysmyplansfora100000potterystudioareirresponsiblewhosright"
-  },
-  {
     "id": "a1f022a5c119921e",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -232,11 +164,38 @@
     "titleKey": "地球28光年外发现一个三星系统"
   },
   {
+    "id": "3284edade523d295",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "EL4CTEO/fast-anything",
+    "summary": "Don't rewrite it in Rust.",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "canonicalUrl": "https://github.com/EL4CTEO/fast-anything",
+    "publishedAt": "2026-11-21T14:40:27.000Z",
+    "fetchedAt": "2026-11-22T16:15:29.262Z",
+    "tags": [
+      "Rust",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin",
+      "codex"
+    ],
+    "signals": {
+      "stars": 4332,
+      "forks": 311
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "el4cteofastanything"
+  },
+  {
     "id": "2190862fcb19b60c",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
     "channel": "tech",
-    "title": "Lean Verification of the Riemann Hypothesis - Joint statement by...",
+    "title": "Lean verification of the Riemann Hypothesis",
     "summary": "",
     "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
     "canonicalUrl": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis",
@@ -246,12 +205,12 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 150,
-      "comments": 117
+      "points": 1147,
+      "comments": 955
     },
     "lang": "en",
     "weight": 92,
-    "titleKey": "leanverificationoftheriemannhypothesisjointstatementby"
+    "titleKey": "leanverificationoftheriemannhypothesis"
   },
   {
     "id": "133abe21fc719933",
@@ -310,6 +269,44 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "howabrutalweekforstocksalmostwipedouttheirgainsfortheentireyear"
+  },
+  {
+    "id": "6d26df09bb039ac3",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "AI给乐队现场搓MV，这是黑客松还是音乐节啊",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/11/511855.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/511855.html",
+    "publishedAt": "2026-11-21T14:14:09.000Z",
+    "fetchedAt": "2026-11-22T16:15:29.262Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "ai给乐队现场搓mv这是黑客松还是音乐节啊"
+  },
+  {
+    "id": "e3c06ec1c2df6da3",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "中国计算，走出新的登峰之路",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/11/511849.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/511849.html",
+    "publishedAt": "2026-11-21T14:09:59.000Z",
+    "fetchedAt": "2026-11-22T16:15:29.262Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "中国计算走出新的登峰之路"
   },
   {
     "id": "0671909634e9c6ba",
@@ -436,7 +433,7 @@
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
     "channel": "tech",
-    "title": "Derek Lowe: Detonating a Pile of Lead Azide",
+    "title": "Detonating a pile of lead azide",
     "summary": "",
     "url": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
     "canonicalUrl": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
@@ -446,12 +443,12 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 184,
-      "comments": 115
+      "points": 582,
+      "comments": 377
     },
     "lang": "en",
     "weight": 92,
-    "titleKey": "dereklowedetonatingapileofleadazide"
+    "titleKey": "detonatingapileofleadazide"
   },
   {
     "id": "398ae78dc143b62b",
@@ -558,6 +555,27 @@
     "titleKey": "21日于北京举行的2026脑机接口大会主论坛发布脑机接口创新发展研究报告2026报告显示中国脑机接口产业集"
   },
   {
+    "id": "f6ffdd9c5271184c",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "今年以来大家盈亏多少？",
+    "summary": "",
+    "url": "https://www.v2ex.com/t/1258793",
+    "canonicalUrl": "https://www.v2ex.com/t/1258793",
+    "publishedAt": "2026-11-21T12:09:47.000Z",
+    "fetchedAt": "2026-11-22T06:43:08.434Z",
+    "tags": [
+      "投资"
+    ],
+    "signals": {
+      "replies": 41
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "今年以来大家盈亏多少"
+  },
+  {
     "id": "8ba92b275b7d3d60",
     "sourceId": "wallstreetcn-live",
     "sourceName": "华尔街见闻 · 7×24 快讯",
@@ -577,6 +595,88 @@
     "lang": "zh",
     "weight": 74,
     "titleKey": "欧盟委员会主席冯德莱恩称欧盟与印度尼西亚印尼签署了综合性经济合作伙伴协议与投资保护协议以期促进贸易与投资欧盟"
+  },
+  {
+    "id": "74a3888a14bd1f9d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "8万条群聊消息做成考卷：腾讯元宝×KCL发布首个基于群聊构建的Agent记忆基准",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/11/511841.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/511841.html",
+    "publishedAt": "2026-11-21T11:40:11.000Z",
+    "fetchedAt": "2026-11-22T16:15:29.262Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "8万条群聊消息做成考卷腾讯元宝kcl发布首个基于群聊构建的agent记忆基准"
+  },
+  {
+    "id": "7086965187f4d409",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "全网疯传！Grok一姐教你如何月提交3000个PR",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/11/511830.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/511830.html",
+    "publishedAt": "2026-11-21T11:34:18.000Z",
+    "fetchedAt": "2026-11-22T16:15:29.262Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "全网疯传grok一姐教你如何月提交3000个pr"
+  },
+  {
+    "id": "7e376b1faea8b86c",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "反超Gemini之后，Karpo新作再开源，浏览器Agent速效双赢",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/11/511791.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/11/511791.html",
+    "publishedAt": "2026-11-21T11:24:29.000Z",
+    "fetchedAt": "2026-11-22T16:15:29.262Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "反超gemini之后karpo新作再开源浏览器agent速效双赢"
+  },
+  {
+    "id": "e2dfdc7a8a99e172",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "The Chairs Are Back. The Coffee Is On. ☕",
+    "summary": "Welcome to The Third Cup.",
+    "url": "https://dev.to/thethirdcup/the-chairs-are-back-the-coffee-is-on-243p",
+    "canonicalUrl": "https://dev.to/thethirdcup/the-chairs-are-back-the-coffee-is-on-243p",
+    "publishedAt": "2026-11-21T11:24:29.000Z",
+    "fetchedAt": "2026-11-26T08:12:44.201Z",
+    "tags": [
+      "community",
+      "discuss",
+      "ai",
+      "writing"
+    ],
+    "signals": {
+      "reactions": 123,
+      "comments": 64
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "thechairsarebackthecoffeeison"
   },
   {
     "id": "394a1fcbcc1963a9",
@@ -690,7 +790,7 @@
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
     "channel": "tech",
-    "title": "My Monitor Was Cutting My Download Speed by 75%",
+    "title": "My monitor was cutting my download speed by 75%",
     "summary": "",
     "url": "https://blog.tymscar.com/posts/studiodisplayethernet/",
     "canonicalUrl": "https://blog.tymscar.com/posts/studiodisplayethernet",
@@ -700,8 +800,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 194,
-      "comments": 78
+      "points": 551,
+      "comments": 264
     },
     "lang": "en",
     "weight": 92,
@@ -778,6 +878,91 @@
     "titleKey": "entiregitforge面向编码智能体重构git协作方式"
   },
   {
+    "id": "5e76d77cbe4cfce6",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Spacecraft reaches Mercury on second-ever mission to enter its orbit",
+    "summary": "",
+    "url": "https://www.theguardian.com/science/2026/nov/20/spacecraft-mercury-second-ever-mission-orbit-bepicolombo",
+    "canonicalUrl": "https://www.theguardian.com/science/2026/nov/20/spacecraft-mercury-second-ever-mission-orbit-bepicolombo",
+    "publishedAt": "2026-11-21T09:14:02.000Z",
+    "fetchedAt": "2026-11-23T20:11:47.640Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 211,
+      "comments": 70
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "spacecraftreachesmercuryonsecondevermissiontoenteritsorbit"
+  },
+  {
+    "id": "4b42427b74a3f1e3",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "哈基米额度重置了 开蹬！",
+    "summary": "欢乐周末蹬起来！！！",
+    "url": "https://www.v2ex.com/t/1258773",
+    "canonicalUrl": "https://www.v2ex.com/t/1258773",
+    "publishedAt": "2026-11-21T09:09:27.000Z",
+    "fetchedAt": "2026-11-22T06:43:08.434Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 21
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "哈基米额度重置了开蹬"
+  },
+  {
+    "id": "d91d97ac509a92de",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "健身卡高价接盘后突遇降价补跌，亏 300，求支招",
+    "summary": "事件起始： 健身小白突发奇想去健身，在家附近办了一个，一开始买的 169 单月，后面 279 双月，前两天快到期了，买的单月 79，结果刚刚看到单月 59 双月…",
+    "url": "https://www.v2ex.com/t/1258772",
+    "canonicalUrl": "https://www.v2ex.com/t/1258772",
+    "publishedAt": "2026-11-21T09:06:05.000Z",
+    "fetchedAt": "2026-11-22T06:43:08.434Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 24
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "健身卡高价接盘后突遇降价补跌亏300求支招"
+  },
+  {
+    "id": "5fa941644794b344",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "今天到 26 号哈基米黑五半价啊",
+    "summary": "冲冲冲，pro 一年 99.99 刀",
+    "url": "https://www.v2ex.com/t/1258768",
+    "canonicalUrl": "https://www.v2ex.com/t/1258768",
+    "publishedAt": "2026-11-21T08:40:33.000Z",
+    "fetchedAt": "2026-11-22T06:43:08.434Z",
+    "tags": [
+      "Google Gemini"
+    ],
+    "signals": {
+      "replies": 29
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "今天到26号哈基米黑五半价啊"
+  },
+  {
     "id": "4773dfd14d8258a3",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -798,6 +983,28 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "rceingnupg"
+  },
+  {
+    "id": "155ca98a919c17ca",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "omonkeyz/xbox-emulator",
+    "summary": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9) · Rust …",
+    "url": "https://github.com/omonkeyz/xbox-emulator",
+    "canonicalUrl": "https://github.com/omonkeyz/xbox-emulator",
+    "publishedAt": "2026-11-21T08:08:39.000Z",
+    "fetchedAt": "2026-11-23T07:32:29.352Z",
+    "tags": [
+      "Rust"
+    ],
+    "signals": {
+      "stars": 1853,
+      "forks": 126
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "omonkeyzxboxemulator"
   },
   {
     "id": "09057f1cb339b1c0",
@@ -831,7 +1038,7 @@
       "程序员"
     ],
     "signals": {
-      "replies": 35
+      "replies": 48
     },
     "lang": "zh",
     "weight": 55,
@@ -871,7 +1078,7 @@
       "程序员"
     ],
     "signals": {
-      "replies": 29
+      "replies": 37
     },
     "lang": "zh",
     "weight": 55,
@@ -1683,6 +1890,50 @@
     "titleKey": "ninlivethenineinchnailslivearchive"
   },
   {
+    "id": "dd13679908419d2b",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "hatsunemiku-ai/google-one-tools",
+    "summary": "Python · ★ 1233",
+    "url": "https://github.com/hatsunemiku-ai/google-one-tools",
+    "canonicalUrl": "https://github.com/hatsunemiku-ai/google-one-tools",
+    "publishedAt": "2026-11-20T22:12:47.000Z",
+    "fetchedAt": "2026-11-22T06:43:08.434Z",
+    "tags": [
+      "Python"
+    ],
+    "signals": {
+      "stars": 1233,
+      "forks": 570
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "hatsunemikuaigoogleonetools"
+  },
+  {
+    "id": "80823299c5af81f6",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Getting the mind to steer the body to steer you",
+    "summary": "",
+    "url": "https://notnottalmud.substack.com/p/getting-the-mind-to-steer-the-body",
+    "canonicalUrl": "https://notnottalmud.substack.com/p/getting-the-mind-to-steer-the-body",
+    "publishedAt": "2026-11-20T22:11:05.000Z",
+    "fetchedAt": "2026-11-22T06:43:08.434Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 228,
+      "comments": 74
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "gettingthemindtosteerthebodytosteeryou"
+  },
+  {
     "id": "3aa326656965f00e",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -1751,6 +2002,28 @@
     "titleKey": "gapnamesnewathletaceosaysoldnavyturnaroundisseeingsignsofprogress"
   },
   {
+    "id": "f049903c4c1e1c5d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Pill to treat pancreatic cancer hailed as 'biggest breakthrough in decades'",
+    "summary": "",
+    "url": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
+    "canonicalUrl": "https://www.theguardian.com/society/2026/nov/20/pill-pancreatic-cancer-breakthrough-daraxonrasib",
+    "publishedAt": "2026-11-20T21:03:12.000Z",
+    "fetchedAt": "2026-11-22T06:43:08.434Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 1213,
+      "comments": 265
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "pilltotreatpancreaticcancerhailedasbiggestbreakthroughindecades"
+  },
+  {
     "id": "5d8bc3267fd88fb7",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1773,6 +2046,28 @@
     "titleKey": "inkling2mini"
   },
   {
+    "id": "031e478e405293d7",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "ItsNotRexed/Leonida",
+    "summary": "Leonida Is A Native PC Recompilation Of The Xbox Version Of Grand Theft Auto 6 ·…",
+    "url": "https://github.com/ItsNotRexed/Leonida",
+    "canonicalUrl": "https://github.com/ItsNotRexed/Leonida",
+    "publishedAt": "2026-11-20T20:07:13.000Z",
+    "fetchedAt": "2026-11-22T06:43:08.434Z",
+    "tags": [
+      "Python"
+    ],
+    "signals": {
+      "stars": 29629,
+      "forks": 2692
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "itsnotrexedleonida"
+  },
+  {
     "id": "3ed76a41c415e2ff",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1793,6 +2088,58 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "dreamcodercodingharnessandidefromtheauthorofmasteringemacs"
+  },
+  {
+    "id": "3846a38134578f60",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "xcl-dev/xcl",
+    "summary": "Xbox Series compatibility layer for Windows - runs console game code natively, r…",
+    "url": "https://github.com/xcl-dev/xcl",
+    "canonicalUrl": "https://github.com/xcl-dev/xcl",
+    "publishedAt": "2026-11-20T20:03:21.000Z",
+    "fetchedAt": "2026-11-25T08:28:38.679Z",
+    "tags": [
+      "Rust",
+      "d3d12",
+      "gdk",
+      "rdna2",
+      "xbox"
+    ],
+    "signals": {
+      "stars": 8550,
+      "forks": 1189
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "xcldevxcl"
+  },
+  {
+    "id": "c59aff56bfbab103",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "ivall/xcl",
+    "summary": "Xbox Series compatibility layer for Windows - runs console game code natively, r…",
+    "url": "https://github.com/ivall/xcl",
+    "canonicalUrl": "https://github.com/ivall/xcl",
+    "publishedAt": "2026-11-20T20:03:21.000Z",
+    "fetchedAt": "2026-11-23T20:11:47.640Z",
+    "tags": [
+      "Rust",
+      "d3d12",
+      "gdk",
+      "rdna2",
+      "xbox"
+    ],
+    "signals": {
+      "stars": 5727,
+      "forks": 700
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "ivallxcl"
   },
   {
     "id": "05d7f9e1b07c925a",
@@ -1947,6 +2294,33 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "wepromoteddevelopersintoarchitectswithoutinformingthem"
+  },
+  {
+    "id": "d3ebf3652d9c2dce",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "R0Y00/Xbox2Windows",
+    "summary": "Static recompilation research for Xbox Series X|S software on x64 Windows, with …",
+    "url": "https://github.com/R0Y00/Xbox2Windows",
+    "canonicalUrl": "https://github.com/R0Y00/Xbox2Windows",
+    "publishedAt": "2026-11-20T17:43:52.000Z",
+    "fetchedAt": "2026-11-22T06:43:08.434Z",
+    "tags": [
+      "Python",
+      "d3d12",
+      "directx-raytracing",
+      "scarlett",
+      "static-recompilation",
+      "windows"
+    ],
+    "signals": {
+      "stars": 1960,
+      "forks": 233
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "r0y00xbox2windows"
   },
   {
     "id": "cb1f4636521ff3d2",
@@ -2277,23 +2651,6 @@
     "titleKey": "明晟公司msci北欧国家指数跌22创3月19日收跌29以来最大单日跌幅报38778点在十个板块中"
   },
   {
-    "id": "e7beb4c58a0ef3ee",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘Buyers are out for blood’: With home sales at a record low, buyers are calling the shots",
-    "summary": "The few buyers left in the market braving record-high home prices and 7% mortgag…",
-    "url": "https://www.marketwatch.com/story/buyers-are-out-for-blood-as-housing-market-finally-hits-rock-bottom-fa5093a6?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/buyers-are-out-for-blood-as-housing-market-finally-hits-rock-bottom-fa5093a6?mod=mw_rss_topstories",
-    "publishedAt": "2026-11-20T16:37:00.000Z",
-    "fetchedAt": "2026-11-19T17:21:58.016Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "buyersareoutforbloodwithhomesalesatarecordlowbuyersarecallingtheshots"
-  },
-  {
     "id": "667c5570443cc62f",
     "sourceId": "wallstreetcn-live",
     "sourceName": "华尔街见闻 · 7×24 快讯",
@@ -2392,11 +2749,11 @@
       "codenewbie",
       "ai",
       "beginners",
-      "podcast"
+      "codenewbiestory"
     ],
     "signals": {
-      "reactions": 31,
-      "comments": 4
+      "reactions": 59,
+      "comments": 44
     },
     "lang": "en",
     "weight": 60,
@@ -2442,6 +2799,31 @@
     "lang": "zh",
     "weight": 74,
     "titleKey": "米哈游发了个vla论文"
+  },
+  {
+    "id": "97424228d15c87c5",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Cozy Bytes 🍺 | Rust::Who Owns the Cat? 🐈🦀",
+    "summary": "Hoi hoi! 😸 Happy Friday! Let's learn a tiny bit of Rust! 😸🍻 No complicated archi…",
+    "url": "https://dev.to/_yourbrainbuffer_/cozy-bytes-rustwho-owns-the-cat-13ch",
+    "canonicalUrl": "https://dev.to/_yourbrainbuffer_/cozy-bytes-rustwho-owns-the-cat-13ch",
+    "publishedAt": "2026-11-20T16:21:37.000Z",
+    "fetchedAt": "2026-11-26T08:12:44.201Z",
+    "tags": [
+      "rust",
+      "learning",
+      "beginners",
+      "programming"
+    ],
+    "signals": {
+      "reactions": 109,
+      "comments": 38
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "cozybytesrustwhoownsthecat"
   },
   {
     "id": "191c2b8ace4dfdea",

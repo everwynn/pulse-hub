@@ -184,8 +184,8 @@
       "jokes"
     ],
     "signals": {
-      "reactions": 203,
-      "comments": 183
+      "reactions": 202,
+      "comments": 185
     },
     "lang": "en",
     "weight": 60,
@@ -223,7 +223,7 @@
       "HTML"
     ],
     "signals": {
-      "stars": 1009,
+      "stars": 1028,
       "forks": 109
     },
     "lang": "en",
@@ -371,8 +371,8 @@
       "codex"
     ],
     "signals": {
-      "stars": 7184,
-      "forks": 574
+      "stars": 7831,
+      "forks": 622
     },
     "lang": "en",
     "weight": 90,
