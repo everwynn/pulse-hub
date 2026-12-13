@@ -206,8 +206,8 @@
       "linux"
     ],
     "signals": {
-      "stars": 2632,
-      "forks": 238
+      "stars": 3036,
+      "forks": 289
     },
     "lang": "en",
     "weight": 90,
@@ -230,8 +230,8 @@
       "claude"
     ],
     "signals": {
-      "stars": 4400,
-      "forks": 653
+      "stars": 4495,
+      "forks": 665
     },
     "lang": "en",
     "weight": 90,
@@ -705,6 +705,28 @@
     "titleKey": "tenyearsagoiaskedhnforhelp"
   },
   {
+    "id": "6f84264cb3e236ab",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The CertiRocq Verified Compiler",
+    "summary": "",
+    "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+    "canonicalUrl": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler",
+    "publishedAt": "2026-12-08T08:16:49.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 30,
+      "comments": 2
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "thecertirocqverifiedcompiler"
+  },
+  {
     "id": "2620fa8683e6d794",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -875,8 +897,8 @@
       "watercooler"
     ],
     "signals": {
-      "reactions": 175,
-      "comments": 251
+      "reactions": 185,
+      "comments": 260
     },
     "lang": "en",
     "weight": 60,

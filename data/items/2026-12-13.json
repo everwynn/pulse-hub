@@ -1,0 +1,945 @@
+[
+  {
+    "id": "29440981847296fb",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/k8Pa7iX4G8FVdmioRy9p?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/k8Pa7iX4G8FVdmioRy9p",
+    "publishedAt": "2026-12-13T15:00:00.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "ainative时代重塑研发团队的注意力机制aicon北京"
+  },
+  {
+    "id": "d58e448adbca3ec2",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Earnings Week Ahead: ORCL, MU, BB, GIS, NKE, ACN, CCL, and more",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4681549-earnings-week-ahead-orcl-mu-bb-gis-nke-acn-ccl-and-more?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4681549-earnings-week-ahead-orcl-mu-bb-gis-nke-acn-ccl-and-more?feed_item_type=news",
+    "publishedAt": "2026-12-13T13:07:00.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "orcl",
+      "acn",
+      "nke",
+      "kmx",
+      "wor",
+      "dri"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "earningsweekaheadorclmubbgisnkeacncclandmore"
+  },
+  {
+    "id": "6029d83573a00ea3",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX",
+    "publishedAt": "2026-12-13T13:00:00.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "openjiuwencorsi首发fastevolve提出三权分立理念刷新算法进化多项sota"
+  },
+  {
+    "id": "551a21d17f8514fa",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Value stocks outperform growth by widest margin since 2000 - WSJ",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4681919-value-stocks-outperform-growth-by-widest-margin-since-2000---wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4681919-value-stocks-outperform-growth-by-widest-margin-since-2000---wsj?feed_item_type=news",
+    "publishedAt": "2026-12-13T12:25:01.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "iwd",
+      "ive",
+      "vug",
+      "vtv",
+      "mgk",
+      "iwf"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "valuestocksoutperformgrowthbywidestmarginsince2000wsj"
+  },
+  {
+    "id": "4e431553e06ddf76",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr",
+    "publishedAt": "2026-12-13T12:00:00.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "用了ai为什么还不是ainative从fde到研发团队的组织重构aicon北京"
+  },
+  {
+    "id": "c8e2f008d6aef69d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+    "summary": "",
+    "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+    "canonicalUrl": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+    "publishedAt": "2026-12-13T11:30:43.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 30,
+      "comments": 19
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "engineeredfabriccoolsskinbyupto12cinextremeheat"
+  },
+  {
+    "id": "5aa2b7eb9f832e82",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt",
+    "publishedAt": "2026-12-13T11:00:00.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "circleci扩展智能测试能力降低cicd成本加速ai驱动开发"
+  },
+  {
+    "id": "6c9d3a5160ec868d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Disappearing White Christmas",
+    "summary": "",
+    "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+    "canonicalUrl": "https://www.adriankrebs.ch/blog/white-christmas",
+    "publishedAt": "2026-12-13T10:33:27.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 60,
+      "comments": 34
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "disappearingwhitechristmas"
+  },
+  {
+    "id": "873454e531eba0e0",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "等等党2027也下不去手买手机电脑了",
+    "summary": "存储成本推高手机和电脑价格，2027年部分零件或会回落，但整机未必回到旧价；等价格的消费者，还要面对配置、供货与换机成本。",
+    "url": "https://www.tmtpost.com/8238730.html",
+    "canonicalUrl": "https://www.tmtpost.com/8238730.html",
+    "publishedAt": "2026-12-13T10:00:55.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "等等党2027也下不去手买手机电脑了"
+  },
+  {
+    "id": "88330248bde71314",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0",
+    "publishedAt": "2026-12-13T10:00:00.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "机密计算赋能智能体可信的技术探索与实践aicon北京"
+  },
+  {
+    "id": "c144f205be1b42b3",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj",
+    "publishedAt": "2026-12-13T10:00:00.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "azurehorizondb正式上线内置向量检索与ai能力的postgresql数据库"
+  },
+  {
+    "id": "e6516d0421896073",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了",
+    "summary": "GPT-6.3 Astra实测对账：能力达标，成本优势突出",
+    "url": "https://www.tmtpost.com/8238721.html",
+    "canonicalUrl": "https://www.tmtpost.com/8238721.html",
+    "publishedAt": "2026-12-13T09:56:52.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "20min做出网页版王者荣耀gpt63这次是真藏不住了"
+  },
+  {
+    "id": "3760d52e103a5d20",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "宗馥莉，正在打一场没有赢家的战争",
+    "summary": "别到最后，双方终于弄明白了娃哈哈究竟属于谁，却发现消费者已经不属于娃哈哈了。",
+    "url": "https://www.tmtpost.com/8238719.html",
+    "canonicalUrl": "https://www.tmtpost.com/8238719.html",
+    "publishedAt": "2026-12-13T09:56:49.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "宗馥莉正在打一场没有赢家的战争"
+  },
+  {
+    "id": "dccf6f0b9c375efc",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "读懂中央经济工作会议|中财大副校长李涛：稳楼市股市，重在建长效机制",
+    "summary": "读懂中央经济工作会议|中财大副校长李涛：稳楼市股市，重在建长效机制",
+    "url": "https://www.tmtpost.com/8238747.html",
+    "canonicalUrl": "https://www.tmtpost.com/8238747.html",
+    "publishedAt": "2026-12-13T09:21:00.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "读懂中央经济工作会议中财大副校长李涛稳楼市股市重在建长效机制"
+  },
+  {
+    "id": "9d7b1fcd6dbc7e6f",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "B站被约谈：分发出去的东西，谁负责",
+    "summary": "未成年人在这里停留的时间越长，社区越值钱，风控的代价就越高。",
+    "url": "https://www.tmtpost.com/8238412.html",
+    "canonicalUrl": "https://www.tmtpost.com/8238412.html",
+    "publishedAt": "2026-12-13T08:30:11.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "b站被约谈分发出去的东西谁负责"
+  },
+  {
+    "id": "c5f487e14436d0e7",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "净利涨 105%，英伟达却撕了普华永道的意见",
+    "summary": "你心中的女神，可能并不完美。",
+    "url": "https://www.tmtpost.com/8238639.html",
+    "canonicalUrl": "https://www.tmtpost.com/8238639.html",
+    "publishedAt": "2026-12-13T08:30:07.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "净利涨105英伟达却撕了普华永道的意见"
+  },
+  {
+    "id": "bc4a1adc39758e4d",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "年初我还在嘲笑用 ai 剪辑视频的人",
+    "summary": "但是认为用 ai 剪辑视频太浪费 token 了，得不偿失 但是现在用 6.3Astra 剪辑视频真的太流畅了，效果又好，甚至不需要剪辑软件直接就完成了 AI …",
+    "url": "https://www.v2ex.com/t/1264289",
+    "canonicalUrl": "https://www.v2ex.com/t/1264289",
+    "publishedAt": "2026-12-13T07:40:04.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 28
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "年初我还在嘲笑用ai剪辑视频的人"
+  },
+  {
+    "id": "5ec96448f346ef37",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Memory safe C and C++, checked at compile time",
+    "summary": "",
+    "url": "https://safe-c-project.github.io/",
+    "canonicalUrl": "https://safe-c-project.github.io/",
+    "publishedAt": "2026-12-13T05:21:47.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 223,
+      "comments": 119
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "memorysafecandccheckedatcompiletime"
+  },
+  {
+    "id": "8bf314d260355e01",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+    "summary": "",
+    "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+    "canonicalUrl": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+    "publishedAt": "2026-12-13T04:34:55.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 126,
+      "comments": 12
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "extractingsmarthomedevicefirmwarewithelectromagneticfaultinjection"
+  },
+  {
+    "id": "8445c133e8601434",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Astra 6.3 的前端审美提升挺大的，感觉能打 claude 了",
+    "summary": "https://retromao.pages.dev/zh-hans/ 之前产品官网是 claude opus5.5 写的，能用，但是觉得不够吸引人 昨天让 A…",
+    "url": "https://www.v2ex.com/t/1264259",
+    "canonicalUrl": "https://www.v2ex.com/t/1264259",
+    "publishedAt": "2026-12-13T04:26:43.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 20
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "astra63的前端审美提升挺大的感觉能打claude了"
+  },
+  {
+    "id": "a34914579ec7dc1a",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ask HN: What are you optimistic about?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50872798",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=50872798",
+    "publishedAt": "2026-12-13T04:16:47.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 270,
+      "comments": 538
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "askhnwhatareyouoptimisticabout"
+  },
+  {
+    "id": "c312b36a033470b4",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "[AIask]GPT-6.3 Astra，真的猛，一天调用量好几个 B。还好，倍率只有 0.013x，压力不大。",
+    "summary": "GPT-6.3 Astra，真的猛，一天调用量好几个 B。",
+    "url": "https://www.v2ex.com/t/1264250",
+    "canonicalUrl": "https://www.v2ex.com/t/1264250",
+    "publishedAt": "2026-12-13T03:37:53.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 92
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "aiaskgpt63astra真的猛一天调用量好几个b还好倍率只有0013x压力不大"
+  },
+  {
+    "id": "e6a5ab2b2151e4a4",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "2026 年前十个月，全国上线微短剧近 55 万部，是 2025 年全年的近 17 倍，其中超 94%由 AI（人工智能）制作。这是广电总局的数据",
+    "summary": "55w，这量级",
+    "url": "https://www.v2ex.com/t/1264244",
+    "canonicalUrl": "https://www.v2ex.com/t/1264244",
+    "publishedAt": "2026-12-13T03:07:01.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "分享发现"
+    ],
+    "signals": {
+      "replies": 19
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "2026年前十个月全国上线微短剧近55万部是2025年全年的近17倍其中超94由ai人工智能制作这是广电总局的数据"
+  },
+  {
+    "id": "50a315f5ea791174",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "macOS 加密备份工具 Arklet 更新到 0.5.0：新增 Apple 照片冷备、压缩限速与快照对比（送 Pro 买断码）",
+    "summary": "前几天在 V2EX 发了 Arklet 0.1.0 的介绍贴（基础定位和原理详情可以看上一篇：https://v2ex.com/t/1263281 ）。",
+    "url": "https://www.v2ex.com/t/1264242",
+    "canonicalUrl": "https://www.v2ex.com/t/1264242",
+    "publishedAt": "2026-12-13T02:59:54.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 31
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "macos加密备份工具arklet更新到050新增apple照片冷备压缩限速与快照对比送pro买断码"
+  },
+  {
+    "id": "6c1975bacb913984",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "gpt 6.3 astra ultra 未能解决我的项目问题，花了一天 10-20 小时高强度使用未果，换 gemini 不到 1 小时完美解决",
+    "summary": "看样子 gpt 6.3 astra 所谓的 [陆地神仙] 还在睡大觉中，我暂时唤不醒它",
+    "url": "https://www.v2ex.com/t/1264237",
+    "canonicalUrl": "https://www.v2ex.com/t/1264237",
+    "publishedAt": "2026-12-13T02:39:50.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 34
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "gpt63astraultra未能解决我的项目问题花了一天1020小时高强度使用未果换gemini不到1小时完美解决"
+  },
+  {
+    "id": "efca50360a87862c",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "这算规训吗",
+    "summary": "特别好奇外国学生会小初高会打扫卫生，为了环保校外捡垃圾，也不知道这算不算规训",
+    "url": "https://www.v2ex.com/t/1264224",
+    "canonicalUrl": "https://www.v2ex.com/t/1264224",
+    "publishedAt": "2026-12-13T00:41:47.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 19
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "这算规训吗"
+  },
+  {
+    "id": "8e84178bb1c1cb76",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Installing PWA just became way easier",
+    "summary": "",
+    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+    "canonicalUrl": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps",
+    "publishedAt": "2026-12-13T00:21:40.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 226,
+      "comments": 97
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "installingpwajustbecamewayeasier"
+  },
+  {
+    "id": "302347d26c8ddb7b",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "我开发了一个实时换脸播放器 App，内置浏览器换脸。送 20 个兑换码。先到先得。",
+    "summary": "我开发了一个苹果的 App，实时换脸播放器，内置浏览器，只需一张照片，实时替换视频人脸！",
+    "url": "https://www.v2ex.com/t/1264221",
+    "canonicalUrl": "https://www.v2ex.com/t/1264221",
+    "publishedAt": "2026-12-13T00:19:52.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 50
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "我开发了一个实时换脸播放器app内置浏览器换脸送20个兑换码先到先得"
+  },
+  {
+    "id": "2b61c6ec04a28d86",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Verre 0.6.7 发布，支持离线图表预览、数据目录迁移与超长会话流畅渲染",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504242",
+    "canonicalUrl": "https://www.oschina.net/news/504242",
+    "publishedAt": "2026-12-12T23:40:23.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "verre067发布支持离线图表预览数据目录迁移与超长会话流畅渲染"
+  },
+  {
+    "id": "53872719877f3e0e",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+    "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.…",
+    "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T23:00:00.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "iworkfulltimeihavea4000amonthincomeand146000indebtat69howdoidigmyselfoutofthishole"
+  },
+  {
+    "id": "4fa47bc5e3303b17",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The extended Riemann hypothesis",
+    "summary": "",
+    "url": "https://math.mit.edu/~drew/erh/",
+    "canonicalUrl": "https://math.mit.edu/~drew/erh",
+    "publishedAt": "2026-12-12T22:48:46.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 406,
+      "comments": 222
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "theextendedriemannhypothesis"
+  },
+  {
+    "id": "ff5734404f6c37f5",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+    "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
+    "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T22:45:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "im55inheritedan850000iraandowe300000onmyhouseat55shouldipayoffmymortgage"
+  },
+  {
+    "id": "1ddb53f0f369cc00",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that a good plan?",
+    "summary": "“I finally decided on two separate brokerage accounts.”",
+    "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T22:30:00.000Z",
+    "fetchedAt": "2026-12-12T14:45:11.793Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imgivingmygrandkidsmoneywhentheyturn25andtherestwhenidieisthatagoodplan"
+  },
+  {
+    "id": "eafdfd21fb05886e",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "PepsiCo board evaluating replacements for CEO Ramon Laguarta - WSJ",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4681916-pepsico-board-evaluating-replacements-for-ceo-ramon-laguarta---wsj?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4681916-pepsico-board-evaluating-replacements-for-ceo-ramon-laguarta---wsj?feed_item_type=news",
+    "publishedAt": "2026-12-12T22:13:29.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "pep",
+      "ko"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "pepsicoboardevaluatingreplacementsforceoramonlaguartawsj"
+  },
+  {
+    "id": "b546c54601a24f77",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "I found re-used images in Alzheimer's papers",
+    "summary": "",
+    "url": "https://science.caseyhandmer.com/alzheimers/",
+    "canonicalUrl": "https://science.caseyhandmer.com/alzheimers",
+    "publishedAt": "2026-12-12T21:44:48.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 585,
+      "comments": 266
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "ifoundreusedimagesinalzheimerspapers"
+  },
+  {
+    "id": "a030aeacefa79e19",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Cat Petting Simulator",
+    "summary": "",
+    "url": "https://pet-the-cat.pages.dev/",
+    "canonicalUrl": "https://pet-the-cat.pages.dev/",
+    "publishedAt": "2026-12-12T20:19:27.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 352,
+      "comments": 114
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "catpettingsimulator"
+  },
+  {
+    "id": "d1f8701725de9eb1",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+    "summary": "Americans have felt inflation at the gas pump, grocery store and just about ever…",
+    "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T19:50:00.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "theiranwariscostingamericanfamilies2340eachthefedsratehikescouldmakethingsworse"
+  },
+  {
+    "id": "7eb4dba6fb48dad6",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "SA Asks: What should Tesla investors be watching for near term?",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4681915-sa-asks-what-should-tesla-investors-be-watching-for-near-term?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4681915-sa-asks-what-should-tesla-investors-be-watching-for-near-term?feed_item_type=news",
+    "publishedAt": "2026-12-12T19:48:43.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "tsla",
+      "goog",
+      "byddy",
+      "googl",
+      "spcx"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "saaskswhatshouldteslainvestorsbewatchingfornearterm"
+  },
+  {
+    "id": "f4c5a04aacb32a86",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+    "summary": "The case against converting disregards an expiring tax break and what tax rates …",
+    "url": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T19:16:00.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "over65youhave2yearslefttoconverttoarothwiththistaxbreak"
+  },
+  {
+    "id": "93d6caee96c39c8f",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "U.S. govt. shutdown averted as Trump signs short-term funding bill",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4681914-trump-signs-short-term-funding-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4681914-trump-signs-short-term-funding-bill?feed_item_type=news",
+    "publishedAt": "2026-12-12T19:15:37.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "spy",
+      "qqq",
+      "dia",
+      "voo",
+      "ivv",
+      "rsp"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "usgovtshutdownavertedastrumpsignsshorttermfundingbill"
+  },
+  {
+    "id": "36a4dd7fc742fa9f",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "These investors didn’t blink when their retirement accounts fell 30%",
+    "summary": "Lessons about whether to “sell or stay” as prices fall off a cliff.",
+    "url": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T18:41:00.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "theseinvestorsdidntblinkwhentheirretirementaccountsfell30"
+  },
+  {
+    "id": "ab9df9c1af6c14ea",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Trump to dine with Xi after G20 summit next week",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4681913-trump-to-dine-with-xi-after-g20-summit-next-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4681913-trump-to-dine-with-xi-after-g20-summit-next-week?feed_item_type=news",
+    "publishedAt": "2026-12-12T18:33:00.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "spy",
+      "vnm",
+      "ashr",
+      "tur",
+      "qqq",
+      "ivv"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "trumptodinewithxiafterg20summitnextweek"
+  },
+  {
+    "id": "4a6a0e21d64f7c0d",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Medicaid work-rule ‘grace period’ allows millions to keep health insurance for now",
+    "summary": "At least 29 states and the District of Columbia will delay work requirements for…",
+    "url": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T18:28:00.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "medicaidworkrulegraceperiodallowsmillionstokeephealthinsurancefornow"
+  },
+  {
+    "id": "7e4200183a36fa09",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The abc conjecture [pdf]",
+    "summary": "",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "canonicalUrl": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+    "publishedAt": "2026-12-12T18:11:14.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 579,
+      "comments": 537
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "theabcconjecturepdf"
+  },
+  {
+    "id": "2fadca078fde55e3",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
+    "summary": "There are a few things to watch for when you are the beneficiary of a Roth.",
+    "url": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-12T17:57:00.000Z",
+    "fetchedAt": "2026-12-11T14:59:38.996Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "iinheritedmydadsrothirafiveyearsagowhendidtheclockstartformetoemptyit"
+  },
+  {
+    "id": "50484feb1ac7b5ff",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "德州拟建数据中心项目大部分未找到客户",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86153",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86153",
+    "publishedAt": "2026-12-12T16:55:09.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "德州拟建数据中心项目大部分未找到客户"
+  },
+  {
+    "id": "15f3e710e43d65e3",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "OpenWrt 项目缩短稳定版本的支持时间",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86152",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86152",
+    "publishedAt": "2026-12-12T16:37:25.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "openwrt项目缩短稳定版本的支持时间"
+  },
+  {
+    "id": "00c8e021e8460d2d",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "捷克政府因网络攻击关闭 IT 系统",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86151",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86151",
+    "publishedAt": "2026-12-12T16:07:24.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "捷克政府因网络攻击关闭it系统"
+  }
+]

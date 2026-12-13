@@ -34,6 +34,30 @@
     "titleKey": "bepicolombo项目的两个探测器成功分离"
   },
   {
+    "id": "7695c78d24e0fdbc",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "RitOnchain/awesome-free-ai-apis",
+    "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & …",
+    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "canonicalUrl": "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "publishedAt": "2026-12-10T15:21:20.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "Python",
+      "awesome-list",
+      "free-llm-api"
+    ],
+    "signals": {
+      "stars": 2660,
+      "forks": 323
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "ritonchainawesomefreeaiapis"
+  },
+  {
     "id": "6ac522189200415a",
     "sourceId": "huggingface-blog",
     "sourceName": "Hugging Face Blog",
@@ -376,23 +400,6 @@
     "titleKey": "mybrotherstole550000fromourdyingmotherinhospitalrightinfrontofmedontletthishappentoyou"
   },
   {
-    "id": "53872719877f3e0e",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-    "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.…",
-    "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-10T13:15:00.000Z",
-    "fetchedAt": "2026-12-10T14:26:07.261Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "iworkfulltimeim69havea4000amonthincomeand146000indebthowdoirecover"
-  },
-  {
     "id": "85113b77940a616f",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -522,8 +529,8 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 49,
-      "comments": 13
+      "reactions": 51,
+      "comments": 14
     },
     "lang": "en",
     "weight": 60,
@@ -974,8 +981,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 104,
-      "comments": 103
+      "reactions": 117,
+      "comments": 119
     },
     "lang": "en",
     "weight": 60,
@@ -1583,8 +1590,8 @@
       "quant-interview"
     ],
     "signals": {
-      "stars": 3611,
-      "forks": 812
+      "stars": 3713,
+      "forks": 831
     },
     "lang": "en",
     "weight": 90,

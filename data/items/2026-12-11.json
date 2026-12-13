@@ -123,23 +123,6 @@
     "titleKey": "easingpowergridcongestion"
   },
   {
-    "id": "2fadca078fde55e3",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
-    "summary": "There are a few things to watch for when you are the beneficiary of a Roth.",
-    "url": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-11T14:55:00.000Z",
-    "fetchedAt": "2026-12-11T14:59:38.996Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "iinheritedmydadsrothirafiveyearsagowhendidtheclockstartformetoemptyit"
-  },
-  {
     "id": "530448d09295e7d3",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -1015,8 +998,8 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 109,
-      "comments": 65
+      "reactions": 133,
+      "comments": 76
     },
     "lang": "en",
     "weight": 60,
@@ -1646,6 +1629,28 @@
     "titleKey": "iplispalisp15writteniniplv"
   },
   {
+    "id": "a8465e5634f25452",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "anomalyco/tear",
+    "summary": "Deterministic simulation and model-based testing.",
+    "url": "https://github.com/anomalyco/tear",
+    "canonicalUrl": "https://github.com/anomalyco/tear",
+    "publishedAt": "2026-12-10T17:27:35.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "TypeScript"
+    ],
+    "signals": {
+      "stars": 1708,
+      "forks": 45
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "anomalycotear"
+  },
+  {
     "id": "06b1b6607150a064",
     "sourceId": "deepmind-blog",
     "sourceName": "Google DeepMind",
@@ -1699,8 +1704,8 @@
       "local-ai"
     ],
     "signals": {
-      "stars": 5522,
-      "forks": 559
+      "stars": 6060,
+      "forks": 619
     },
     "lang": "en",
     "weight": 90,
