@@ -210,8 +210,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 93,
-      "comments": 32
+      "reactions": 96,
+      "comments": 37
     },
     "lang": "en",
     "weight": 60,
@@ -257,7 +257,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "Misakago/langcore-live2d-studio",
-    "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3,…",
+    "summary": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 · TypeScript · ★ 3224",
     "url": "https://github.com/Misakago/langcore-live2d-studio",
     "canonicalUrl": "https://github.com/Misakago/langcore-live2d-studio",
     "publishedAt": "2026-12-09T12:17:22.000Z",
@@ -271,8 +271,8 @@
       "arkit"
     ],
     "signals": {
-      "stars": 3024,
-      "forks": 343
+      "stars": 3224,
+      "forks": 369
     },
     "lang": "en",
     "weight": 90,

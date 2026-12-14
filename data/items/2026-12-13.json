@@ -1,5 +1,22 @@
 [
   {
+    "id": "0379d6dc58c0c1f0",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "家里的生态系统",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86155",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86155",
+    "publishedAt": "2026-12-13T15:29:49.000Z",
+    "fetchedAt": "2026-12-14T13:58:59.892Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "家里的生态系统"
+  },
+  {
     "id": "29440981847296fb",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +32,25 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "ainative时代重塑研发团队的注意力机制aicon北京"
+  },
+  {
+    "id": "9622856a882c20ad",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "covo-agent 1.1.1 发布：完善 ACP/MCP 集成，加固运行安全与终端体验",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504262",
+    "canonicalUrl": "https://www.oschina.net/news/504262",
+    "publishedAt": "2026-12-13T13:38:44.000Z",
+    "fetchedAt": "2026-12-14T13:58:59.892Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "covoagent111发布完善acpmcp集成加固运行安全与终端体验"
   },
   {
     "id": "d58e448adbca3ec2",
@@ -58,6 +94,23 @@
     "titleKey": "openjiuwencorsi首发fastevolve提出三权分立理念刷新算法进化多项sota"
   },
   {
+    "id": "d6d39662e27d4118",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "OpenAI 发布扩展黎曼猜想证明",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86154",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86154",
+    "publishedAt": "2026-12-13T12:56:10.000Z",
+    "fetchedAt": "2026-12-14T13:58:59.892Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "openai发布扩展黎曼猜想证明"
+  },
+  {
     "id": "551a21d17f8514fa",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -97,6 +150,25 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "用了ai为什么还不是ainative从fde到研发团队的组织重构aicon北京"
+  },
+  {
+    "id": "2fef2ef6659087c0",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Orin v1.8.0 全新文件夹视图 千首本地音乐终于好整理了",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504261",
+    "canonicalUrl": "https://www.oschina.net/news/504261",
+    "publishedAt": "2026-12-13T11:53:38.000Z",
+    "fetchedAt": "2026-12-14T13:58:59.892Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "orinv180全新文件夹视图千首本地音乐终于好整理了"
   },
   {
     "id": "c8e2f008d6aef69d",

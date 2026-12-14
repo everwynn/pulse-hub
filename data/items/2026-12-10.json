@@ -50,8 +50,8 @@
       "free-llm-api"
     ],
     "signals": {
-      "stars": 2660,
-      "forks": 323
+      "stars": 2801,
+      "forks": 342
     },
     "lang": "en",
     "weight": 90,
@@ -529,8 +529,8 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 51,
-      "comments": 14
+      "reactions": 54,
+      "comments": 30
     },
     "lang": "en",
     "weight": 60,
@@ -770,6 +770,31 @@
     "titleKey": "anthropicceodarioamodei亲自批准从影子图书馆bt下载盗版电子书"
   },
   {
+    "id": "572e29e3821452d4",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "You're a real Technical Writer only if...",
+    "summary": "Recently I've been writing about quite serious topics, and I felt like writing s…",
+    "url": "https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k",
+    "canonicalUrl": "https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k",
+    "publishedAt": "2026-12-10T10:48:11.000Z",
+    "fetchedAt": "2026-12-14T13:58:59.892Z",
+    "tags": [
+      "technicalwriting",
+      "discuss",
+      "watercooler",
+      "jokes"
+    ],
+    "signals": {
+      "reactions": 93,
+      "comments": 42
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "yourearealtechnicalwriteronlyif"
+  },
+  {
     "id": "c2c5ba6e6083de0a",
     "sourceId": "qbitai",
     "sourceName": "量子位",
@@ -981,8 +1006,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 117,
-      "comments": 119
+      "reactions": 127,
+      "comments": 142
     },
     "lang": "en",
     "weight": 60,
@@ -1590,8 +1615,8 @@
       "quant-interview"
     ],
     "signals": {
-      "stars": 3713,
-      "forks": 831
+      "stars": 3868,
+      "forks": 858
     },
     "lang": "en",
     "weight": 90,
