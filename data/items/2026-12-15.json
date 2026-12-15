@@ -1,0 +1,53 @@
+[
+  {
+    "id": "ccb6c8225178b0da",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/video/l5Qr8RL5whCJg0QuPD5r?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/video/l5Qr8RL5whCJg0QuPD5r",
+    "publishedAt": "2026-12-14T18:38:25.000Z",
+    "fetchedAt": "2026-12-14T13:58:59.892Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "ai应用背后的数据库架构与工程实践腾讯云数据库dbtalk"
+  },
+  {
+    "id": "e54730833d3e7d39",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw",
+    "publishedAt": "2026-12-14T16:31:53.000Z",
+    "fetchedAt": "2026-12-14T13:58:59.892Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "不抽帧不上云如何让多模态大模型实时看懂视频"
+  },
+  {
+    "id": "fddb15ba3820f982",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "谷歌开源 ABFS，助力大型 Git 仓库加速开发",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/lsr2E99zlKesegS5Lgzo?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/lsr2E99zlKesegS5Lgzo",
+    "publishedAt": "2026-12-14T16:00:00.000Z",
+    "fetchedAt": "2026-12-14T13:58:59.892Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "谷歌开源abfs助力大型git仓库加速开发"
+  }
+]

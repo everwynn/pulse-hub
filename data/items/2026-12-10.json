@@ -34,6 +34,30 @@
     "titleKey": "bepicolombo项目的两个探测器成功分离"
   },
   {
+    "id": "7695c78d24e0fdbc",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "RitOnchain/awesome-free-ai-apis",
+    "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & …",
+    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "canonicalUrl": "https://github.com/RitOnchain/awesome-free-ai-apis",
+    "publishedAt": "2026-12-10T15:21:20.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "Python",
+      "awesome-list",
+      "free-llm-api"
+    ],
+    "signals": {
+      "stars": 2801,
+      "forks": 342
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "ritonchainawesomefreeaiapis"
+  },
+  {
     "id": "6ac522189200415a",
     "sourceId": "huggingface-blog",
     "sourceName": "Hugging Face Blog",
@@ -376,23 +400,6 @@
     "titleKey": "mybrotherstole550000fromourdyingmotherinhospitalrightinfrontofmedontletthishappentoyou"
   },
   {
-    "id": "53872719877f3e0e",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘I work full-time’: I’m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-    "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.…",
-    "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-10T13:15:00.000Z",
-    "fetchedAt": "2026-12-10T14:26:07.261Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "iworkfulltimeim69havea4000amonthincomeand146000indebthowdoirecover"
-  },
-  {
     "id": "85113b77940a616f",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -522,8 +529,8 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 49,
-      "comments": 13
+      "reactions": 54,
+      "comments": 30
     },
     "lang": "en",
     "weight": 60,
@@ -763,6 +770,31 @@
     "titleKey": "anthropicceodarioamodei亲自批准从影子图书馆bt下载盗版电子书"
   },
   {
+    "id": "572e29e3821452d4",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "You're a real Technical Writer only if...",
+    "summary": "Recently I've been writing about quite serious topics, and I felt like writing s…",
+    "url": "https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k",
+    "canonicalUrl": "https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k",
+    "publishedAt": "2026-12-10T10:48:11.000Z",
+    "fetchedAt": "2026-12-14T13:58:59.892Z",
+    "tags": [
+      "technicalwriting",
+      "discuss",
+      "watercooler",
+      "jokes"
+    ],
+    "signals": {
+      "reactions": 93,
+      "comments": 42
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "yourearealtechnicalwriteronlyif"
+  },
+  {
     "id": "c2c5ba6e6083de0a",
     "sourceId": "qbitai",
     "sourceName": "量子位",
@@ -974,8 +1006,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 104,
-      "comments": 103
+      "reactions": 127,
+      "comments": 142
     },
     "lang": "en",
     "weight": 60,
@@ -1583,8 +1615,8 @@
       "quant-interview"
     ],
     "signals": {
-      "stars": 3611,
-      "forks": 812
+      "stars": 3868,
+      "forks": 858
     },
     "lang": "en",
     "weight": 90,

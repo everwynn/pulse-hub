@@ -1,5 +1,58 @@
 [
   {
+    "id": "1a9234e494f5f325",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "在音乐节上蚊子对缺少责任感的人更感兴趣",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86150",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86150",
+    "publishedAt": "2026-12-12T15:59:16.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "在音乐节上蚊子对缺少责任感的人更感兴趣"
+  },
+  {
+    "id": "395c82de10d57eaa",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "科学家揭示灯塔水母返老还童的秘密",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86149",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86149",
+    "publishedAt": "2026-12-12T15:29:27.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "科学家揭示灯塔水母返老还童的秘密"
+  },
+  {
+    "id": "a4f33ff111c64497",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "星甘 StarGantt V5.0 来了：从轻量甘特图，迈出全方位项目管理的第一步",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504241",
+    "canonicalUrl": "https://www.oschina.net/news/504241",
+    "publishedAt": "2026-12-12T15:06:17.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "星甘starganttv50来了从轻量甘特图迈出全方位项目管理的第一步"
+  },
+  {
     "id": "f6b3f319b4d89f8f",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -107,23 +160,6 @@
     "titleKey": "showhnegronanopensourcemacosfirewallinthespiritoflittlesnitch"
   },
   {
-    "id": "ff5734404f6c37f5",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-    "summary": "“This is a luxury problem, I know, but I don’t want to blow this opportunity.”",
-    "url": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-12T14:00:00.000Z",
-    "fetchedAt": "2026-12-12T14:45:11.793Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "im55inheritedan850000iraandowe300000onmyhouseat55shouldipayoffmymortgage"
-  },
-  {
     "id": "16a43e360d087f02",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -142,23 +178,6 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "vandaannouncesfdarejectionofskindisorderdrug"
-  },
-  {
-    "id": "1ddb53f0f369cc00",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I’m giving my grandkids money when they turn 25 — and the rest when I die. Is that wise?",
-    "summary": "“I finally decided on two separate brokerage accounts.”",
-    "url": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-12T13:32:00.000Z",
-    "fetchedAt": "2026-12-12T14:45:11.793Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "imgivingmygrandkidsmoneywhentheyturn25andtherestwhenidieisthatwise"
   },
   {
     "id": "6ace4da30a1e48bd",
@@ -621,6 +640,28 @@
     "titleKey": "看看你的咪咪想看谁就发给谁"
   },
   {
+    "id": "0167ebd56c124dd8",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "Qwen-SVG离大谱，连声音都能Coding了",
+    "summary": "纯代码Coding出有声视频",
+    "url": "https://www.qbitai.com/2026/12/516721.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516721.html",
+    "publishedAt": "2026-12-12T06:51:10.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "Qwen",
+      "阿里"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "qwensvg离大谱连声音都能coding了"
+  },
+  {
     "id": "525a66f25aa52f13",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -749,6 +790,68 @@
     "titleKey": "从我被喝茶到闲鱼正式不允许境外ai服务还不到一周"
   },
   {
+    "id": "ffb43c8e367ff139",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+    "summary": "机器人必须及时应对变化",
+    "url": "https://www.qbitai.com/2026/12/516713.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516713.html",
+    "publishedAt": "2026-12-12T04:21:43.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "酷哇科技"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "通用大模型之外机器人还需养成物理直觉丨酷哇科技meet2027"
+  },
+  {
+    "id": "9e06e0237d555462",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "听懂，正在成为端侧智能的“第一瓶颈”",
+    "summary": "从Token生产到Token应用，家庭AI的价值分水岭在“最后一米”",
+    "url": "https://www.qbitai.com/2026/12/516705.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516705.html",
+    "publishedAt": "2026-12-12T02:52:20.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "资讯",
+      "中兴"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "听懂正在成为端侧智能的第一瓶颈"
+  },
+  {
+    "id": "adc307248be550e3",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "京东这个Personal Agent，已经进化到替我尽孝了",
+    "summary": "把自家生态整闭环了…",
+    "url": "https://www.qbitai.com/2026/12/516677.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/516677.html",
+    "publishedAt": "2026-12-12T02:40:24.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "京东"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "京东这个personalagent已经进化到替我尽孝了"
+  },
+  {
     "id": "74bb7bcc0b72e37b",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -790,6 +893,28 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "瘫坐63很好用"
+  },
+  {
+    "id": "05549d09c190cbf3",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Periodic Table of Endangered Elements",
+    "summary": "",
+    "url": "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html",
+    "canonicalUrl": "https://www.acs.org/green-chemistry-sustainability/research-innovation/endangered-elements.html",
+    "publishedAt": "2026-12-11T21:26:20.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 10,
+      "comments": 3
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "periodictableofendangeredelements"
   },
   {
     "id": "3562c4ce9c137f76",

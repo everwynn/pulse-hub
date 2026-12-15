@@ -123,23 +123,6 @@
     "titleKey": "easingpowergridcongestion"
   },
   {
-    "id": "2fadca078fde55e3",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
-    "summary": "There are a few things to watch for when you are the beneficiary of a Roth.",
-    "url": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-11T14:55:00.000Z",
-    "fetchedAt": "2026-12-11T14:59:38.996Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "iinheritedmydadsrothirafiveyearsagowhendidtheclockstartformetoemptyit"
-  },
-  {
     "id": "530448d09295e7d3",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -351,6 +334,28 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "hewantstoplaygolfmyhusbandbrokehispromisetoretirebytheoceandoigotobattleoverthis"
+  },
+  {
+    "id": "0dd3e6873f64eedf",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Loading the Dice in SQLite",
+    "summary": "",
+    "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
+    "canonicalUrl": "https://philipotoole.com/loading-the-dice-in-sqlite",
+    "publishedAt": "2026-12-11T14:27:57.000Z",
+    "fetchedAt": "2026-12-14T13:58:59.892Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 46,
+      "comments": 4
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "loadingthediceinsqlite"
   },
   {
     "id": "7eaee3bd846f0ef6",
@@ -1015,8 +1020,8 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 109,
-      "comments": 65
+      "reactions": 152,
+      "comments": 92
     },
     "lang": "en",
     "weight": 60,
@@ -1215,6 +1220,33 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "做一个18禁网站的核心挑战是什么"
+  },
+  {
+    "id": "3613c80cf6b451bb",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "ACE-Music/ACE-Music-V1-Flash",
+    "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster th…",
+    "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "canonicalUrl": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "publishedAt": "2026-12-11T04:21:45.000Z",
+    "fetchedAt": "2026-12-14T13:58:59.892Z",
+    "tags": [
+      "Python",
+      "llama-cpp",
+      "local-ai",
+      "looped-transformer",
+      "mlx",
+      "music-generation"
+    ],
+    "signals": {
+      "stars": 2272,
+      "forks": 184
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "acemusicacemusicv1flash"
   },
   {
     "id": "23bd5d31de295238",
@@ -1568,6 +1600,30 @@
     "titleKey": "gitlabpushesapromptinjectiontoeveryinstance"
   },
   {
+    "id": "234a7b1e6ff45d91",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
+    "summary": "We are excited to announce the winners of the Presage SmartSpectra SDK Challenge…",
+    "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+    "canonicalUrl": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
+    "publishedAt": "2026-12-10T19:42:55.000Z",
+    "fetchedAt": "2026-12-14T13:58:59.892Z",
+    "tags": [
+      "presagechallenge",
+      "devchallenge",
+      "ai"
+    ],
+    "signals": {
+      "reactions": 60,
+      "comments": 14
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "congratstothepresagesmartspectrasdkchallengewinners"
+  },
+  {
     "id": "c542819af76b9a5a",
     "sourceId": "huggingface-blog",
     "sourceName": "Hugging Face Blog",
@@ -1646,6 +1702,28 @@
     "titleKey": "iplispalisp15writteniniplv"
   },
   {
+    "id": "a8465e5634f25452",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "anomalyco/tear",
+    "summary": "Deterministic simulation and model-based testing.",
+    "url": "https://github.com/anomalyco/tear",
+    "canonicalUrl": "https://github.com/anomalyco/tear",
+    "publishedAt": "2026-12-10T17:27:35.000Z",
+    "fetchedAt": "2026-12-13T13:23:56.706Z",
+    "tags": [
+      "TypeScript"
+    ],
+    "signals": {
+      "stars": 1771,
+      "forks": 48
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "anomalycotear"
+  },
+  {
     "id": "06b1b6607150a064",
     "sourceId": "deepmind-blog",
     "sourceName": "Google DeepMind",
@@ -1699,8 +1777,8 @@
       "local-ai"
     ],
     "signals": {
-      "stars": 5522,
-      "forks": 559
+      "stars": 6539,
+      "forks": 673
     },
     "lang": "en",
     "weight": 90,

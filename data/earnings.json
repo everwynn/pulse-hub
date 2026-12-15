@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-12T14:45:11.793Z",
+  "updatedAt": "2026-12-14T13:58:59.892Z",
   "timeZone": "Asia/Shanghai",
-  "from": "2026-12-12",
-  "to": "2026-12-26",
+  "from": "2026-12-14",
+  "to": "2026-12-28",
   "status": "skipped",
   "reason": "未配置 FINNHUB_KEY",
   "events": []
