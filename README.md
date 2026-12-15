@@ -44,13 +44,14 @@ pulse-hub/
 │  ├─ dedupe.mjs                 id → canonicalUrl → 频道内标题指纹 三层去重
 │  ├─ prune.mjs                  滚动清理保留期外的归档
 │  ├─ fetch.mjs                  编排：并发、单源超时、失败隔离、写盘、更新 health
-│  └─ lib/{http,files,models}.mjs 带重试的 fetch 封装、数据文件读写、模型数据校验
+│  └─ lib/{http,files,models,brief}.mjs 带重试的 fetch 封装、数据文件读写、模型数据校验、每周精选打分
 ├─ src/
 │  ├─ lib/items.ts               构建期载入 data/*.json 并提供分组/排序/时间格式化
 │  ├─ lib/models.ts              模型时间线数据载入与分组
-│  ├─ pages/                     index / channel/[channel] / daily / models / sources / search / about / rss.xml / sitemap.xml / robots.txt
-│  └─ components/                ItemCard / ModelRow / ChannelNav / TagFilter / Header / Footer / ThemeToggle
-├─ tests/                        normalize / dedupe / rss / models 的离线单测
+│  ├─ lib/brief.ts               每周 AI 精选：按周聚合与打分选集
+│  ├─ pages/                     index / channel/[channel] / daily / brief / models / sources / search / about / rss.xml / sitemap.xml / robots.txt
+│  └─ components/                ItemCard / BriefList / ModelRow / ChannelNav / TagFilter / Header / Footer / ThemeToggle
+├─ tests/                        normalize / dedupe / rss / models / brief 的离线单测
 ├─ docs/                         信息源探测记录、部署平台对比（本地保留，不随仓库提交）
 ├─ public/                       图标资源：favicon.svg + ICO/PNG 回退 + apple-touch-icon
 └─ astro.config.mjs              site + base（CI 下自动启用 /pulse-hub/）
@@ -111,14 +112,21 @@ node scripts/fetch.mjs --concurrency 2           # 降并发
 模型时间线（`/models`）单独维护 `data/models.json`，不参与每日抓取：
 
 - 只收能从原文核实的新模型，字段：`id / name / org / releasedAt / openness / modality / note / url / sourceTier`
-- `openness` 只有 `open-weights | closed | unknown`，`modality` 只有 `text | image | audio | video | agent | embodied`
+- `openness` 只有 `open-weights | closed | unknown`，`modality` 只有 `text | image | audio | video | agent | embodied | 3d`
 - `sourceTier` 区分 `official`（官方公告）与 `media`（媒体报道），媒体条目如实标注，不冒充官方
 - 页面提供「按月份 / 按公司」两种分组：月份视图可按月切换，公司视图内按日期倒序且不再叠加月份筛选
-- 2026 年 1–9 月为人工回填：只收官方公告或媒体报道可核实的代表性发布，不追求覆盖每家公司全部小版本；10–11 月来自每日抓取后的逐条确认
+- 2026 年 1–9 月为人工回填：只收官方公告或媒体报道可核实的代表性发布，不追求覆盖每家公司全部小版本；10–12 月来自每日抓取后的逐条确认
 - 「当日日报」链接只在 `data/items` 有对应日期归档时渲染（`hasDaily`），回填的 1–9 月条目默认不显示
 - 参数量、上下文、价格多数信源没有，统一不收录也不编造
 - `checkedAt` 为最近人工核实日期，`windowFrom/windowTo` 记录收录窗口
 - 新条目插到数组顶部（按 `releasedAt` 倒序）；`npm test` 会校验倒序、id 唯一、日期合法与枚举边界
+
+每周 AI 精选（`/brief`）不新增数据文件、不改抓取脚本，构建期直接从 `data/items/*.json` 的 AI 频道条目聚合：
+
+- 按北京时间周一至周日分周，周 key 为该周周一日期；`/brief` 展示最新一周、规则说明与往期，`/brief/[week]` 为单周详情与前后周导航
+- 排序规则公开在页面上：`得分 = 源权重 + 主题关键词 + 周内新鲜度`；源权重取条目自带的 `weight`；主题关键词命中一组 +4、封顶 +12（模型发布 / Agent / RAG / 推理 / 开源 / 工具 / 论文），命中的主题同时作为条目标签；周内新鲜度周一 0 分到周日 6 分
+- 同一链接只留一条；同一来源每周最多 3 条防刷屏；每周最多 10 条，不足时如实显示；同分按发布时间倒序
+- 纯函数在 `scripts/lib/brief.mjs`（不读文件、不依赖宿主时区），`npm test` 覆盖周计算、分组、打分、同源上限、top10 与真实数据不变量
 
 ## 5. 信息源
 

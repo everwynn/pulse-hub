@@ -128,7 +128,7 @@ export interface ModelEntry {
   /** YYYY-MM-DD */
   releasedAt: string;
   openness: 'open-weights' | 'closed' | 'unknown';
-  modality: 'text' | 'image' | 'audio' | 'video' | 'agent' | 'embodied';
+  modality: 'text' | 'image' | 'audio' | 'video' | 'agent' | 'embodied' | '3d';
   note: string;
   url: string;
   /** official=官方公告；media=媒体报道（官方链接缺失时如实标注，不冒充官方） */

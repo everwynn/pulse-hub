@@ -1,4 +1,5 @@
 import type { APIContext } from 'astro';
+import { briefWeeks } from '../lib/brief';
 import { visibleChannels } from '../lib/channels';
 import { getChannelCounts, getDateEntries } from '../lib/items';
 
@@ -14,12 +15,14 @@ export async function GET(context: APIContext) {
   const paths = [
     '',
     'daily',
+    'brief',
     'models',
     'sources',
     'about',
     'search',
     ...visibleChannels(getChannelCounts()).map((channel) => `channel/${channel.id}`),
     ...getDateEntries().map((entry) => `daily/${entry.date}`),
+    ...briefWeeks.map((entry) => `brief/${entry.week}`),
   ];
 
   const urls = paths

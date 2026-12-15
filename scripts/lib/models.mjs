@@ -6,7 +6,7 @@
  * 校验放在 scripts 下，测试可以直接 import，页面只负责渲染。
  */
 export const OPENNESS = ['open-weights', 'closed', 'unknown'];
-export const MODALITIES = ['text', 'image', 'audio', 'video', 'agent', 'embodied'];
+export const MODALITIES = ['text', 'image', 'audio', 'video', 'agent', 'embodied', '3d'];
 export const SOURCE_TIERS = ['official', 'media'];
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;

@@ -1,0 +1,31 @@
+---
+import ItemCard from './ItemCard.astro';
+import type { BriefPick } from '../lib/brief';
+
+interface Props {
+  picks: BriefPick[];
+}
+
+const { picks } = Astro.props;
+---
+
+<ol class="divide-y divide-gray-100 dark:divide-slate-800">
+  {
+    picks.map((pick) => (
+      <li class="py-2" data-brief-pick data-rank={pick.rank} data-score={pick.score}>
+        <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-gray-500 dark:text-slate-500">
+          <span class="font-mono text-sm font-bold text-accent-dark dark:text-accent">#{pick.rank}</span>
+          <span
+            class="font-mono text-[11px]"
+            title="得分 = 源权重 + 主题关键词 + 周内新鲜度"
+          >
+            {pick.score} = 权重 {pick.weight} + 主题 {pick.topicBonus} + 新鲜 {pick.freshness}
+          </span>
+        </div>
+        <ul>
+          <ItemCard item={{ ...pick.item, tags: pick.topics }} showChannel={false} />
+        </ul>
+      </li>
+    ))
+  }
+</ol>

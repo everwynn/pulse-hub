@@ -38,16 +38,16 @@ const filterButton =
       <p class="mt-3 max-w-2xl text-sm leading-relaxed text-gray-600 dark:text-slate-400">
         只收有原文出处的新模型：官方公告标「官方原文」，媒体转述标「媒体报道」，不替它们编造发布日期。
         参数量、上下文与价格多数信源没有，统一不收录。
-        2026 年 1–9 月为人工回填，只收可核实的代表性发布；「当日日报」仅在有归档的日期显示。
+        2026 年 1–9 月为人工回填，10–12 月来自日报逐条核实；「当日日报」仅在有归档的日期显示。
       </p>
       {
         modelsFile.checkedAt && (
           <p class="mt-2 text-xs text-gray-500 dark:text-slate-500">
-            最近核实：<time datetime={modelsFile.checkedAt}>{modelsFile.checkedAt}</time>
+            最近核实：<time class="whitespace-nowrap" datetime={modelsFile.checkedAt}>{modelsFile.checkedAt}</time>
             {modelsFile.windowFrom && modelsFile.windowTo && (
               <>
                 {' '}
-                · 收录窗口：{modelsFile.windowFrom} 至 {modelsFile.windowTo}
+                · <span class="whitespace-nowrap">收录窗口：{modelsFile.windowFrom} 至 {modelsFile.windowTo}</span>
               </>
             )}
           </p>
