@@ -852,6 +852,33 @@
     "titleKey": "京东这个personalagent已经进化到替我尽孝了"
   },
   {
+    "id": "34da655721801e75",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "anomalyco/blood",
+    "summary": "A safe systems programming language with zero unsafe, typed effects, value seman…",
+    "url": "https://github.com/anomalyco/blood",
+    "canonicalUrl": "https://github.com/anomalyco/blood",
+    "publishedAt": "2026-12-12T01:26:58.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "algebraic-effects",
+      "blood",
+      "cli",
+      "compiler",
+      "programming-language",
+      "refinement-types"
+    ],
+    "signals": {
+      "stars": 2032,
+      "forks": 25
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "anomalycoblood"
+  },
+  {
     "id": "74bb7bcc0b72e37b",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -975,5 +1002,27 @@
     "lang": "en",
     "weight": 86,
     "titleKey": "10yearsfromalandmarkpapertoonemillionaieyescreenings"
+  },
+  {
+    "id": "12c447362dc4f005",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "petergpt/cpp-3d-styles",
+    "summary": "Explore 630 animation styles and 15 longer films.",
+    "url": "https://github.com/petergpt/cpp-3d-styles",
+    "canonicalUrl": "https://github.com/petergpt/cpp-3d-styles",
+    "publishedAt": "2026-12-11T16:31:45.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "C++"
+    ],
+    "signals": {
+      "stars": 1932,
+      "forks": 244
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "petergptcpp3dstyles"
   }
 ]

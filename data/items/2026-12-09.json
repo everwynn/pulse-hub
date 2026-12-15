@@ -210,7 +210,7 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 96,
+      "reactions": 98,
       "comments": 37
     },
     "lang": "en",
@@ -257,7 +257,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "Misakago/langcore-live2d-studio",
-    "summary": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 · TypeScript · ★ 3224",
+    "summary": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台 · TypeScript · ★ 3426",
     "url": "https://github.com/Misakago/langcore-live2d-studio",
     "canonicalUrl": "https://github.com/Misakago/langcore-live2d-studio",
     "publishedAt": "2026-12-09T12:17:22.000Z",
@@ -271,8 +271,8 @@
       "arkit"
     ],
     "signals": {
-      "stars": 3224,
-      "forks": 369
+      "stars": 3426,
+      "forks": 389
     },
     "lang": "en",
     "weight": 90,

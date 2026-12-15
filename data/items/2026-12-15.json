@@ -1,5 +1,985 @@
 [
   {
+    "id": "8bc940f79063dcce",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+    "summary": "",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "canonicalUrl": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+    "publishedAt": "2026-12-15T15:47:52.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "ashdrivesarealrobotarmfroman8gbjetsonwithskillslearnedinsimulation"
+  },
+  {
+    "id": "3ec46096aab872e0",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "ZRuby: A Ruby Implementation in Zig",
+    "summary": "",
+    "url": "https://github.com/tenderlove/zruby",
+    "canonicalUrl": "https://github.com/tenderlove/zruby",
+    "publishedAt": "2026-12-15T15:31:05.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 105,
+      "comments": 16
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "zrubyarubyimplementationinzig"
+  },
+  {
+    "id": "77159209924ae94e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ask HN: How do I stop getting dumber",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50906074",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=50906074",
+    "publishedAt": "2026-12-15T15:26:14.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 325,
+      "comments": 262
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "askhnhowdoistopgettingdumber"
+  },
+  {
+    "id": "8bb1f3c88dc2f5c8",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "summary": "",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "canonicalUrl": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "publishedAt": "2026-12-15T15:13:08.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "buildingrobustanddomainadaptedtabularfoundationmodels"
+  },
+  {
+    "id": "3fc46e1bb6c356b8",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "幕墙主业失速下的突围，恒尚节能5.5亿押注存储标的|并购一线",
+    "summary": "上市3年之后，恒尚节能寻找新的利润增长点。",
+    "url": "https://www.tmtpost.com/8242003.html",
+    "canonicalUrl": "https://www.tmtpost.com/8242003.html",
+    "publishedAt": "2026-12-15T14:59:41.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "幕墙主业失速下的突围恒尚节能55亿押注存储标的并购一线"
+  },
+  {
+    "id": "e5ffc92729df1b96",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "This Weight Does Not Spark Joy",
+    "summary": "",
+    "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+    "canonicalUrl": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy",
+    "publishedAt": "2026-12-15T14:54:02.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 74,
+      "comments": 8
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "thisweightdoesnotsparkjoy"
+  },
+  {
+    "id": "53f73027c1ee2d30",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Go Contributions in the LLM Era",
+    "summary": "",
+    "url": "https://go.dev/blog/llm-era",
+    "canonicalUrl": "https://go.dev/blog/llm-era",
+    "publishedAt": "2026-12-15T14:53:47.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 152,
+      "comments": 28
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "gocontributionsinthellmera"
+  },
+  {
+    "id": "e8d264595b6d57c3",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "DeepSeek Trains Models on Huawei Chips, Steps Up AI Agent",
+    "summary": "DeepSeek confirmed for the first time that it had trained its model using Huawei…",
+    "url": "https://www.tmtpost.com/8241990.html",
+    "canonicalUrl": "https://www.tmtpost.com/8241990.html",
+    "publishedAt": "2026-12-15T14:00:22.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "deepseektrainsmodelsonhuaweichipsstepsupaiagent"
+  },
+  {
+    "id": "997aa38d7dbe8388",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "从制造到调用，187页报告，拆解中美算力布局",
+    "summary": "73倍、11倍和8倍。",
+    "url": "https://www.tmtpost.com/8239519.html",
+    "canonicalUrl": "https://www.tmtpost.com/8239519.html",
+    "publishedAt": "2026-12-15T13:51:56.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "AGI",
+      "大模型"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "从制造到调用187页报告拆解中美算力布局"
+  },
+  {
+    "id": "bfe6d6be3a27fa6a",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "甲骨文可能终止了 VirtualBox 项目开发",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86174",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86174",
+    "publishedAt": "2026-12-15T13:26:34.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "甲骨文可能终止了virtualbox项目开发"
+  },
+  {
+    "id": "c592a85f25eaba1b",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "国产AI用代码重建了整个卢浮宫，居然还是个Flash模型！",
+    "summary": "商汤SenseNova 6.9 Flash",
+    "url": "https://www.qbitai.com/2026/12/517454.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517454.html",
+    "publishedAt": "2026-12-15T13:06:02.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "Code2Video",
+      "SenseNova 6.9 Flash",
+      "商汤科技"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "国产ai用代码重建了整个卢浮宫居然还是个flash模型"
+  },
+  {
+    "id": "b4e40d472a9cdf53",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "山东研究发现数学性别刻板印象与数学学习焦虑正相关",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86173",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86173",
+    "publishedAt": "2026-12-15T13:05:19.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "山东研究发现数学性别刻板印象与数学学习焦虑正相关"
+  },
+  {
+    "id": "6996789122fc9d92",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "溢价753%收购慧科高新70%股权，天承科技豪赌AI PCB电镀添加剂｜并购一线",
+    "summary": "交易对价5.46亿元，天承科技2025年营收才4.71亿元。",
+    "url": "https://www.tmtpost.com/8241782.html",
+    "canonicalUrl": "https://www.tmtpost.com/8241782.html",
+    "publishedAt": "2026-12-15T12:22:11.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "主编精选文章",
+      "AGI",
+      "并购",
+      "焦点",
+      "数据中心"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "溢价753收购慧科高新70股权天承科技豪赌aipcb电镀添加剂并购一线"
+  },
+  {
+    "id": "080dc79ed12bd889",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "减少娱乐性质的屏幕使用有助于改善心理健康",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86172",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86172",
+    "publishedAt": "2026-12-15T11:47:58.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "减少娱乐性质的屏幕使用有助于改善心理健康"
+  },
+  {
+    "id": "943c6d71d94478d4",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Principles of Loop Engineering",
+    "summary": "",
+    "url": "https://jonathannen.com/principles-of-loop-engineering/",
+    "canonicalUrl": "https://jonathannen.com/principles-of-loop-engineering",
+    "publishedAt": "2026-12-15T11:35:41.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 435,
+      "comments": 286
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "principlesofloopengineering"
+  },
+  {
+    "id": "ef95cb4661c1ab9f",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "猴子使用类似算法的方法解决背包问题",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86171",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86171",
+    "publishedAt": "2026-12-15T11:20:55.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "猴子使用类似算法的方法解决背包问题"
+  },
+  {
+    "id": "d49864f782fcf0d4",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "The Intrinsic Value of Corporate Venture Capital and Its Practical Dilemma",
+    "summary": "The value of CVC lies not in capital alone, but in structure, execution, and how…",
+    "url": "https://www.tmtpost.com/8241726.html",
+    "canonicalUrl": "https://www.tmtpost.com/8241726.html",
+    "publishedAt": "2026-12-15T11:15:04.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "theintrinsicvalueofcorporateventurecapitalanditspracticaldilemma"
+  },
+  {
+    "id": "0bd783c5e48567fa",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+    "summary": "世界模型不必二选一，群核开始批量生产机器人训练教材。",
+    "url": "https://www.qbitai.com/2026/12/517395.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517395.html",
+    "publishedAt": "2026-12-15T11:05:05.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "物理ai撞墙群核用机器狗3d高斯爆改数据流水线硅谷巨头排队上车"
+  },
+  {
+    "id": "b4c2f558322d00ea",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "国产超节点，“旗舰”来了！",
+    "summary": "单柜192卡全互连",
+    "url": "https://www.qbitai.com/2026/12/517388.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517388.html",
+    "publishedAt": "2026-12-15T10:59:50.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "资讯",
+      "AI infra",
+      "中科曙光",
+      "超节点"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "国产超节点旗舰来了"
+  },
+  {
+    "id": "9fd8d0cb83dd2ace",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "低位套现8.28亿，王兴连续减持理想汽车",
+    "summary": "王兴低位减持理想汽车。",
+    "url": "https://www.tmtpost.com/8240083.html",
+    "canonicalUrl": "https://www.tmtpost.com/8240083.html",
+    "publishedAt": "2026-12-15T10:16:54.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "低位套现828亿王兴连续减持理想汽车"
+  },
+  {
+    "id": "2940b3eeb9eddbbe",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "OpenAI 推出 Skydive：用语音实时操控电脑、反应速度比之前快 17 倍",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504313/openai-skydive",
+    "canonicalUrl": "https://www.oschina.net/news/504313/openai-skydive",
+    "publishedAt": "2026-12-15T09:44:20.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "openai推出skydive用语音实时操控电脑反应速度比之前快17倍"
+  },
+  {
+    "id": "06e2dd12b1873b04",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "阿里发布世界模型HappyOyster 1.5：新增实时文本指令控制，画面1秒响应",
+    "summary": "12月15日，阿里巴巴发布新一代世界模型 HappyOyster 1.5（快乐生蚝1.5）。",
+    "url": "https://www.qbitai.com/2026/12/517377.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517377.html",
+    "publishedAt": "2026-12-15T09:41:45.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "资讯",
+      "阿里巴巴"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "阿里发布世界模型happyoyster15新增实时文本指令控制画面1秒响应"
+  },
+  {
+    "id": "e617bafaff902679",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "针对微软 IIS 漏洞的攻击在扩大",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86170",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86170",
+    "publishedAt": "2026-12-15T09:02:26.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "针对微软iis漏洞的攻击在扩大"
+  },
+  {
+    "id": "d2a9fd50a6ceb36e",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "倒反天罡！纯仿真训练效果逼近遥操，整套训练系统开源了",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/12/517350.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517350.html",
+    "publishedAt": "2026-12-15T08:49:21.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "资讯",
+      "仿真",
+      "具身智能"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "倒反天罡纯仿真训练效果逼近遥操整套训练系统开源了"
+  },
+  {
+    "id": "6d6bcf7f72df0128",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "正行创新开源Lento 1.0，真机端到端闭环决策比GPT-6 Astra快12.5倍",
+    "summary": "真机闭环决策迈入亚秒级",
+    "url": "https://www.qbitai.com/2026/12/517336.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517336.html",
+    "publishedAt": "2026-12-15T08:30:13.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "资讯",
+      "GPT-6 Astra",
+      "正行创新",
+      "闭环决策"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "正行创新开源lento10真机端到端闭环决策比gpt6astra快125倍"
+  },
+  {
+    "id": "b62bdef75c27af3b",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "AI 如何影响哈佛的 Math 55 课",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86169",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86169",
+    "publishedAt": "2026-12-15T08:14:12.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "ai如何影响哈佛的math55课"
+  },
+  {
+    "id": "3b4c8c1ddc97e14f",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "How Meesho lets AI clear low-risk pull requests",
+    "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for…",
+    "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "canonicalUrl": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+    "publishedAt": "2026-12-15T08:00:00.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "howmeesholetsaiclearlowriskpullrequests"
+  },
+  {
+    "id": "b7138054d3f3de2c",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "成立仅两个月，斩获双项第一！逻辑起源登顶RoboDojo「珠峰」",
+    "summary": "刚官宣超亿元融资就交卷",
+    "url": "https://www.qbitai.com/2026/12/517316.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517316.html",
+    "publishedAt": "2026-12-15T07:36:40.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "资讯",
+      "LogicOrigin",
+      "RoboDojo",
+      "具身智能"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "成立仅两个月斩获双项第一逻辑起源登顶robodojo珠峰"
+  },
+  {
+    "id": "6c69abfa4005e986",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "微软用 Rust 重写 Xbox app，将启动时间减少到 1.7 秒",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86168",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86168",
+    "publishedAt": "2026-12-15T07:24:16.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "微软用rust重写xboxapp将启动时间减少到17秒"
+  },
+  {
+    "id": "89be70524e1d09d8",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Ubuntu 文档团队负责人宣布离职，未来投身非洲开源运动",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504312",
+    "canonicalUrl": "https://www.oschina.net/news/504312",
+    "publishedAt": "2026-12-15T07:13:09.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "ubuntu文档团队负责人宣布离职未来投身非洲开源运动"
+  },
+  {
+    "id": "9165b8d0007ba1ab",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Rust 需要“去中心化”治理",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504311/rust-needs-to-decentralize",
+    "canonicalUrl": "https://www.oschina.net/news/504311/rust-needs-to-decentralize",
+    "publishedAt": "2026-12-15T06:43:28.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "rust需要去中心化治理"
+  },
+  {
+    "id": "0eeaa08dd20079c9",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries…",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "canonicalUrl": "https://openai.com/index/enterprise-ai-in-2027",
+    "publishedAt": "2026-12-15T06:00:00.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "Company"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "aiuseisacceleratingsoisthegapbetweencompanies"
+  },
+  {
+    "id": "1d6ccb4d2504455d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "从云端到终端，Soul、华为云、元汐联合打造AI硬件新方案",
+    "summary": "给出AI走出手机的新方向",
+    "url": "https://www.qbitai.com/2026/12/517305.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517305.html",
+    "publishedAt": "2026-12-15T05:58:57.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "资讯",
+      "AI硬件",
+      "Soul",
+      "元汐",
+      "华为云"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "从云端到终端soul华为云元汐联合打造ai硬件新方案"
+  },
+  {
+    "id": "7f54f88c7248ada1",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "上架 deepseek-v4.1-flash-1214，送 ¥10 测试，全天闲时价",
+    "summary": "接上贴 https://v2ex.com/t/1264013 自己 Vibe 的平台，需要各种复杂场景的测试，欢迎大家测试。",
+    "url": "https://www.v2ex.com/t/1264800",
+    "canonicalUrl": "https://www.v2ex.com/t/1264800",
+    "publishedAt": "2026-12-15T03:56:24.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 84
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "上架deepseekv41flash1214送10测试全天闲时价"
+  },
+  {
+    "id": "de4da6194c1957e1",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "国行“Apple 智能”正式上线",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504304/apple-intelligence-available-to-users-in-china",
+    "canonicalUrl": "https://www.oschina.net/news/504304/apple-intelligence-available-to-users-in-china",
+    "publishedAt": "2026-12-15T03:55:33.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "国行apple智能正式上线"
+  },
+  {
+    "id": "d28df6747ddc1f8f",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "「豆包手机」系统级智能体服务已下线",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504303",
+    "canonicalUrl": "https://www.oschina.net/news/504303",
+    "publishedAt": "2026-12-15T03:30:48.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "豆包手机系统级智能体服务已下线"
+  },
+  {
+    "id": "06d2e3191d590d5a",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "临近年末突然被约谈了，被卡在试用期最后一个月，求助，要找律师么？",
+    "summary": "本人工作交付质量没问题，老板找我协商，讨论赔偿方案的事情。",
+    "url": "https://www.v2ex.com/t/1264779",
+    "canonicalUrl": "https://www.v2ex.com/t/1264779",
+    "publishedAt": "2026-12-15T03:16:27.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 76
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "临近年末突然被约谈了被卡在试用期最后一个月求助要找律师么"
+  },
+  {
+    "id": "77968f6c529a7b4b",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "AI 时代已经没有人关注软件质量了吗？",
+    "summary": "听说 RSCode 使用 rust 重构，性能非常好， 我下载最新版试了一下， 打开目录直接闪退 😂 https://i.imgur.com/Z6a5tqt.p…",
+    "url": "https://www.v2ex.com/t/1264768",
+    "canonicalUrl": "https://www.v2ex.com/t/1264768",
+    "publishedAt": "2026-12-15T03:00:13.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 77
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "ai时代已经没有人关注软件质量了吗"
+  },
+  {
+    "id": "c02d22edaf08deb3",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "DeepSeek V4.1-Flash-1214 发布，强化模型执行长程复杂任务的 CUA 能力",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504301/deepseek-v4-1-flash-1214",
+    "canonicalUrl": "https://www.oschina.net/news/504301/deepseek-v4-1-flash-1214",
+    "publishedAt": "2026-12-15T02:34:03.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "deepseekv41flash1214发布强化模型执行长程复杂任务的cua能力"
+  },
+  {
+    "id": "eca6d2861ab6b2b1",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "qOntology 本体工程平台开源版 V1.1.6 发布：新增场景化模型调用配置，优化数据留存与任务管理体验",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504300",
+    "canonicalUrl": "https://www.oschina.net/news/504300",
+    "publishedAt": "2026-12-15T02:27:16.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "qontology本体工程平台开源版v116发布新增场景化模型调用配置优化数据留存与任务管理体验"
+  },
+  {
+    "id": "018c088ebd2415fd",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "我在杭州吃过的 32 家最好吃的店",
+    "summary": "来杭州差不多 11 年了，一直喜欢做的一个事情就是周末去找各种好吃的，踩了不少坑，虽说是美食荒漠，但也发现了不少好吃的，刚好这几天好几个小伙伴让我分享一下杭州好…",
+    "url": "https://www.v2ex.com/t/1264752",
+    "canonicalUrl": "https://www.v2ex.com/t/1264752",
+    "publishedAt": "2026-12-15T02:11:27.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "分享发现"
+    ],
+    "signals": {
+      "replies": 88
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "我在杭州吃过的32家最好吃的店"
+  },
+  {
+    "id": "1cbde52819a376a4",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "老铁们，早上骑自行车被开门杀了",
+    "summary": "大概是我骑自行车，前面网约车的乘客在右后门开门，然后打到了我的后轮。",
+    "url": "https://www.v2ex.com/t/1264741",
+    "canonicalUrl": "https://www.v2ex.com/t/1264741",
+    "publishedAt": "2026-12-15T01:52:52.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "杭州"
+    ],
+    "signals": {
+      "replies": 64
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "老铁们早上骑自行车被开门杀了"
+  },
+  {
+    "id": "92123f8aae4b2fe6",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "AI 时代，人人都觉得自己行了感想",
+    "summary": "昨天下午组长和我面试了一个华东理工毕业 1 年多的后端开发，聊下来技术不咋地。",
+    "url": "https://www.v2ex.com/t/1264729",
+    "canonicalUrl": "https://www.v2ex.com/t/1264729",
+    "publishedAt": "2026-12-15T01:20:55.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 115
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "ai时代人人都觉得自己行了感想"
+  },
+  {
+    "id": "75bff86a7268c155",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "银河定投纳指和买红利低波 ETF 的神，抽鼠标迈从 A7 V3 Pro",
+    "summary": "最近红利低波 ETF 不错，纳指也是低位，可以开个银河买买纳指或者红利低波 ETF。",
+    "url": "https://www.v2ex.com/t/1264727",
+    "canonicalUrl": "https://www.v2ex.com/t/1264727",
+    "publishedAt": "2026-12-15T01:13:29.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 139
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "银河定投纳指和买红利低波etf的神抽鼠标迈从a7v3pro"
+  },
+  {
+    "id": "b8331ad41cd3c9dd",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "家主要购买烘干机，钱不多但是很让人生气啊",
+    "summary": "大家有见过那种衣服烘干机么，不是那种像洗衣机的，是一个无纺布的临时衣柜，里面放一个类似小太阳的设备吹暖气，这个衣柜也不大，一次放不了几件衣服烘干，真不明白直接放…",
+    "url": "https://www.v2ex.com/t/1264726",
+    "canonicalUrl": "https://www.v2ex.com/t/1264726",
+    "publishedAt": "2026-12-15T01:08:54.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 155
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "家主要购买烘干机钱不多但是很让人生气啊"
+  },
+  {
+    "id": "f0a1a551042f43a9",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "walidboulanouar/freefall",
+    "summary": "The #1 open-source alternative to OpenAI Skydive.",
+    "url": "https://github.com/walidboulanouar/freefall",
+    "canonicalUrl": "https://github.com/walidboulanouar/freefall",
+    "publishedAt": "2026-12-15T00:03:35.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "Python",
+      "ai-agent",
+      "claude",
+      "computer-use",
+      "gemini",
+      "llm"
+    ],
+    "signals": {
+      "stars": 5082,
+      "forks": 898
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "walidboulanouarfreefall"
+  },
+  {
+    "id": "bac3df6bc11a7090",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+    "summary": "",
+    "url": "https://huggingface.co/blog/diffusersjs",
+    "canonicalUrl": "https://huggingface.co/blog/diffusersjs",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "introducingdiffusersjslocalimagevideoandmusicgenerationinyourbrowser"
+  },
+  {
+    "id": "bc562d4412f88bb4",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+    "summary": "",
+    "url": "https://huggingface.co/blog/phonon-small",
+    "canonicalUrl": "https://huggingface.co/blog/phonon-small",
+    "publishedAt": "2026-12-15T00:00:00.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "phonongetssmalleropensourcingthreetexttospeechmodelsfrom12mbto22mb"
+  },
+  {
+    "id": "7b299553c821b0c8",
+    "sourceId": "cnbc-earnings",
+    "sourceName": "CNBC · 财报",
+    "channel": "finance",
+    "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+    "summary": "Oracle headed into its quarterly earnings report with a challenging backdrop as …",
+    "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+    "canonicalUrl": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+    "publishedAt": "2026-12-14T23:51:05.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 82,
+    "titleKey": "oraclebeatsonearningsandguidanceascloudrevenuejumps80"
+  },
+  {
+    "id": "fa4f1e5d8d2369b1",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop.",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "canonicalUrl": "https://openai.com/index/norad-tracks-santa-2026",
+    "publishedAt": "2026-12-14T20:00:00.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "openaiandnoradbringmoreholidaymagictonoradtrackssanta"
+  },
+  {
     "id": "ccb6c8225178b0da",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +995,63 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "ai应用背后的数据库架构与工程实践腾讯云数据库dbtalk"
+  },
+  {
+    "id": "0dcf16dae95b9496",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Meet Skydive",
+    "summary": "Skydive lets ChatGPT see and operate your Mac in real time.",
+    "url": "https://openai.com/index/meet-skydive",
+    "canonicalUrl": "https://openai.com/index/meet-skydive",
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "Product"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "meetskydive"
+  },
+  {
+    "id": "9ea2cf9fe920cb1d",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Is insurance the answer?",
+    "summary": "Dean Ball explores how insurers could use independent assessments to price the r…",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "canonicalUrl": "https://openai.com/index/is-insurance-the-answer",
+    "publishedAt": "2026-12-14T18:00:00.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "Intelligence Age"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "isinsurancetheanswer"
+  },
+  {
+    "id": "6aaa3e6464826c7f",
+    "sourceId": "microsoft-research",
+    "sourceName": "Microsoft Research",
+    "channel": "ai",
+    "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists",
+    "summary": "",
+    "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+    "canonicalUrl": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
+    "publishedAt": "2026-12-14T17:01:03.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "Research Blog"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 78,
+    "titleKey": "smallmodeleditscanremoveairefusalbehaviorbutatrainingbaseddefensepersists"
   },
   {
     "id": "e54730833d3e7d39",

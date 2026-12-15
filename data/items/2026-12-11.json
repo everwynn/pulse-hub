@@ -1020,8 +1020,8 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 152,
-      "comments": 92
+      "reactions": 180,
+      "comments": 109
     },
     "lang": "en",
     "weight": 60,
@@ -1241,8 +1241,8 @@
       "music-generation"
     ],
     "signals": {
-      "stars": 2272,
-      "forks": 184
+      "stars": 2653,
+      "forks": 225
     },
     "lang": "en",
     "weight": 90,
@@ -1616,7 +1616,7 @@
       "ai"
     ],
     "signals": {
-      "reactions": 60,
+      "reactions": 61,
       "comments": 14
     },
     "lang": "en",
@@ -1716,8 +1716,8 @@
       "TypeScript"
     ],
     "signals": {
-      "stars": 1771,
-      "forks": 48
+      "stars": 1885,
+      "forks": 54
     },
     "lang": "en",
     "weight": 90,
@@ -1777,8 +1777,8 @@
       "local-ai"
     ],
     "signals": {
-      "stars": 6539,
-      "forks": 673
+      "stars": 6964,
+      "forks": 715
     },
     "lang": "en",
     "weight": 90,

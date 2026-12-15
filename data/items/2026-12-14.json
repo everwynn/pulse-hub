@@ -68,6 +68,25 @@
     "titleKey": "从能跑到可控aiharness驱动的ai原生架构治理aicon北京"
   },
   {
+    "id": "86b5da76e38b8106",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Casvisor 开源堡垒机新增 AI 智能体支持：Claude Code、Codex 经 MCP 操作服务器、数据库和 Kubernetes",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504295",
+    "canonicalUrl": "https://www.oschina.net/news/504295",
+    "publishedAt": "2026-12-14T14:45:36.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "casvisor开源堡垒机新增ai智能体支持claudecodecodex经mcp操作服务器数据库和kubernetes"
+  },
+  {
     "id": "ee633486e7223da5",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -311,6 +330,25 @@
     "titleKey": "hashicorphcpterraformisstilldownaftertheweekend"
   },
   {
+    "id": "1e3049349084fc32",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "SmartCall v2.1.1发布 智能IVR升级，AI通话支持流程编排与按键收号",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504294",
+    "canonicalUrl": "https://www.oschina.net/news/504294",
+    "publishedAt": "2026-12-14T12:46:57.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "smartcallv211发布智能ivr升级ai通话支持流程编排与按键收号"
+  },
+  {
     "id": "c8be3cb7f85ea14c",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -426,6 +464,25 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "theanthropicpostipoquietperiodisoverhereshowwallstreetbanksarevaluingtheaigiant"
+  },
+  {
+    "id": "cd6f7d915ba115f1",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "summary": "OpenAI outlines how it plans to keep AI research under human direction and why i…",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "canonicalUrl": "https://openai.com/index/preserving-human-understanding",
+    "publishedAt": "2026-12-14T12:00:00.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "Company"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "preservinghumanunderstandingintheageofsuperintelligence"
   },
   {
     "id": "d2ca4609b28b270e",
@@ -558,6 +615,31 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "bigfundsarebackingawayfromusstocksjustaheadofarecord77trillionoptionsevent"
+  },
+  {
+    "id": "650462b032c3703b",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "I Just Wanted a Browser Translator That Felt Right ☕",
+    "summary": "An AI did most of the coding.",
+    "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+    "canonicalUrl": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
+    "publishedAt": "2026-12-14T11:19:51.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "discuss",
+      "ai",
+      "programming",
+      "testing"
+    ],
+    "signals": {
+      "reactions": 94,
+      "comments": 59
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "ijustwantedabrowsertranslatorthatfeltright"
   },
   {
     "id": "10221ca228635ab4",

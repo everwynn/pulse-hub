@@ -566,6 +566,28 @@
     "titleKey": "gpt63astraultra未能解决我的项目问题花了一天1020小时高强度使用未果换gemini不到1小时完美解决"
   },
   {
+    "id": "a71d00fc88c28631",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Owl Attacks Persist Outside Boston, Despite Capture of Top Suspect",
+    "summary": "",
+    "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+    "canonicalUrl": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+    "publishedAt": "2026-12-13T01:53:21.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 95,
+      "comments": 74
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "owlattackspersistoutsidebostondespitecaptureoftopsuspect"
+  },
+  {
     "id": "efca50360a87862c",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -649,23 +671,6 @@
     "titleKey": "verre067发布支持离线图表预览数据目录迁移与超长会话流畅渲染"
   },
   {
-    "id": "53872719877f3e0e",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-    "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.…",
-    "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-12T23:00:00.000Z",
-    "fetchedAt": "2026-12-10T14:26:07.261Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "iworkfulltimeihavea4000amonthincomeand146000indebtat69howdoidigmyselfoutofthishole"
-  },
-  {
     "id": "4fa47bc5e3303b17",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -703,6 +708,28 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "im55inheritedan850000iraandowe300000onmyhouseat55shouldipayoffmymortgage"
+  },
+  {
+    "id": "aaa093a8de06deba",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "SoundSource 6.3 and New macOS Permissions",
+    "summary": "",
+    "url": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/",
+    "canonicalUrl": "https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions",
+    "publishedAt": "2026-12-12T22:37:56.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 31,
+      "comments": 16
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "soundsource63andnewmacospermissions"
   },
   {
     "id": "1ddb53f0f369cc00",
