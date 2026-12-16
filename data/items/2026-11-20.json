@@ -825,6 +825,25 @@
     "titleKey": "icantbelievethepodcastilearnedtocodewithisback"
   },
   {
+    "id": "f5ff830ee884a45d",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "造物大赏第 3 期：别让脑洞掉线！用 UniKnect Gen1 Pro 造点真的",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504346",
+    "canonicalUrl": "https://www.oschina.net/news/504346",
+    "publishedAt": "2026-11-20T08:43:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "造物大赏第3期别让脑洞掉线用uniknectgen1pro造点真的"
+  },
+  {
     "id": "a84836784f69cda9",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",

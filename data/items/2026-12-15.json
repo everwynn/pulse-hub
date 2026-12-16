@@ -17,6 +17,31 @@
     "titleKey": "ashdrivesarealrobotarmfroman8gbjetsonwithskillslearnedinsimulation"
   },
   {
+    "id": "0c69422cb3773a17",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "📚 Year-End Book Exchange: Share the Books You Love!",
+    "summary": "TL;DR With the year coming to an end, let's exchange some book recommendations ❤…",
+    "url": "https://dev.to/hemapriya_kanagala/year-end-book-exchange-share-the-books-you-love-c4d",
+    "canonicalUrl": "https://dev.to/hemapriya_kanagala/year-end-book-exchange-share-the-books-you-love-c4d",
+    "publishedAt": "2026-12-15T15:40:19.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "discuss",
+      "community",
+      "watercooler",
+      "books"
+    ],
+    "signals": {
+      "reactions": 129,
+      "comments": 44
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "yearendbookexchangesharethebooksyoulove"
+  },
+  {
     "id": "3ec46096aab872e0",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -233,6 +258,29 @@
     "titleKey": "山东研究发现数学性别刻板印象与数学学习焦虑正相关"
   },
   {
+    "id": "77962d1ba13b8945",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Top 7 Featured DEV Posts of the Week",
+    "summary": "Welcome to this week's Top 7, where the DEV editorial team handpicks their favor…",
+    "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
+    "canonicalUrl": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
+    "publishedAt": "2026-12-15T13:00:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "top7",
+      "discuss"
+    ],
+    "signals": {
+      "reactions": 81,
+      "comments": 16
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "top7featureddevpostsoftheweek"
+  },
+  {
     "id": "6996789122fc9d92",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",
@@ -387,6 +435,23 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "低位套现828亿王兴连续减持理想汽车"
+  },
+  {
+    "id": "0b813bf558929158",
+    "sourceId": "deepmind-blog",
+    "sourceName": "Google DeepMind",
+    "channel": "ai",
+    "title": "Gemini Decision 2: A frontier decision model",
+    "summary": "",
+    "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "canonicalUrl": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+    "publishedAt": "2026-12-15T09:55:26.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "geminidecision2afrontierdecisionmodel"
   },
   {
     "id": "2940b3eeb9eddbbe",
@@ -904,8 +969,8 @@
       "llm"
     ],
     "signals": {
-      "stars": 5082,
-      "forks": 898
+      "stars": 13006,
+      "forks": 2302
     },
     "lang": "en",
     "weight": 90,
@@ -961,6 +1026,33 @@
     "lang": "en",
     "weight": 82,
     "titleKey": "oraclebeatsonearningsandguidanceascloudrevenuejumps80"
+  },
+  {
+    "id": "76338c7236e86915",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "saadkamal/opensky",
+    "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux.",
+    "url": "https://github.com/saadkamal/opensky",
+    "canonicalUrl": "https://github.com/saadkamal/opensky",
+    "publishedAt": "2026-12-14T22:23:08.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "JavaScript",
+      "ai-agent",
+      "chatgpt",
+      "codex",
+      "computer-use",
+      "desktop-agent"
+    ],
+    "signals": {
+      "stars": 1595,
+      "forks": 279
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "saadkamalopensky"
   },
   {
     "id": "fa4f1e5d8d2369b1",

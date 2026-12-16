@@ -395,6 +395,28 @@
     "titleKey": "年初我还在嘲笑用ai剪辑视频的人"
   },
   {
+    "id": "b612fadb8d286093",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Myths of Maths: The Golden Ratio",
+    "summary": "",
+    "url": "https://plus.maths.org/myths-maths-golden-ratio",
+    "canonicalUrl": "https://plus.maths.org/myths-maths-golden-ratio",
+    "publishedAt": "2026-12-13T07:04:43.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 49,
+      "comments": 10
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "mythsofmathsthegoldenratio"
+  },
+  {
     "id": "5ec96448f346ef37",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",

@@ -50,8 +50,8 @@
       "free-llm-api"
     ],
     "signals": {
-      "stars": 2933,
-      "forks": 356
+      "stars": 3018,
+      "forks": 359
     },
     "lang": "en",
     "weight": 90,
@@ -530,7 +530,7 @@
     ],
     "signals": {
       "reactions": 63,
-      "comments": 35
+      "comments": 36
     },
     "lang": "en",
     "weight": 60,
@@ -1032,7 +1032,7 @@
     ],
     "signals": {
       "reactions": 149,
-      "comments": 153
+      "comments": 158
     },
     "lang": "en",
     "weight": 60,

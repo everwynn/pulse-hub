@@ -871,8 +871,8 @@
       "refinement-types"
     ],
     "signals": {
-      "stars": 2032,
-      "forks": 25
+      "stars": 2163,
+      "forks": 28
     },
     "lang": "en",
     "weight": 90,
@@ -920,6 +920,33 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "瘫坐63很好用"
+  },
+  {
+    "id": "6e712d97b982c3c8",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "51bodila/awesome-chatgpt-trading",
+    "summary": "Two paths in one repo: learn quant trading from zero, or trade now with a team o…",
+    "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+    "canonicalUrl": "https://github.com/51bodila/awesome-chatgpt-trading",
+    "publishedAt": "2026-12-11T21:31:11.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "Python",
+      "ai-trading",
+      "algorithmic-trading",
+      "alpaca",
+      "backtesting",
+      "chatgpt"
+    ],
+    "signals": {
+      "stars": 1141,
+      "forks": 136
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "51bodilaawesomechatgpttrading"
   },
   {
     "id": "05549d09c190cbf3",
@@ -1018,8 +1045,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 1932,
-      "forks": 244
+      "stars": 2044,
+      "forks": 264
     },
     "lang": "en",
     "weight": 90,

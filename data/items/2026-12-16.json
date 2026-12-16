@@ -1,5 +1,1143 @@
 [
   {
+    "id": "bb97649a8ebc7840",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26",
+    "publishedAt": "2026-12-16T14:17:37.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "从aiide到agentic工程系统kiro如何拓展软件开发的边界"
+  },
+  {
+    "id": "12faba6b75004fcd",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs",
+    "publishedAt": "2026-12-16T14:00:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "亚马逊推出ergo一款11万亿参数开放权重智能体模型"
+  },
+  {
+    "id": "f2ee2dd103b7cb98",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi",
+    "publishedAt": "2026-12-16T14:00:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "system1模型如何炼成lingdtdecision的后训练实践aicon北京"
+  },
+  {
+    "id": "9d4c586908eb60f0",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "OpenAI 推出 AI 驱动的性能工厂，保障 ChatGPT 高速稳定运行",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/5TAfKk3ND09KmIfJD7uf",
+    "publishedAt": "2026-12-16T13:00:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "openai推出ai驱动的性能工厂保障chatgpt高速稳定运行"
+  },
+  {
+    "id": "f61c8c9152b5609b",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Chrome 154 原生支持响应式 iframe，但开发者还不能删掉旧代码",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/TmI1FHLEsoTdqBrGLrJN?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/TmI1FHLEsoTdqBrGLrJN",
+    "publishedAt": "2026-12-16T12:00:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "chrome154原生支持响应式iframe但开发者还不能删掉旧代码"
+  },
+  {
+    "id": "2f324b0ca5ab394e",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Ingevity to sell Advanced Polymer Technologies business for up to $200M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4683188-ingevity-to-sell-advanced-polymer-technologies-business-for-up-to-200m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4683188-ingevity-to-sell-advanced-polymer-technologies-business-for-up-to-200m?feed_item_type=news",
+    "publishedAt": "2026-12-16T11:41:13.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "ngvt"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "ingevitytoselladvancedpolymertechnologiesbusinessforupto200m"
+  },
+  {
+    "id": "fc45edbb28e8fc1c",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Target practice: Wall Street's bulls missed big in 2000",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4683189-target-practice-wall-streets-bulls-missed-big-in-2000?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4683189-target-practice-wall-streets-bulls-missed-big-in-2000?feed_item_type=news",
+    "publishedAt": "2026-12-16T11:40:48.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "sp500",
+      "sh",
+      "spy",
+      "voo"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "targetpracticewallstreetsbullsmissedbigin2000"
+  },
+  {
+    "id": "4d70f7a572c42271",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Kodiak AI has big plans after launching autonomous trucks in Texas",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4683190-kodiak-ai-has-big-plans-after-launching-autonomous-trucks-in-texas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4683190-kodiak-ai-has-big-plans-after-launching-autonomous-trucks-in-texas?feed_item_type=news",
+    "publishedAt": "2026-12-16T11:38:47.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "kdk",
+      "aur"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "kodiakaihasbigplansafterlaunchingautonomoustrucksintexas"
+  },
+  {
+    "id": "2e371a3e11460286",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "BYD warns of potential impact from higher UK tariffs on Chinese electric vehicles - report",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4683184-byd-warns-of-potential-impact-from-higher-uk-tariffs-on-chinese-electric-vehicles?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4683184-byd-warns-of-potential-impact-from-higher-uk-tariffs-on-chinese-electric-vehicles?feed_item_type=news",
+    "publishedAt": "2026-12-16T11:36:14.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "byddf",
+      "byddy",
+      "vwagy",
+      "amgdf",
+      "bmwky"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "bydwarnsofpotentialimpactfromhigheruktariffsonchineseelectricvehiclesreport"
+  },
+  {
+    "id": "f587192508fcc274",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "构建开放式 Personal Agent：CowAgent 的开源架构实践｜AICon北京",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/csClJCxLQQba7FeLymTO?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/csClJCxLQQba7FeLymTO",
+    "publishedAt": "2026-12-16T11:30:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "构建开放式personalagentcowagent的开源架构实践aicon北京"
+  },
+  {
+    "id": "df411e2a768b728f",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "RioCan Real Estate Investment Trust declares CAD 0.0965 dividend",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4683186-riocan-real-estate-investment-trust-declares-cad-0_0965-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4683186-riocan-real-estate-investment-trust-declares-cad-0_0965-dividend?feed_item_type=news",
+    "publishedAt": "2026-12-16T11:28:09.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "rei.un:ca",
+      "riocf"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "riocanrealestateinvestmenttrustdeclarescad00965dividend"
+  },
+  {
+    "id": "a56682cb63302e96",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+    "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+    "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-16T11:15:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imsostressedmywifewantstobuya450000homebutwehavethreechildrenandonly80000incashwhosright"
+  },
+  {
+    "id": "3facdfcd56908ec4",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Hindalco, Rio Tinto sign MoU to explore JV for aluminium smelting capacity expansion in India",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4683181-hindalco-rio-tinto-sign-mou-to-explore-jv-for-aluminium-smelting-capacity-expansion-in-india?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4683181-hindalco-rio-tinto-sign-mou-to-explore-jv-for-aluminium-smelting-capacity-expansion-in-india?feed_item_type=news",
+    "publishedAt": "2026-12-16T11:10:57.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "rio"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "hindalcoriotintosignmoutoexplorejvforaluminiumsmeltingcapacityexpansioninindia"
+  },
+  {
+    "id": "79295a5431f101f0",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "summary": "",
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "canonicalUrl": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports",
+    "publishedAt": "2026-12-16T11:02:32.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 86,
+      "comments": 41
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "10yearsafterstoptrainingradiologistsaifails8193offullctreports"
+  },
+  {
+    "id": "4ff134fa3dd8d6db",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "大模型ARR破500亿，字节AI摊牌了",
+    "summary": "字节跳动大模型业务的总体ARR突破500亿元人民币，豆包工作日活用户突破1200万，与飞书合计的企业客户ARR超过65亿元。",
+    "url": "https://www.tmtpost.com/8243543.html",
+    "canonicalUrl": "https://www.tmtpost.com/8243543.html",
+    "publishedAt": "2026-12-16T11:02:01.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "字节跳动"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "大模型arr破500亿字节ai摊牌了"
+  },
+  {
+    "id": "6a9af2c3a37ec0ce",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "共振成势：TikTok for Business 年度出海营销峰会揭示 2027 年新方向",
+    "summary": "面对复杂多变的全球市场，平台、品牌、代理商三方如何协同释放势能、挖掘新周期增长曲线，成为行业共同关注的命题。",
+    "url": "https://www.tmtpost.com/8243605.html",
+    "canonicalUrl": "https://www.tmtpost.com/8243605.html",
+    "publishedAt": "2026-12-16T11:01:12.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "TikTok",
+      "字节跳动",
+      "出海"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "共振成势tiktokforbusiness年度出海营销峰会揭示2027年新方向"
+  },
+  {
+    "id": "8647d7680de7794d",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "JDK 28 让 ZGC 自己调堆大小，但得手动开启",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/0iHS9q9vAdFteeeEvsN9?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/0iHS9q9vAdFteeeEvsN9",
+    "publishedAt": "2026-12-16T11:00:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "jdk28让zgc自己调堆大小但得手动开启"
+  },
+  {
+    "id": "9bc79ac32bdc3482",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The scandal that ‘shook Warren to his core’ — and why Buffett passed on Nvidia, according to longtime Berkshire insider Todd Combs",
+    "summary": "Todd Combs, former one-time Berkshire Hathaway heir appointee, reflects on what …",
+    "url": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-scandal-that-shook-warren-to-his-core-and-why-buffett-passed-on-nvidia-according-to-longtime-berkshire-insider-todd-combs-1f5a4012?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-16T10:49:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thescandalthatshookwarrentohiscoreandwhybuffettpassedonnvidiaaccordingtolongtimeberkshireinsidertoddcombs"
+  },
+  {
+    "id": "333785850f4d9895",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "阿里云服务域专家解题力如何通过Personal Agent放大｜AICon北京",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/2km9lEg9CQYADjjtV5l1?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/2km9lEg9CQYADjjtV5l1",
+    "publishedAt": "2026-12-16T10:42:53.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "阿里云服务域专家解题力如何通过personalagent放大aicon北京"
+  },
+  {
+    "id": "9bca034c942283ca",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
+    "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his…",
+    "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-16T10:30:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "wewanttoavoidanycostlymistakesmysonwillreceive300000fromalawsuithowcanheminimizehistaxes"
+  },
+  {
+    "id": "985aeefe5a0026b1",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Why there is still time for a Santa Claus rally despite an 11% S&P 500 pullback, according to this veteran strategist",
+    "summary": "Traders’ worries regarding the artificial-intelligence trade and a hawkish Feder…",
+    "url": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/why-there-is-still-time-for-a-santa-claus-rally-despite-an-11-s-p-500-pullback-according-to-this-veteran-strategist-a70e86b8?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-16T10:28:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "whythereisstilltimeforasantaclausrallydespitean11sp500pullbackaccordingtothisveteranstrategist"
+  },
+  {
+    "id": "81d1bcc84363061d",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "宗馥莉不一定能沉得住气了",
+    "summary": "双输不是个好结局。",
+    "url": "https://www.tmtpost.com/8243402.html",
+    "canonicalUrl": "https://www.tmtpost.com/8243402.html",
+    "publishedAt": "2026-12-16T10:24:37.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "宗馥莉不一定能沉得住气了"
+  },
+  {
+    "id": "ed0d739d7ae7f1c3",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Pwned Rewind: Your Data Breach History in Review",
+    "summary": "",
+    "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+    "canonicalUrl": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review",
+    "publishedAt": "2026-12-16T10:19:51.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 14,
+      "comments": 1
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "pwnedrewindyourdatabreachhistoryinreview"
+  },
+  {
+    "id": "ebf3c64fbfb00cc3",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+    "summary": "",
+    "url": "https://cloud-lab-lovis.vercel.app",
+    "canonicalUrl": "https://cloud-lab-lovis.vercel.app/",
+    "publishedAt": "2026-12-16T10:14:21.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 56,
+      "comments": 9
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "volumetriccloudsinwebgl2renderedinrealtimeinthebrowser"
+  },
+  {
+    "id": "c58c89eb6bd60992",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The 2027 market surprises that could catch investors off guard: $50 oil, surging silver and a Japanese bond boom",
+    "summary": "With the unpredictability of geopolitics and markets’ reaction to them in mind, …",
+    "url": "https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-2027-market-surprises-that-could-catch-investors-off-guard-50-oil-surging-silver-and-a-japanese-bond-boom-685d7084?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-16T10:11:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "the2027marketsurprisesthatcouldcatchinvestorsoffguard50oilsurgingsilverandajapanesebondboom"
+  },
+  {
+    "id": "8148eac57cbc9aed",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "《2026北京商业发展蓝皮书》正式发布：破解“打卡”客流，场景消费要融入多元互动",
+    "summary": "报告以“无场景不消费”为主题，围绕街区焕新、食光疗愈、家庭陪伴、全域养生、居家智能五大方面，剖析2026年北京商业由规模扩张转向价值深耕的趋势。",
+    "url": "https://www.tmtpost.com/8243420.html",
+    "canonicalUrl": "https://www.tmtpost.com/8243420.html",
+    "publishedAt": "2026-12-16T10:06:04.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "2026北京商业发展蓝皮书正式发布破解打卡客流场景消费要融入多元互动"
+  },
+  {
+    "id": "5f94dd8bf59f6501",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "聚焦场景创新、共建无界消费 2026年度北京商业论坛举办",
+    "summary": "本届论坛以“场景融合 消费无界”为主题，汇聚产、学、研、媒、政各界嘉宾，围绕场景创新、消费破圈和产业升级，共同探寻北京商业发展的新思路、新模式、新前景。",
+    "url": "https://www.tmtpost.com/8243418.html",
+    "canonicalUrl": "https://www.tmtpost.com/8243418.html",
+    "publishedAt": "2026-12-16T10:04:54.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "聚焦场景创新共建无界消费2026年度北京商业论坛举办"
+  },
+  {
+    "id": "e3808babb635b558",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "英伟达开源表格语言预测模型 Kumo-Labs TLP",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504351/nvidia-kumo-labs-tabular-language-prediction-model",
+    "canonicalUrl": "https://www.oschina.net/news/504351/nvidia-kumo-labs-tabular-language-prediction-model",
+    "publishedAt": "2026-12-16T09:56:32.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "英伟达开源表格语言预测模型kumolabstlp"
+  },
+  {
+    "id": "81867329700b02b2",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "地摊版的优衣库，也得小心被沃尔玛偷家",
+    "summary": "都在精打细算过日子。",
+    "url": "https://www.tmtpost.com/8243317.html",
+    "canonicalUrl": "https://www.tmtpost.com/8243317.html",
+    "publishedAt": "2026-12-16T09:55:27.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "地摊版的优衣库也得小心被沃尔玛偷家"
+  },
+  {
+    "id": "8552332bee8e798c",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "美国卫星市场面临发射危机",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86184",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86184",
+    "publishedAt": "2026-12-16T09:48:48.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "美国卫星市场面临发射危机"
+  },
+  {
+    "id": "a061c398b3650d95",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "为追赶 AI 竞争对手 Meta 大规模拆书扫描",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86183",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86183",
+    "publishedAt": "2026-12-16T09:27:39.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "为追赶ai竞争对手meta大规模拆书扫描"
+  },
+  {
+    "id": "e9f87daa58d41dc0",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Did New York Fed President John Williams just tip the central bank’s hand? Goldman Sachs thinks so.",
+    "summary": "The Goldman Sachs economics team stood nearly alone among its Wall Street rivals…",
+    "url": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/did-new-york-fed-president-john-williams-just-tip-the-central-banks-hand-goldman-sachs-thinks-so-865311a8?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-16T09:23:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "didnewyorkfedpresidentjohnwilliamsjusttipthecentralbankshandgoldmansachsthinksso"
+  },
+  {
+    "id": "6ad0784968036593",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+    "summary": "",
+    "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+    "canonicalUrl": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775",
+    "publishedAt": "2026-12-16T09:09:48.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 82,
+      "comments": 39
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "northkoreabehind83ofglobalcryptotheftin2026reportsays"
+  },
+  {
+    "id": "9e2d83da7e3060b2",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "别盲目信任你的 Agent，它会不经意“泄露”大模型 API key",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504345",
+    "canonicalUrl": "https://www.oschina.net/news/504345",
+    "publishedAt": "2026-12-16T08:28:02.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "别盲目信任你的agent它会不经意泄露大模型apikey"
+  },
+  {
+    "id": "63954eeed934eb61",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "JS 网页全自动翻译 v4.2 发布配套翻译模型",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504342",
+    "canonicalUrl": "https://www.oschina.net/news/504342",
+    "publishedAt": "2026-12-16T07:45:50.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "js网页全自动翻译v42发布配套翻译模型"
+  },
+  {
+    "id": "8f87bd4c36970c4d",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "家里给了 20 万创业，我抽点福利给 v 友",
+    "summary": "楼主今年大学毕业，毕业以后就一直在玩。",
+    "url": "https://www.v2ex.com/t/1265201",
+    "canonicalUrl": "https://www.v2ex.com/t/1265201",
+    "publishedAt": "2026-12-16T07:45:19.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 139
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "家里给了20万创业我抽点福利给v友"
+  },
+  {
+    "id": "10df13e9b888e589",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "香港日语测试 40 人疑因集体作弊被取消考试资格",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86182",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86182",
+    "publishedAt": "2026-12-16T07:43:56.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "香港日语测试40人疑因集体作弊被取消考试资格"
+  },
+  {
+    "id": "b617dae2ea144541",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "研究证实有健康的胖子",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86181",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86181",
+    "publishedAt": "2026-12-16T07:37:12.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "研究证实有健康的胖子"
+  },
+  {
+    "id": "022a0fc0d4c009b7",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "好莱坞电影中被杀死次数最多的人艾尔·梁去世，享年 74 岁",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86180",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86180",
+    "publishedAt": "2026-12-16T07:31:39.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "好莱坞电影中被杀死次数最多的人艾尔梁去世享年74岁"
+  },
+  {
+    "id": "ac7279ce9422ef7b",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "DBPanel 1.1.8 发布：面板也能备份，登录可开两步验证",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504337",
+    "canonicalUrl": "https://www.oschina.net/news/504337",
+    "publishedAt": "2026-12-16T06:53:38.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "dbpanel118发布面板也能备份登录可开两步验证"
+  },
+  {
+    "id": "cdac48192757c10a",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "趋势科技成为正在进行的 IIS 漏洞攻击的受害者",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86179",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86179",
+    "publishedAt": "2026-12-16T06:28:20.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "趋势科技成为正在进行的iis漏洞攻击的受害者"
+  },
+  {
+    "id": "aae40a35a50c17bb",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Windows 将只支持 UEFI 固件不再支持旧的 BIOS",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86178",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86178",
+    "publishedAt": "2026-12-16T06:07:34.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "windows将只支持uefi固件不再支持旧的bios"
+  },
+  {
+    "id": "441b57fe3da12ec8",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "开源版23.0发布，禅道正式迈向“智能研发工厂”，AI对话和智能体支持编码，工时和需求规模增加按人天记录，表单支持自动保存，看板样式升级",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504324",
+    "canonicalUrl": "https://www.oschina.net/news/504324",
+    "publishedAt": "2026-12-16T05:27:13.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "开源版230发布禅道正式迈向智能研发工厂ai对话和智能体支持编码工时和需求规模增加按人天记录表单支持自动保存看板样式升级"
+  },
+  {
+    "id": "0fe3fa3a3e90ae8c",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "财报CT 发布 Python 零依赖 SDK 与远程免 Key MCP 服务：支持 5,580+ 家 A 股法定财报硬红线核查",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504322",
+    "canonicalUrl": "https://www.oschina.net/news/504322",
+    "publishedAt": "2026-12-16T04:18:01.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "财报ct发布python零依赖sdk与远程免keymcp服务支持5580家a股法定财报硬红线核查"
+  },
+  {
+    "id": "c793145991408094",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "甲骨文似乎已停止开发 VirtualBox 项目",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504321/oracle-virtualbox-apparent-end",
+    "canonicalUrl": "https://www.oschina.net/news/504321/oracle-virtualbox-apparent-end",
+    "publishedAt": "2026-12-16T04:02:30.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "甲骨文似乎已停止开发virtualbox项目"
+  },
+  {
+    "id": "6d251aeaececd67b",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "MyPanel集成面板，Windows最新AI面板更新至2.0.0",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504320",
+    "canonicalUrl": "https://www.oschina.net/news/504320",
+    "publishedAt": "2026-12-16T03:59:54.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "mypanel集成面板windows最新ai面板更新至200"
+  },
+  {
+    "id": "ae0f99fa01c076e0",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+    "summary": "",
+    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+    "canonicalUrl": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+    "publishedAt": "2026-12-16T03:48:24.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 126,
+      "comments": 41
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "ellipticcurvediscretelogarithmsinl12time"
+  },
+  {
+    "id": "125afcbdb4e7a74c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "AI attack tools are making margin calls on tech debt",
+    "summary": "",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "canonicalUrl": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+    "publishedAt": "2026-12-16T03:26:39.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 253,
+      "comments": 174
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "aiattacktoolsaremakingmargincallsontechdebt"
+  },
+  {
+    "id": "10221ca228635ab4",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+    "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
+    "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-16T02:30:00.000Z",
+    "fetchedAt": "2026-12-14T13:58:59.892Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mylatemotherpromisedmeherjewelry10yearsagonowmysisterwantsproofitsminewhatcanido"
+  },
+  {
+    "id": "0f5c59c1940d1fe3",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "调查一下，程序员真的生女儿比较多吗",
+    "summary": "昨天有同学在群里说这个，几个不同厂的程序员同学都说好像是，而且还有个同学说他公司有个部门全是生女儿的，真的吗，我组里就仨人有小孩，两个是女孩",
+    "url": "https://www.v2ex.com/t/1265076",
+    "canonicalUrl": "https://www.v2ex.com/t/1265076",
+    "publishedAt": "2026-12-16T02:24:15.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 86
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "调查一下程序员真的生女儿比较多吗"
+  },
+  {
+    "id": "909b75fdf679102e",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+    "summary": "“My career was in finance, so I am savvier than many about money.”",
+    "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-16T02:15:00.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "wellneverrunoutofmoneymyhusbandandiareretiredwith3millionwhydoifeelguiltyaboutoursuccess"
+  },
+  {
+    "id": "b16d5c81a70b8e9d",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "健身计划，中年老登势在必行",
+    "summary": "翻出前几年的照片，发现脸蛋不知不觉圆了一圈。",
+    "url": "https://www.v2ex.com/t/1265055",
+    "canonicalUrl": "https://www.v2ex.com/t/1265055",
+    "publishedAt": "2026-12-16T01:44:20.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 100
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "健身计划中年老登势在必行"
+  },
+  {
+    "id": "2acaf7ffeadd5961",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "[Matrix AI] 自己做了个 AI 中转站，注册回帖送 20 元，邀请好友再送 10 元，最高免费领 70 元",
+    "summary": "各位 V 友大家好，我是 Matrix AI 的开发者。",
+    "url": "https://www.v2ex.com/t/1265053",
+    "canonicalUrl": "https://www.v2ex.com/t/1265053",
+    "publishedAt": "2026-12-16T01:43:40.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 86
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "matrixai自己做了个ai中转站注册回帖送20元邀请好友再送10元最高免费领70元"
+  },
+  {
+    "id": "c2a03c0941c2c90f",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "飞机仅 3C 认证的充电宝后面又不能登机了要",
+    "summary": "前几天因为坐飞机，才美团临时买了个小米 3C 认证的充电宝，这下要 GG 了，下此坐飞机估计又要换了",
+    "url": "https://www.v2ex.com/t/1265048",
+    "canonicalUrl": "https://www.v2ex.com/t/1265048",
+    "publishedAt": "2026-12-16T01:19:43.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 87
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "飞机仅3c认证的充电宝后面又不能登机了要"
+  },
+  {
+    "id": "6c1eda3f7309ab77",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "地铁是最伟大的发明了吧",
+    "summary": "没有这玩意，我们这些牛马怎么跨越那么长距离去打工，大雪怎么能准时到达工位",
+    "url": "https://www.v2ex.com/t/1265047",
+    "canonicalUrl": "https://www.v2ex.com/t/1265047",
+    "publishedAt": "2026-12-16T01:01:13.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 79
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "地铁是最伟大的发明了吧"
+  },
+  {
+    "id": "2b6fc66828393114",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "最近打算换汽车轮胎(第一次换)，佬们有没有好物推荐，感谢分享",
+    "summary": "",
+    "url": "https://www.v2ex.com/t/1265046",
+    "canonicalUrl": "https://www.v2ex.com/t/1265046",
+    "publishedAt": "2026-12-16T01:01:02.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 76
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "最近打算换汽车轮胎第一次换佬们有没有好物推荐感谢分享"
+  },
+  {
+    "id": "5740aca1a20e7a50",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "summary": "",
+    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "canonicalUrl": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "publishedAt": "2026-12-16T00:26:59.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 744,
+      "comments": 199
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "rtingsdiscoverstvfirmwarementioningtheirnameusedtocheatduringtestingvideo"
+  },
+  {
+    "id": "67f1f2d69fbdcf78",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Muse 免费额度领取｜新人直接领 6B",
+    "summary": "新人直接领 6B https://t.me/KeyCraftShopBot?start=REF-C343392F",
+    "url": "https://www.v2ex.com/t/1265043",
+    "canonicalUrl": "https://www.v2ex.com/t/1265043",
+    "publishedAt": "2026-12-16T00:17:17.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 102
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "muse免费额度领取新人直接领6b"
+  },
+  {
+    "id": "8166a415f84ae8a5",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI…",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "canonicalUrl": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "howdeutschetelekomturnsconversationintoconnection"
+  },
+  {
+    "id": "2f402eda48bc6fee",
+    "sourceId": "cnbc-earnings",
+    "sourceName": "CNBC · 财报",
+    "channel": "finance",
+    "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+    "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
+    "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+    "canonicalUrl": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+    "publishedAt": "2026-12-15T23:16:17.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 82,
+    "titleKey": "unitedhealthissuesmixed2027outlookasitworksonturnaround"
+  },
+  {
     "id": "0a99e5f90d59f7bc",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +1153,72 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "把ai塞进原有的研发流程就能提效吗"
+  },
+  {
+    "id": "973cce4893768dfc",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Gemini Decision 2",
+    "summary": "",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "canonicalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+    "publishedAt": "2026-12-15T22:07:20.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 452,
+      "comments": 135
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "geminidecision2"
+  },
+  {
+    "id": "b8557c5157c28b0f",
+    "sourceId": "google-research",
+    "sourceName": "Google Research",
+    "channel": "ai",
+    "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
+    "summary": "Algorithms & Theory",
+    "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
+    "canonicalUrl": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs",
+    "publishedAt": "2026-12-15T20:59:02.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "Algorithms & Theory",
+      "Generative AI",
+      "Machine Intelligence",
+      "Year in Review"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 86,
+    "titleKey": "googleresearch2026askingboldquestionsacceleratingbreakthroughs"
+  },
+  {
+    "id": "852a28bce42a1835",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "summary": "",
+    "url": "https://www.health100.com/phr_privacy_policy",
+    "canonicalUrl": "https://www.health100.com/phr_privacy_policy",
+    "publishedAt": "2026-12-15T20:48:44.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 374,
+      "comments": 107
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "privacyandsecuritynoticehealth100personalhealthrecordsprivacypolicy"
   },
   {
     "id": "cf248fc5dfefbbab",
@@ -178,6 +1382,28 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "淘天sreagent长程任务后训练实践aicon北京"
+  },
+  {
+    "id": "9bcb275ad70cf684",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenPilot 1.0",
+    "summary": "",
+    "url": "https://blog.comma.ai/openpilot1.0/",
+    "canonicalUrl": "https://blog.comma.ai/openpilot1.0",
+    "publishedAt": "2026-12-15T19:14:36.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 914,
+      "comments": 318
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openpilot10"
   },
   {
     "id": "d3063dc3c07b570f",
@@ -346,25 +1572,6 @@
     "titleKey": "nvidiakumolabstabularlanguagepredictionmodelbringstabularincontextlearningtollms"
   },
   {
-    "id": "f65809a2d04b8f11",
-    "sourceId": "openai-news",
-    "sourceName": "OpenAI News",
-    "channel": "ai",
-    "title": "The judgement bubble",
-    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leav…",
-    "url": "https://openai.com/index/the-judgement-bubble",
-    "canonicalUrl": "https://openai.com/index/the-judgement-bubble",
-    "publishedAt": "2026-12-15T18:00:00.000Z",
-    "fetchedAt": "2026-12-15T19:30:14.811Z",
-    "tags": [
-      "Intelligence Age"
-    ],
-    "signals": {},
-    "lang": "en",
-    "weight": 95,
-    "titleKey": "thejudgementbubble"
-  },
-  {
     "id": "be7a9e1da1424aa5",
     "sourceId": "openai-news",
     "sourceName": "OpenAI News",
@@ -382,6 +1589,25 @@
     "lang": "en",
     "weight": 95,
     "titleKey": "dynamicweirdmachineprogramming"
+  },
+  {
+    "id": "f65809a2d04b8f11",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "The judgement bubble",
+    "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leav…",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "canonicalUrl": "https://openai.com/index/the-judgement-bubble",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "Intelligence Age"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "thejudgementbubble"
   },
   {
     "id": "016413ec1c24df8d",
@@ -552,23 +1778,6 @@
     "titleKey": "sprites2"
   },
   {
-    "id": "909b75fdf679102e",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-    "summary": "“My career was in finance, so I am savvier than many about money.”",
-    "url": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-15T16:31:00.000Z",
-    "fetchedAt": "2026-12-15T19:30:14.811Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "wellneverrunoutofmoneymyhusbandandiareretiredwith3millionwhydoifeelguiltyaboutoursuccess"
-  },
-  {
     "id": "34174c3c6c336202",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -639,8 +1848,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 984,
-      "comments": 462
+      "points": 2253,
+      "comments": 1115
     },
     "lang": "en",
     "weight": 92,
