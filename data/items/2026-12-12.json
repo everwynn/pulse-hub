@@ -388,6 +388,28 @@
     "titleKey": "面向持续变化的长期工作数字员工agent的架构设计与落地实践aicon北京"
   },
   {
+    "id": "af6e7e8ea401604d",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "huami1314/Facet",
+    "summary": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 R…",
+    "url": "https://github.com/huami1314/Facet",
+    "canonicalUrl": "https://github.com/huami1314/Facet",
+    "publishedAt": "2026-12-12T11:38:12.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "Swift"
+    ],
+    "signals": {
+      "stars": 1188,
+      "forks": 83
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "huami1314facet"
+  },
+  {
     "id": "e52fc191d528d613",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -871,8 +893,8 @@
       "refinement-types"
     ],
     "signals": {
-      "stars": 2163,
-      "forks": 28
+      "stars": 2281,
+      "forks": 31
     },
     "lang": "en",
     "weight": 90,
@@ -922,6 +944,33 @@
     "titleKey": "瘫坐63很好用"
   },
   {
+    "id": "29d0374434f4b1cd",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "ShintoKosei/Opusetta",
+    "summary": "LSPosed (API 102) Device Region & Environment Guard Module for Android · Kotlin …",
+    "url": "https://github.com/ShintoKosei/Opusetta",
+    "canonicalUrl": "https://github.com/ShintoKosei/Opusetta",
+    "publishedAt": "2026-12-11T22:53:47.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "Kotlin",
+      "android",
+      "claude",
+      "jetpack-compose",
+      "kotlin",
+      "libxposed"
+    ],
+    "signals": {
+      "stars": 1037,
+      "forks": 92
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "shintokoseiopusetta"
+  },
+  {
     "id": "6e712d97b982c3c8",
     "sourceId": "github-trending",
     "sourceName": "GitHub 新晋热门",
@@ -941,8 +990,8 @@
       "chatgpt"
     ],
     "signals": {
-      "stars": 1141,
-      "forks": 136
+      "stars": 1154,
+      "forks": 137
     },
     "lang": "en",
     "weight": 90,
@@ -1045,8 +1094,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 2044,
-      "forks": 264
+      "stars": 2127,
+      "forks": 275
     },
     "lang": "en",
     "weight": 90,

@@ -104,6 +104,28 @@
     "titleKey": "90社区3500万行代码昇腾开源生态迈入原生共建阶段"
   },
   {
+    "id": "169e8190c8169232",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Pixel Art for an Incompetent Artist",
+    "summary": "",
+    "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/",
+    "canonicalUrl": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist",
+    "publishedAt": "2026-12-14T14:03:28.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 60,
+      "comments": 27
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "pixelartforanincompetentartist"
+  },
+  {
     "id": "bcb36d9273115d26",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",

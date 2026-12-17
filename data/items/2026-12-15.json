@@ -34,8 +34,8 @@
       "books"
     ],
     "signals": {
-      "reactions": 129,
-      "comments": 44
+      "reactions": 132,
+      "comments": 80
     },
     "lang": "en",
     "weight": 60,
@@ -454,6 +454,33 @@
     "titleKey": "geminidecision2afrontierdecisionmodel"
   },
   {
+    "id": "b0440717b8746894",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "lymvista/DeskDive",
+    "summary": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS.",
+    "url": "https://github.com/lymvista/DeskDive",
+    "canonicalUrl": "https://github.com/lymvista/DeskDive",
+    "publishedAt": "2026-12-15T09:45:49.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "Rust",
+      "codex",
+      "computer-use",
+      "computer-use-agent",
+      "deepseek",
+      "desktop-agent"
+    ],
+    "signals": {
+      "stars": 1425,
+      "forks": 155
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "lymvistadeskdive"
+  },
+  {
     "id": "2940b3eeb9eddbbe",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -491,6 +518,31 @@
     "lang": "zh",
     "weight": 74,
     "titleKey": "阿里发布世界模型happyoyster15新增实时文本指令控制画面1秒响应"
+  },
+  {
+    "id": "6ff9fd3a63dabd4d",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Nobody Talks About the Boring Parts of Being a Developer",
+    "summary": "We talk a lot about the exciting parts of software development.",
+    "url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
+    "canonicalUrl": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
+    "publishedAt": "2026-12-15T09:11:23.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "programming",
+      "discuss",
+      "webdev",
+      "rust"
+    ],
+    "signals": {
+      "reactions": 112,
+      "comments": 84
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "nobodytalksabouttheboringpartsofbeingadeveloper"
   },
   {
     "id": "e617bafaff902679",
@@ -965,12 +1017,12 @@
       "ai-agent",
       "claude",
       "computer-use",
-      "gemini",
-      "llm"
+      "desktop-agent",
+      "gemini"
     ],
     "signals": {
-      "stars": 13006,
-      "forks": 2302
+      "stars": 20493,
+      "forks": 3685
     },
     "lang": "en",
     "weight": 90,
@@ -1047,8 +1099,8 @@
       "desktop-agent"
     ],
     "signals": {
-      "stars": 1595,
-      "forks": 279
+      "stars": 3445,
+      "forks": 503
     },
     "lang": "en",
     "weight": 90,

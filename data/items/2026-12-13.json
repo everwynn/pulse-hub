@@ -1013,6 +1013,28 @@
     "titleKey": "iinheritedmydadsrothirafiveyearsagowhendidtheclockstartformetoemptyit"
   },
   {
+    "id": "446796a53111c5c9",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "One of the Largest Crab Aggregations Ever Recorded [video]",
+    "summary": "",
+    "url": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
+    "canonicalUrl": "https://www.youtube.com/watch?v=LrsSWNXLFyc",
+    "publishedAt": "2026-12-12T17:07:58.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 58,
+      "comments": 11
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "oneofthelargestcrabaggregationseverrecordedvideo"
+  },
+  {
     "id": "50484feb1ac7b5ff",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",

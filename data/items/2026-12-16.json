@@ -1,5 +1,43 @@
 [
   {
+    "id": "241f622c471ed1a3",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Bandizip 有替代品么？",
+    "summary": "目前开始大批量迁移工具了。",
+    "url": "https://www.v2ex.com/t/1265318",
+    "canonicalUrl": "https://www.v2ex.com/t/1265318",
+    "publishedAt": "2026-12-16T15:47:15.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 58
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "bandizip有替代品么"
+  },
+  {
+    "id": "691ad75d202c4108",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "欧盟成员国同意启动自己的载人航天项目",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86187",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86187",
+    "publishedAt": "2026-12-16T14:20:12.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "欧盟成员国同意启动自己的载人航天项目"
+  },
+  {
     "id": "bb97649a8ebc7840",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +53,31 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "从aiide到agentic工程系统kiro如何拓展软件开发的边界"
+  },
+  {
+    "id": "e42309880543abff",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "What Happens When 1,000 People Show Up?",
+    "summary": "Hi friends! 👋 Episode 2 of the CodeNewbie Podcast is out 🎉 and this one answers …",
+    "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m",
+    "canonicalUrl": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m",
+    "publishedAt": "2026-12-16T14:07:03.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "codenewbie",
+      "webperf",
+      "podcast",
+      "beginners"
+    ],
+    "signals": {
+      "reactions": 29,
+      "comments": 2
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "whathappenswhen1000peopleshowup"
   },
   {
     "id": "12faba6b75004fcd",
@@ -51,6 +114,61 @@
     "titleKey": "system1模型如何炼成lingdtdecision的后训练实践aicon北京"
   },
   {
+    "id": "2f402eda48bc6fee",
+    "sourceId": "cnbc-earnings",
+    "sourceName": "CNBC · 财报",
+    "channel": "finance",
+    "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+    "summary": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+    "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+    "canonicalUrl": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+    "publishedAt": "2026-12-16T13:52:39.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 82,
+    "titleKey": "unitedhealthrestructurespbmasstandaloneunitissuesmixed2027outlook"
+  },
+  {
+    "id": "99771a2e17635f35",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Go Port Forward 全新v2.0.0发布",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504357",
+    "canonicalUrl": "https://www.oschina.net/news/504357",
+    "publishedAt": "2026-12-16T13:41:42.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "goportforward全新v200发布"
+  },
+  {
+    "id": "2dfd9c6f9a3c7179",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Verre 0.7.3 发布，新增原生会话管理、GPU 语音识别与弱网远程压缩分页",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504356",
+    "canonicalUrl": "https://www.oschina.net/news/504356",
+    "publishedAt": "2026-12-16T13:40:46.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "verre073发布新增原生会话管理gpu语音识别与弱网远程压缩分页"
+  },
+  {
     "id": "9d4c586908eb60f0",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -68,6 +186,61 @@
     "titleKey": "openai推出ai驱动的性能工厂保障chatgpt高速稳定运行"
   },
   {
+    "id": "dc9a20993a581687",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "尼安德特人曾用赭石处理兽皮",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86186",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86186",
+    "publishedAt": "2026-12-16T12:58:41.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "尼安德特人曾用赭石处理兽皮"
+  },
+  {
+    "id": "14cec335ef375456",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "我发现我自己看不起工人和外卖员，或者说害怕成为他们。",
+    "summary": "我一直以为我自己能平等待人，直到今天我发现我自己看不起工人和外卖员，或者说我想逃离那个标签。",
+    "url": "https://www.v2ex.com/t/1265284",
+    "canonicalUrl": "https://www.v2ex.com/t/1265284",
+    "publishedAt": "2026-12-16T12:41:57.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 79
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "我发现我自己看不起工人和外卖员或者说害怕成为他们"
+  },
+  {
+    "id": "7b5d5a7a374c13c3",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Hugging Face Memo Series",
+    "summary": "",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "canonicalUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "publishedAt": "2026-12-16T12:20:44.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "huggingfacememoseries"
+  },
+  {
     "id": "f61c8c9152b5609b",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -83,6 +256,23 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "chrome154原生支持响应式iframe但开发者还不能删掉旧代码"
+  },
+  {
+    "id": "b7698bd6fd15c9e1",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "2026 年朝鲜黑客窃取的加密货币价值高达 74 亿美元",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86185",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86185",
+    "publishedAt": "2026-12-16T11:58:39.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "2026年朝鲜黑客窃取的加密货币价值高达74亿美元"
   },
   {
     "id": "2f324b0ca5ab394e",
@@ -338,6 +528,30 @@
     "titleKey": "thescandalthatshookwarrentohiscoreandwhybuffettpassedonnvidiaaccordingtolongtimeberkshireinsidertoddcombs"
   },
   {
+    "id": "5e00c629b1285a7c",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "李连杰，已经在用Seedance 2.6了！",
+    "summary": "用上了5年前的芯片",
+    "url": "https://www.qbitai.com/2026/12/517567.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517567.html",
+    "publishedAt": "2026-12-16T10:43:47.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "AI视频生成",
+      "Seedance 2.6",
+      "字节跳动",
+      "火山引擎"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "李连杰已经在用seedance26了"
+  },
+  {
     "id": "333785850f4d9895",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -355,21 +569,26 @@
     "titleKey": "阿里云服务域专家解题力如何通过personalagent放大aicon北京"
   },
   {
-    "id": "9bca034c942283ca",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘We want to avoid any costly mistakes’: My son will receive $300,000 from a lawsuit. How can he minimize his taxes?",
-    "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his…",
-    "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-16T10:30:00.000Z",
-    "fetchedAt": "2026-12-16T11:43:52.756Z",
-    "tags": [],
+    "id": "a56fc92437e5aa0d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打",
+    "summary": "早4个月的RabbitVis：能拆122层，还省一半钱",
+    "url": "https://www.qbitai.com/2026/12/517585.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517585.html",
+    "publishedAt": "2026-12-16T10:42:32.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "资讯",
+      "兔展智能",
+      "生图模型",
+      "谷歌"
+    ],
     "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "wewanttoavoidanycostlymistakesmysonwillreceive300000fromalawsuithowcanheminimizehistaxes"
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "花钱实测完谷歌nanobanana3拆图层抱歉这次还是国产更能打"
   },
   {
     "id": "985aeefe5a0026b1",
@@ -562,6 +781,28 @@
     "titleKey": "美国卫星市场面临发射危机"
   },
   {
+    "id": "aea3697912568015",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "百曜科技亮出AI虚拟细胞“登月”计划：打造生命科学版EDA",
+    "summary": "AI虚拟细胞有望成为“Bio-EDA”中的核心仿真和预测引擎之一。",
+    "url": "https://www.qbitai.com/2026/12/517538.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517538.html",
+    "publishedAt": "2026-12-16T09:43:28.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "资讯",
+      "AI4S",
+      "AI虚拟细胞",
+      "百曜科技"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "百曜科技亮出ai虚拟细胞登月计划打造生命科学版eda"
+  },
+  {
     "id": "a061c398b3650d95",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -670,7 +911,7 @@
       "推广"
     ],
     "signals": {
-      "replies": 139
+      "replies": 285
     },
     "lang": "zh",
     "weight": 55,
@@ -711,6 +952,26 @@
     "titleKey": "研究证实有健康的胖子"
   },
   {
+    "id": "081353580cfbec3c",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "AI迈向持续在线，模思智能发布MOSS-Live 1.1",
+    "summary": "模思智能MOSS正式发布旗下全双工实时交互系统 MOSS-Live 的全新迭代版本 MOSS-Live 1.1",
+    "url": "https://www.qbitai.com/2026/12/517531.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517531.html",
+    "publishedAt": "2026-12-16T07:33:27.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "资讯",
+      "模思智能"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "ai迈向持续在线模思智能发布mosslive11"
+  },
+  {
     "id": "022a0fc0d4c009b7",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -726,6 +987,26 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "好莱坞电影中被杀死次数最多的人艾尔梁去世享年74岁"
+  },
+  {
+    "id": "e69cb3d68f04b96a",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "华为云携手任意门、元汐发布多场景交互AI硬件解决方案",
+    "summary": "多场景交互AI硬件解决方案发布",
+    "url": "https://www.qbitai.com/2026/12/517527.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517527.html",
+    "publishedAt": "2026-12-16T07:17:20.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "资讯",
+      "华为"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "华为云携手任意门元汐发布多场景交互ai硬件解决方案"
   },
   {
     "id": "ac7279ce9422ef7b",
@@ -745,6 +1026,27 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "dbpanel118发布面板也能备份登录可开两步验证"
+  },
+  {
+    "id": "c1ad57f5945d773d",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "国内想付费 ChatGPT 怎么如此困难",
+    "summary": "最近被 Astra 震撼了，正好 ChatGPT 官网有活动，第一个月免费。",
+    "url": "https://www.v2ex.com/t/1265164",
+    "canonicalUrl": "https://www.v2ex.com/t/1265164",
+    "publishedAt": "2026-12-16T06:38:24.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 68
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "国内想付费chatgpt怎么如此困难"
   },
   {
     "id": "cdac48192757c10a",
@@ -779,6 +1081,52 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "windows将只支持uefi固件不再支持旧的bios"
+  },
+  {
+    "id": "f0ae91288e11fd35",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "花了 199 刀开通 Google AI Ultra，五天后账号登不上了，连取消续费都成了问题",
+    "summary": "先交代一下背景，主号因为地区限制没法正常使用 Antigravity，所以买了个美区 Google 账号。",
+    "url": "https://www.v2ex.com/t/1265152",
+    "canonicalUrl": "https://www.v2ex.com/t/1265152",
+    "publishedAt": "2026-12-16T06:02:47.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "Google"
+    ],
+    "signals": {
+      "replies": 81
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "花了199刀开通googleaiultra五天后账号登不上了连取消续费都成了问题"
+  },
+  {
+    "id": "476b0d0f09b210df",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "The Third Cup Has a New Door: Now on GitHub ☕",
+    "summary": "Some cafés have only one door.",
+    "url": "https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he",
+    "canonicalUrl": "https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he",
+    "publishedAt": "2026-12-16T05:53:03.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "discuss",
+      "programming",
+      "community",
+      "opensource"
+    ],
+    "signals": {
+      "reactions": 116,
+      "comments": 36
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "thethirdcuphasanewdoornowongithub"
   },
   {
     "id": "441b57fe3da12ec8",
@@ -956,6 +1304,26 @@
     "titleKey": "wellneverrunoutofmoneymyhusbandandiareretiredwith3millionwhydoifeelguiltyaboutoursuccess"
   },
   {
+    "id": "f186b9e4bb6d68ef",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "OpenAI Skydive刚发就被逆向！GitHub光速6.3k星",
+    "summary": "怎么开的？没准你也能自己搓一个",
+    "url": "https://www.qbitai.com/2026/12/517519.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517519.html",
+    "publishedAt": "2026-12-16T01:45:06.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "资讯",
+      "OpenAI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "openaiskydive刚发就被逆向github光速63k星"
+  },
+  {
     "id": "b16d5c81a70b8e9d",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -1019,6 +1387,27 @@
     "titleKey": "飞机仅3c认证的充电宝后面又不能登机了要"
   },
   {
+    "id": "9d80ecf24c9850a2",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+    "summary": "“每瓦吞吐量就是收入。”",
+    "url": "https://www.qbitai.com/2026/12/517511.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517511.html",
+    "publishedAt": "2026-12-16T01:18:27.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "资讯",
+      "OpenAI",
+      "英伟达"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "刚刚openai自研芯片推理性能超过英伟达gpt参与研发"
+  },
+  {
     "id": "6c1eda3f7309ab77",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -1059,6 +1448,25 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "最近打算换汽车轮胎第一次换佬们有没有好物推荐感谢分享"
+  },
+  {
+    "id": "ef2af987b10227ea",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "别再死磕参数规模了！FaceMind钱金阳：大模型Scaling正转向计算深度 | MEET2027",
+    "summary": "重塑算力分配",
+    "url": "https://www.qbitai.com/2026/12/517503.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517503.html",
+    "publishedAt": "2026-12-16T00:30:35.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "别再死磕参数规模了facemind钱金阳大模型scaling正转向计算深度meet2027"
   },
   {
     "id": "5740aca1a20e7a50",
@@ -1121,21 +1529,38 @@
     "titleKey": "howdeutschetelekomturnsconversationintoconnection"
   },
   {
-    "id": "2f402eda48bc6fee",
-    "sourceId": "cnbc-earnings",
-    "sourceName": "CNBC · 财报",
-    "channel": "finance",
-    "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-    "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
-    "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-    "canonicalUrl": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-    "publishedAt": "2026-12-15T23:16:17.000Z",
-    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "id": "375db99f3df9cebc",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "summary": "Brex is testing Daybreak in application security.",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "canonicalUrl": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
     "tags": [],
     "signals": {},
     "lang": "en",
-    "weight": 82,
-    "titleKey": "unitedhealthissuesmixed2027outlookasitworksonturnaround"
+    "weight": 95,
+    "titleKey": "howbrexistestingdaybreaktospeedupsecurityreviews"
+  },
+  {
+    "id": "a0c9f0aa7ac8f846",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "summary": "",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "canonicalUrl": "https://huggingface.co/blog/tokenizers-v1-release",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "tokenizersv100fastercorrecteverywhere"
   },
   {
     "id": "0a99e5f90d59f7bc",
