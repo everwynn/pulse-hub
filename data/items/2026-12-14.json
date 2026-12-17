@@ -352,6 +352,31 @@
     "titleKey": "hashicorphcpterraformisstilldownaftertheweekend"
   },
   {
+    "id": "6099bc5e80ba6f70",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "The DEV Gift Exchange",
+    "summary": "At the office we are doing Secret Santa this year with my colleagues!",
+    "url": "https://dev.to/javz/the-dev-gift-exchange-2ob8",
+    "canonicalUrl": "https://dev.to/javz/the-dev-gift-exchange-2ob8",
+    "publishedAt": "2026-12-14T12:51:47.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "community",
+      "showdev",
+      "discuss",
+      "devto"
+    ],
+    "signals": {
+      "reactions": 75,
+      "comments": 34
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "thedevgiftexchange"
+  },
+  {
     "id": "1e3049349084fc32",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -656,8 +681,8 @@
       "testing"
     ],
     "signals": {
-      "reactions": 98,
-      "comments": 69
+      "reactions": 101,
+      "comments": 75
     },
     "lang": "en",
     "weight": 60,

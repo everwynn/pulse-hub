@@ -14,7 +14,7 @@
       "程序员"
     ],
     "signals": {
-      "replies": 58
+      "replies": 81
     },
     "lang": "zh",
     "weight": 55,
@@ -78,6 +78,28 @@
     "lang": "en",
     "weight": 60,
     "titleKey": "whathappenswhen1000peopleshowup"
+  },
+  {
+    "id": "041af98e95ec9fab",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "SirilLM/siri-llm",
+    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 1284",
+    "url": "https://github.com/SirilLM/siri-llm",
+    "canonicalUrl": "https://github.com/SirilLM/siri-llm",
+    "publishedAt": "2026-12-16T14:01:50.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "JavaScript"
+    ],
+    "signals": {
+      "stars": 1284,
+      "forks": 160
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "sirillmsirillm"
   },
   {
     "id": "12faba6b75004fcd",
@@ -1121,8 +1143,8 @@
       "opensource"
     ],
     "signals": {
-      "reactions": 116,
-      "comments": 36
+      "reactions": 122,
+      "comments": 41
     },
     "lang": "en",
     "weight": 60,
@@ -1997,25 +2019,6 @@
     "titleKey": "nvidiakumolabstabularlanguagepredictionmodelbringstabularincontextlearningtollms"
   },
   {
-    "id": "be7a9e1da1424aa5",
-    "sourceId": "openai-news",
-    "sourceName": "OpenAI News",
-    "channel": "ai",
-    "title": "Dynamic Weird Machine Programming",
-    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX…",
-    "url": "https://openai.com/index/dynamic-weird-machine-programming",
-    "canonicalUrl": "https://openai.com/index/dynamic-weird-machine-programming",
-    "publishedAt": "2026-12-15T18:00:00.000Z",
-    "fetchedAt": "2026-12-15T19:30:14.811Z",
-    "tags": [
-      "Research"
-    ],
-    "signals": {},
-    "lang": "en",
-    "weight": 95,
-    "titleKey": "dynamicweirdmachineprogramming"
-  },
-  {
     "id": "f65809a2d04b8f11",
     "sourceId": "openai-news",
     "sourceName": "OpenAI News",
@@ -2033,6 +2036,25 @@
     "lang": "en",
     "weight": 95,
     "titleKey": "thejudgementbubble"
+  },
+  {
+    "id": "be7a9e1da1424aa5",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Dynamic Weird Machine Programming",
+    "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX…",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "canonicalUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+    "publishedAt": "2026-12-15T18:00:00.000Z",
+    "fetchedAt": "2026-12-15T19:30:14.811Z",
+    "tags": [
+      "Research"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "dynamicweirdmachineprogramming"
   },
   {
     "id": "016413ec1c24df8d",
@@ -2240,6 +2262,28 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "warrenbuffettleft99ofhisestatetocharitybutthatsnoteventhemostsurprisingpartofhiswill"
+  },
+  {
+    "id": "495b68cb3e981032",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "azakhary/humanoit",
+    "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair g…",
+    "url": "https://github.com/azakhary/humanoit",
+    "canonicalUrl": "https://github.com/azakhary/humanoit",
+    "publishedAt": "2026-12-15T16:09:30.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "JavaScript"
+    ],
+    "signals": {
+      "stars": 1359,
+      "forks": 187
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "azakharyhumanoit"
   },
   {
     "id": "099b43883352b584",

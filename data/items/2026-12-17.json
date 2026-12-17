@@ -1,5 +1,362 @@
 [
   {
+    "id": "942f641b1732d50c",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "像调试代码一样调试发音：用讯飞语音评测构建英语录音质检工具",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/7LA9cHsz897mvKacY8Jx?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/7LA9cHsz897mvKacY8Jx",
+    "publishedAt": "2026-12-17T15:36:47.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "像调试代码一样调试发音用讯飞语音评测构建英语录音质检工具"
+  },
+  {
+    "id": "ecd6280a42680e0b",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Gran Tierra shakes up executive team, completes $1.33B sale of Colombian and Ecuadorian businesses",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4683877-gran-tierra-shakes-up-executive-team-completes-1_33b-sale-of-colombian-and-ecuadorian?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4683877-gran-tierra-shakes-up-executive-team-completes-1_33b-sale-of-colombian-and-ecuadorian?feed_item_type=news",
+    "publishedAt": "2026-12-17T14:59:53.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "gte"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "grantierrashakesupexecutiveteamcompletes133bsaleofcolombianandecuadorianbusinesses"
+  },
+  {
+    "id": "e03dcb30d8a09038",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Cipher Digital secures final Base Load classification designation from ERCOT, shares up",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4683874-cipher-digital-secures-final-base-load-classification-designation-from-ercot-shares-up?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4683874-cipher-digital-secures-final-base-load-classification-designation-from-ercot-shares-up?feed_item_type=news",
+    "publishedAt": "2026-12-17T14:59:18.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "cifr"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "cipherdigitalsecuresfinalbaseloadclassificationdesignationfromercotsharesup"
+  },
+  {
+    "id": "b94db6cc882dbddd",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Timeshare's zero-sum game: Hilton Grand Vacations' loss is Marriott Vacations' gain",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4683808-timeshares-zero-sum-game-hilton-grand-vacations-loss-is-marriott-vacations-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4683808-timeshares-zero-sum-game-hilton-grand-vacations-loss-is-marriott-vacations-gain?feed_item_type=news",
+    "publishedAt": "2026-12-17T14:55:42.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "hgv",
+      "vac",
+      "tnl"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "timeshareszerosumgamehiltongrandvacationslossismarriottvacationsgain"
+  },
+  {
+    "id": "3397d6eb9b3c61db",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Lutnick says indictment coming for Alice Huang; tells Warren she is quoting 'fake news'",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4683826-lutnick-says-indictment-coming-for-alice-huang-tells-warren-she-is-quoting-fake-news?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4683826-lutnick-says-indictment-coming-for-alice-huang-tells-warren-she-is-quoting-fake-news?feed_item_type=news",
+    "publishedAt": "2026-12-17T14:55:22.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "nvda"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "lutnicksaysindictmentcomingforalicehuangtellswarrensheisquotingfakenews"
+  },
+  {
+    "id": "36e02829b2a10d97",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I’m an ER doctor. Here’s what to do if your doctor is distracted and your symptoms get brushed off.",
+    "summary": "When I needed care, I felt gaslit in the exam room.",
+    "url": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-17T14:55:00.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imanerdoctorhereswhattodoifyourdoctorisdistractedandyoursymptomsgetbrushedoff"
+  },
+  {
+    "id": "86d120073b2fe964",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "OpenAI's first hardware device delayed to March or April: report",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4683861-openais-first-hardware-device-delayed-to-march-or-april-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4683861-openais-first-hardware-device-delayed-to-march-or-april-report?feed_item_type=news",
+    "publishedAt": "2026-12-17T14:53:19.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "openai"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "openaisfirsthardwaredevicedelayedtomarchoraprilreport"
+  },
+  {
+    "id": "2c95c566a90017c0",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Stellantis recalls nearly 88,000 US vehicles over brake, air bag defects",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4683864-stellantis-recalls-nearly-88000-us-vehicles-over-brake-air-bag-defects?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4683864-stellantis-recalls-nearly-88000-us-vehicles-over-brake-air-bag-defects?feed_item_type=news",
+    "publishedAt": "2026-12-17T14:46:32.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "stla"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "stellantisrecallsnearly88000usvehiclesoverbrakeairbagdefects"
+  },
+  {
+    "id": "9e952b1140b07098",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "summary": "“I cannot get my head around spending.”",
+    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-17T14:45:00.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "iretiredat45with5millionandnodebtwhycanionlyjustifysplurgingonbusinessclasstravel"
+  },
+  {
+    "id": "fae7aee8b2ae2537",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "ECB hikes, Bank of England pauses. They split on one key question, and Fed officials are divided, too.",
+    "summary": "The European Central Bank delivered its third interest-rate increase this year t…",
+    "url": "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/ecb-hikes-bank-of-england-pauses-they-split-on-one-key-question-and-fed-officials-are-divided-too-d3ba1b34?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-17T14:45:00.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "ecbhikesbankofenglandpausestheysplitononekeyquestionandfedofficialsaredividedtoo"
+  },
+  {
+    "id": "45ad5cda9fb5cf4f",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
+    "summary": "The Kentucky senator said some children, such as those from low-income household…",
+    "url": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-17T14:43:00.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "randpaulsnewproposalnosocialsecurityforthechildrenofrichpeople"
+  },
+  {
+    "id": "d6428bdf8b64a000",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The soup aisle is getting a makeover thanks to America’s unyielding quest for protein",
+    "summary": "Major food brands are packing healthier ingredients into their soups as they try…",
+    "url": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-17T14:31:00.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thesoupaisleisgettingamakeoverthankstoamericasunyieldingquestforprotein"
+  },
+  {
+    "id": "5ec26a8df35d7ecb",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+    "summary": "“He’s promised to pay me back in full by the end of March.”",
+    "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-17T14:30:00.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mywifethinksidbefoolishtogivehimmoneymybrotherneeds2000tobuyhiskidschristmasgiftsdoisayyes"
+  },
+  {
+    "id": "96bf40598ea2e436",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Missed RMDs cost Americans over $1 billion a year. Here’s an easy fix.",
+    "summary": "The average person who misses a retirement withdrawal pays more than $1,000 in I…",
+    "url": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-17T14:27:00.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "missedrmdscostamericansover1billionayearheresaneasyfix"
+  },
+  {
+    "id": "f979dd9846253eb1",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Bill C-22's passage is a generational mistake",
+    "summary": "",
+    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "canonicalUrl": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+    "publishedAt": "2026-12-17T14:24:52.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 134,
+      "comments": 14
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "billc22spassageisagenerationalmistake"
+  },
+  {
+    "id": "c22325a6b30723db",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+    "summary": "",
+    "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+    "canonicalUrl": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+    "publishedAt": "2026-12-17T14:22:02.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 42,
+      "comments": 10
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "cve2026128988phpshellescapingbypasslegacycharsetscommandinjection"
+  },
+  {
+    "id": "877efa95142598e2",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50936068",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=50936068",
+    "publishedAt": "2026-12-17T14:18:13.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 30,
+      "comments": 6
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "php8618514842983388237releasenotesandgithubissues"
+  },
+  {
+    "id": "8c01d7fc1ad36d7b",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The two months that could shape Jensen Huang’s future at Nvidia. Here’s why Lutnick’s testimony matters.",
+    "summary": "What did Washington tell Nvidia before it cut off a chip customer in Singapore?",
+    "url": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-17T14:09:00.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thetwomonthsthatcouldshapejensenhuangsfutureatnvidiahereswhylutnickstestimonymatters"
+  },
+  {
+    "id": "b3bc67bd1e2f0800",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Thailand to charge $13 entry fee",
+    "summary": "",
+    "url": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
+    "canonicalUrl": "https://www.thestandard.com.hk/world/article/351499/Thailand-approves-flat-110-entry-fee-for-foreign-tourists",
+    "publishedAt": "2026-12-17T13:44:38.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 78,
+      "comments": 85
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "thailandtocharge13entryfee"
+  },
+  {
     "id": "615a3c5ed3f8a7ce",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +372,23 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "继openai之后google也押注决策型ai模型"
+  },
+  {
+    "id": "e27b93ecb18d7035",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "Physical Intelligence Fuels the Satellite Internet Boom, But Security Risks Remain",
+    "summary": "Over the next 5–10 years, as the low-altitude economy’s market size grows from R…",
+    "url": "https://www.tmtpost.com/8245002.html",
+    "canonicalUrl": "https://www.tmtpost.com/8245002.html",
+    "publishedAt": "2026-12-17T12:49:08.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "physicalintelligencefuelsthesatelliteinternetboombutsecurityrisksremain"
   },
   {
     "id": "d2c2ac0b61f7580c",
@@ -85,6 +459,57 @@
     "titleKey": "腾讯混元hyimage35正式发布2k02元一张从单张出图走向agentic成套创作"
   },
   {
+    "id": "c7081b79d02f077b",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "China's Top Express Delivery Giant SF Express Testing Morphi Robot in Warehouse",
+    "summary": "China's leading logistics and express delivery company SF Express has engaged wi…",
+    "url": "https://www.tmtpost.com/8244961.html",
+    "canonicalUrl": "https://www.tmtpost.com/8244961.html",
+    "publishedAt": "2026-12-17T11:55:05.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "chinastopexpressdeliverygiantsfexpresstestingmorphirobotinwarehouse"
+  },
+  {
+    "id": "cc61e8ecfe900f33",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "主业双降豪掷9094万参股英思嘉，佳发教育溢价“追光”大跌",
+    "summary": "机构打折跑路，市场用脚投票，A股又见“追光”惨案。",
+    "url": "https://www.tmtpost.com/8244595.html",
+    "canonicalUrl": "https://www.tmtpost.com/8244595.html",
+    "publishedAt": "2026-12-17T11:52:31.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "主业双降豪掷9094万参股英思嘉佳发教育溢价追光大跌"
+  },
+  {
+    "id": "08091cd9fa595467",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Adobe 为其应用加入生成式 AI 关闭开关",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86197",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86197",
+    "publishedAt": "2026-12-17T11:28:14.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "adobe为其应用加入生成式ai关闭开关"
+  },
+  {
     "id": "008fe28bef721916",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -134,6 +559,358 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "openai自曝内部也被aislop困扰如果人类跟不上ai就该放慢研发速度"
+  },
+  {
+    "id": "a7a36004d69bd8b1",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "独家｜顺丰在具身智能圈当“捕手” 正让墨奇的机器人在华南仓测试",
+    "summary": "从星动纪元到自变量，再到墨奇智能，顺丰接触的是不同技术路线的具身智能公司。",
+    "url": "https://www.tmtpost.com/8244707.html",
+    "canonicalUrl": "https://www.tmtpost.com/8244707.html",
+    "publishedAt": "2026-12-17T09:42:35.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "主编精选文章"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "独家顺丰在具身智能圈当捕手正让墨奇的机器人在华南仓测试"
+  },
+  {
+    "id": "ae1e43d7ee5cab12",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "月薪13.5万！AI科学家微信被抢疯了",
+    "summary": "年薪天花板，每年多一个“0”。",
+    "url": "https://www.tmtpost.com/8244507.html",
+    "canonicalUrl": "https://www.tmtpost.com/8244507.html",
+    "publishedAt": "2026-12-17T09:40:30.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "月薪135万ai科学家微信被抢疯了"
+  },
+  {
+    "id": "484d36899ec34690",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "强生、美敦力、史赛克同时围猎达芬奇，但迟到了26年",
+    "summary": "挑战者花多年时间撞开的门可能正在变窄。",
+    "url": "https://www.tmtpost.com/8244531.html",
+    "canonicalUrl": "https://www.tmtpost.com/8244531.html",
+    "publishedAt": "2026-12-17T09:34:00.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "强生美敦力史赛克同时围猎达芬奇但迟到了26年"
+  },
+  {
+    "id": "3dc38a4e943ee54b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50933107",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=50933107",
+    "publishedAt": "2026-12-17T09:18:12.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 414,
+      "comments": 186
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "opus55safeguardstriggerwhenaskingabouthuaweigpuandlocalmodels"
+  },
+  {
+    "id": "d10d5c67af0f39b2",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "几乎没多少人吃了足够的水果",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86196",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86196",
+    "publishedAt": "2026-12-17T09:05:45.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "几乎没多少人吃了足够的水果"
+  },
+  {
+    "id": "8ed0ec2fed384a34",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "全双工实时交互系统 MOSS-Live 1.1 上线",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504373",
+    "canonicalUrl": "https://www.oschina.net/news/504373",
+    "publishedAt": "2026-12-17T08:58:50.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "全双工实时交互系统mosslive11上线"
+  },
+  {
+    "id": "eea754d40b18bb89",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "英国计划向每户家庭每年征收 150 英镑以资助 BBC",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86195",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86195",
+    "publishedAt": "2026-12-17T08:46:55.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "英国计划向每户家庭每年征收150英镑以资助bbc"
+  },
+  {
+    "id": "416daa40d438b42c",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Termexo 0.25.0 发布，支持跨仓库审查代码和按需读取远程终端历史",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504371",
+    "canonicalUrl": "https://www.oschina.net/news/504371",
+    "publishedAt": "2026-12-17T08:20:21.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "termexo0250发布支持跨仓库审查代码和按需读取远程终端历史"
+  },
+  {
+    "id": "53329527595b4e65",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "2.3 万年前埋在法国的女性携带了西伯利亚的 DNA",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86194",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86194",
+    "publishedAt": "2026-12-17T08:14:10.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "23万年前埋在法国的女性携带了西伯利亚的dna"
+  },
+  {
+    "id": "a8320cc563386529",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Replit 收购开源 AI 编程工具 Cline，斥资近亿美元买下 17 人团队",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504370/cline-joining-replit",
+    "canonicalUrl": "https://www.oschina.net/news/504370/cline-joining-replit",
+    "publishedAt": "2026-12-17T07:55:29.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "replit收购开源ai编程工具cline斥资近亿美元买下17人团队"
+  },
+  {
+    "id": "6852741a323341e6",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "中国碳排放预计十年来首次下降",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86193",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86193",
+    "publishedAt": "2026-12-17T07:49:08.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "中国碳排放预计十年来首次下降"
+  },
+  {
+    "id": "cffc5bc7f0f02c58",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "LG 电视固件包含针对评测网站的特别优化",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86192",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86192",
+    "publishedAt": "2026-12-17T07:30:50.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "lg电视固件包含针对评测网站的特别优化"
+  },
+  {
+    "id": "c1c1e52c82953550",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Meta 正在用最原始的方式追赶 AI 训练数据",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504369/meta-is-ripping-books-apart-to-scan-them",
+    "canonicalUrl": "https://www.oschina.net/news/504369/meta-is-ripping-books-apart-to-scan-them",
+    "publishedAt": "2026-12-17T06:59:27.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "meta正在用最原始的方式追赶ai训练数据"
+  },
+  {
+    "id": "e5dbc847d5c1d5d3",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "🔥ApiGo接口发布平台 v5.6.2 发布",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504368",
+    "canonicalUrl": "https://www.oschina.net/news/504368",
+    "publishedAt": "2026-12-17T06:45:27.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "apigo接口发布平台v562发布"
+  },
+  {
+    "id": "3ebad7fe8b70e8b6",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Google 将允许美国学校退出 AI Mode",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86191",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86191",
+    "publishedAt": "2026-12-17T06:41:06.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "google将允许美国学校退出aimode"
+  },
+  {
+    "id": "a970e6613dfd31e3",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "FolderDiff v1.8.0 发布：增强扫描可靠性，新增变更包与 rclone 清单",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504367",
+    "canonicalUrl": "https://www.oschina.net/news/504367",
+    "publishedAt": "2026-12-17T06:36:18.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "folderdiffv180发布增强扫描可靠性新增变更包与rclone清单"
+  },
+  {
+    "id": "fe5e416c9897d6e7",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "全民 AI 时代，为什么大厂反而裁员少了？",
+    "summary": "全民 ai 时代，今年大厂反而没有出现很大的裁员消息，我记得反倒是几年前大概是口罩过去后的几年，大厂裁员幅度比较大。",
+    "url": "https://www.v2ex.com/t/1265454",
+    "canonicalUrl": "https://www.v2ex.com/t/1265454",
+    "publishedAt": "2026-12-17T06:36:18.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 61
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "全民ai时代为什么大厂反而裁员少了"
+  },
+  {
+    "id": "0ac3b6ed732e1c74",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "qData 开源版2.0.0 正式发布，迎来开源以来最大规模的版本升级，成为项目发展的重要里程碑！",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504366",
+    "canonicalUrl": "https://www.oschina.net/news/504366",
+    "publishedAt": "2026-12-17T06:18:57.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "qdata开源版200正式发布迎来开源以来最大规模的版本升级成为项目发展的重要里程碑"
+  },
+  {
+    "id": "cc0bea0d32018c4d",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "2024 年全球火灾导致大气 CO2 浓度飙升",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86190",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86190",
+    "publishedAt": "2026-12-17T06:04:35.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "2024年全球火灾导致大气co2浓度飙升"
   },
   {
     "id": "8c82bde119045981",
@@ -460,6 +1237,48 @@
     "titleKey": "95后男子搭建ai一键脱衣网站非法获利被判刑"
   },
   {
+    "id": "6f04b1b56e5f6829",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "很快又要周末了，大家周末有啥计划吗",
+    "summary": "1. 明天晚上去雨花剧院看爱乐之城主题的音乐会 2. 买的小米手环周六到货 3. 周六去买小米 18 手机（旧的呢） 4. 周日去找对象爬山",
+    "url": "https://www.v2ex.com/t/1265357",
+    "canonicalUrl": "https://www.v2ex.com/t/1265357",
+    "publishedAt": "2026-12-17T02:02:32.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 65
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "很快又要周末了大家周末有啥计划吗"
+  },
+  {
+    "id": "dfdbf94de061f4cd",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "真的只有程序员群体喜欢晒自己的工资吗？",
+    "summary": "年包多，总包多少的，很少看到别的行业的员工在网上晒自己的收入，还是我的注意力只在程序员身上？",
+    "url": "https://www.v2ex.com/t/1265354",
+    "canonicalUrl": "https://www.v2ex.com/t/1265354",
+    "publishedAt": "2026-12-17T01:56:59.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 72
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "真的只有程序员群体喜欢晒自己的工资吗"
+  },
+  {
     "id": "54e748b9f0d12643",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -474,28 +1293,11 @@
       "职场话题"
     ],
     "signals": {
-      "replies": 81
+      "replies": 129
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "想知道以前古法编程大家在公司是怎么写代码的"
-  },
-  {
-    "id": "9e952b1140b07098",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-    "summary": "“I cannot get my head around spending.”",
-    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-17T01:30:00.000Z",
-    "fetchedAt": "2026-12-17T05:47:49.801Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "iretiredat45with5millionandnodebtwhycanionlyjustifysplurgingonbusinessclasstravel"
   },
   {
     "id": "e8c08c420a60304f",
@@ -512,7 +1314,7 @@
       "生活"
     ],
     "signals": {
-      "replies": 64
+      "replies": 108
     },
     "lang": "zh",
     "weight": 55,
@@ -589,11 +1391,32 @@
       "电影"
     ],
     "signals": {
-      "replies": 72
+      "replies": 119
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "复联五可能是最差的一部复联"
+  },
+  {
+    "id": "f9e1885f1c4d14b8",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "chatgpt 的 plus 用户今早重置了",
+    "summary": "不知道 pro 重置了吗。",
+    "url": "https://www.v2ex.com/t/1265332",
+    "canonicalUrl": "https://www.v2ex.com/t/1265332",
+    "publishedAt": "2026-12-17T00:37:36.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 80
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "chatgpt的plus用户今早重置了"
   },
   {
     "id": "91ed6b8407c7f55f",
@@ -610,12 +1433,29 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 257,
-      "comments": 89
+      "points": 548,
+      "comments": 228
     },
     "lang": "en",
     "weight": 92,
     "titleKey": "linuxprivilegeescalationoneverykernelfromv420"
+  },
+  {
+    "id": "30f8c2e33541e9f7",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativ…",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "canonicalUrl": "https://openai.com/business/customer-stories/perfectted",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "perfecttedismakingaieveryonesadvantage"
   },
   {
     "id": "c7518e3ccd1f68a1",
@@ -632,8 +1472,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 948,
-      "comments": 386
+      "points": 2151,
+      "comments": 856
     },
     "lang": "en",
     "weight": 92,
@@ -727,8 +1567,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 249,
-      "comments": 28
+      "points": 657,
+      "comments": 146
     },
     "lang": "en",
     "weight": 92,
@@ -843,8 +1683,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 912,
-      "comments": 264
+      "points": 1512,
+      "comments": 428
     },
     "lang": "en",
     "weight": 92,
@@ -904,8 +1744,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 2732,
-      "comments": 672
+      "points": 3593,
+      "comments": 910
     },
     "lang": "en",
     "weight": 92,

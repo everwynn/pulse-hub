@@ -35,7 +35,7 @@
     ],
     "signals": {
       "reactions": 132,
-      "comments": 80
+      "comments": 81
     },
     "lang": "en",
     "weight": 60,
@@ -273,8 +273,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 81,
-      "comments": 16
+      "reactions": 91,
+      "comments": 17
     },
     "lang": "en",
     "weight": 60,
@@ -459,7 +459,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "lymvista/DeskDive",
-    "summary": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS.",
+    "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS…",
     "url": "https://github.com/lymvista/DeskDive",
     "canonicalUrl": "https://github.com/lymvista/DeskDive",
     "publishedAt": "2026-12-15T09:45:49.000Z",
@@ -473,8 +473,8 @@
       "desktop-agent"
     ],
     "signals": {
-      "stars": 1425,
-      "forks": 155
+      "stars": 1937,
+      "forks": 218
     },
     "lang": "en",
     "weight": 90,
@@ -537,8 +537,8 @@
       "rust"
     ],
     "signals": {
-      "reactions": 112,
-      "comments": 84
+      "reactions": 121,
+      "comments": 88
     },
     "lang": "en",
     "weight": 60,
@@ -756,6 +756,28 @@
     "lang": "zh",
     "weight": 74,
     "titleKey": "从云端到终端soul华为云元汐联合打造ai硬件新方案"
+  },
+  {
+    "id": "40e9863373d927e6",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "FreeBSD 15.2",
+    "summary": "",
+    "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+    "canonicalUrl": "https://www.freebsd.org/releases/15.2R/relnotes",
+    "publishedAt": "2026-12-15T04:20:48.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 194,
+      "comments": 52
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "freebsd152"
   },
   {
     "id": "7f54f88c7248ada1",
@@ -1021,8 +1043,8 @@
       "gemini"
     ],
     "signals": {
-      "stars": 20493,
-      "forks": 3685
+      "stars": 23829,
+      "forks": 4260
     },
     "lang": "en",
     "weight": 90,
@@ -1099,8 +1121,8 @@
       "desktop-agent"
     ],
     "signals": {
-      "stars": 3445,
-      "forks": 503
+      "stars": 4337,
+      "forks": 614
     },
     "lang": "en",
     "weight": 90,
