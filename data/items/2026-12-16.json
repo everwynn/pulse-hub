@@ -73,7 +73,7 @@
     ],
     "signals": {
       "reactions": 29,
-      "comments": 2
+      "comments": 3
     },
     "lang": "en",
     "weight": 60,
@@ -85,7 +85,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "SirilLM/siri-llm",
-    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 1715",
+    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 1960",
     "url": "https://github.com/SirilLM/siri-llm",
     "canonicalUrl": "https://github.com/SirilLM/siri-llm",
     "publishedAt": "2026-12-16T14:01:50.000Z",
@@ -94,8 +94,8 @@
       "JavaScript"
     ],
     "signals": {
-      "stars": 1715,
-      "forks": 216
+      "stars": 1960,
+      "forks": 246
     },
     "lang": "en",
     "weight": 90,
@@ -879,6 +879,31 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "northkoreabehind83ofglobalcryptotheftin2026reportsays"
+  },
+  {
+    "id": "f84495c25fef65d7",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo🚀)",
+    "summary": "Will nobody use browsers anymore, with pieces of websites popping up inside our …",
+    "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+    "canonicalUrl": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
+    "publishedAt": "2026-12-16T08:37:07.000Z",
+    "fetchedAt": "2026-12-18T14:59:03.268Z",
+    "tags": [
+      "ai",
+      "mcp",
+      "agents",
+      "webdev"
+    ],
+    "signals": {
+      "reactions": 144,
+      "comments": 121
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "willmcpappskillthewebletsfindoutlivedemo"
   },
   {
     "id": "9e2d83da7e3060b2",
@@ -2278,8 +2303,8 @@
       "JavaScript"
     ],
     "signals": {
-      "stars": 1739,
-      "forks": 244
+      "stars": 1983,
+      "forks": 281
     },
     "lang": "en",
     "weight": 90,

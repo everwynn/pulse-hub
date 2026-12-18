@@ -34,8 +34,8 @@
       "books"
     ],
     "signals": {
-      "reactions": 132,
-      "comments": 81
+      "reactions": 136,
+      "comments": 87
     },
     "lang": "en",
     "weight": 60,
@@ -273,7 +273,7 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 91,
+      "reactions": 92,
       "comments": 17
     },
     "lang": "en",
@@ -473,8 +473,8 @@
       "desktop-agent"
     ],
     "signals": {
-      "stars": 2424,
-      "forks": 290
+      "stars": 2885,
+      "forks": 332
     },
     "lang": "en",
     "weight": 90,
@@ -537,8 +537,8 @@
       "rust"
     ],
     "signals": {
-      "reactions": 129,
-      "comments": 103
+      "reactions": 145,
+      "comments": 116
     },
     "lang": "en",
     "weight": 60,
@@ -1043,8 +1043,8 @@
       "gemini"
     ],
     "signals": {
-      "stars": 26898,
-      "forks": 4736
+      "stars": 29167,
+      "forks": 5085
     },
     "lang": "en",
     "weight": 90,
@@ -1121,8 +1121,8 @@
       "desktop-agent"
     ],
     "signals": {
-      "stars": 5009,
-      "forks": 705
+      "stars": 5432,
+      "forks": 767
     },
     "lang": "en",
     "weight": 90,
@@ -1239,8 +1239,8 @@
       "codex"
     ],
     "signals": {
-      "stars": 1165,
-      "forks": 232
+      "stars": 1375,
+      "forks": 279
     },
     "lang": "en",
     "weight": 90,
