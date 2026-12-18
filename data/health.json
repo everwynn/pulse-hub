@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:03:10.516Z",
+  "updatedAt": "2026-12-18T05:16:16.510Z",
   "timeZone": "Asia/Shanghai",
   "summary": {
     "total": 22,
@@ -7,9 +7,9 @@
     "failed": 1,
     "skipped": 3,
     "fetched": 144,
-    "stored": 5603,
-    "duplicates": 85,
-    "todayCount": 95
+    "stored": 5668,
+    "duplicates": 77,
+    "todayCount": 51
   },
   "sources": {
     "openai-news": {
@@ -17,150 +17,150 @@
       "channel": "ai",
       "status": "ok",
       "count": 8,
-      "durationMs": 229,
+      "durationMs": 208,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "deepmind-blog": {
       "name": "Google DeepMind",
       "channel": "ai",
       "status": "ok",
       "count": 8,
-      "durationMs": 323,
+      "durationMs": 189,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "google-research": {
       "name": "Google Research",
       "channel": "ai",
       "status": "ok",
       "count": 8,
-      "durationMs": 476,
+      "durationMs": 494,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "huggingface-blog": {
       "name": "Hugging Face Blog",
       "channel": "ai",
       "status": "ok",
       "count": 8,
-      "durationMs": 314,
+      "durationMs": 262,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "microsoft-research": {
       "name": "Microsoft Research",
       "channel": "ai",
       "status": "ok",
       "count": 6,
-      "durationMs": 275,
+      "durationMs": 137,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "qbitai": {
       "name": "量子位",
       "channel": "ai",
       "status": "ok",
       "count": 8,
-      "durationMs": 1920,
+      "durationMs": 1684,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "hn-ai": {
       "name": "Hacker News · AI 讨论",
       "channel": "ai",
       "status": "ok",
       "count": 2,
-      "durationMs": 405,
+      "durationMs": 321,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "solidot": {
       "name": "Solidot 奇客",
       "channel": "tech",
       "status": "ok",
       "count": 10,
-      "durationMs": 1369,
+      "durationMs": 1574,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "infoq-cn": {
       "name": "InfoQ 中文",
       "channel": "tech",
       "status": "ok",
       "count": 8,
-      "durationMs": 1389,
+      "durationMs": 1357,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "oschina": {
       "name": "开源中国",
       "channel": "tech",
       "status": "ok",
       "count": 10,
-      "durationMs": 4306,
+      "durationMs": 4449,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "hn-front": {
       "name": "Hacker News",
       "channel": "tech",
       "status": "ok",
       "count": 12,
-      "durationMs": 363,
+      "durationMs": 303,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "github-trending": {
       "name": "GitHub 新晋热门",
       "channel": "tech",
       "status": "ok",
       "count": 10,
-      "durationMs": 592,
+      "durationMs": 473,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "devto": {
       "name": "DEV Community",
       "channel": "tech",
       "status": "ok",
       "count": 8,
-      "durationMs": 147,
+      "durationMs": 85,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "v2ex-hot": {
       "name": "V2EX 热门",
       "channel": "tech",
       "status": "ok",
       "count": 8,
-      "durationMs": 180,
+      "durationMs": 84,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "tmtpost": {
       "name": "钛媒体",
       "channel": "finance",
       "status": "ok",
       "count": 6,
-      "durationMs": 2728,
+      "durationMs": 22482,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "alphavantage-news": {
       "name": "Alpha Vantage · 科技财报新闻",
@@ -169,7 +169,7 @@
       "count": 0,
       "durationMs": 0,
       "reason": "未配置 ALPHAVANTAGE_KEY",
-      "checkedAt": "2026-12-17T15:03:10.516Z",
+      "checkedAt": "2026-12-18T05:16:16.510Z",
       "lastSuccessAt": null
     },
     "finnhub-news": {
@@ -179,7 +179,7 @@
       "count": 0,
       "durationMs": 0,
       "reason": "未配置 FINNHUB_KEY",
-      "checkedAt": "2026-12-17T15:03:10.516Z",
+      "checkedAt": "2026-12-18T05:16:16.510Z",
       "lastSuccessAt": null
     },
     "finnhub-earnings": {
@@ -189,7 +189,7 @@
       "count": 0,
       "durationMs": 0,
       "reason": "未配置 FINNHUB_KEY",
-      "checkedAt": "2026-12-17T15:03:10.516Z",
+      "checkedAt": "2026-12-18T05:16:16.510Z",
       "lastSuccessAt": null
     },
     "cnbc-earnings": {
@@ -197,10 +197,10 @@
       "channel": "finance",
       "status": "ok",
       "count": 10,
-      "durationMs": 167,
+      "durationMs": 231,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "marketwatch-top": {
       "name": "MarketWatch · 头条",
@@ -209,27 +209,27 @@
       "count": 8,
       "durationMs": 125,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "seekingalpha-news": {
       "name": "Seeking Alpha · 快讯",
       "channel": "finance",
       "status": "ok",
       "count": 6,
-      "durationMs": 63,
+      "durationMs": 34,
       "reason": null,
-      "checkedAt": "2026-12-17T15:03:10.516Z",
-      "lastSuccessAt": "2026-12-17T15:03:10.516Z"
+      "checkedAt": "2026-12-18T05:16:16.510Z",
+      "lastSuccessAt": "2026-12-18T05:16:16.510Z"
     },
     "wallstreetcn-live": {
       "name": "华尔街见闻 · 7×24 快讯",
       "channel": "finance",
       "status": "error",
       "count": 0,
-      "durationMs": 1692,
+      "durationMs": 1625,
       "reason": "fetch failed",
-      "checkedAt": "2026-12-17T15:03:10.516Z",
+      "checkedAt": "2026-12-18T05:16:16.510Z",
       "lastSuccessAt": "2026-11-23T20:11:47.640Z"
     }
   }

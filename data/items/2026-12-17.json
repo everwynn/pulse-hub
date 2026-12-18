@@ -17,6 +17,45 @@
     "titleKey": "像调试代码一样调试发音用讯飞语音评测构建英语录音质检工具"
   },
   {
+    "id": "5b99536ab9fba62c",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "中国团队在高压下观测到 270 K 及以上的超导转变",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86198",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86198",
+    "publishedAt": "2026-12-17T15:31:01.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "中国团队在高压下观测到270k及以上的超导转变"
+  },
+  {
+    "id": "96615b8666381250",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Goodbye Electron: Native desktop and web on Rune",
+    "summary": "",
+    "url": "https://opencode.ai/changelog/v2.6.0",
+    "canonicalUrl": "https://opencode.ai/changelog/v2.6.0",
+    "publishedAt": "2026-12-17T15:01:06.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 868,
+      "comments": 501
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "goodbyeelectronnativedesktopandwebonrune"
+  },
+  {
     "id": "ecd6280a42680e0b",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -150,23 +189,6 @@
     "titleKey": "stellantisrecallsnearly88000usvehiclesoverbrakeairbagdefects"
   },
   {
-    "id": "9e952b1140b07098",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-    "summary": "“I cannot get my head around spending.”",
-    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-17T14:45:00.000Z",
-    "fetchedAt": "2026-12-17T05:47:49.801Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "iretiredat45with5millionandnodebtwhycanionlyjustifysplurgingonbusinessclasstravel"
-  },
-  {
     "id": "fae7aee8b2ae2537",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -218,23 +240,6 @@
     "titleKey": "thesoupaisleisgettingamakeoverthankstoamericasunyieldingquestforprotein"
   },
   {
-    "id": "5ec26a8df35d7ecb",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-    "summary": "“He’s promised to pay me back in full by the end of March.”",
-    "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-17T14:30:00.000Z",
-    "fetchedAt": "2026-12-17T15:03:10.516Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mywifethinksidbefoolishtogivehimmoneymybrotherneeds2000tobuyhiskidschristmasgiftsdoisayyes"
-  },
-  {
     "id": "96bf40598ea2e436",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -266,8 +271,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 134,
-      "comments": 14
+      "points": 1379,
+      "comments": 383
     },
     "lang": "en",
     "weight": 92,
@@ -493,6 +498,49 @@
     "titleKey": "主业双降豪掷9094万参股英思嘉佳发教育溢价追光大跌"
   },
   {
+    "id": "2f81cc6b009413f3",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "推理成本不到7分钱！36B国产具身模型刷新榜单，现免费开放API",
+    "summary": "跨本体跨任务零样本泛化",
+    "url": "https://www.qbitai.com/2026/12/517829.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517829.html",
+    "publishedAt": "2026-12-17T11:50:19.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "资讯",
+      "具身智能",
+      "擎羽科技"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "推理成本不到7分钱36b国产具身模型刷新榜单现免费开放api"
+  },
+  {
+    "id": "38882b73e32ce07d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "还在让AI当打字机？文明奇点照进现实，你的AI也可以自主研究量子物理",
+    "summary": "24小时AI自主科研系统，完全开源",
+    "url": "https://www.qbitai.com/2026/12/517821.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517821.html",
+    "publishedAt": "2026-12-17T11:48:44.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "资讯",
+      "Lean4Human",
+      "开源",
+      "科研"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "还在让ai当打字机文明奇点照进现实你的ai也可以自主研究量子物理"
+  },
+  {
     "id": "08091cd9fa595467",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -510,6 +558,27 @@
     "titleKey": "adobe为其应用加入生成式ai关闭开关"
   },
   {
+    "id": "2eae26d3680464e0",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "个人微信自动收款，终于跑通了！",
+    "summary": "我因为拖欠银行的贷款，征信受损，无法注册公司，可是挣钱还债得先开一家公司，想开公司就得先把银行的钱还了……这就陷了死循环。",
+    "url": "https://www.v2ex.com/t/1265537",
+    "canonicalUrl": "https://www.v2ex.com/t/1265537",
+    "publishedAt": "2026-12-17T11:21:00.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 74
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "个人微信自动收款终于跑通了"
+  },
+  {
     "id": "008fe28bef721916",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -525,6 +594,26 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "亚马逊云科技推出apiportal要帮企业找出自己都不知道的api"
+  },
+  {
+    "id": "60fbe7471d91420e",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+    "summary": "国产算力生态迎来新变量",
+    "url": "https://www.qbitai.com/2026/12/517805.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517805.html",
+    "publishedAt": "2026-12-17T10:54:26.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "资讯",
+      "无问芯穹"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "deepseek开源昇腾推理代码之后轮到用国产大模型反过来优化国产芯片"
   },
   {
     "id": "a80075e73c5d1d17",
@@ -559,6 +648,47 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "openai自曝内部也被aislop困扰如果人类跟不上ai就该放慢研发速度"
+  },
+  {
+    "id": "88fb800fd163e164",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
+    "summary": "威云创达以空间智能与异构算力底座支撑物理AI落地",
+    "url": "https://www.qbitai.com/2026/12/517786.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517786.html",
+    "publishedAt": "2026-12-17T10:00:11.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "资讯",
+      "威云创达",
+      "算力协同"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "迈向物理ai时代威云创达探索空间智能与算力协同新路径"
+  },
+  {
+    "id": "0becf9b9e1a92478",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "AIROB消费级四足机器人Brio首次公开亮相",
+    "summary": "赛力斯旗下物理AI品牌AIROB的消费级四足机器人——Brio，首次公开亮相",
+    "url": "https://www.qbitai.com/2026/12/517780.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517780.html",
+    "publishedAt": "2026-12-17T09:49:46.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "资讯",
+      "赛力斯机器人"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "airob消费级四足机器人brio首次公开亮相"
   },
   {
     "id": "a7a36004d69bd8b1",
@@ -597,6 +727,25 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "月薪135万ai科学家微信被抢疯了"
+  },
+  {
+    "id": "1850b4de45c96d81",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/12/517765.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517765.html",
+    "publishedAt": "2026-12-17T09:34:39.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "openaiskydive一夜创飞具身智能宇树才是大睡理论面壁人"
   },
   {
     "id": "484d36899ec34690",
@@ -693,6 +842,27 @@
     "titleKey": "英国计划向每户家庭每年征收150英镑以资助bbc"
   },
   {
+    "id": "80abd34ecb59422e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "大家体验 skydive 了吗，这么逆天但是站里好像没人聊",
+    "summary": "这两天抖音上 skydive 案例五花八门，各个都是八仙过海各显神通 昨晚上升级了 GPT 的套餐自己体验了一下，也是深深被震撼了，在我看来就是加强版 Code…",
+    "url": "https://www.v2ex.com/t/1265493",
+    "canonicalUrl": "https://www.v2ex.com/t/1265493",
+    "publishedAt": "2026-12-17T08:23:47.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 43
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "大家体验skydive了吗这么逆天但是站里好像没人聊"
+  },
+  {
     "id": "416daa40d438b42c",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -748,6 +918,49 @@
     "titleKey": "replit收购开源ai编程工具cline斥资近亿美元买下17人团队"
   },
   {
+    "id": "55d32f3ea3aad76d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "762秒出招94次！黑客攻击暴涨800%，「全球第一云」如何反击？",
+    "summary": "亚马逊云科技提出「纵深信任」",
+    "url": "https://www.qbitai.com/2026/12/517698.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517698.html",
+    "publishedAt": "2026-12-17T07:50:00.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "资讯",
+      "AI安全",
+      "亚马逊云科技",
+      "纵深信任"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "762秒出招94次黑客攻击暴涨800全球第一云如何反击"
+  },
+  {
+    "id": "745d9772da125d69",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "下个月提车了，几个问题请教下大家",
+    "summary": "- 车是白色外观，考虑到只能租到露天车位，加上怕被开门杀，准备贴车衣。",
+    "url": "https://www.v2ex.com/t/1265478",
+    "canonicalUrl": "https://www.v2ex.com/t/1265478",
+    "publishedAt": "2026-12-17T07:49:57.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "汽车"
+    ],
+    "signals": {
+      "replies": 64
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "下个月提车了几个问题请教下大家"
+  },
+  {
     "id": "6852741a323341e6",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -801,6 +1014,27 @@
     "titleKey": "meta正在用最原始的方式追赶ai训练数据"
   },
   {
+    "id": "a3f03cdf15390394",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "用 Rust、GPUI 写了一个 B 站桌面客户端",
+    "summary": "分享一个我开发的开源项目 GiliGili。",
+    "url": "https://www.v2ex.com/t/1265458",
+    "canonicalUrl": "https://www.v2ex.com/t/1265458",
+    "publishedAt": "2026-12-17T06:53:47.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 63
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "用rustgpui写了一个b站桌面客户端"
+  },
+  {
     "id": "e5dbc847d5c1d5d3",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -818,6 +1052,28 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "apigo接口发布平台v562发布"
+  },
+  {
+    "id": "6a1da5ce7b54b07e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Gmail \"Send as\" for third-party accounts is staying",
+    "summary": "",
+    "url": "https://support.google.com/mail/answer/17101213?hl=en",
+    "canonicalUrl": "https://support.google.com/mail/answer/17101213?hl=en",
+    "publishedAt": "2026-12-17T06:42:36.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 163,
+      "comments": 75
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "gmailsendasforthirdpartyaccountsisstaying"
   },
   {
     "id": "3ebad7fe8b70e8b6",
@@ -870,7 +1126,7 @@
       "职场话题"
     ],
     "signals": {
-      "replies": 61
+      "replies": 72
     },
     "lang": "zh",
     "weight": 55,
@@ -913,6 +1169,26 @@
     "titleKey": "2024年全球火灾导致大气co2浓度飙升"
   },
   {
+    "id": "6f5e1fa855ffa4ec",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子，构筑无人机具身智能通用大脑软硬一体布局！",
+    "summary": "OmAI联汇正式发布 OttoPlex 御行F1 智飞盒子",
+    "url": "https://www.qbitai.com/2026/12/517693.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517693.html",
+    "publishedAt": "2026-12-17T06:04:03.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "资讯",
+      "OmAI联汇"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "omai联汇正式发布ottoplex御行f1智飞盒子构筑无人机具身智能通用大脑软硬一体布局"
+  },
+  {
     "id": "8c82bde119045981",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -932,6 +1208,27 @@
     "titleKey": "lutnickandseoulrejectclaimsof15samsungstakerequest"
   },
   {
+    "id": "63d2093c1c06521a",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "密码保存软件真的安全吗？",
+    "summary": "昨天让 ai 写了个程序，针对 keepass 和 bitwarden 浏览器插件，花了大概 2 小时吧，后台静默，在你解锁 keepass 和 bitward…",
+    "url": "https://www.v2ex.com/t/1265438",
+    "canonicalUrl": "https://www.v2ex.com/t/1265438",
+    "publishedAt": "2026-12-17T05:37:20.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "信息安全"
+    ],
+    "signals": {
+      "replies": 44
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "密码保存软件真的安全吗"
+  },
+  {
     "id": "0d49953b8589ef01",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -949,6 +1246,27 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "investardeclares012dividend"
+  },
+  {
+    "id": "a6cdb9fb16317961",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "我是大嘴，把你电脑中不需要的文件交给我！",
+    "summary": "V 友们，我的第二款 App：大嘴。",
+    "url": "https://www.v2ex.com/t/1265434",
+    "canonicalUrl": "https://www.v2ex.com/t/1265434",
+    "publishedAt": "2026-12-17T05:16:50.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 55
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "我是大嘴把你电脑中不需要的文件交给我"
   },
   {
     "id": "fa7cd29f10e65de3",
@@ -1080,6 +1398,28 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "trumpvetoesbillrequiringreleaseofmoreepsteinfiles"
+  },
+  {
+    "id": "5559f6662d5ea3a7",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Unshredding the Epstein Files",
+    "summary": "",
+    "url": "https://thijs.net/posts/epstein-files-unshredded",
+    "canonicalUrl": "https://thijs.net/posts/epstein-files-unshredded",
+    "publishedAt": "2026-12-17T04:44:07.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 531,
+      "comments": 203
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "unshreddingtheepsteinfiles"
   },
   {
     "id": "e38bd6f33b7b4311",
@@ -1338,23 +1678,6 @@
     "titleKey": "mywifeandiboughtabeachhouseinorangecounty15yearsagohereswhyiregretit"
   },
   {
-    "id": "9bca034c942283ca",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-    "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his…",
-    "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-17T01:15:00.000Z",
-    "fetchedAt": "2026-12-16T11:43:52.756Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mysonwillreceivea300000settlementfromalawsuithowdoweprotectitfromtheirs"
-  },
-  {
     "id": "892197e2801e5b95",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1456,6 +1779,40 @@
     "lang": "en",
     "weight": 95,
     "titleKey": "perfecttedismakingaieveryonesadvantage"
+  },
+  {
+    "id": "94d0c01dd6238b3b",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "summary": "",
+    "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "canonicalUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "mappingtheaievaluationecosystemexpertiseaccessandopenness"
+  },
+  {
+    "id": "20d3c0698b8e1214",
+    "sourceId": "huggingface-blog",
+    "sourceName": "Hugging Face Blog",
+    "channel": "ai",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "summary": "",
+    "url": "https://huggingface.co/blog/smolswarm",
+    "canonicalUrl": "https://huggingface.co/blog/smolswarm",
+    "publishedAt": "2026-12-17T00:00:00.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 85,
+    "titleKey": "smolswarmlearningtocollaboratethroughselfdistillation"
   },
   {
     "id": "c7518e3ccd1f68a1",
@@ -1750,6 +2107,28 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "theendofannasarchive"
+  },
+  {
+    "id": "8d44766c591409cb",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Internet Friends",
+    "summary": "",
+    "url": "https://xkcd.com/3338/",
+    "canonicalUrl": "https://xkcd.com/3338",
+    "publishedAt": "2026-12-16T18:53:47.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 2295,
+      "comments": 459
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "internetfriends"
   },
   {
     "id": "5e2b2b92e4ba0ba4",

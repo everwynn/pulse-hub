@@ -402,8 +402,8 @@
       "Swift"
     ],
     "signals": {
-      "stars": 1243,
-      "forks": 90
+      "stars": 1285,
+      "forks": 95
     },
     "lang": "en",
     "weight": 90,
@@ -662,6 +662,28 @@
     "titleKey": "看看你的咪咪想看谁就发给谁"
   },
   {
+    "id": "a8c97b20c49300ec",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "zhenbai123/GPT-code-video-skills",
+    "summary": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-vi…",
+    "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+    "canonicalUrl": "https://github.com/zhenbai123/GPT-code-video-skills",
+    "publishedAt": "2026-12-12T08:03:30.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "Python"
+    ],
+    "signals": {
+      "stars": 1088,
+      "forks": 134
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "zhenbai123gptcodevideoskills"
+  },
+  {
     "id": "0167ebd56c124dd8",
     "sourceId": "qbitai",
     "sourceName": "量子位",
@@ -893,8 +915,8 @@
       "refinement-types"
     ],
     "signals": {
-      "stars": 2329,
-      "forks": 31
+      "stars": 2401,
+      "forks": 33
     },
     "lang": "en",
     "weight": 90,

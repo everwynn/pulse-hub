@@ -568,6 +568,33 @@
     "titleKey": "2026年前十个月全国上线微短剧近55万部是2025年全年的近17倍其中超94由ai人工智能制作这是广电总局的数据"
   },
   {
+    "id": "b1dd2553b4c08dd6",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "cayden970207/nb3-pixel-character-craft",
+    "summary": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: …",
+    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "canonicalUrl": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "publishedAt": "2026-12-13T03:00:55.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "Python",
+      "agent-skill",
+      "cc0",
+      "gamedev",
+      "godot",
+      "indie-game"
+    ],
+    "signals": {
+      "stars": 1090,
+      "forks": 126
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "cayden970207nb3pixelcharactercraft"
+  },
+  {
     "id": "50a315f5ea791174",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",

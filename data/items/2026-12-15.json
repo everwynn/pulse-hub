@@ -473,8 +473,8 @@
       "desktop-agent"
     ],
     "signals": {
-      "stars": 1937,
-      "forks": 218
+      "stars": 2424,
+      "forks": 290
     },
     "lang": "en",
     "weight": 90,
@@ -537,8 +537,8 @@
       "rust"
     ],
     "signals": {
-      "reactions": 121,
-      "comments": 88
+      "reactions": 129,
+      "comments": 103
     },
     "lang": "en",
     "weight": 60,
@@ -1043,8 +1043,8 @@
       "gemini"
     ],
     "signals": {
-      "stars": 23829,
-      "forks": 4260
+      "stars": 26898,
+      "forks": 4736
     },
     "lang": "en",
     "weight": 90,
@@ -1121,8 +1121,8 @@
       "desktop-agent"
     ],
     "signals": {
-      "stars": 4337,
-      "forks": 614
+      "stars": 5009,
+      "forks": 705
     },
     "lang": "en",
     "weight": 90,
@@ -1218,6 +1218,33 @@
     "lang": "en",
     "weight": 78,
     "titleKey": "smallmodeleditscanremoveairefusalbehaviorbutatrainingbaseddefensepersists"
+  },
+  {
+    "id": "a3de01f8bb9bb109",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "nexu-io/opentv",
+    "summary": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion c…",
+    "url": "https://github.com/nexu-io/opentv",
+    "canonicalUrl": "https://github.com/nexu-io/opentv",
+    "publishedAt": "2026-12-14T16:35:31.000Z",
+    "fetchedAt": "2026-12-18T05:16:16.510Z",
+    "tags": [
+      "TypeScript",
+      "agent-skills",
+      "ai-agents",
+      "ai-video",
+      "claude-code",
+      "codex"
+    ],
+    "signals": {
+      "stars": 1165,
+      "forks": 232
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "nexuioopentv"
   },
   {
     "id": "e54730833d3e7d39",
