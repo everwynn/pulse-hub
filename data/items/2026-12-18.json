@@ -1,5 +1,73 @@
 [
   {
+    "id": "15fc2d41c63ddad9",
+    "sourceId": "cnbc-earnings",
+    "sourceName": "CNBC · 财报",
+    "channel": "finance",
+    "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+    "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second …",
+    "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+    "canonicalUrl": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+    "publishedAt": "2026-12-18T15:57:44.000Z",
+    "fetchedAt": "2026-12-18T14:59:03.268Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 82,
+    "titleKey": "dardenrestaurantsstockrisesonubereatspartnershipolivegardenrebound"
+  },
+  {
+    "id": "00c32650df9b7dac",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "思科 CVSS 10.0 防火墙高危漏洞正被利用",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86209",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86209",
+    "publishedAt": "2026-12-18T15:46:54.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "思科cvss100防火墙高危漏洞正被利用"
+  },
+  {
+    "id": "b4d6be0ef05dde34",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "苹果限制账号换区",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86208",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86208",
+    "publishedAt": "2026-12-18T15:36:26.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "苹果限制账号换区"
+  },
+  {
+    "id": "f407bfa9e7711e21",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Linux Mint 27 释出",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86207",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86207",
+    "publishedAt": "2026-12-18T15:22:47.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "linuxmint27释出"
+  },
+  {
     "id": "a2b497283f399e51",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,23 +83,6 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "infoq2026中国技术力量年度榜单正式揭晓八大方向120项成果上榜"
-  },
-  {
-    "id": "15fc2d41c63ddad9",
-    "sourceId": "cnbc-earnings",
-    "sourceName": "CNBC · 财报",
-    "channel": "finance",
-    "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-    "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second …",
-    "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-    "canonicalUrl": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-    "publishedAt": "2026-12-18T14:54:36.000Z",
-    "fetchedAt": "2026-12-18T14:59:03.268Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 82,
-    "titleKey": "dardenrestaurantsstockrisesonubereatspartnershipolivegardenrebound"
   },
   {
     "id": "84245fbc7f87c113",
@@ -75,6 +126,26 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "fidelitybluechipvalueetfdeclares0132000dividend"
+  },
+  {
+    "id": "4c6cb96d426b19b9",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
+    "summary": "腾势Z Racing赛道版在纽北赛道以量产交付规格完成完整圈速挑战，夺得量产电车纽北圈速第一",
+    "url": "https://www.qbitai.com/2026/12/517984.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517984.html",
+    "publishedAt": "2026-12-18T14:40:25.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "资讯",
+      "腾势Z"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "创造奇迹腾势z量产电车纽北圈速第一"
   },
   {
     "id": "92d95ad7e7871346",
@@ -197,40 +268,6 @@
     "titleKey": "medicalbillsarepilingupandsoissupportforuniversalhealthcare"
   },
   {
-    "id": "5ec26a8df35d7ecb",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-    "summary": "“He’s promised to pay me back in full by the end of March.”",
-    "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-18T14:15:00.000Z",
-    "fetchedAt": "2026-12-17T15:03:10.516Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mywifethinksidbefoolishtogivehimmoneymybrotherneeds2000tobuyhiskidschristmasgiftsdoisayyes"
-  },
-  {
-    "id": "fc3c356044be44b2",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "summary": "“I’m referring to banks and other institutions being cyber attacked, not me bein…",
-    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-18T14:04:00.000Z",
-    "fetchedAt": "2026-12-18T14:59:03.268Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
-  },
-  {
     "id": "0c54f174dd1fcf41",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -263,6 +300,28 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "quarkus40正式发布升级vertx5hibernateorm8并引入quarkusdata等新功能"
+  },
+  {
+    "id": "9afc33dcca72c977",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "What was your win this week?!",
+    "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of?",
+    "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
+    "canonicalUrl": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
+    "publishedAt": "2026-12-18T14:00:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "weeklyretro"
+    ],
+    "signals": {
+      "reactions": 81,
+      "comments": 35
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "whatwasyourwinthisweek"
   },
   {
     "id": "96bf40598ea2e436",
@@ -324,6 +383,25 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "longliveannasarchive"
+  },
+  {
+    "id": "809c5ebcb76d060a",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "刚刚，MiniMax发布金融AI「终极考卷」，40位专家联手共创",
+    "summary": "大Bench理论是对的",
+    "url": "https://www.qbitai.com/2026/12/517972.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517972.html",
+    "publishedAt": "2026-12-18T13:33:17.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "刚刚minimax发布金融ai终极考卷40位专家联手共创"
   },
   {
     "id": "164774d3c8fe4f3d",
@@ -433,6 +511,27 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "知语言zhi首发从零自研全中文系统级编程语言支持无限自举裸机与多后端"
+  },
+  {
+    "id": "6a43de365846b83e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "每天看那么多人吹 vibecoding，是无脑吹还是真的很厉害？",
+    "summary": "今天我用过一段时间 claude+deepseek，ai 写的代码在比较小众方向上根本没法完全靠 ai 写对功能，有一些 bug 让 ai 反复改也改不对。",
+    "url": "https://www.v2ex.com/t/1265810",
+    "canonicalUrl": "https://www.v2ex.com/t/1265810",
+    "publishedAt": "2026-12-18T12:24:27.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 68
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "每天看那么多人吹vibecoding是无脑吹还是真的很厉害"
   },
   {
     "id": "43b8e19077378f17",
@@ -641,6 +740,25 @@
     "titleKey": "ipaddressretentionbyispsapprovedingermany"
   },
   {
+    "id": "3d7f7bf07db594c0",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex mak…",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "canonicalUrl": "https://openai.com/index/human-oversight-of-ai-research",
+    "publishedAt": "2026-12-18T11:30:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "Research"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "stayingintheloopmeasuringhumanoversightofagentmediatedairesearch"
+  },
+  {
     "id": "b14ce4ff73b7da51",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -692,6 +810,90 @@
     "titleKey": "laravelforrust开放公测引入异步运行时与编译期安全保障"
   },
   {
+    "id": "6d930f849f18f71c",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "[送码] iOS 长截图工具 AnyStitch：100 枚永久 + 100 枚年度兑换码",
+    "summary": "上次发贴（ [iOS 滚动截长图工具：AnyStitch，推广太难，寻求一波种子用户](https://www.v2ex.com/t/1264509) ）得到了…",
+    "url": "https://www.v2ex.com/t/1265780",
+    "canonicalUrl": "https://www.v2ex.com/t/1265780",
+    "publishedAt": "2026-12-18T09:58:13.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 24
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "送码ios长截图工具anystitch100枚永久100枚年度兑换码"
+  },
+  {
+    "id": "d4d81e8c3b520f1f",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "两个Meta华人大牛仿真RSI创业，一手机器人《献给爱丽丝》上万点赞",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/12/517873.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517873.html",
+    "publishedAt": "2026-12-18T09:38:37.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "两个meta华人大牛仿真rsi创业一手机器人献给爱丽丝上万点赞"
+  },
+  {
+    "id": "6d46b4134be444a1",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "对话陈安妮：搞破产了都要做仿生Agent",
+    "summary": "Livo要做仿生大脑。",
+    "url": "https://www.qbitai.com/2026/12/517876.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517876.html",
+    "publishedAt": "2026-12-18T09:38:27.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "Livo",
+      "仿生Agent",
+      "快看漫画"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "对话陈安妮搞破产了都要做仿生agent"
+  },
+  {
+    "id": "5f781879952a411b",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "谷歌Jeff Dean离职内幕曝光，谢尔盖·布林重新掌权",
+    "summary": "还是算力的问题",
+    "url": "https://www.qbitai.com/2026/12/517864.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517864.html",
+    "publishedAt": "2026-12-18T09:32:41.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "谷歌jeffdean离职内幕曝光谢尔盖布林重新掌权"
+  },
+  {
     "id": "69f294382e97fd97",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -709,6 +911,27 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "ai智能运维平台本周更新ai智能体支持通过自然语言管理监控策略"
+  },
+  {
+    "id": "acbe5f78b00f57fa",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "普通人 vibe 和码农 vibe 的区别",
+    "summary": "以前完全不懂代码的老板开始 vibe 了，并且我发现，普通人 vibe 的时候没有所谓的条条框框，不像码农把自己框起来用 vibe 一样，因为码农的知识边际有限…",
+    "url": "https://www.v2ex.com/t/1265746",
+    "canonicalUrl": "https://www.v2ex.com/t/1265746",
+    "publishedAt": "2026-12-18T08:44:26.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 44
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "普通人vibe和码农vibe的区别"
   },
   {
     "id": "64a702ba7713f088",
@@ -783,7 +1006,7 @@
       "情感问题"
     ],
     "signals": {
-      "replies": 96
+      "replies": 133
     },
     "lang": "zh",
     "weight": 55,
@@ -845,6 +1068,44 @@
     "titleKey": "virtualbox前开发者正考虑创建fork分支以避免它消亡"
   },
   {
+    "id": "b1a247a0fe269c45",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, se…",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "canonicalUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+    "publishedAt": "2026-12-18T08:00:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "Engineering"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "howwebuiltintelligentuiinchatgpt"
+  },
+  {
+    "id": "6aa0f4d053884a94",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API.",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "canonicalUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+    "publishedAt": "2026-12-18T08:00:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "Release"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "introducinggptlive12withfullduplexvideo"
+  },
+  {
     "id": "2623c7ec55f24c78",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -900,6 +1161,27 @@
     "titleKey": "苹果收紧apple账户限制新增90天换区等待期中国大陆需绑定86手机号"
   },
   {
+    "id": "a53c5b23c444328e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "周年送女朋友什么礼物啊",
+    "summary": "女朋友比我小五岁 很可爱 今年刚毕业，正在找工作，由于太极品，打算让她过完年再找。",
+    "url": "https://www.v2ex.com/t/1265713",
+    "canonicalUrl": "https://www.v2ex.com/t/1265713",
+    "publishedAt": "2026-12-18T06:55:59.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 34
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "周年送女朋友什么礼物啊"
+  },
+  {
     "id": "e0b15794ecdff107",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -917,6 +1199,27 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "mojo编程语言v130发布主打gpu编程高性能计算和ai推理"
+  },
+  {
+    "id": "ade0651c76621757",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "求助帖：如果最大化利用 codex 和 antigravity 来提高高中生的成绩？",
+    "summary": "目前孩子高二理科，平时大概 500 分，家里人希望他高考能冲到 600 分以上。",
+    "url": "https://www.v2ex.com/t/1265710",
+    "canonicalUrl": "https://www.v2ex.com/t/1265710",
+    "publishedAt": "2026-12-18T06:42:30.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 42
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "求助帖如果最大化利用codex和antigravity来提高高中生的成绩"
   },
   {
     "id": "5914bdf2d9f33845",
@@ -951,6 +1254,27 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "英国手语新增100个ai相关词汇"
+  },
+  {
+    "id": "4e51dae2c34c2bdc",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "今天发现一段提示词，AI 嘲讽自己的，挺耐人寻味的。",
+    "summary": "Based on everything you know about me, roast and don't hold back.",
+    "url": "https://www.v2ex.com/t/1265697",
+    "canonicalUrl": "https://www.v2ex.com/t/1265697",
+    "publishedAt": "2026-12-18T06:02:24.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "分享发现"
+    ],
+    "signals": {
+      "replies": 38
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "今天发现一段提示词ai嘲讽自己的挺耐人寻味的"
   },
   {
     "id": "959d680d1bf5cc70",
@@ -990,6 +1314,27 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "nomodemlteona5esp32s3nomodemchipnosimcard"
+  },
+  {
+    "id": "cada08b91151e63c",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "野心勃勃的计划，我要做一个全新的移动端操作系统，做华为也没做到的事。",
+    "summary": "https://github.com/619dev/velox-os 写代码的是 gpt 6.3 astra 欢迎大佬们多提意见",
+    "url": "https://www.v2ex.com/t/1265693",
+    "canonicalUrl": "https://www.v2ex.com/t/1265693",
+    "publishedAt": "2026-12-18T05:36:15.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 53
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "野心勃勃的计划我要做一个全新的移动端操作系统做华为也没做到的事"
   },
   {
     "id": "75f95b8e13ea4582",
@@ -1443,23 +1788,6 @@
     "titleKey": "一觉醒来全公司的账号全部被封"
   },
   {
-    "id": "9e952b1140b07098",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-    "summary": "“I cannot get my head around spending.”",
-    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-18T01:45:00.000Z",
-    "fetchedAt": "2026-12-17T05:47:49.801Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "iretiredat45with5millionandnodebtwhycanionlyjustifysplurgingonbusinessclasstravel"
-  },
-  {
     "id": "cf935b2180a2757e",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -1542,6 +1870,26 @@
     "titleKey": "ai巨头买空旧书一道正在消失的护城河"
   },
   {
+    "id": "de430152274610f4",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "L3级硬件干成标配！智己最新旗舰31.98万起，智驾和Token终身免费",
+    "summary": "还能兼容92号汽油",
+    "url": "https://www.qbitai.com/2026/12/517852.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517852.html",
+    "publishedAt": "2026-12-18T00:55:23.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "智能车参考",
+      "智己汽车"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "l3级硬件干成标配智己最新旗舰3198万起智驾和token终身免费"
+  },
+  {
     "id": "aa55a8eab9ac2b17",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1562,6 +1910,78 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "mathocalypsetracker"
+  },
+  {
+    "id": "69910452580972b3",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom too…",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "canonicalUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "howasmallwealthfirmputschatgptcodexanddotstowork"
+  },
+  {
+    "id": "eae9b239b9e0cce0",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 …",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "canonicalUrl": "https://openai.com/business/customer-stories/qodo",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "Startup"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "qodoreviewscode15xasfastwith50fewertokens"
+  },
+  {
+    "id": "61664d9aea9ec6e0",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Market beyond your means",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-bra…",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "canonicalUrl": "https://openai.com/index/market-beyond-your-means",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "Product"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "marketbeyondyourmeans"
+  },
+  {
+    "id": "489dc7c5ba74a612",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "From better models to faster inference with Etched",
+    "summary": "OpenAI models sped up inference on Etched chips.",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "canonicalUrl": "https://openai.com/index/faster-inference-with-etched",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "frombettermodelstofasterinferencewithetched"
   },
   {
     "id": "9d86d30ede19346a",
@@ -1817,8 +2237,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 77,
-      "comments": 26
+      "reactions": 91,
+      "comments": 37
     },
     "lang": "en",
     "weight": 60,
@@ -1884,6 +2304,28 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "1passwordautofillleakednameemailandpartialcardnumbers"
+  },
+  {
+    "id": "7d1677e8bb41dd04",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "51bodila/101-percent-of-astra-6.3",
+    "summary": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend.",
+    "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+    "canonicalUrl": "https://github.com/51bodila/101-percent-of-astra-6.3",
+    "publishedAt": "2026-12-17T17:43:09.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "PowerShell"
+    ],
+    "signals": {
+      "stars": 1064,
+      "forks": 40
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "51bodila101percentofastra63"
   },
   {
     "id": "0c1d04fb5e3440ed",

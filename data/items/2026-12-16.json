@@ -72,7 +72,7 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 29,
+      "reactions": 32,
       "comments": 3
     },
     "lang": "en",
@@ -85,7 +85,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "SirilLM/siri-llm",
-    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 1960",
+    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 2088",
     "url": "https://github.com/SirilLM/siri-llm",
     "canonicalUrl": "https://github.com/SirilLM/siri-llm",
     "publishedAt": "2026-12-16T14:01:50.000Z",
@@ -94,8 +94,8 @@
       "JavaScript"
     ],
     "signals": {
-      "stars": 1960,
-      "forks": 246
+      "stars": 2088,
+      "forks": 262
     },
     "lang": "en",
     "weight": 90,
@@ -898,8 +898,8 @@
       "webdev"
     ],
     "signals": {
-      "reactions": 144,
-      "comments": 121
+      "reactions": 155,
+      "comments": 144
     },
     "lang": "en",
     "weight": 60,
@@ -1169,7 +1169,7 @@
     ],
     "signals": {
       "reactions": 123,
-      "comments": 41
+      "comments": 43
     },
     "lang": "en",
     "weight": 60,
@@ -1294,6 +1294,28 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "aiattacktoolsaremakingmargincallsontechdebt"
+  },
+  {
+    "id": "7db89b6510659117",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "1970s Houseplants",
+    "summary": "",
+    "url": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+    "canonicalUrl": "https://www.goretro.com/2015/09/its-jungle-in-there-invasion-of-1970s.html",
+    "publishedAt": "2026-12-16T02:56:19.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 30,
+      "comments": 7
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "1970shouseplants"
   },
   {
     "id": "10221ca228635ab4",
@@ -2303,8 +2325,8 @@
       "JavaScript"
     ],
     "signals": {
-      "stars": 1983,
-      "forks": 281
+      "stars": 2526,
+      "forks": 372
     },
     "lang": "en",
     "weight": 90,

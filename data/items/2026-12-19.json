@@ -1,0 +1,665 @@
+[
+  {
+    "id": "9520757158fbecc9",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR",
+    "publishedAt": "2026-12-19T11:00:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "移动端ai的成本与延迟预算哪些在本地运行哪些需要付费调用"
+  },
+  {
+    "id": "8e2198740604af42",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "利用智能手机传感器构建可靠的远程信息处理管道",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/iwxvzQG1drcwU9A9Nk3o?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/iwxvzQG1drcwU9A9Nk3o",
+    "publishedAt": "2026-12-19T10:00:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "利用智能手机传感器构建可靠的远程信息处理管道"
+  },
+  {
+    "id": "f18176053ba38c23",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Sunrise New Energy GAAP EPS of -$5.86, revenue of $31.31M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684832-sunrise-new-energy-gaap-eps-of-5_86-revenue-of-31_31m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684832-sunrise-new-energy-gaap-eps-of-5_86-revenue-of-31_31m?feed_item_type=news",
+    "publishedAt": "2026-12-19T04:15:45.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "epow"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "sunrisenewenergygaapepsof586revenueof3131m"
+  },
+  {
+    "id": "42c11d02289cf8f5",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Lion Group GAAP EPS of $0.00, revenue of $306.7M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684831-lion-group-gaap-eps-of-0_00-revenue-of-306_7m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684831-lion-group-gaap-eps-of-0_00-revenue-of-306_7m?feed_item_type=news",
+    "publishedAt": "2026-12-19T04:14:41.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "lghl"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "liongroupgaapepsof000revenueof3067m"
+  },
+  {
+    "id": "773b47b4069f15e0",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "InnSuites Hospitality Trust GAAP EPS of $0.01, revenue of $2.10M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684830-innsuites-hospitality-trust-gaap-eps-of-0_01-revenue-of-2_10m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684830-innsuites-hospitality-trust-gaap-eps-of-0_01-revenue-of-2_10m?feed_item_type=news",
+    "publishedAt": "2026-12-19T04:13:36.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "iht"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "innsuiteshospitalitytrustgaapepsof001revenueof210m"
+  },
+  {
+    "id": "0b784545caf64e99",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Flanigan's GAAP EPS of $4.32, revenue of $22.69M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684829-flanigans-gaap-eps-of-4_32-revenue-of-22_69m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684829-flanigans-gaap-eps-of-4_32-revenue-of-22_69m?feed_item_type=news",
+    "publishedAt": "2026-12-19T04:11:39.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "bdl"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "flanigansgaapepsof432revenueof2269m"
+  },
+  {
+    "id": "79f0957c58db4586",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Davis Commodities Limited GAAP EPS of $0.03, revenue of $95.03M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684828-davis-commodities-limited-gaap-eps-of-0_03-revenue-of-95_03m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684828-davis-commodities-limited-gaap-eps-of-0_03-revenue-of-95_03m?feed_item_type=news",
+    "publishedAt": "2026-12-19T04:10:41.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "dtckf"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "daviscommoditieslimitedgaapepsof003revenueof9503m"
+  },
+  {
+    "id": "4103b4a029b625af",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Ottawa Savings Bancorp declares $0.15 dividend",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684827-ottawa-savings-bancorp-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684827-ottawa-savings-bancorp-declares-0_15-dividend?feed_item_type=news",
+    "publishedAt": "2026-12-19T04:08:28.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "ottw"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "ottawasavingsbancorpdeclares015dividend"
+  },
+  {
+    "id": "f3934282cca9f045",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "豆包座舱助手双擎版首搭AIVA ME7具身智能体落地生活",
+    "summary": "何谓AI汽车，有了新的答案",
+    "url": "https://www.tmtpost.com/8246158.html",
+    "canonicalUrl": "https://www.tmtpost.com/8246158.html",
+    "publishedAt": "2026-12-19T03:18:48.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "豆包座舱助手双擎版首搭aivame7具身智能体落地生活"
+  },
+  {
+    "id": "e245813932a829c7",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ask HN: How can one help improve open models?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50960937",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=50960937",
+    "publishedAt": "2026-12-19T03:07:18.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 88,
+      "comments": 31
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "askhnhowcanonehelpimproveopenmodels"
+  },
+  {
+    "id": "c5cdcd6415c89b67",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "谷歌新模型，快到让人怀疑它没动脑子",
+    "summary": "仅隔36天，谷歌又把自家模型淘汰了。",
+    "url": "https://www.tmtpost.com/8246340.html",
+    "canonicalUrl": "https://www.tmtpost.com/8246340.html",
+    "publishedAt": "2026-12-19T02:35:32.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "谷歌新模型快到让人怀疑它没动脑子"
+  },
+  {
+    "id": "c12d5c4de36e8378",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Expanding our safeguards on AI research",
+    "summary": "",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "canonicalUrl": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "publishedAt": "2026-12-19T01:45:19.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 213,
+      "comments": 143
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "expandingoursafeguardsonairesearch"
+  },
+  {
+    "id": "d276f7a39b0a5399",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "summary": "",
+    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "canonicalUrl": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "publishedAt": "2026-12-19T01:31:44.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 112,
+      "comments": 71
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "cyberpunk2077playableat70fpsonlinuxonm5maxmacbook"
+  },
+  {
+    "id": "95b6df7fd5a84478",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "机器人数据的下一道关：标准与流动",
+    "summary": "把训练数据砍掉四分之三，机器人为什么学得反而更好了？",
+    "url": "https://www.tmtpost.com/8238446.html",
+    "canonicalUrl": "https://www.tmtpost.com/8238446.html",
+    "publishedAt": "2026-12-19T01:20:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "具身智能",
+      "AGI",
+      "机器人",
+      "数据治理"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "机器人数据的下一道关标准与流动"
+  },
+  {
+    "id": "c78534c83c8cdf02",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "Edge AI Daily 早报（12月19日）",
+    "summary": "谷歌Gemini Helium全球推送百万Token上下文与并行子代理，主打可预测的单位任务成本；OpenAI推出GPT-Live-1.2全双工实时视频与API…",
+    "url": "https://www.tmtpost.com/8246327.html",
+    "canonicalUrl": "https://www.tmtpost.com/8246327.html",
+    "publishedAt": "2026-12-19T00:46:11.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "AGI",
+      "大模型"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "edgeaidaily早报12月19日"
+  },
+  {
+    "id": "9e952b1140b07098",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "summary": "“I cannot get my head around spending.”",
+    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-19T00:15:00.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "iretiredat45with5millionandnodebtwhycanionlyjustifysplurgingonbusinessclasstravel"
+  },
+  {
+    "id": "5ec26a8df35d7ecb",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+    "summary": "“He’s promised to pay me back in full by the end of March.”",
+    "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-18T23:45:00.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mywifethinksidbefoolishtogivehimmoneymybrotherneeds2000tobuyhiskidschristmasgiftsdoisayyes"
+  },
+  {
+    "id": "fc3c356044be44b2",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "summary": "“I’m referring to banks and other institutions being cyber attacked, not me bein…",
+    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-18T23:32:00.000Z",
+    "fetchedAt": "2026-12-18T14:59:03.268Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
+  },
+  {
+    "id": "03f8a17897f0be73",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "summary": "",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+    "canonicalUrl": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+    "publishedAt": "2026-12-18T23:17:24.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 381,
+      "comments": 90
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "threebugsinanthropicsverifiedrattleparser"
+  },
+  {
+    "id": "d291cb0657f15ac9",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
+    "summary": "Just seven other U.S.",
+    "url": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-18T23:12:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "anthropicisnowinrarefiedairasstocksurgepushesvaluationabove2trillion"
+  },
+  {
+    "id": "baae995222dd9514",
+    "sourceId": "google-research",
+    "sourceName": "Google Research",
+    "channel": "ai",
+    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+    "summary": "Machine Intelligence",
+    "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "canonicalUrl": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk",
+    "publishedAt": "2026-12-18T22:05:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "Machine Intelligence",
+      "Security, Privacy and Ab"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 86,
+    "titleKey": "whyeuropessearchdatasharingmandateputsusersprivacyatrisk"
+  },
+  {
+    "id": "a632082f6d0dfe52",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+    "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capabl…",
+    "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-18T22:01:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "whycybersecuritystocksareacontraaitradebuilttowininalmostanyscenarioaccordingtobofa"
+  },
+  {
+    "id": "2c0ed75dbd062029",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+    "summary": "Nvidia’s stock performance ranks second-to-last in a major chip index for the ye…",
+    "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-18T21:47:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "hownvidiasstockfadedfromthemarketshottestaitradetooneofitsbiggestlaggards"
+  },
+  {
+    "id": "36ef7450bbcb7018",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+    "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recomm…",
+    "url": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-18T21:37:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "marijuanastocksslideafterjudgerecommendsagainstreschedulingforrecreationalweed"
+  },
+  {
+    "id": "515765c5bbfaaf1e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Muse Glimmer 1.5",
+    "summary": "",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "canonicalUrl": "https://dev.meta.ai/models/muse-glimmer",
+    "publishedAt": "2026-12-18T21:24:54.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 413,
+      "comments": 130
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "museglimmer15"
+  },
+  {
+    "id": "2609ca0f572ca31b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+    "summary": "",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "canonicalUrl": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "publishedAt": "2026-12-18T20:56:56.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 218,
+      "comments": 85
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "redisconfirmsgithubbreachhijackedaccountshitsigningkey"
+  },
+  {
+    "id": "51eb4d45d331ba27",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "New versions of CockroachDB are going to be closed source",
+    "summary": "",
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+    "canonicalUrl": "https://www.cockroachlabs.com/blog/source-code-protection",
+    "publishedAt": "2026-12-18T20:50:26.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 276,
+      "comments": 180
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "newversionsofcockroachdbaregoingtobeclosedsource"
+  },
+  {
+    "id": "c92c540edcd8d7b6",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+    "summary": "You’ve heard of a run on a bank.",
+    "url": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-18T20:47:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "perellaweinbergsstockplungeexposeswallstreetsincreasingrunontherainmakerrisk"
+  },
+  {
+    "id": "16bc2f4a15df84b4",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Bongo Cat",
+    "summary": "",
+    "url": "https://bongo.cat/",
+    "canonicalUrl": "https://bongo.cat/",
+    "publishedAt": "2026-12-18T20:06:49.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 210,
+      "comments": 31
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "bongocat"
+  },
+  {
+    "id": "a9cea19fe746e227",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "summary": "",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "canonicalUrl": "https://github.com/V3sr/chonk.cpp",
+    "publishedAt": "2026-12-18T19:57:18.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 253,
+      "comments": 82
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhn1079toksononertx3090withmistral5nano95b"
+  },
+  {
+    "id": "5d4254f178ea1ac1",
+    "sourceId": "google-research",
+    "sourceName": "Google Research",
+    "channel": "ai",
+    "title": "Mathematical proof discovery with Gemini",
+    "summary": "Algorithms & Theory",
+    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "canonicalUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini",
+    "publishedAt": "2026-12-18T19:40:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "Algorithms & Theory",
+      "Machine Intelligence"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 86,
+    "titleKey": "mathematicalproofdiscoverywithgemini"
+  },
+  {
+    "id": "51301f4b44fa162a",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "summary": "",
+    "url": "https://project-elyx.github.io/ATor/",
+    "canonicalUrl": "https://project-elyx.github.io/ATor",
+    "publishedAt": "2026-12-18T18:06:01.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 980,
+      "comments": 291
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "annasarchivetorrentswarmtriage"
+  },
+  {
+    "id": "dfb8a519d4b479df",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "summary": "",
+    "url": "https://github.com/emberian/swarmholler",
+    "canonicalUrl": "https://github.com/emberian/swarmholler",
+    "publishedAt": "2026-12-18T18:04:36.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 251,
+      "comments": 18
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "swarmhollersearchannasarchiveandotherbookandpapercatalogsoffline"
+  },
+  {
+    "id": "e0583fcff982dcb9",
+    "sourceId": "google-research",
+    "sourceName": "Google Research",
+    "channel": "ai",
+    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "summary": "Health & Bioscience",
+    "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "canonicalUrl": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+    "publishedAt": "2026-12-18T16:53:57.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "Health & Bioscience",
+      "Machine Intelligence",
+      "Natural Language Process"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 86,
+    "titleKey": "beyondthebottleneckrapidaiprototypingwithmodelspecializer"
+  }
+]

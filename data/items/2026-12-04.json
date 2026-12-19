@@ -286,28 +286,6 @@
     "titleKey": "agoda借助模块化架构将api代码评审时长缩短64"
   },
   {
-    "id": "f14c6bcbafc61074",
-    "sourceId": "devto",
-    "sourceName": "DEV Community",
-    "channel": "tech",
-    "title": "What was your win this week?",
-    "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of?",
-    "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
-    "canonicalUrl": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
-    "publishedAt": "2026-12-04T14:00:00.000Z",
-    "fetchedAt": "2026-12-04T16:57:54.535Z",
-    "tags": [
-      "weeklyretro"
-    ],
-    "signals": {
-      "reactions": 133,
-      "comments": 87
-    },
-    "lang": "en",
-    "weight": 60,
-    "titleKey": "whatwasyourwinthisweek"
-  },
-  {
     "id": "65910d128b3f4a2b",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",

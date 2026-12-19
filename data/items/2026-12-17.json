@@ -34,6 +34,28 @@
     "titleKey": "中国团队在高压下观测到270k及以上的超导转变"
   },
   {
+    "id": "997a72ab23533b1b",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "anthropics/rattle",
+    "summary": "Rust · ★ 11339",
+    "url": "https://github.com/anthropics/rattle",
+    "canonicalUrl": "https://github.com/anthropics/rattle",
+    "publishedAt": "2026-12-17T15:10:54.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "Rust"
+    ],
+    "signals": {
+      "stars": 11339,
+      "forks": 615
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "anthropicsrattle"
+  },
+  {
     "id": "96615b8666381250",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",

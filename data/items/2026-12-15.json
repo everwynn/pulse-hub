@@ -35,7 +35,7 @@
     ],
     "signals": {
       "reactions": 136,
-      "comments": 87
+      "comments": 88
     },
     "lang": "en",
     "weight": 60,
@@ -273,7 +273,7 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 92,
+      "reactions": 99,
       "comments": 17
     },
     "lang": "en",
@@ -473,8 +473,8 @@
       "desktop-agent"
     ],
     "signals": {
-      "stars": 2885,
-      "forks": 332
+      "stars": 3466,
+      "forks": 387
     },
     "lang": "en",
     "weight": 90,
@@ -537,8 +537,8 @@
       "rust"
     ],
     "signals": {
-      "reactions": 145,
-      "comments": 116
+      "reactions": 193,
+      "comments": 132
     },
     "lang": "en",
     "weight": 60,
@@ -1043,8 +1043,8 @@
       "gemini"
     ],
     "signals": {
-      "stars": 29167,
-      "forks": 5085
+      "stars": 31229,
+      "forks": 5413
     },
     "lang": "en",
     "weight": 90,
@@ -1121,8 +1121,8 @@
       "desktop-agent"
     ],
     "signals": {
-      "stars": 5432,
-      "forks": 767
+      "stars": 5780,
+      "forks": 808
     },
     "lang": "en",
     "weight": 90,
@@ -1239,8 +1239,8 @@
       "codex"
     ],
     "signals": {
-      "stars": 1375,
-      "forks": 279
+      "stars": 1502,
+      "forks": 312
     },
     "lang": "en",
     "weight": 90,
