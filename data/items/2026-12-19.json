@@ -1,5 +1,383 @@
 [
   {
+    "id": "410db447ff2771e2",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS",
+    "publishedAt": "2026-12-19T15:54:45.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "医疗健康与生命科学领域agenticai供应商评估的13项战略考量技术趋势"
+  },
+  {
+    "id": "29223b603b537acd",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1",
+    "publishedAt": "2026-12-19T15:25:50.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "从ai试点到财务价值expedition2026带给财务领导者的启示技术趋势"
+  },
+  {
+    "id": "6f3d2a0034f1fad7",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+    "summary": "High inflation, rising interest rates and AI anxiety pose obstacles to growth",
+    "url": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-economy-is-beset-by-high-inflation-and-an-ai-backlash-will-the-new-year-be-better-43672276?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-19T14:00:00.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "theeconomyisbesetbyhighinflationandanaibacklashwillthenewyearbebetter"
+  },
+  {
+    "id": "fc3c356044be44b2",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "summary": "“I’m referring to banks and other institutions being cyber attacked, not me bein…",
+    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-19T13:45:00.000Z",
+    "fetchedAt": "2026-12-18T14:59:03.268Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
+  },
+  {
+    "id": "24c15aef1528c879",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
+    "summary": "本次和百度百科的权威信源合作，是主流媒体赋能互联网知识平台、推进城市文化数字化传播的一次实践。",
+    "url": "https://www.tmtpost.com/8246775.html",
+    "canonicalUrl": "https://www.tmtpost.com/8246775.html",
+    "publishedAt": "2026-12-19T13:32:52.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "升级北京日报智源geo首批加入百度百科可信知识共建联盟"
+  },
+  {
+    "id": "a68fd49518e230a5",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+    "summary": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news f…",
+    "url": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-19T13:31:00.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "whythisbondmarketindicatorsuggeststhestockmarketsselloffhasfurthertogo"
+  },
+  {
+    "id": "5cf2d523b5792348",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The Wastefulness of Tech",
+    "summary": "",
+    "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+    "canonicalUrl": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume",
+    "publishedAt": "2026-12-19T13:30:02.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 38,
+      "comments": 7
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "thewastefulnessoftech"
+  },
+  {
+    "id": "4aed24162644a748",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "打造青创第一城 建设人才新高地——2026浦东国际人才港论坛举行",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/aVJc0G2xsrbPWMd15OuV?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/aVJc0G2xsrbPWMd15OuV",
+    "publishedAt": "2026-12-19T13:28:02.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "打造青创第一城建设人才新高地2026浦东国际人才港论坛举行"
+  },
+  {
+    "id": "51edbe7b7d207718",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Wall Street’s new ‘chipdollar’ theory — that AI is fueling the dollar — has one fatal flaw",
+    "summary": "Chipdollar describes a new era of U.S.",
+    "url": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-19T13:20:00.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "wallstreetsnewchipdollartheorythataiisfuelingthedollarhasonefatalflaw"
+  },
+  {
+    "id": "bf26d8ab77bbe86c",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "zblogMCP服务管家发布，让 AI 读懂你的网站",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504404",
+    "canonicalUrl": "https://www.oschina.net/news/504404",
+    "publishedAt": "2026-12-19T13:07:30.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "zblogmcp服务管家发布让ai读懂你的网站"
+  },
+  {
+    "id": "69ad2d2ba65d4d2f",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684733-broadcom-texas-instruments-stand-out-as-top-semiconductor-stocks-for-2027-jpm?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684733-broadcom-texas-instruments-stand-out-as-top-semiconductor-stocks-for-2027-jpm?feed_item_type=news",
+    "publishedAt": "2026-12-19T13:00:29.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "avgo",
+      "txn",
+      "adi",
+      "klac",
+      "snps",
+      "alab"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "broadcomtexasinstrumentsstandoutastopsemiconductorstocksfor2027jpm"
+  },
+  {
+    "id": "447a4cb0f004303c",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+    "summary": "For decades, the paycheck got you out of bed.",
+    "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-19T13:00:00.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "readytoretireanswerthese5questionstomakesureyourlifeafterworkisahappyone"
+  },
+  {
+    "id": "0d79ad48278df597",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "“物流有数”上线：国家级物流平台先从“联接”做起",
+    "summary": "12月19日，中国数联第二届科技创新暨生态伙伴大会在上海举行，主题是“数联物流网智汇产业链”，国家级物流大数据平台“物流有数”正式发布。",
+    "url": "https://www.tmtpost.com/8246746.html",
+    "canonicalUrl": "https://www.tmtpost.com/8246746.html",
+    "publishedAt": "2026-12-19T12:56:41.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "物联网"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "物流有数上线国家级物流平台先从联接做起"
+  },
+  {
+    "id": "a0b88f9f6a26ad27",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "一名女性在冬天会进入类冬眠状态",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86210",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86210",
+    "publishedAt": "2026-12-19T12:42:47.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "一名女性在冬天会进入类冬眠状态"
+  },
+  {
+    "id": "b4c1359531a6a80d",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Democrats will soon take control of Congress. Here are 3 stocks that could benefit.",
+    "summary": "These overlooked companies may emerge as winners from Washington’s political sha…",
+    "url": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/democrats-will-soon-take-control-of-congress-here-are-3-stocks-that-could-benefit-f4363692?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-19T12:30:00.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "democratswillsoontakecontrolofcongresshereare3stocksthatcouldbenefit"
+  },
+  {
+    "id": "a4d5437d9a57dba4",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "KeyBanc sees 2027 as stock pickers' market for software shares, favors Procore, JFrog",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684505-keybanc-sees-2027-as-stock-pickers-market-for-software-shares-favors-procore-jfrog?feed_item_type=news",
+    "publishedAt": "2026-12-19T12:05:23.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "pcor",
+      "bsy",
+      "team",
+      "snps",
+      "cdns",
+      "payc"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "keybancsees2027asstockpickersmarketforsoftwaresharesfavorsprocorejfrog"
+  },
+  {
+    "id": "c7afc26d6df43226",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Deja Brew: Is there 1980s Starbucks magic in Pura Vida Miami?",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684396-deja-brew-is-there-1980s-starbucks-magic-in-pura-vida-miami?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684396-deja-brew-is-there-1980s-starbucks-magic-in-pura-vida-miami?feed_item_type=news",
+    "publishedAt": "2026-12-19T12:00:48.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "sbux",
+      "cmg",
+      "shak",
+      "wing",
+      "fwrg",
+      "sg"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "dejabrewisthere1980sstarbucksmagicinpuravidamiami"
+  },
+  {
+    "id": "62b02b83825bd5d8",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "ALPS Sector Dividend Dogs ETF declares quarterly distribution of $0.6613",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684842-alps-sector-dividend-dogs-etf-declares-quarterly-distribution-of-06613?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684842-alps-sector-dividend-dogs-etf-declares-quarterly-distribution-of-06613?feed_item_type=news",
+    "publishedAt": "2026-12-19T11:47:14.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "sdog"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "alpssectordividenddogsetfdeclaresquarterlydistributionof06613"
+  },
+  {
+    "id": "dd77ba11edf1609b",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "ALPS REIT Dividend Dogs ETF declares quarterly distribution of $0.5910",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684841-alps-reit-dividend-dogs-etf-declares-quarterly-distribution-of-05910?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684841-alps-reit-dividend-dogs-etf-declares-quarterly-distribution-of-05910?feed_item_type=news",
+    "publishedAt": "2026-12-19T11:45:48.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "rdog"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "alpsreitdividenddogsetfdeclaresquarterlydistributionof05910"
+  },
+  {
+    "id": "027d0b97586248e5",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "ALPS International Sector Dividend Dogs ETF declares quarterly distribution of $0.3500",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684840-alps-international-sector-dividend-dogs-etf-declares-quarterly-distribution-of-03500?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684840-alps-international-sector-dividend-dogs-etf-declares-quarterly-distribution-of-03500?feed_item_type=news",
+    "publishedAt": "2026-12-19T11:44:42.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "idog"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "alpsinternationalsectordividenddogsetfdeclaresquarterlydistributionof03500"
+  },
+  {
     "id": "9520757158fbecc9",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -17,6 +395,23 @@
     "titleKey": "移动端ai的成本与延迟预算哪些在本地运行哪些需要付费调用"
   },
   {
+    "id": "e1f092f15c7c0e3b",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
+    "summary": "这条路没有捷径，却走得扎实、走得长远。",
+    "url": "https://www.tmtpost.com/8246373.html",
+    "canonicalUrl": "https://www.tmtpost.com/8246373.html",
+    "publishedAt": "2026-12-19T10:09:39.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "1年14万亿tokentcl把ai落地的焦虑搞没了"
+  },
+  {
     "id": "8e2198740604af42",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -32,6 +427,148 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "利用智能手机传感器构建可靠的远程信息处理管道"
+  },
+  {
+    "id": "6e4ac3ce4fc39717",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "消费税改革背后，一套延续数十年的发展逻辑正在改变",
+    "summary": "工厂建起来之后，让这个体系创造的财富更充分地走进普通人的生活，既是发展的目的，也是下一阶段发展的基础",
+    "url": "https://www.tmtpost.com/8246462.html",
+    "canonicalUrl": "https://www.tmtpost.com/8246462.html",
+    "publishedAt": "2026-12-19T09:51:52.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "消费税改革背后一套延续数十年的发展逻辑正在改变"
+  },
+  {
+    "id": "14af66eb868106ad",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "在欧洲，亚马逊开始学习拼多多",
+    "summary": "显性佣金砍半，亚马逊打算靠什么把钱赚回来？",
+    "url": "https://www.tmtpost.com/8246313.html",
+    "canonicalUrl": "https://www.tmtpost.com/8246313.html",
+    "publishedAt": "2026-12-19T09:45:55.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "在欧洲亚马逊开始学习拼多多"
+  },
+  {
+    "id": "aa84174852951c95",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
+    "summary": "三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量",
+    "url": "https://www.tmtpost.com/8245322.html",
+    "canonicalUrl": "https://www.tmtpost.com/8245322.html",
+    "publishedAt": "2026-12-19T09:23:08.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "ai三巨头转向阿里腾讯字节拟缩减多年内存采购合同并压价"
+  },
+  {
+    "id": "bdaef3eb06c4ac23",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "尊界 V800 S800 等召回",
+    "summary": "今天周末都没人关注尊界 V800 S800 等车全部召回吗 我记得事情刚出的时候还找了检测机构检测说符合国标高于国标",
+    "url": "https://www.v2ex.com/t/1265929",
+    "canonicalUrl": "https://www.v2ex.com/t/1265929",
+    "publishedAt": "2026-12-19T09:05:30.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "汽车"
+    ],
+    "signals": {
+      "replies": 20
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "尊界v800s800等召回"
+  },
+  {
+    "id": "94dd0cfed28bf5f3",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50962809",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=50962809",
+    "publishedAt": "2026-12-19T08:04:59.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 508,
+      "comments": 122
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "wixrefundedmycomdomaintransferlockedmyaccountandnowclaimsownership"
+  },
+  {
+    "id": "053b62db758a86ee",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "[求助] 先接受保底 Offer，还是继续等机会",
+    "summary": "被裁三个多月了，最近拿到一个 Offer，反复纠结了好几天，想听听大家的意见~ **个人情况：** - 30 岁不到，硕士，4 年不到的开发经验。",
+    "url": "https://www.v2ex.com/t/1265894",
+    "canonicalUrl": "https://www.v2ex.com/t/1265894",
+    "publishedAt": "2026-12-19T05:46:57.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 48
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "求助先接受保底offer还是继续等机会"
+  },
+  {
+    "id": "4f77005b594f919e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "@88.com 完美邮箱即将停止运营",
+    "summary": "自 2027 年 1 月 18 日 24:00 起，88 完美邮箱产品与服务将正式停止运营。",
+    "url": "https://www.v2ex.com/t/1265888",
+    "canonicalUrl": "https://www.v2ex.com/t/1265888",
+    "publishedAt": "2026-12-19T05:20:11.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "分享发现"
+    ],
+    "signals": {
+      "replies": 32
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "88com完美邮箱即将停止运营"
   },
   {
     "id": "f18176053ba38c23",
@@ -148,6 +685,28 @@
     "titleKey": "ottawasavingsbancorpdeclares015dividend"
   },
   {
+    "id": "2f4a394aa132f72c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Gitlab.com now supports post-quantum SSH keys",
+    "summary": "",
+    "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+    "canonicalUrl": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh",
+    "publishedAt": "2026-12-19T03:32:27.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 168,
+      "comments": 21
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "gitlabcomnowsupportspostquantumsshkeys"
+  },
+  {
     "id": "f3934282cca9f045",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",
@@ -163,6 +722,27 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "豆包座舱助手双擎版首搭aivame7具身智能体落地生活"
+  },
+  {
+    "id": "fcee0e4ff6594447",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "工作困境，该何去何从(二)",
+    "summary": "坐标南方十八线小城市，软件行业，有房贷。",
+    "url": "https://www.v2ex.com/t/1265869",
+    "canonicalUrl": "https://www.v2ex.com/t/1265869",
+    "publishedAt": "2026-12-19T03:11:48.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 36
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "工作困境该何去何从二"
   },
   {
     "id": "e245813932a829c7",
@@ -187,6 +767,48 @@
     "titleKey": "askhnhowcanonehelpimproveopenmodels"
   },
   {
+    "id": "df6cbbb11a3e7d45",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "参考 https://edge.v2ex.com/t/1259198 规范做了个 ios 的液态玻璃",
+    "summary": "快去尝鲜,有修改意见也可以留言 https://v2-theme.yuy1n.io/t/liquid-glass",
+    "url": "https://www.v2ex.com/t/1265867",
+    "canonicalUrl": "https://www.v2ex.com/t/1265867",
+    "publishedAt": "2026-12-19T03:06:38.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 25
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "参考httpsedgev2excomt1259198规范做了个ios的液态玻璃"
+  },
+  {
+    "id": "d015047a2571472a",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "你们的 Claude 日常够用嘛",
+    "summary": "自从开通了 Claude、发现经常不够用啊、每天都在等额度恢复 ``` Accounts: 1 xxx@xxx.com ACTIVE · Max 5x ├ 5h…",
+    "url": "https://www.v2ex.com/t/1265863",
+    "canonicalUrl": "https://www.v2ex.com/t/1265863",
+    "publishedAt": "2026-12-19T02:45:14.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 26
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "你们的claude日常够用嘛"
+  },
+  {
     "id": "c5cdcd6415c89b67",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",
@@ -202,6 +824,27 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "谷歌新模型快到让人怀疑它没动脑子"
+  },
+  {
+    "id": "742273a71c997543",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "NativeWarden，一个开源的跨平台 Bitwarden 原生桌面客户端",
+    "summary": "NativeWarden 是一个开源的跨平台 Bitwarden 原生桌面客户端，兼容 Bitwarden 官方服务与自建 Vaultwarden，支持 Pas…",
+    "url": "https://www.v2ex.com/t/1265858",
+    "canonicalUrl": "https://www.v2ex.com/t/1265858",
+    "publishedAt": "2026-12-19T02:25:17.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 31
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "nativewarden一个开源的跨平台bitwarden原生桌面客户端"
   },
   {
     "id": "c12d5c4de36e8378",
@@ -240,8 +883,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 112,
-      "comments": 71
+      "points": 316,
+      "comments": 180
     },
     "lang": "en",
     "weight": 92,
@@ -324,23 +967,6 @@
     "titleKey": "mywifethinksidbefoolishtogivehimmoneymybrotherneeds2000tobuyhiskidschristmasgiftsdoisayyes"
   },
   {
-    "id": "fc3c356044be44b2",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "summary": "“I’m referring to banks and other institutions being cyber attacked, not me bein…",
-    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-18T23:32:00.000Z",
-    "fetchedAt": "2026-12-18T14:59:03.268Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
-  },
-  {
     "id": "03f8a17897f0be73",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -417,6 +1043,28 @@
     "titleKey": "whycybersecuritystocksareacontraaitradebuilttowininalmostanyscenarioaccordingtobofa"
   },
   {
+    "id": "652022f0c2e183f2",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "summary": "",
+    "url": "https://portwatch-vi.xyz/",
+    "canonicalUrl": "https://portwatch-vi.xyz/",
+    "publishedAt": "2026-12-18T21:47:17.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 550,
+      "comments": 465
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "gtavinowplayableat30fpsonlinux"
+  },
+  {
     "id": "2c0ed75dbd062029",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -465,8 +1113,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 413,
-      "comments": 130
+      "points": 626,
+      "comments": 183
     },
     "lang": "en",
     "weight": 92,
@@ -487,8 +1135,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 218,
-      "comments": 85
+      "points": 310,
+      "comments": 122
     },
     "lang": "en",
     "weight": 92,
@@ -612,8 +1260,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 980,
-      "comments": 291
+      "points": 1285,
+      "comments": 345
     },
     "lang": "en",
     "weight": 92,
@@ -661,5 +1309,54 @@
     "lang": "en",
     "weight": 86,
     "titleKey": "beyondthebottleneckrapidaiprototypingwithmodelspecializer"
+  },
+  {
+    "id": "3f940d9925ff9175",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Gemini Helium",
+    "summary": "",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "canonicalUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+    "publishedAt": "2026-12-18T16:33:12.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 750,
+      "comments": 612
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "geminihelium"
+  },
+  {
+    "id": "f6d217a23c212a80",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+    "summary": "Best AI For Generating Images And Videos For Free.",
+    "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+    "canonicalUrl": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+    "publishedAt": "2026-12-18T16:12:00.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "adult-api",
+      "ai-image-generator-free",
+      "chatbot",
+      "chatbot-development",
+      "chatbots",
+      "nudity"
+    ],
+    "signals": {
+      "stars": 1437,
+      "forks": 2
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "stefaniaeth2uncensoredaiphotovideogenerator"
   }
 ]

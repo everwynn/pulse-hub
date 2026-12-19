@@ -268,6 +268,27 @@
     "titleKey": "medicalbillsarepilingupandsoissupportforuniversalhealthcare"
   },
   {
+    "id": "8f6c290af8fe2e0d",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "喜欢刷 X 的兄弟有福了：TweeTok 安卓也正式上架，送 40 个 Pro 买断兑换码，iOS 再给 V 友打折",
+    "summary": "TweeTok 是我做的第三方 X（Twitter）客户端，专门用来刷图片和视频：一屏一条全屏看，或者排成双列瀑布流。",
+    "url": "https://www.v2ex.com/t/1265825",
+    "canonicalUrl": "https://www.v2ex.com/t/1265825",
+    "publishedAt": "2026-12-18T14:20:46.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 33
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "喜欢刷x的兄弟有福了tweetok安卓也正式上架送40个pro买断兑换码ios再给v友打折"
+  },
+  {
     "id": "0c54f174dd1fcf41",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -316,8 +337,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 81,
-      "comments": 35
+      "reactions": 88,
+      "comments": 41
     },
     "lang": "en",
     "weight": 60,
@@ -2237,7 +2258,7 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 91,
+      "reactions": 92,
       "comments": 37
     },
     "lang": "en",
