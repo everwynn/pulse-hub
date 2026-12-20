@@ -85,6 +85,25 @@
     "titleKey": "infoq2026中国技术力量年度榜单正式揭晓八大方向120项成果上榜"
   },
   {
+    "id": "5ada3558471eafaf",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "wlnmp 更新日志 261218（PHP 安全更新）",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504398",
+    "canonicalUrl": "https://www.oschina.net/news/504398",
+    "publishedAt": "2026-12-18T15:11:08.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "wlnmp更新日志261218php安全更新"
+  },
+  {
     "id": "84245fbc7f87c113",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -337,8 +356,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 88,
-      "comments": 49
+      "reactions": 91,
+      "comments": 51
     },
     "lang": "en",
     "weight": 60,
@@ -479,6 +498,28 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "moveoverwegovyamericanswillhaveanewweightlossshottochoosefrom"
+  },
+  {
+    "id": "bcc2227eda4dbfa1",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+    "summary": "",
+    "url": "https://github.com/jordanful/supergif",
+    "canonicalUrl": "https://github.com/jordanful/supergif",
+    "publishedAt": "2026-12-18T13:13:40.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 93,
+      "comments": 25
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnsupergifrethinkinggifcompression38yearslater"
   },
   {
     "id": "20ed6759b1fcb181",
@@ -708,6 +749,28 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "mdssv050发布让ai照着内部后台直接写出vue与antd"
+  },
+  {
+    "id": "94f01d35d604bb2c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Great Stalacpipe Organ",
+    "summary": "",
+    "url": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+    "canonicalUrl": "https://en.wikipedia.org/wiki/Great_Stalacpipe_Organ",
+    "publishedAt": "2026-12-18T11:46:35.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 34,
+      "comments": 6
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "greatstalacpipeorgan"
   },
   {
     "id": "b8003c7c8052df9d",
@@ -1955,6 +2018,28 @@
     "titleKey": "mathocalypsetracker"
   },
   {
+    "id": "4ea883b172c68210",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "We Still Need to Memorise",
+    "summary": "",
+    "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+    "canonicalUrl": "https://www.dcaulfield.com/memorisation-chatgpt",
+    "publishedAt": "2026-12-18T00:31:00.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 115,
+      "comments": 52
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "westillneedtomemorise"
+  },
+  {
     "id": "69910452580972b3",
     "sourceId": "openai-news",
     "sourceName": "OpenAI News",
@@ -2263,8 +2348,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 99,
-      "comments": 40
+      "reactions": 102,
+      "comments": 43
     },
     "lang": "en",
     "weight": 60,
@@ -2352,6 +2437,28 @@
     "lang": "en",
     "weight": 90,
     "titleKey": "51bodila101percentofastra63"
+  },
+  {
+    "id": "762a6b20e5f91c8f",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
+    "summary": "",
+    "url": "https://mightycamera.com/pro",
+    "canonicalUrl": "https://mightycamera.com/pro",
+    "publishedAt": "2026-12-17T17:41:40.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 58,
+      "comments": 16
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhntinycamerawithlidarandslamfordronesandrobots"
   },
   {
     "id": "0c1d04fb5e3440ed",

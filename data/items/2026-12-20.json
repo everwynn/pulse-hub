@@ -1,5 +1,291 @@
 [
   {
+    "id": "321c567cef98fe3c",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ",
+    "publishedAt": "2026-12-20T15:33:42.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "aicon2026北京站落幕近90位嘉宾共探aiagent规模化落地与工程边界"
+  },
+  {
+    "id": "bdbedc79106fa1c1",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "OpenAI faces tougher lending terms as creditors scrutinize AI spending plans: FT",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684856-openai-faces-tougher-lending-terms-as-creditors-scrutinize-ai-spending-plans-ft?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684856-openai-faces-tougher-lending-terms-as-creditors-scrutinize-ai-spending-plans-ft?feed_item_type=news",
+    "publishedAt": "2026-12-20T14:09:48.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "openai",
+      "nvda",
+      "avgo",
+      "crwv"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "openaifacestougherlendingtermsascreditorsscrutinizeaispendingplansft"
+  },
+  {
+    "id": "24a68dc6937553c3",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Notable healthcare headlines for the week: UnitedHealth, Boston Scientific and Eli Lilly in focus",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684776-notable-healthcare-headlines-for-the-week-unitedhealth-boston-scientific-and-eli-lilly-in?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684776-notable-healthcare-headlines-for-the-week-unitedhealth-boston-scientific-and-eli-lilly-in?feed_item_type=news",
+    "publishedAt": "2026-12-20T14:05:58.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "xlv",
+      "gild",
+      "bmy",
+      "pfe",
+      "lly",
+      "ilmn"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "notablehealthcareheadlinesfortheweekunitedhealthbostonscientificandelilillyinfocus"
+  },
+  {
+    "id": "9e952b1140b07098",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "summary": "“I cannot get my head around spending.”",
+    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-20T14:00:00.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "iretiredat45with5millionandnodebtwhycanionlyjustifysplurgingonbusinessclasstravel"
+  },
+  {
+    "id": "ff1ae0894388b9f9",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?",
+    "summary": "All investors want for Christmas is to break even in December.",
+    "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-20T14:00:00.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "canstockspulloffachristmasmiraclelikewehaventseenin18years"
+  },
+  {
+    "id": "38715f4acdc6ac52",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "伊朗以暴力和裸露为由禁售 GTA 6",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86215",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86215",
+    "publishedAt": "2026-12-20T13:55:28.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "伊朗以暴力和裸露为由禁售gta6"
+  },
+  {
+    "id": "924c395f0646360d",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "AI-powered cyberattacks surge as Wall Street confronts escalating security threats",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684855-ai-powered-cyberattacks-surge-as-wall-street-confronts-escalating-security-threats?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684855-ai-powered-cyberattacks-surge-as-wall-street-confronts-escalating-security-threats?feed_item_type=news",
+    "publishedAt": "2026-12-20T13:45:07.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "xlf",
+      "crwd",
+      "oklo",
+      "jpm",
+      "bac",
+      "c"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "aipoweredcyberattackssurgeaswallstreetconfrontsescalatingsecuritythreats"
+  },
+  {
+    "id": "80db2f33138aea56",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "c6 0.9.0 发布：C99 后端补齐全语言面，59 个 C 文件自举出 c6c",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504413",
+    "canonicalUrl": "https://www.oschina.net/news/504413",
+    "publishedAt": "2026-12-20T13:41:43.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "c6090发布c99后端补齐全语言面59个c文件自举出c6c"
+  },
+  {
+    "id": "fc3c356044be44b2",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-20T13:30:00.000Z",
+    "fetchedAt": "2026-12-18T14:59:03.268Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
+  },
+  {
+    "id": "a26adfa70ab076dc",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+    "summary": "Contrarian analysts continue to believe the market’s trend is down",
+    "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-20T13:00:00.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "stocksjustsurgedoutofcorrectionterritorywhythatsactuallybadnewsforthebulls"
+  },
+  {
+    "id": "f8ddfa17bafbb5f9",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+    "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care…",
+    "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-20T13:00:00.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mybrotherisbrokemyparentsaresellinghimtheir850000houseatadiscountamiselfishtoobject"
+  },
+  {
+    "id": "8afd3bffc5e09eb0",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "湖北文旅折戟不足半年，君亭酒店又要换主人了 | 并购一线",
+    "summary": "82岁创始人再寻新东家",
+    "url": "https://www.tmtpost.com/8247172.html",
+    "canonicalUrl": "https://www.tmtpost.com/8247172.html",
+    "publishedAt": "2026-12-20T12:50:56.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "湖北文旅折戟不足半年君亭酒店又要换主人了并购一线"
+  },
+  {
+    "id": "cf9fb1fc029cc509",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Block Anthropic traffic from your websites",
+    "summary": "",
+    "url": "https://github.com/LEXUGE/robotic",
+    "canonicalUrl": "https://github.com/LEXUGE/robotic",
+    "publishedAt": "2026-12-20T12:37:23.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 397,
+      "comments": 205
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "blockanthropictrafficfromyourwebsites"
+  },
+  {
+    "id": "826cb59a47051006",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Congress passes sweeping overhaul of college sports",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684854-congress-passes-sweeping-overhaul-of-college-sports?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684854-congress-passes-sweeping-overhaul-of-college-sports?feed_item_type=news",
+    "publishedAt": "2026-12-20T12:32:21.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "dis",
+      "foxa",
+      "cmcsa",
+      "skyd"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "congresspassessweepingoverhaulofcollegesports"
+  },
+  {
+    "id": "feb287b82b920bcf",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "大部分 985 高校研究生新生人数超过本科",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86214",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86214",
+    "publishedAt": "2026-12-20T12:24:18.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "大部分985高校研究生新生人数超过本科"
+  },
+  {
     "id": "d0774f678ba7479b",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -17,6 +303,49 @@
     "titleKey": "uber通过模块化架构和隔离式集群重构广告市场"
   },
   {
+    "id": "ce169d77a6e78d26",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "40C3 – Schedule Calendar",
+    "summary": "",
+    "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+    "canonicalUrl": "https://fahrplan.events.ccc.de/congress/2026/fahrplan",
+    "publishedAt": "2026-12-20T10:20:00.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 64,
+      "comments": 3
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "40c3schedulecalendar"
+  },
+  {
+    "id": "bfa257c5d722932e",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "当AI不再稀缺，什么才是最值钱的资源？",
+    "summary": "当生产能力逐渐普及，发现新需求、创造新价值以及将这些价值传递给用户的能力，仍然决定着一家企业能够走多远。",
+    "url": "https://www.tmtpost.com/8247069.html",
+    "canonicalUrl": "https://www.tmtpost.com/8247069.html",
+    "publishedAt": "2026-12-20T10:13:04.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "出海参考",
+      "出海",
+      "2027 WAIC HONG KONG 全球启新"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "当ai不再稀缺什么才是最值钱的资源"
+  },
+  {
     "id": "f47b134e2bc218f3",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -32,6 +361,269 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "e2e利用你自己的claudecode或codex登录经由acp运行代理测试步骤"
+  },
+  {
+    "id": "ca570468e97426b7",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: A web browser for going down rabbit holes",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50975131",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=50975131",
+    "publishedAt": "2026-12-20T09:50:06.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 160,
+      "comments": 81
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnawebbrowserforgoingdownrabbitholes"
+  },
+  {
+    "id": "55b44fb3a5409062",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "做 FDE 精力消耗过大太疲劳怎么缓解？",
+    "summary": "做 FDE 已经 5 个月了，项目正式投产后突然感觉非常疲劳，做事提不起劲，什么事情都往坏的想，没有任何危险行为，总之就是非常疲劳，虽然感觉很累却睡不着觉。",
+    "url": "https://www.v2ex.com/t/1266075",
+    "canonicalUrl": "https://www.v2ex.com/t/1266075",
+    "publishedAt": "2026-12-20T09:25:58.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 16
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "做fde精力消耗过大太疲劳怎么缓解"
+  },
+  {
+    "id": "2521c8c7b381bff9",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
+    "summary": "五位重度用户的产品观察。",
+    "url": "https://www.tmtpost.com/8246734.html",
+    "canonicalUrl": "https://www.tmtpost.com/8246734.html",
+    "publishedAt": "2026-12-20T09:00:32.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "打工人自述workbuddy千问办公豆包工作谁更懂我"
+  },
+  {
+    "id": "6bfc0e80ef479d6d",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Codex 重置之后，GPT-6.3 Astra 被降智了...",
+    "summary": "知识库截止日期是 24 年 6 月..",
+    "url": "https://www.v2ex.com/t/1266069",
+    "canonicalUrl": "https://www.v2ex.com/t/1266069",
+    "publishedAt": "2026-12-20T08:48:37.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 18
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "codex重置之后gpt63astra被降智了"
+  },
+  {
+    "id": "dd91fd1fa62a6924",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+    "summary": "梁文锋把幻方量化挣钱的秘密“开源”了",
+    "url": "https://www.tmtpost.com/8246901.html",
+    "canonicalUrl": "https://www.tmtpost.com/8246901.html",
+    "publishedAt": "2026-12-20T08:46:15.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "deepseek为什么缓存保留72小时梁文锋打工人也要过周末"
+  },
+  {
+    "id": "22c5c2090227e60f",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "TypeScript's new Content Mapper API is a big deal",
+    "summary": "",
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "canonicalUrl": "https://colinhacks.com/essays/typescript-content-mappers",
+    "publishedAt": "2026-12-20T07:48:49.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 292,
+      "comments": 74
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "typescriptsnewcontentmapperapiisabigdeal"
+  },
+  {
+    "id": "5a672841f40750f3",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "告别按token算账，AI生意转向按结果成交",
+    "summary": "争夺的不只是调用量，更是在企业智能体工作流里拿到长期卡位权。",
+    "url": "https://www.tmtpost.com/8246993.html",
+    "canonicalUrl": "https://www.tmtpost.com/8246993.html",
+    "publishedAt": "2026-12-20T06:48:07.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "告别按token算账ai生意转向按结果成交"
+  },
+  {
+    "id": "2c7e16d80cb6b05e",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "XXL-AI v2.1.0 发布｜AI应用开发平台（多模态支持、性能增强、工具整合/Token压缩）",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504409",
+    "canonicalUrl": "https://www.oschina.net/news/504409",
+    "publishedAt": "2026-12-20T06:34:32.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "xxlaiv210发布ai应用开发平台多模态支持性能增强工具整合token压缩"
+  },
+  {
+    "id": "7ec2968412372633",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "“不务正业”曾毓群：电池之外又造了一个千亿帝国",
+    "summary": "宁王啥都做：矿业、设备、材料、整车、AI算力、具身智能、核电......",
+    "url": "https://www.tmtpost.com/8246981.html",
+    "canonicalUrl": "https://www.tmtpost.com/8246981.html",
+    "publishedAt": "2026-12-20T06:23:33.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "不务正业曾毓群电池之外又造了一个千亿帝国"
+  },
+  {
+    "id": "295c348b23a9fe7d",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "90 年老登程序员，有个产品想法未经市场检验，各位是否可给建议听听看？",
+    "summary": "想法： 做一款 IM 原生 IM 常规哪种 a-b 一对一会话聊天，群聊。",
+    "url": "https://www.v2ex.com/t/1266045",
+    "canonicalUrl": "https://www.v2ex.com/t/1266045",
+    "publishedAt": "2026-12-20T06:08:36.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "奇思妙想"
+    ],
+    "signals": {
+      "replies": 16
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "90年老登程序员有个产品想法未经市场检验各位是否可给建议听听看"
+  },
+  {
+    "id": "24a23c66dbc57063",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Anthropic 一出事，站里都静悄悄？",
+    "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthr…",
+    "url": "https://www.v2ex.com/t/1266041",
+    "canonicalUrl": "https://www.v2ex.com/t/1266041",
+    "publishedAt": "2026-12-20T05:37:12.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 58
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "anthropic一出事站里都静悄悄"
+  },
+  {
+    "id": "3c00272b78f15319",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Bun 1.5 来了，这次不用 Rust 重写",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504408/bun-v1-5",
+    "canonicalUrl": "https://www.oschina.net/news/504408/bun-v1-5",
+    "publishedAt": "2026-12-20T04:48:05.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "bun15来了这次不用rust重写"
+  },
+  {
+    "id": "4e33941b01a7b8ae",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "自己做了个浏览器里能联机的搜打撤，想请 V 友帮忙试两局",
+    "summary": "最近做了个叫《奇袭阿克》的小游戏，俯视角，进地图翻箱子、打机甲，捡到好东西得坐电梯撤出来才算带回家。",
+    "url": "https://www.v2ex.com/t/1266033",
+    "canonicalUrl": "https://www.v2ex.com/t/1266033",
+    "publishedAt": "2026-12-20T04:35:06.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 16
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "自己做了个浏览器里能联机的搜打撤想请v友帮忙试两局"
   },
   {
     "id": "c2e6366800bee50a",
@@ -203,6 +795,25 @@
     "titleKey": "showhnespdectadectbasestationona5esp32s3nodectchip"
   },
   {
+    "id": "f05e54a51eab3e60",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "👏工单管理系统 WGCAT v1.3.2 全新发布",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504407",
+    "canonicalUrl": "https://www.oschina.net/news/504407",
+    "publishedAt": "2026-12-20T02:18:31.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "工单管理系统wgcatv132全新发布"
+  },
+  {
     "id": "daac1f2533d83f4e",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -223,6 +834,46 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "claudntachatbotthatrefuseseveryrequest"
+  },
+  {
+    "id": "a408009f931dc1a1",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "现在还有人使用 vim 吗？",
+    "summary": "我是一般的编辑器基本不用了，vim 还在用，但用的也不多了。",
+    "url": "https://www.v2ex.com/t/1266006",
+    "canonicalUrl": "https://www.v2ex.com/t/1266006",
+    "publishedAt": "2026-12-20T02:14:30.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "Vim"
+    ],
+    "signals": {
+      "replies": 34
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "现在还有人使用vim吗"
+  },
+  {
+    "id": "8a39b41eaa28c2c4",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "知语言（zhi）0.1.59 版本发布",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504406",
+    "canonicalUrl": "https://www.oschina.net/news/504406",
+    "publishedAt": "2026-12-20T01:51:15.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "知语言zhi0159版本发布"
   },
   {
     "id": "d076d53737495151",
@@ -283,7 +934,7 @@
       "职场话题"
     ],
     "signals": {
-      "replies": 22
+      "replies": 30
     },
     "lang": "zh",
     "weight": 55,
@@ -431,57 +1082,6 @@
     "titleKey": "mywifethinksidbefoolishtogivehimmoneymybrotherneeds2000tobuyhiskidschristmasgiftsdoisayyes"
   },
   {
-    "id": "f8ddfa17bafbb5f9",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-    "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care…",
-    "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-19T22:00:00.000Z",
-    "fetchedAt": "2026-12-20T04:55:16.415Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mybrotherisbrokemyparentsaresellinghimtheir850000houseatadiscountamiselfishtoobject"
-  },
-  {
-    "id": "fc3c356044be44b2",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-19T21:30:00.000Z",
-    "fetchedAt": "2026-12-18T14:59:03.268Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
-  },
-  {
-    "id": "9e952b1140b07098",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-    "summary": "“I cannot get my head around spending.”",
-    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-19T20:15:00.000Z",
-    "fetchedAt": "2026-12-17T05:47:49.801Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "iretiredat45with5millionandnodebtwhycanionlyjustifysplurgingonbusinessclasstravel"
-  },
-  {
     "id": "10221ca228635ab4",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -530,8 +1130,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 1246,
-      "comments": 407
+      "points": 1623,
+      "comments": 486
     },
     "lang": "en",
     "weight": 92,

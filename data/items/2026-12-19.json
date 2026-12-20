@@ -72,6 +72,27 @@
     "titleKey": "从ai试点到财务价值expedition2026带给财务领导者的启示技术趋势"
   },
   {
+    "id": "6d9892d659b298bf",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "大陆的网络能流畅的看 Apple TV 影片吗？",
+    "summary": "之前一直听说 Apple TV 的流媒体影片可以直连不用挂梯子就能看，今天开通了港区的服务，发现用直连看影片非常卡，而且清晰度也是非常低，基本上就是看不了，加上…",
+    "url": "https://www.v2ex.com/t/1265981",
+    "canonicalUrl": "https://www.v2ex.com/t/1265981",
+    "publishedAt": "2026-12-19T15:20:30.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "Apple"
+    ],
+    "signals": {
+      "replies": 22
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "大陆的网络能流畅的看appletv影片吗"
+  },
+  {
     "id": "0277c24aeb615083",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -87,6 +108,28 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "wiredheadphonesanddigitalcamerasaretoppingwishlistsagainwhytheretrotechcomebackisjustbeginning"
+  },
+  {
+    "id": "27b6bf7b9dbd7971",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
+    "summary": "",
+    "url": "https://www.youtube.com/watch?v=t78lDbjub_c",
+    "canonicalUrl": "https://www.youtube.com/watch?v=t78lDbjub_c",
+    "publishedAt": "2026-12-19T14:15:53.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 12,
+      "comments": 0
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "flipping450pixelswith9solenoidsandprecisiontimingvideo"
   },
   {
     "id": "edabb9f3259bb0aa",
@@ -126,6 +169,25 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "theeconomyisbesetbyhighinflationandanaibacklashwillthenewyearbebetter"
+  },
+  {
+    "id": "f47c416c0d31ea38",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Z-BlogPHP 官方 AI 开发技能公测",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504405",
+    "canonicalUrl": "https://www.oschina.net/news/504405",
+    "publishedAt": "2026-12-19T13:49:37.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "zblogphp官方ai开发技能公测"
   },
   {
     "id": "24c15aef1528c879",
@@ -215,8 +277,8 @@
     "fetchedAt": "2026-12-20T04:55:16.415Z",
     "tags": [],
     "signals": {
-      "stars": 3238,
-      "forks": 85
+      "stars": 8629,
+      "forks": 235
     },
     "lang": "en",
     "weight": 90,
@@ -244,7 +306,7 @@
     "sourceId": "oschina",
     "sourceName": "开源中国",
     "channel": "tech",
-    "title": "zblogMCP服务管家发布，让 AI 读懂你的网站",
+    "title": "zblogMCP 服务管家发布，让 AI 读懂你的网站",
     "summary": "",
     "url": "https://www.oschina.net/news/504404",
     "canonicalUrl": "https://www.oschina.net/news/504404",
@@ -710,6 +772,25 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "有人使用苹果id来支付claude订阅的吗你们目前都怎么充值的"
+  },
+  {
+    "id": "d0007d7dda8ca830",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "SonnetDB 5.3.0 发布，支持批写逐点回执与关系表分批迁移",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504402",
+    "canonicalUrl": "https://www.oschina.net/news/504402",
+    "publishedAt": "2026-12-19T05:50:58.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "sonnetdb530发布支持批写逐点回执与关系表分批迁移"
   },
   {
     "id": "053b62db758a86ee",
@@ -1395,8 +1476,8 @@
       "llm-tools"
     ],
     "signals": {
-      "stars": 1464,
-      "forks": 132
+      "stars": 2063,
+      "forks": 182
     },
     "lang": "en",
     "weight": 90,
@@ -1546,7 +1627,7 @@
     ],
     "signals": {
       "reactions": 76,
-      "comments": 8
+      "comments": 10
     },
     "lang": "en",
     "weight": 60,

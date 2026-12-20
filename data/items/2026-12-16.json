@@ -129,7 +129,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "SirilLM/siri-llm",
-    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 2291",
+    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 2356",
     "url": "https://github.com/SirilLM/siri-llm",
     "canonicalUrl": "https://github.com/SirilLM/siri-llm",
     "publishedAt": "2026-12-16T14:01:50.000Z",
@@ -138,8 +138,8 @@
       "JavaScript"
     ],
     "signals": {
-      "stars": 2291,
-      "forks": 276
+      "stars": 2356,
+      "forks": 285
     },
     "lang": "en",
     "weight": 90,
@@ -942,8 +942,8 @@
       "webdev"
     ],
     "signals": {
-      "reactions": 169,
-      "comments": 165
+      "reactions": 175,
+      "comments": 170
     },
     "lang": "en",
     "weight": 60,
@@ -1212,7 +1212,7 @@
       "opensource"
     ],
     "signals": {
-      "reactions": 125,
+      "reactions": 126,
       "comments": 43
     },
     "lang": "en",
@@ -2374,8 +2374,8 @@
       "JavaScript"
     ],
     "signals": {
-      "stars": 4347,
-      "forks": 662
+      "stars": 5025,
+      "forks": 746
     },
     "lang": "en",
     "weight": 90,
