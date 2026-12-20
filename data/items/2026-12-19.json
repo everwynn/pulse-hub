@@ -1,5 +1,43 @@
 [
   {
+    "id": "fcca7f5308dd0009",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "清华数学系退学转码做3A，他带着1个亿逐梦游戏圈",
+    "summary": "想成为死前发财的游戏界梵高。",
+    "url": "https://www.qbitai.com/2026/12/518011.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518011.html",
+    "publishedAt": "2026-12-19T15:59:08.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "清华数学系退学转码做3a他带着1个亿逐梦游戏圈"
+  },
+  {
+    "id": "8a9e389ddff6b3f6",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "绷，GPT-6.3 Astra学会汽修了，听声就能修。。。",
+    "summary": "没拍到的东西，也能被AI猜出来了！",
+    "url": "https://www.qbitai.com/2026/12/518009.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518009.html",
+    "publishedAt": "2026-12-19T15:56:44.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "绷gpt63astra学会汽修了听声就能修"
+  },
+  {
     "id": "410db447ff2771e2",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -34,6 +72,45 @@
     "titleKey": "从ai试点到财务价值expedition2026带给财务领导者的启示技术趋势"
   },
   {
+    "id": "0277c24aeb615083",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
+    "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday.",
+    "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-19T15:13:00.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "wiredheadphonesanddigitalcamerasaretoppingwishlistsagainwhytheretrotechcomebackisjustbeginning"
+  },
+  {
+    "id": "edabb9f3259bb0aa",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "What code looks like when you're blind",
+    "summary": "",
+    "url": "https://quin.fyi/posts/what-code-looks-like.html",
+    "canonicalUrl": "https://quin.fyi/posts/what-code-looks-like.html",
+    "publishedAt": "2026-12-19T14:10:05.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 277,
+      "comments": 38
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "whatcodelookslikewhenyoureblind"
+  },
+  {
     "id": "6f3d2a0034f1fad7",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -49,23 +126,6 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "theeconomyisbesetbyhighinflationandanaibacklashwillthenewyearbebetter"
-  },
-  {
-    "id": "fc3c356044be44b2",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "summary": "“I’m referring to banks and other institutions being cyber attacked, not me bein…",
-    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-19T13:45:00.000Z",
-    "fetchedAt": "2026-12-18T14:59:03.268Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
   },
   {
     "id": "24c15aef1528c879",
@@ -141,6 +201,26 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "打造青创第一城建设人才新高地2026浦东国际人才港论坛举行"
+  },
+  {
+    "id": "3f8261ea55183a6e",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "the-shop/mitnc",
+    "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone exc…",
+    "url": "https://github.com/the-shop/mitnc",
+    "canonicalUrl": "https://github.com/the-shop/mitnc",
+    "publishedAt": "2026-12-19T13:24:49.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [],
+    "signals": {
+      "stars": 3238,
+      "forks": 85
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "theshopmitnc"
   },
   {
     "id": "51edbe7b7d207718",
@@ -319,6 +399,27 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "dejabrewisthere1980sstarbucksmagicinpuravidamiami"
+  },
+  {
+    "id": "e053195dea3a5de3",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "大家跑本地模型吗？",
+    "summary": "都用啥配置机器，我有一台 64G 的 MBP M4PRO 可以吗？",
+    "url": "https://www.v2ex.com/t/1265956",
+    "canonicalUrl": "https://www.v2ex.com/t/1265956",
+    "publishedAt": "2026-12-19T11:56:02.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "Local LLM"
+    ],
+    "signals": {
+      "replies": 35
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "大家跑本地模型吗"
   },
   {
     "id": "62b02b83825bd5d8",
@@ -507,6 +608,27 @@
     "titleKey": "尊界v800s800等召回"
   },
   {
+    "id": "48287f14a086f44d",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "无人检票电影院，是否会成为趋势？",
+    "summary": "附近电影院开了有几年了，刚开始有好几个员工，大概从 1 年前开始，只剩一个员工了 就是在柜台里偶尔卖一个爆米花 放映厅有好多个入口，之前还有人检票，后来员工没了…",
+    "url": "https://www.v2ex.com/t/1265919",
+    "canonicalUrl": "https://www.v2ex.com/t/1265919",
+    "publishedAt": "2026-12-19T08:34:03.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 20
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "无人检票电影院是否会成为趋势"
+  },
+  {
     "id": "94dd0cfed28bf5f3",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -529,6 +651,67 @@
     "titleKey": "wixrefundedmycomdomaintransferlockedmyaccountandnowclaimsownership"
   },
   {
+    "id": "57ac9340969829eb",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "AlDente 限制充电上限，在 2026 是否仍然有使用价值",
+    "summary": "仅仅从电池健康角度，锂电池最理想 SOC 应该是 50%附近，而不是 20%~80%这个宽幅区间 类比电动汽车，我的特斯拉限额最低是 50%的而不是 80% 苹…",
+    "url": "https://www.v2ex.com/t/1265912",
+    "canonicalUrl": "https://www.v2ex.com/t/1265912",
+    "publishedAt": "2026-12-19T07:41:08.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "Apple"
+    ],
+    "signals": {
+      "replies": 24
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "aldente限制充电上限在2026是否仍然有使用价值"
+  },
+  {
+    "id": "c0a7f091fd648cd2",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "A社CEO也嘉豪：本可血洗AI圈但我忍住了，少赚数十亿美元",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/12/517999.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517999.html",
+    "publishedAt": "2026-12-19T07:39:59.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "a社ceo也嘉豪本可血洗ai圈但我忍住了少赚数十亿美元"
+  },
+  {
+    "id": "c00e1e4db8da96f3",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "有人使用苹果 ID 来支付 Claude 订阅的吗？你们目前都怎么充值的？",
+    "summary": "",
+    "url": "https://www.v2ex.com/t/1265904",
+    "canonicalUrl": "https://www.v2ex.com/t/1265904",
+    "publishedAt": "2026-12-19T07:02:41.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 26
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "有人使用苹果id来支付claude订阅的吗你们目前都怎么充值的"
+  },
+  {
     "id": "053b62db758a86ee",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -543,7 +726,7 @@
       "职场话题"
     ],
     "signals": {
-      "replies": 48
+      "replies": 54
     },
     "lang": "zh",
     "weight": 55,
@@ -564,11 +747,32 @@
       "分享发现"
     ],
     "signals": {
-      "replies": 32
+      "replies": 36
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "88com完美邮箱即将停止运营"
+  },
+  {
+    "id": "af363871a0defbcf",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "2026 年度总结",
+    "summary": "基本延续前几年操作方式： - 只买卖 7 仙女的股票 - 一年只操作三次 目前收益 139% https://i.imgur.com/KukLHBW.jpeg …",
+    "url": "https://www.v2ex.com/t/1265885",
+    "canonicalUrl": "https://www.v2ex.com/t/1265885",
+    "publishedAt": "2026-12-19T05:05:55.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "投资"
+    ],
+    "signals": {
+      "replies": 20
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "2026年度总结"
   },
   {
     "id": "f18176053ba38c23",
@@ -683,6 +887,28 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "ottawasavingsbancorpdeclares015dividend"
+  },
+  {
+    "id": "974f46053cb4f74e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+    "summary": "",
+    "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+    "canonicalUrl": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+    "publishedAt": "2026-12-19T03:48:35.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 246,
+      "comments": 125
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "womanexperiencedhibernationlikestateinwinterformorethan30years"
   },
   {
     "id": "2f4a394aa132f72c",
@@ -913,6 +1139,26 @@
     "titleKey": "机器人数据的下一道关标准与流动"
   },
   {
+    "id": "1327d2ac42b2d11c",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+    "summary": "从预测结构到设计功能，生命科学迎来关键跃迁",
+    "url": "https://www.qbitai.com/2026/12/517993.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517993.html",
+    "publishedAt": "2026-12-19T00:48:24.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "资讯",
+      "分子之心"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "ai正在推动生物工程走向可编程时代分子之心张德强meet2027"
+  },
+  {
     "id": "c78534c83c8cdf02",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",
@@ -933,38 +1179,42 @@
     "titleKey": "edgeaidaily早报12月19日"
   },
   {
-    "id": "9e952b1140b07098",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-    "summary": "“I cannot get my head around spending.”",
-    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-19T00:15:00.000Z",
-    "fetchedAt": "2026-12-17T05:47:49.801Z",
-    "tags": [],
+    "id": "4a1ee373773d1e06",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+    "summary": "未来数学论文的价值更多体现在叙事上",
+    "url": "https://www.qbitai.com/2026/12/517995.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517995.html",
+    "publishedAt": "2026-12-19T00:44:48.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "资讯"
+    ],
     "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "iretiredat45with5millionandnodebtwhycanionlyjustifysplurgingonbusinessclasstravel"
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "菲尔兹奖得主上车ai一天连发3篇论文陶哲轩用35页解释ai五页证明"
   },
   {
-    "id": "5ec26a8df35d7ecb",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-    "summary": "“He’s promised to pay me back in full by the end of March.”",
-    "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-18T23:45:00.000Z",
-    "fetchedAt": "2026-12-17T15:03:10.516Z",
-    "tags": [],
+    "id": "d3e6a5890484b34d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+    "summary": "编程成本暴降30%",
+    "url": "https://www.qbitai.com/2026/12/517989.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/517989.html",
+    "publishedAt": "2026-12-19T00:38:55.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "资讯"
+    ],
     "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mywifethinksidbefoolishtogivehimmoneymybrotherneeds2000tobuyhiskidschristmasgiftsdoisayyes"
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "刚刚谷歌发布新一代gemini为并行开发而生"
   },
   {
     "id": "03f8a17897f0be73",
@@ -1024,23 +1274,6 @@
     "lang": "en",
     "weight": 86,
     "titleKey": "whyeuropessearchdatasharingmandateputsusersprivacyatrisk"
-  },
-  {
-    "id": "a632082f6d0dfe52",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-    "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capabl…",
-    "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-18T22:01:00.000Z",
-    "fetchedAt": "2026-12-19T05:05:34.436Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "whycybersecuritystocksareacontraaitradebuilttowininalmostanyscenarioaccordingtobofa"
   },
   {
     "id": "652022f0c2e183f2",
@@ -1141,6 +1374,33 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "redisconfirmsgithubbreachhijackedaccountshitsigningkey"
+  },
+  {
+    "id": "949129398c9e41d4",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "Bndrwe/bob",
+    "summary": "3D modeling, lighting and path tracing for AI agents.",
+    "url": "https://github.com/Bndrwe/bob",
+    "canonicalUrl": "https://github.com/Bndrwe/bob",
+    "publishedAt": "2026-12-18T20:56:48.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "Python",
+      "3d",
+      "agents",
+      "ai-agents",
+      "cad",
+      "llm-tools"
+    ],
+    "signals": {
+      "stars": 1464,
+      "forks": 132
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "bndrwebob"
   },
   {
     "id": "51eb4d45d331ba27",
@@ -1244,6 +1504,53 @@
     "lang": "en",
     "weight": 86,
     "titleKey": "mathematicalproofdiscoverywithgemini"
+  },
+  {
+    "id": "43ea9c87b117c3c2",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "City Wikis could make the internet kinda fun again",
+    "summary": "",
+    "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "canonicalUrl": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "publishedAt": "2026-12-18T18:47:10.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 225,
+      "comments": 64
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "citywikiscouldmaketheinternetkindafunagain"
+  },
+  {
+    "id": "4b8287c977660d9e",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Dev Opportunity Radar #30: $100K AWS Amplify Competition, Shopify Dev Degree, and AAIF Ambassador Program",
+    "summary": "TL;DR Welcome back to Dev Opportunity Radar 💙 This is a weekly series where I sh…",
+    "url": "https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7",
+    "canonicalUrl": "https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7",
+    "publishedAt": "2026-12-18T18:27:20.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "discuss",
+      "community",
+      "opportunities",
+      "resources"
+    ],
+    "signals": {
+      "reactions": 76,
+      "comments": 8
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "devopportunityradar30100kawsamplifycompetitionshopifydevdegreeandaaifambassadorprogram"
   },
   {
     "id": "51301f4b44fa162a",

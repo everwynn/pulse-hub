@@ -34,8 +34,8 @@
       "books"
     ],
     "signals": {
-      "reactions": 136,
-      "comments": 89
+      "reactions": 137,
+      "comments": 90
     },
     "lang": "en",
     "weight": 60,
@@ -273,7 +273,7 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 99,
+      "reactions": 100,
       "comments": 17
     },
     "lang": "en",
@@ -459,7 +459,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "lymvista/DeskDive",
-    "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS…",
+    "summary": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & ma…",
     "url": "https://github.com/lymvista/DeskDive",
     "canonicalUrl": "https://github.com/lymvista/DeskDive",
     "publishedAt": "2026-12-15T09:45:49.000Z",
@@ -473,8 +473,8 @@
       "desktop-agent"
     ],
     "signals": {
-      "stars": 3782,
-      "forks": 414
+      "stars": 4088,
+      "forks": 446
     },
     "lang": "en",
     "weight": 90,
@@ -537,8 +537,8 @@
       "rust"
     ],
     "signals": {
-      "reactions": 202,
-      "comments": 135
+      "reactions": 212,
+      "comments": 146
     },
     "lang": "en",
     "weight": 60,
@@ -1043,8 +1043,8 @@
       "gemini"
     ],
     "signals": {
-      "stars": 32607,
-      "forks": 5594
+      "stars": 34207,
+      "forks": 5832
     },
     "lang": "en",
     "weight": 90,
@@ -1121,8 +1121,8 @@
       "desktop-agent"
     ],
     "signals": {
-      "stars": 6007,
-      "forks": 842
+      "stars": 6258,
+      "forks": 890
     },
     "lang": "en",
     "weight": 90,
@@ -1239,8 +1239,8 @@
       "codex"
     ],
     "signals": {
-      "stars": 1571,
-      "forks": 329
+      "stars": 1643,
+      "forks": 345
     },
     "lang": "en",
     "weight": 90,

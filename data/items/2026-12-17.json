@@ -39,7 +39,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "anthropics/rattle",
-    "summary": "Rust · ★ 16806",
+    "summary": "Rust · ★ 21775",
     "url": "https://github.com/anthropics/rattle",
     "canonicalUrl": "https://github.com/anthropics/rattle",
     "publishedAt": "2026-12-17T15:10:54.000Z",
@@ -48,8 +48,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 16806,
-      "forks": 1048
+      "stars": 21775,
+      "forks": 1556
     },
     "lang": "en",
     "weight": 90,
@@ -365,6 +365,28 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "thailandtocharge13entryfee"
+  },
+  {
+    "id": "497d9e61a14deb58",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The idea was so cool I just had to try it",
+    "summary": "",
+    "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+    "canonicalUrl": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it",
+    "publishedAt": "2026-12-17T13:20:14.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 48,
+      "comments": 4
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "theideawassocoolijusthadtotryit"
   },
   {
     "id": "615a3c5ed3f8a7ce",

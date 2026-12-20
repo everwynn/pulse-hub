@@ -338,7 +338,7 @@
     ],
     "signals": {
       "reactions": 88,
-      "comments": 41
+      "comments": 49
     },
     "lang": "en",
     "weight": 60,
@@ -382,6 +382,28 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "usingapplesfoundationmodelsinwolframlanguagesessions"
+  },
+  {
+    "id": "d4397ee04d1a8e79",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Notes from atop the A.I. summit",
+    "summary": "",
+    "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+    "canonicalUrl": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+    "publishedAt": "2026-12-18T13:52:39.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 206,
+      "comments": 113
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "notesfromatoptheaisummit"
   },
   {
     "id": "3ef9bcf17616b86e",
@@ -2022,23 +2044,6 @@
     "titleKey": "thefinestqwen4harnessadaptersasingleloraadapterforefficientagenticcodingateveryreasoninglevel"
   },
   {
-    "id": "9bca034c942283ca",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-    "summary": "“He currently rents and has $30,000 in debt, which isn’t unusual for someone his…",
-    "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-16T11:43:52.756Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mysonwillreceivea300000settlementfromalawsuithowdoweprotectitfromtheirs"
-  },
-  {
     "id": "55573234b981573d",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -2258,8 +2263,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 92,
-      "comments": 37
+      "reactions": 99,
+      "comments": 40
     },
     "lang": "en",
     "weight": 60,

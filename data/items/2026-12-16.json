@@ -129,7 +129,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "SirilLM/siri-llm",
-    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 2198",
+    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 2291",
     "url": "https://github.com/SirilLM/siri-llm",
     "canonicalUrl": "https://github.com/SirilLM/siri-llm",
     "publishedAt": "2026-12-16T14:01:50.000Z",
@@ -138,8 +138,8 @@
       "JavaScript"
     ],
     "signals": {
-      "stars": 2198,
-      "forks": 268
+      "stars": 2291,
+      "forks": 276
     },
     "lang": "en",
     "weight": 90,
@@ -942,8 +942,8 @@
       "webdev"
     ],
     "signals": {
-      "reactions": 161,
-      "comments": 156
+      "reactions": 169,
+      "comments": 165
     },
     "lang": "en",
     "weight": 60,
@@ -1212,7 +1212,7 @@
       "opensource"
     ],
     "signals": {
-      "reactions": 124,
+      "reactions": 125,
       "comments": 43
     },
     "lang": "en",
@@ -1382,23 +1382,6 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "1970shouseplants"
-  },
-  {
-    "id": "10221ca228635ab4",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-    "summary": "‘I left the jewelry box at my father’s house for personal reasons’",
-    "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-16T02:30:00.000Z",
-    "fetchedAt": "2026-12-14T13:58:59.892Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mylatemotherpromisedmeherjewelry10yearsagonowmysisterwantsproofitsminewhatcanido"
   },
   {
     "id": "0f5c59c1940d1fe3",
@@ -2391,8 +2374,8 @@
       "JavaScript"
     ],
     "signals": {
-      "stars": 3491,
-      "forks": 519
+      "stars": 4347,
+      "forks": 662
     },
     "lang": "en",
     "weight": 90,
