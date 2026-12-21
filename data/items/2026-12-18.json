@@ -104,6 +104,28 @@
     "titleKey": "wlnmp更新日志261218php安全更新"
   },
   {
+    "id": "2bd2b15433ce15d8",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Mistral 5 Architecture Notes",
+    "summary": "",
+    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "canonicalUrl": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "publishedAt": "2026-12-18T14:51:24.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 394,
+      "comments": 49
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "mistral5architecturenotes"
+  },
+  {
     "id": "84245fbc7f87c113",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -325,6 +347,28 @@
     "titleKey": "niketestswallstreetspatiencewithaturnaroundthatstakingyearstomanifest"
   },
   {
+    "id": "79c6cfdc4c186e89",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The rise and fall of hallucinated citations",
+    "summary": "",
+    "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
+    "canonicalUrl": "https://paperpile.com/blog/rise-and-fall-hallucinations",
+    "publishedAt": "2026-12-18T14:00:38.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 29,
+      "comments": 0
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "theriseandfallofhallucinatedcitations"
+  },
+  {
     "id": "d62a6906db5fca37",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -356,8 +400,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 91,
-      "comments": 51
+      "reactions": 92,
+      "comments": 53
     },
     "lang": "en",
     "weight": 60,
@@ -2348,8 +2392,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 102,
-      "comments": 43
+      "reactions": 109,
+      "comments": 48
     },
     "lang": "en",
     "weight": 60,

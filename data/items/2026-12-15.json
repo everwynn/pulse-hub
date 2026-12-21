@@ -273,7 +273,7 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 102,
+      "reactions": 103,
       "comments": 17
     },
     "lang": "en",
@@ -473,8 +473,8 @@
       "desktop-agent"
     ],
     "signals": {
-      "stars": 4314,
-      "forks": 464
+      "stars": 4615,
+      "forks": 502
     },
     "lang": "en",
     "weight": 90,
@@ -538,7 +538,7 @@
     ],
     "signals": {
       "reactions": 215,
-      "comments": 148
+      "comments": 153
     },
     "lang": "en",
     "weight": 60,
@@ -1043,8 +1043,8 @@
       "gemini"
     ],
     "signals": {
-      "stars": 35345,
-      "forks": 6012
+      "stars": 36697,
+      "forks": 6227
     },
     "lang": "en",
     "weight": 90,

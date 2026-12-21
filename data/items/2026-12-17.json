@@ -61,7 +61,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "anthropics/rattle",
-    "summary": "Rust · ★ 23995",
+    "summary": "Rust · ★ 26668",
     "url": "https://github.com/anthropics/rattle",
     "canonicalUrl": "https://github.com/anthropics/rattle",
     "publishedAt": "2026-12-17T15:10:54.000Z",
@@ -70,8 +70,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 23995,
-      "forks": 1769
+      "stars": 26668,
+      "forks": 2060
     },
     "lang": "en",
     "weight": 90,

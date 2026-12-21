@@ -277,8 +277,8 @@
     "fetchedAt": "2026-12-20T04:55:16.415Z",
     "tags": [],
     "signals": {
-      "stars": 8629,
-      "forks": 235
+      "stars": 14743,
+      "forks": 389
     },
     "lang": "en",
     "weight": 90,
@@ -1476,8 +1476,8 @@
       "llm-tools"
     ],
     "signals": {
-      "stars": 2063,
-      "forks": 182
+      "stars": 2496,
+      "forks": 215
     },
     "lang": "en",
     "weight": 90,
@@ -1626,8 +1626,8 @@
       "resources"
     ],
     "signals": {
-      "reactions": 76,
-      "comments": 10
+      "reactions": 83,
+      "comments": 13
     },
     "lang": "en",
     "weight": 60,

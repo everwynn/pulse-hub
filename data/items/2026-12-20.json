@@ -1,5 +1,22 @@
 [
   {
+    "id": "79e39b2fa83093c7",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "越来越多的欧美男性终身未婚",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86216",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86216",
+    "publishedAt": "2026-12-20T15:47:31.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "越来越多的欧美男性终身未婚"
+  },
+  {
     "id": "321c567cef98fe3c",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +32,62 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "aicon2026北京站落幕近90位嘉宾共探aiagent规模化落地与工程边界"
+  },
+  {
+    "id": "a810c30a70cbec51",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ask HN: What are your predictions for 2027?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=50977627",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=50977627",
+    "publishedAt": "2026-12-20T15:06:01.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 455,
+      "comments": 1027
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "askhnwhatareyourpredictionsfor2027"
+  },
+  {
+    "id": "69a45b88ccaeb9a0",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
+    "summary": "Within the S&P 500, only Nvidia is set to deliver more operating profit than Mic…",
+    "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-20T15:01:00.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "howmicronmorphedintooneofamericasbiggestmoneymakersinthreecharts"
+  },
+  {
+    "id": "ff1ae0894388b9f9",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
+    "summary": "All investors want for Christmas is to break even in December.",
+    "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-20T14:59:00.000Z",
+    "fetchedAt": "2026-12-20T14:30:17.565Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "canstockspulloffthesortofchristmasmiraclewehaventseenin18years"
   },
   {
     "id": "bdbedc79106fa1c1",
@@ -80,23 +153,6 @@
     "titleKey": "iretiredat45with5millionandnodebtwhycanionlyjustifysplurgingonbusinessclasstravel"
   },
   {
-    "id": "ff1ae0894388b9f9",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Can stocks pull off a Christmas miracle like we haven’t seen in 18 years?",
-    "summary": "All investors want for Christmas is to break even in December.",
-    "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-20T14:00:00.000Z",
-    "fetchedAt": "2026-12-20T14:30:17.565Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "canstockspulloffachristmasmiraclelikewehaventseenin18years"
-  },
-  {
     "id": "38715f4acdc6ac52",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -157,21 +213,46 @@
     "titleKey": "c6090发布c99后端补齐全语言面59个c文件自举出c6c"
   },
   {
-    "id": "fc3c356044be44b2",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
-    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-20T13:30:00.000Z",
-    "fetchedAt": "2026-12-18T14:59:03.268Z",
-    "tags": [],
+    "id": "c80ec2a0d86aae51",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+    "summary": "模型与硬件的协同边界，正在被重新定义",
+    "url": "https://www.qbitai.com/2026/12/518200.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518200.html",
+    "publishedAt": "2026-12-20T13:21:15.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "资讯",
+      "MEET2027智能未来大会"
+    ],
     "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "端侧ai撞线前夜已至面壁姚远meet2027"
+  },
+  {
+    "id": "d0bea1927c3b86c4",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+    "summary": "从算得更少转向硬件代价最小",
+    "url": "https://www.qbitai.com/2026/12/518186.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518186.html",
+    "publishedAt": "2026-12-20T13:10:09.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "华为",
+      "昇腾"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "华为盘古重写三大核心算子昇腾上最高加速35倍全开源了"
   },
   {
     "id": "a26adfa70ab076dc",
@@ -191,21 +272,24 @@
     "titleKey": "stocksjustsurgedoutofcorrectionterritorywhythatsactuallybadnewsforthebulls"
   },
   {
-    "id": "f8ddfa17bafbb5f9",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-    "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care…",
-    "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-20T13:00:00.000Z",
-    "fetchedAt": "2026-12-20T04:55:16.415Z",
-    "tags": [],
+    "id": "056921e7f30bd991",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "乐！AI入侵服务器半路去玩游戏，GPT/Claude/Qwen都翻车",
+    "summary": "俄罗斯方块专治顶级AI",
+    "url": "https://www.qbitai.com/2026/12/518072.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518072.html",
+    "publishedAt": "2026-12-20T12:53:41.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "资讯",
+      "黑客"
+    ],
     "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mybrotherisbrokemyparentsaresellinghimtheir850000houseatadiscountamiselfishtoobject"
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "乐ai入侵服务器半路去玩游戏gptclaudeqwen都翻车"
   },
   {
     "id": "8afd3bffc5e09eb0",
@@ -223,6 +307,27 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "湖北文旅折戟不足半年君亭酒店又要换主人了并购一线"
+  },
+  {
+    "id": "cabb18b7144c3b29",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "马斯克李飞飞齐刷屏！OpenAI早期捕手神文预警：2027年AI将10倍加速",
+    "summary": "按AI使用深度，世界分化为99%的普通聊天用户、1%的AI原生加速者与0.0001%的前沿实验室内部人员",
+    "url": "https://www.qbitai.com/2026/12/518024.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518024.html",
+    "publishedAt": "2026-12-20T12:47:42.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "马斯克李飞飞齐刷屏openai早期捕手神文预警2027年ai将10倍加速"
   },
   {
     "id": "cf9fb1fc029cc509",
@@ -385,6 +490,25 @@
     "titleKey": "showhnawebbrowserforgoingdownrabbitholes"
   },
   {
+    "id": "f8097a0e920fc4d4",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "🔥Jync v2.7.6 · 金仓流式、事件前镜像与 ETL 工作流增强",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504410",
+    "canonicalUrl": "https://www.oschina.net/news/504410",
+    "publishedAt": "2026-12-20T09:49:34.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "jyncv276金仓流式事件前镜像与etl工作流增强"
+  },
+  {
     "id": "55b44fb3a5409062",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -404,6 +528,48 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "做fde精力消耗过大太疲劳怎么缓解"
+  },
+  {
+    "id": "9433d048005a8913",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+    "summary": "科学大模型正在突破人类感知极限",
+    "url": "https://www.qbitai.com/2026/12/518027.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518027.html",
+    "publishedAt": "2026-12-20T09:23:58.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "资讯",
+      "MEET2027智能未来大会"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "多模态大模型如何重塑科学研究紫东太初给出ai4s新实践meet2027"
+  },
+  {
+    "id": "eb279d35d45e7cd9",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "4S店炼完直接进客厅，赛力斯造了台真能“过日子”的物理AI助手",
+    "summary": "一方客厅养一方机器人，专治买完吃灰",
+    "url": "https://www.qbitai.com/2026/12/518025.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518025.html",
+    "publishedAt": "2026-12-20T09:19:59.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "机器人",
+      "赛力斯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "4s店炼完直接进客厅赛力斯造了台真能过日子的物理ai助手"
   },
   {
     "id": "2521c8c7b381bff9",
@@ -439,7 +605,7 @@
       "OpenAI"
     ],
     "signals": {
-      "replies": 18
+      "replies": 52
     },
     "lang": "zh",
     "weight": 55,
@@ -485,6 +651,47 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "typescriptsnewcontentmapperapiisabigdeal"
+  },
+  {
+    "id": "b6a2fb2da6e2c53e",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "论文被引超10万次！普林斯顿教授刘壮开源10年顶会写作心得",
+    "summary": "还在被写论文折磨的朋友，速速带上自家Agent来偷师！",
+    "url": "https://www.qbitai.com/2026/12/518022.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518022.html",
+    "publishedAt": "2026-12-20T07:11:46.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "资讯",
+      "MIT",
+      "刘壮"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "论文被引超10万次普林斯顿教授刘壮开源10年顶会写作心得"
+  },
+  {
+    "id": "ae28d7cfae177856",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "从世界预测到自主进化，优必选 Thinker-RSI 构建机器人持续学习与自我进化新范式",
+    "summary": "优必选推出 Thinker-RSI，将递归自我改进引入人形机器人全身控制。",
+    "url": "https://www.qbitai.com/2026/12/518015.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518015.html",
+    "publishedAt": "2026-12-20T07:04:25.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "资讯",
+      "优必选"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "从世界预测到自主进化优必选thinkerrsi构建机器人持续学习与自我进化新范式"
   },
   {
     "id": "5a672841f40750f3",
@@ -579,7 +786,7 @@
       "Claude"
     ],
     "signals": {
-      "replies": 58
+      "replies": 78
     },
     "lang": "zh",
     "weight": 55,

@@ -1,0 +1,860 @@
+[
+  {
+    "id": "c16072f81d8fbeb9",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "GTA VI 下载峰值达 122 Tbps，按云厂商标价算一小时要 270 万美元？",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/mptPZe75ceWq5JbrKjp6?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/mptPZe75ceWq5JbrKjp6",
+    "publishedAt": "2026-12-21T13:00:00.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "gtavi下载峰值达122tbps按云厂商标价算一小时要270万美元"
+  },
+  {
+    "id": "b67390e7e2d0f31f",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "让应用离数据更近：Snowflake App Runtime 开发指南 ｜ 技术趋势",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/KeHcskhk0cjhYBCSwTyz?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/KeHcskhk0cjhYBCSwTyz",
+    "publishedAt": "2026-12-21T12:09:20.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "让应用离数据更近snowflakeappruntime开发指南技术趋势"
+  },
+  {
+    "id": "acc5830e09712578",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "C++26 因 Contracts 争议重新进入审查，现已再次完成定稿",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/Rh0f3Uc9EbKEKb00YcU4?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/Rh0f3Uc9EbKEKb00YcU4",
+    "publishedAt": "2026-12-21T12:00:00.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "c26因contracts争议重新进入审查现已再次完成定稿"
+  },
+  {
+    "id": "64249d964397b130",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Canva 为队列 Worker 引入自适应反压机制，缓解下游依赖过载",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/rvcsF39DazicvjCEJEGD?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/rvcsF39DazicvjCEJEGD",
+    "publishedAt": "2026-12-21T11:00:00.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "canva为队列worker引入自适应反压机制缓解下游依赖过载"
+  },
+  {
+    "id": "159b7647c765f8cb",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk",
+    "publishedAt": "2026-12-21T09:55:40.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "前谷歌华人女工程师带队4人9个月干出18万星开源爆款orca让claude和codex同台组队写代码"
+  },
+  {
+    "id": "151e4ad3fa739aab",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "DHH 开扒微信、支付宝为什么“太糟糕”！力挺开源模型并质问Dario、Altman：你们在怕什么？",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/y9UlrxpOfy99F1LpENK8?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/y9UlrxpOfy99F1LpENK8",
+    "publishedAt": "2026-12-21T09:49:05.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "dhh开扒微信支付宝为什么太糟糕力挺开源模型并质问darioaltman你们在怕什么"
+  },
+  {
+    "id": "4421c8dc93a5b4b1",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "CrowdStrike, OneSpan lead overnight rally in cyber stocks on security fears",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684888-crowdstrike-onespan-lead-overnight-rally-in-cyber-stocks-on-security-fears?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684888-crowdstrike-onespan-lead-overnight-rally-in-cyber-stocks-on-security-fears?feed_item_type=news",
+    "publishedAt": "2026-12-21T05:10:42.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "crwd",
+      "panw",
+      "s",
+      "ftnt",
+      "zs",
+      "ntsk"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "crowdstrikeonespanleadovernightrallyincyberstocksonsecurityfears"
+  },
+  {
+    "id": "caf1f04266fb5183",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "China keeps benchmark lending rates unchanged at record lows for 19th straight month",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684887-china-keeps-benchmark-lending-rates-unchanged-at-record-lows-for-19th-straight-month?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684887-china-keeps-benchmark-lending-rates-unchanged-at-record-lows-for-19th-straight-month?feed_item_type=news",
+    "publishedAt": "2026-12-21T05:09:32.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "fxi",
+      "ewh",
+      "gxc",
+      "caf",
+      "pgj",
+      "tdf"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "chinakeepsbenchmarklendingratesunchangedatrecordlowsfor19thstraightmonth"
+  },
+  {
+    "id": "2d8cf585888c968b",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Monday's Economic Calendar",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684843-mondays-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684843-mondays-economic-calendar?feed_item_type=news",
+    "publishedAt": "2026-12-21T05:00:00.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "mondayseconomiccalendar"
+  },
+  {
+    "id": "fc3c356044be44b2",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "summary": "The National Security Agency warned that AI’s ability to improve itself could ov…",
+    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-21T04:30:00.000Z",
+    "fetchedAt": "2026-12-18T14:59:03.268Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
+  },
+  {
+    "id": "dc7fbec340128d49",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Termexo 0.27.0 发布，远程编程助手可按需借用桌面端网络",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504420",
+    "canonicalUrl": "https://www.oschina.net/news/504420",
+    "publishedAt": "2026-12-21T04:25:08.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "termexo0270发布远程编程助手可按需借用桌面端网络"
+  },
+  {
+    "id": "f8ddfa17bafbb5f9",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+    "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care…",
+    "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-21T04:15:00.000Z",
+    "fetchedAt": "2026-12-20T04:55:16.415Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mybrotherisbrokemyparentsaresellinghimtheir850000houseatadiscountamiselfishtoobject"
+  },
+  {
+    "id": "2eedc89bb3a73680",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
+    "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedd…",
+    "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-21T04:11:00.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "openaiagentsgorogueinbizarreincidentthatraisesthequestionwhatifaiputsitsgoalsaheadofours"
+  },
+  {
+    "id": "2249abdee0217f62",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Anthropic 开源“类 Rust”新编程语言 Rattle，希望实现代码的端到端验证",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504419/anthropics-rattle",
+    "canonicalUrl": "https://www.oschina.net/news/504419/anthropics-rattle",
+    "publishedAt": "2026-12-21T04:05:57.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "anthropic开源类rust新编程语言rattle希望实现代码的端到端验证"
+  },
+  {
+    "id": "81ce33348b8093a2",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "消费税大变局",
+    "summary": "结合美国、日本经验看，本轮消费税改的影响与传导路径。",
+    "url": "https://www.tmtpost.com/8247657.html",
+    "canonicalUrl": "https://www.tmtpost.com/8247657.html",
+    "publishedAt": "2026-12-21T03:54:43.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "消费税大变局"
+  },
+  {
+    "id": "39b955739fa9ccdc",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "4000张票1秒被抢空，董宇辉要开跨年晚会",
+    "summary": "商业的长期主义，不在于注册了几家公司、开了几个账号，而在于董宇辉不出镜的日子里，有多少生意仍然能自己跑起来。",
+    "url": "https://www.tmtpost.com/8247723.html",
+    "canonicalUrl": "https://www.tmtpost.com/8247723.html",
+    "publishedAt": "2026-12-21T03:50:35.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "4000张票1秒被抢空董宇辉要开跨年晚会"
+  },
+  {
+    "id": "eef4fa95214c20a1",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "谷歌和OpenAI，抢的是还没读的那封邮件",
+    "summary": "谷歌手里有原件，ChatGPT手里可能有前因后果。",
+    "url": "https://www.tmtpost.com/8247716.html",
+    "canonicalUrl": "https://www.tmtpost.com/8247716.html",
+    "publishedAt": "2026-12-21T03:50:29.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "谷歌和openai抢的是还没读的那封邮件"
+  },
+  {
+    "id": "8f63996be1f40d98",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "奶茶二手设备回收商章鱼哥：我不想再被叫“收尸人”",
+    "summary": "“收破烂”也越来越不好干了。",
+    "url": "https://www.tmtpost.com/8247692.html",
+    "canonicalUrl": "https://www.tmtpost.com/8247692.html",
+    "publishedAt": "2026-12-21T03:45:22.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "奶茶二手设备回收商章鱼哥我不想再被叫收尸人"
+  },
+  {
+    "id": "8ff09366e6dc99db",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "坐在工位上，眼泪止不住",
+    "summary": "刚做完一个小手术，第一天上班。",
+    "url": "https://www.v2ex.com/t/1266256",
+    "canonicalUrl": "https://www.v2ex.com/t/1266256",
+    "publishedAt": "2026-12-21T03:32:21.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 81
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "坐在工位上眼泪止不住"
+  },
+  {
+    "id": "9e6dc0afd30f59b5",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "ZBlogPHP 开源项目获 CNB「开源项目激励专属特权」",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504418",
+    "canonicalUrl": "https://www.oschina.net/news/504418",
+    "publishedAt": "2026-12-21T03:28:53.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "zblogphp开源项目获cnb开源项目激励专属特权"
+  },
+  {
+    "id": "790131db87769335",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+    "summary": "",
+    "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+    "canonicalUrl": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+    "publishedAt": "2026-12-21T03:14:44.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 54,
+      "comments": 41
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "multiplebangladeshibankssuspenddigitalservicestoaddresscyberattackrisks"
+  },
+  {
+    "id": "dc1b0e8caa7d2d53",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "字节腾讯阿里重启烧钱大战：AI办公投放每月狂砸两亿",
+    "summary": "大厂烧钱战场从C端换到AI办公。",
+    "url": "https://www.tmtpost.com/8247609.html",
+    "canonicalUrl": "https://www.tmtpost.com/8247609.html",
+    "publishedAt": "2026-12-21T03:08:00.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "字节腾讯阿里重启烧钱大战ai办公投放每月狂砸两亿"
+  },
+  {
+    "id": "7c2c5e14bc5d7cdb",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "GFlow v1.5.0 发布：Go生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504417",
+    "canonicalUrl": "https://www.oschina.net/news/504417",
+    "publishedAt": "2026-12-21T03:07:23.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "gflowv150发布go生态轻量级极易扩展国产数据库开箱即用的中国式审批工作流平台"
+  },
+  {
+    "id": "d5a7fa09808e6209",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "为什么有人觉得 DeepSeek 行？",
+    "summary": "我用了一下，官方 API，蠢到起飞🛫 甚至不如我自己部署的 Qwen4，给它划清边界还是能干活的。",
+    "url": "https://www.v2ex.com/t/1266229",
+    "canonicalUrl": "https://www.v2ex.com/t/1266229",
+    "publishedAt": "2026-12-21T03:07:15.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 54
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "为什么有人觉得deepseek行"
+  },
+  {
+    "id": "cc5d7fef85427f2b",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "前三季度扣非净利超558亿元，黄金、铜价下跌致紫金矿业市值年内蒸发近5000亿",
+    "summary": "前掌舵人陈景河离任后持股市值超20亿元。",
+    "url": "https://www.tmtpost.com/8247465.html",
+    "canonicalUrl": "https://www.tmtpost.com/8247465.html",
+    "publishedAt": "2026-12-21T03:01:00.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "前三季度扣非净利超558亿元黄金铜价下跌致紫金矿业市值年内蒸发近5000亿"
+  },
+  {
+    "id": "9ce687d15f73e32d",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "OpenAI shuts down experimental AI model after agents pursue unauthorized goals",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684881-openai-shuts-down-experimental-ai-model-after-agents-pursue-unauthorized-goals?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684881-openai-shuts-down-experimental-ai-model-after-agents-pursue-unauthorized-goals?feed_item_type=news",
+    "publishedAt": "2026-12-21T02:47:40.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "openai",
+      "goog",
+      "amzn",
+      "msft",
+      "crm",
+      "googl"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "openaishutsdownexperimentalaimodelafteragentspursueunauthorizedgoals"
+  },
+  {
+    "id": "09354a916722da60",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "MIT IAP 2027",
+    "summary": "",
+    "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+    "canonicalUrl": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027",
+    "publishedAt": "2026-12-21T02:36:01.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 21,
+      "comments": 3
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "mitiap2027"
+  },
+  {
+    "id": "2f1075ad2d14c9aa",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "🔥Bsin-PaaS 4.1 发布，一站式企业数据价值空间",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504416",
+    "canonicalUrl": "https://www.oschina.net/news/504416",
+    "publishedAt": "2026-12-21T02:25:51.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "bsinpaas41发布一站式企业数据价值空间"
+  },
+  {
+    "id": "60c471c256564071",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+    "summary": "",
+    "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "canonicalUrl": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+    "publishedAt": "2026-12-21T01:58:31.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 140,
+      "comments": 66
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "eystudy58employeessaycheckingtheoutputofaiagentstakesmoreeffort"
+  },
+  {
+    "id": "d07e15a4a4deeefb",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "找了三个月的工作，发现不止是互联网寒冬 而是互联网冰河时代",
+    "summary": "寒冬熬过去还有春天，冰河时代 寒冷是常态，只能进化或者迁移。",
+    "url": "https://www.v2ex.com/t/1266173",
+    "canonicalUrl": "https://www.v2ex.com/t/1266173",
+    "publishedAt": "2026-12-21T01:41:28.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 63
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "找了三个月的工作发现不止是互联网寒冬而是互联网冰河时代"
+  },
+  {
+    "id": "3b2cf8ed73dfc5eb",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "summary": "",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "canonicalUrl": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "publishedAt": "2026-12-21T01:30:52.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 289,
+      "comments": 56
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "anthropictoblockclaudefrombeingusedtopretrainnewaimodels"
+  },
+  {
+    "id": "20dc0d8652823f83",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "v 佬们觉得 SKydive 怎么样？感觉就是一个炫头。理由如下",
+    "summary": "1. plus 只有一个小时的体验时间每周。 2. 即使充了 pro 也只有 25 的体验时间每周。 对于实际使用感觉没多大帮助。 以上只是我个人感觉。！！！",
+    "url": "https://www.v2ex.com/t/1266158",
+    "canonicalUrl": "https://www.v2ex.com/t/1266158",
+    "publishedAt": "2026-12-21T01:14:12.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 56
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "v佬们觉得skydive怎么样感觉就是一个炫头理由如下"
+  },
+  {
+    "id": "6bd700d0a8eea365",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "gosync 更新公告：v0.14.0 → v0.22.0",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504414",
+    "canonicalUrl": "https://www.oschina.net/news/504414",
+    "publishedAt": "2026-12-21T01:10:36.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "gosync更新公告v0140v0220"
+  },
+  {
+    "id": "601f687daec96a27",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "哪怕是奔往铁人三项的路上，也要开心的度过，第二个游戏上线，继续前 100 给铜",
+    "summary": "- 算是给未来的孩子的游戏吧，看自己在上班前（如果还有班上）能做几个吧，吐槽一下，现在做啥都是红海，门槛降低了，做的人多了，玩的人都玩不过来 - 欢迎各位厉评 …",
+    "url": "https://www.v2ex.com/t/1266151",
+    "canonicalUrl": "https://www.v2ex.com/t/1266151",
+    "publishedAt": "2026-12-21T01:04:51.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 87
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "哪怕是奔往铁人三项的路上也要开心的度过第二个游戏上线继续前100给铜"
+  },
+  {
+    "id": "0262762d0ae98c55",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "银河定投纳指和买红利低波 ETF 的神，股票也有免 5 的",
+    "summary": "最近红利低波 ETF 不错，纳指也是低位，可以开个银河买买纳指或者红利低波 ETF。",
+    "url": "https://www.v2ex.com/t/1266150",
+    "canonicalUrl": "https://www.v2ex.com/t/1266150",
+    "publishedAt": "2026-12-21T01:03:50.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 60
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "银河定投纳指和买红利低波etf的神股票也有免5的"
+  },
+  {
+    "id": "955d1b284a071cfa",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Anthropic's developer backlash has officially broken a GitHub record",
+    "summary": "",
+    "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "canonicalUrl": "https://twitter.com/hanoverr56/status/2134663585133412667",
+    "publishedAt": "2026-12-21T00:50:08.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 368,
+      "comments": 181
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "anthropicsdeveloperbacklashhasofficiallybrokenagithubrecord"
+  },
+  {
+    "id": "decc648d15fdd739",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "summary": "",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "canonicalUrl": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "publishedAt": "2026-12-21T00:41:17.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 396,
+      "comments": 127
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "anthropicsendgameaiguardrailsenforcedbylawverifiedbycryptography"
+  },
+  {
+    "id": "741e21f64f9236af",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+    "summary": "",
+    "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+    "canonicalUrl": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+    "publishedAt": "2026-12-21T00:22:16.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 113,
+      "comments": 43
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "japanssmartphoneactatoneyearappfeesfall4switchedbrowserorsearch"
+  },
+  {
+    "id": "ccf15a61f7b68340",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Goodbye, Anthropic",
+    "summary": "",
+    "url": "https://verne.sh/goodbye-anthropic/",
+    "canonicalUrl": "https://verne.sh/goodbye-anthropic",
+    "publishedAt": "2026-12-20T23:50:36.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 832,
+      "comments": 376
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "goodbyeanthropic"
+  },
+  {
+    "id": "f33047a47da0c0c1",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "RF Industries Q4 2026 Earnings Preview",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684359-rf-industries-q4-2026-earnings-preview?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684359-rf-industries-q4-2026-earnings-preview?feed_item_type=news",
+    "publishedAt": "2026-12-20T22:35:00.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "rfil"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "rfindustriesq42026earningspreview"
+  },
+  {
+    "id": "2914dfb4102e8a39",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Trump claims 3-point interest rate cut could generate $20T over a decade",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4684880-trump-claims-3-point-interest-rate-cut-could-generate-20t-over-a-decade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4684880-trump-claims-3-point-interest-rate-cut-could-generate-20t-over-a-decade?feed_item_type=news",
+    "publishedAt": "2026-12-20T22:15:51.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "us10y"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "trumpclaims3pointinterestratecutcouldgenerate20toveradecade"
+  },
+  {
+    "id": "a3806de1e5602709",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "summary": "",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "canonicalUrl": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "publishedAt": "2026-12-20T19:52:05.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 598,
+      "comments": 173
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "igotalivefeedofeveryonesgeminichattitles"
+  },
+  {
+    "id": "ddaf78c67a57afc7",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "ChipBeeRegister/Lossless-Scaling-2026",
+    "summary": "Lossless Scaling is a versatile application for resizing images and videos witho…",
+    "url": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026",
+    "canonicalUrl": "https://github.com/ChipBeeRegister/Lossless-Scaling-2026",
+    "publishedAt": "2026-12-20T19:19:01.000Z",
+    "fetchedAt": "2026-12-21T05:33:11.400Z",
+    "tags": [
+      "HTML",
+      "lossless-scal-download",
+      "lossless-scaling-3-dlss4",
+      "lossless-scaling-git-ver",
+      "lossless-scaling-patched"
+    ],
+    "signals": {
+      "stars": 3361,
+      "forks": 0
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "chipbeeregisterlosslessscaling2026"
+  }
+]
