@@ -1,5 +1,255 @@
 [
   {
+    "id": "6a14cf3ba8713bb8",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "summary": "",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+    "canonicalUrl": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+    "publishedAt": "2026-12-21T15:50:02.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 111,
+      "comments": 31
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "4kmaliciousagentskillsonskillsshdeliverawindowsinfostealer"
+  },
+  {
+    "id": "1c4e77bafd8a17cd",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "China’s “Mini Four-wheelers” Now a Hot Commodity in Global Markets",
+    "summary": "Over the past decade, CFMOTO’s all-terrain vehicle sales jumped from 20,000 unit…",
+    "url": "https://www.tmtpost.com/8248645.html",
+    "canonicalUrl": "https://www.tmtpost.com/8248645.html",
+    "publishedAt": "2026-12-21T15:43:14.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "chinasminifourwheelersnowahotcommodityinglobalmarkets"
+  },
+  {
+    "id": "84247f9bb384f032",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "日本智能手机竞争法生效一年之后佣金下降",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86225",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86225",
+    "publishedAt": "2026-12-21T15:15:40.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "日本智能手机竞争法生效一年之后佣金下降"
+  },
+  {
+    "id": "23b7f66bfb488250",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The Anti-Singularity",
+    "summary": "",
+    "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+    "canonicalUrl": "https://www.math.columbia.edu/~woit/wordpress?p=16057",
+    "publishedAt": "2026-12-21T14:56:45.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 131,
+      "comments": 56
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "theantisingularity"
+  },
+  {
+    "id": "beb7af13d6cb310d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "I hope Anthropic don’t bring an end to our luck",
+    "summary": "",
+    "url": "https://simmsreeve.com/blog/lucky/",
+    "canonicalUrl": "https://simmsreeve.com/blog/lucky",
+    "publishedAt": "2026-12-21T14:47:45.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 727,
+      "comments": 329
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "ihopeanthropicdontbringanendtoourluck"
+  },
+  {
+    "id": "13587f8c88b8e0e3",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "AI 辅助论文中的引用错误在 2026 年显著减少",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86224",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86224",
+    "publishedAt": "2026-12-21T14:38:31.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "ai辅助论文中的引用错误在2026年显著减少"
+  },
+  {
+    "id": "ce689cb6bf2ecb3e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "A Protein-Folding Expert Would Like a Word with Mathematicians",
+    "summary": "",
+    "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+    "canonicalUrl": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214",
+    "publishedAt": "2026-12-21T14:31:34.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 139,
+      "comments": 61
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "aproteinfoldingexpertwouldlikeawordwithmathematicians"
+  },
+  {
+    "id": "29bae307ad91d312",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Darktable 5.8.0",
+    "summary": "",
+    "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+    "canonicalUrl": "https://www.darktable.org/2026/12/darktable-5.8.0-released",
+    "publishedAt": "2026-12-21T14:25:54.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 144,
+      "comments": 42
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "darktable580"
+  },
+  {
+    "id": "aa3c64ff34cd86b4",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Meta 将监视 Muse 用户的会话",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86223",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86223",
+    "publishedAt": "2026-12-21T14:20:49.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "meta将监视muse用户的会话"
+  },
+  {
+    "id": "05c78377b47a710c",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "cc4g v0.4.0 发布，Web图形化AI工作台",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504440",
+    "canonicalUrl": "https://www.oschina.net/news/504440",
+    "publishedAt": "2026-12-21T14:16:34.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "cc4gv040发布web图形化ai工作台"
+  },
+  {
+    "id": "3e01fe7af738d53d",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "为解决网络攻击风险孟加拉国众多银行暂停服务",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86222",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86222",
+    "publishedAt": "2026-12-21T14:10:31.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "为解决网络攻击风险孟加拉国众多银行暂停服务"
+  },
+  {
+    "id": "fcfdb1b714ca9919",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "金杯电工3.15亿控股佳腾电业，补微细扁电磁线短板｜并购一线",
+    "summary": "拟配套13.67亿可转债，主业并购路径再延续。",
+    "url": "https://www.tmtpost.com/8248565.html",
+    "canonicalUrl": "https://www.tmtpost.com/8248565.html",
+    "publishedAt": "2026-12-21T14:03:38.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "金杯电工315亿控股佳腾电业补微细扁电磁线短板并购一线"
+  },
+  {
+    "id": "cf1a63886dad68c2",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Introducing OpenAI Voyager",
+    "summary": "OpenAI Voyager is a new program giving companies and researchers access to the n…",
+    "url": "https://openai.com/index/voyager",
+    "canonicalUrl": "https://openai.com/index/voyager",
+    "publishedAt": "2026-12-21T14:00:00.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "Release"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "introducingopenaivoyager"
+  },
+  {
     "id": "c16072f81d8fbeb9",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +265,45 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "gtavi下载峰值达122tbps按云厂商标价算一小时要270万美元"
+  },
+  {
+    "id": "8b10cdc53dcf54fb",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+    "summary": "",
+    "url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "canonicalUrl": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+    "publishedAt": "2026-12-21T12:54:46.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 219,
+      "comments": 74
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "brainadaptstoroboticthirdthumbalmostinstantlystudyfinds"
+  },
+  {
+    "id": "ab0359335269e12d",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "因假求职面试导致 Linux 开发机器遭到入侵 1Password 宣布将移除内部 Linux 设备",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86221",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86221",
+    "publishedAt": "2026-12-21T12:40:15.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "因假求职面试导致linux开发机器遭到入侵1password宣布将移除内部linux设备"
   },
   {
     "id": "b67390e7e2d0f31f",
@@ -51,6 +340,25 @@
     "titleKey": "c26因contracts争议重新进入审查现已再次完成定稿"
   },
   {
+    "id": "556c39290fcd513d",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "GPT-Live-1.2 上线：支持全双工视频，能同时听、说、看的全新语音模型",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504439/openai-gpt-live-1-2",
+    "canonicalUrl": "https://www.oschina.net/news/504439/openai-gpt-live-1-2",
+    "publishedAt": "2026-12-21T11:03:40.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "gptlive12上线支持全双工视频能同时听说看的全新语音模型"
+  },
+  {
     "id": "64249d964397b130",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -66,6 +374,125 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "canva为队列worker引入自适应反压机制缓解下游依赖过载"
+  },
+  {
+    "id": "90dcb6d614d6c9f5",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "只会生成逼真画面不算世界模型，智象提出Agentic World Model",
+    "summary": "数字世界的能力越强，物理世界的短板越明显，世界模型要补的正是这一课。",
+    "url": "https://www.tmtpost.com/8248224.html",
+    "canonicalUrl": "https://www.tmtpost.com/8248224.html",
+    "publishedAt": "2026-12-21T10:49:41.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "世界模型",
+      "大模型"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "只会生成逼真画面不算世界模型智象提出agenticworldmodel"
+  },
+  {
+    "id": "c58c06278c5c2eca",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "3130万亿Token之后，失衡的账本与换轨的底座",
+    "summary": "在这场剧烈的重定价里，资本对单纯的用户与故事失去耐心，行业正被迫从单一模型竞赛，强行换轨向大厂全栈算力、不挑卡的极端工程化、世界模型，以及企业组织的重写。",
+    "url": "https://www.tmtpost.com/8239087.html",
+    "canonicalUrl": "https://www.tmtpost.com/8239087.html",
+    "publishedAt": "2026-12-21T10:49:03.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "AGI",
+      "世界模型",
+      "大模型",
+      "智能大迁移",
+      "2026 T-EDGE 创新大会·双城记"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "3130万亿token之后失衡的账本与换轨的底座"
+  },
+  {
+    "id": "209ef54840933a6f",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "Kimi K3退场、Flash接棒，月之暗面的新取舍？",
+    "summary": "杨植麟的战略转向。",
+    "url": "https://www.tmtpost.com/8247588.html",
+    "canonicalUrl": "https://www.tmtpost.com/8247588.html",
+    "publishedAt": "2026-12-21T10:27:41.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "kimik3退场flash接棒月之暗面的新取舍"
+  },
+  {
+    "id": "e5fcd5d007b5dcec",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "1Password “自动填充”扩展会将敏感信息泄露给网站",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504438/1leak-1password-autofill-leak",
+    "canonicalUrl": "https://www.oschina.net/news/504438/1leak-1password-autofill-leak",
+    "publishedAt": "2026-12-21T10:27:29.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "1password自动填充扩展会将敏感信息泄露给网站"
+  },
+  {
+    "id": "ce76e13b92dbda4a",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "中国品牌正在改写商场的鄙视链",
+    "summary": "过去，判断一个中国品牌做到了哪一步，我们习惯看它能和谁做邻居。",
+    "url": "https://www.tmtpost.com/8248030.html",
+    "canonicalUrl": "https://www.tmtpost.com/8248030.html",
+    "publishedAt": "2026-12-21T10:27:15.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "中国品牌正在改写商场的鄙视链"
+  },
+  {
+    "id": "499d323ea4c895aa",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Apache Doris 4.2 正式发布：全面增强 AI 搜索、Agent 可观测性与湖仓分析能力",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504437",
+    "canonicalUrl": "https://www.oschina.net/news/504437",
+    "publishedAt": "2026-12-21T10:24:47.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "apachedoris42正式发布全面增强ai搜索agent可观测性与湖仓分析能力"
   },
   {
     "id": "159b7647c765f8cb",
@@ -85,6 +512,23 @@
     "titleKey": "前谷歌华人女工程师带队4人9个月干出18万星开源爆款orca让claude和codex同台组队写代码"
   },
   {
+    "id": "8a416fc41fc520f6",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "中国向 WHO 通报中东呼吸综合征病例",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86220",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86220",
+    "publishedAt": "2026-12-21T09:54:39.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "中国向who通报中东呼吸综合征病例"
+  },
+  {
     "id": "151e4ad3fa739aab",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -100,6 +544,274 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "dhh开扒微信支付宝为什么太糟糕力挺开源模型并质问darioaltman你们在怕什么"
+  },
+  {
+    "id": "aa432c19c7c485a7",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Working on Servo and improving the web platform for everyone",
+    "summary": "",
+    "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+    "canonicalUrl": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone",
+    "publishedAt": "2026-12-21T09:47:28.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 348,
+      "comments": 111
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "workingonservoandimprovingthewebplatformforeveryone"
+  },
+  {
+    "id": "1e4d3e1e23916430",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Geomys 创建后量子加密认证机构 Magnolia，称证书能小到 2.3 kB",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504433/magnolia-free-post-quantum-ca",
+    "canonicalUrl": "https://www.oschina.net/news/504433/magnolia-free-post-quantum-ca",
+    "publishedAt": "2026-12-21T09:47:11.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "geomys创建后量子加密认证机构magnolia称证书能小到23kb"
+  },
+  {
+    "id": "7604c08e1c8520fa",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Claude 提出了数万条生物学猜想，Anthropic 悬赏一亿美元征集验证",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504432/anthropic-conjectures",
+    "canonicalUrl": "https://www.oschina.net/news/504432/anthropic-conjectures",
+    "publishedAt": "2026-12-21T09:37:49.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "claude提出了数万条生物学猜想anthropic悬赏一亿美元征集验证"
+  },
+  {
+    "id": "72b8a35a90b174bd",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Not a great way for paying back what you learned from others",
+    "summary": "",
+    "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+    "canonicalUrl": "https://twitter.com/arthurmensch/status/2134902728568774739",
+    "publishedAt": "2026-12-21T09:32:34.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 1168,
+      "comments": 465
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "notagreatwayforpayingbackwhatyoulearnedfromothers"
+  },
+  {
+    "id": "0e294128ea249da7",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "逾 74 万唐吉诃德客户信息泄漏",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86219",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86219",
+    "publishedAt": "2026-12-21T09:28:02.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "逾74万唐吉诃德客户信息泄漏"
+  },
+  {
+    "id": "a3577346888ba78c",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "RuleGo v1.1.0 发布：国产轻量级、全场景、新一代组件编排规则引擎",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504429",
+    "canonicalUrl": "https://www.oschina.net/news/504429",
+    "publishedAt": "2026-12-21T08:30:54.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "rulegov110发布国产轻量级全场景新一代组件编排规则引擎"
+  },
+  {
+    "id": "7ba5d0be56209ed7",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "MIT 研究显示能从太空监视 AI 数据中心的污染排放",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86218",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86218",
+    "publishedAt": "2026-12-21T08:30:33.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "mit研究显示能从太空监视ai数据中心的污染排放"
+  },
+  {
+    "id": "9122445834614f11",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Linux 7.4 释出",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86217",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86217",
+    "publishedAt": "2026-12-21T08:03:55.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "linux74释出"
+  },
+  {
+    "id": "556a0f6369a11405",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "考研失败了,我该怎么办",
+    "summary": "老哥们好,本人男 22 岁, 明年 6 月毕业,就读于山东大学威海 考研大概率考不上了,信息与计算科学跨考 11408,估分也就在 320 左右,考得上海交通大…",
+    "url": "https://www.v2ex.com/t/1266312",
+    "canonicalUrl": "https://www.v2ex.com/t/1266312",
+    "publishedAt": "2026-12-21T06:53:23.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 89
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "考研失败了我该怎么办"
+  },
+  {
+    "id": "5fa305433bb155aa",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "无名大叔系统优化工具箱(3z9wOpt) v1.2.1 发布：14.6MB 单文件的 Windows 系统优化工具箱",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504427",
+    "canonicalUrl": "https://www.oschina.net/news/504427",
+    "publishedAt": "2026-12-21T06:52:06.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "无名大叔系统优化工具箱3z9woptv121发布146mb单文件的windows系统优化工具箱"
+  },
+  {
+    "id": "cdcb3a9bd13418c7",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "termlet v0.0.14.2发布，一个便携级、多标签、支持常见协议和文件传输、界面极简的字符终端客户端软件",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504426",
+    "canonicalUrl": "https://www.oschina.net/news/504426",
+    "publishedAt": "2026-12-21T06:10:24.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "termletv00142发布一个便携级多标签支持常见协议和文件传输界面极简的字符终端客户端软件"
+  },
+  {
+    "id": "708d885993090fa8",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerat…",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "canonicalUrl": "https://openai.com/index/gpt-ada-physics",
+    "publishedAt": "2026-12-21T06:00:00.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "Science"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "gptadahelpsphysicistsmakeprogressondecadesoldproblems"
+  },
+  {
+    "id": "742b692b312e99a1",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "The next generation of game development",
+    "summary": "OpenAI used GPT-Ada to build two games in two weeks.",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "canonicalUrl": "https://openai.com/index/next-generation-game-development",
+    "publishedAt": "2026-12-21T05:44:00.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "Publication"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "thenextgenerationofgamedevelopment"
+  },
+  {
+    "id": "d8b747cd8f8e1720",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "qOntology 开源本体工程平台 v1.1.7 版本更新：升级 AI 辅助建模能力，新增知识图谱抽取消息提醒",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504423",
+    "canonicalUrl": "https://www.oschina.net/news/504423",
+    "publishedAt": "2026-12-21T05:37:45.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "qontology开源本体工程平台v117版本更新升级ai辅助建模能力新增知识图谱抽取消息提醒"
   },
   {
     "id": "4421c8dc93a5b4b1",
@@ -346,7 +1058,7 @@
       "生活"
     ],
     "signals": {
-      "replies": 81
+      "replies": 273
     },
     "lang": "zh",
     "weight": 55,
@@ -472,6 +1184,27 @@
     "titleKey": "前三季度扣非净利超558亿元黄金铜价下跌致紫金矿业市值年内蒸发近5000亿"
   },
   {
+    "id": "7abedf958bed49f7",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "2026 年最值得购买的电子产品: OPPO Pad Mini",
+    "summary": "从 9 月苹果发布 iPhone Duo 以来, 我一直关注 阔折叠和小平板的 设备形态 原因很简单,在目前 AI 生产力如此爆炸的时代,我相信越来越多的人和我…",
+    "url": "https://www.v2ex.com/t/1266222",
+    "canonicalUrl": "https://www.v2ex.com/t/1266222",
+    "publishedAt": "2026-12-21T02:54:13.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 86
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "2026年最值得购买的电子产品oppopadmini"
+  },
+  {
     "id": "9ce687d15f73e32d",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -494,6 +1227,27 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "openaishutsdownexperimentalaimodelafteragentspursueunauthorizedgoals"
+  },
+  {
+    "id": "135749126bece41b",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "2027 是否仍是未来十年最好的一年",
+    "summary": "从开始工作至今，每年都会听到一句话“过去十年最差的一年，未来十年最好的一年” 不单指程序员，从各行各业来说，明年是否还是这么个场景呢 个人感觉大环境会在 2-3…",
+    "url": "https://www.v2ex.com/t/1266211",
+    "canonicalUrl": "https://www.v2ex.com/t/1266211",
+    "publishedAt": "2026-12-21T02:38:34.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 118
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "2027是否仍是未来十年最好的一年"
   },
   {
     "id": "09354a916722da60",
@@ -616,7 +1370,7 @@
       "OpenAI"
     ],
     "signals": {
-      "replies": 56
+      "replies": 97
     },
     "lang": "zh",
     "weight": 55,
@@ -656,7 +1410,7 @@
       "分享创造"
     ],
     "signals": {
-      "replies": 87
+      "replies": 106
     },
     "lang": "zh",
     "weight": 55,
@@ -677,7 +1431,7 @@
       "推广"
     ],
     "signals": {
-      "replies": 60
+      "replies": 97
     },
     "lang": "zh",
     "weight": 55,
@@ -748,6 +1502,27 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "japanssmartphoneactatoneyearappfeesfall4switchedbrowserorsearch"
+  },
+  {
+    "id": "bb1a04857ad058a8",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "做了个免费开源的 Typora 平替，Windows 安装包 3.33 MB，这次把 Mermaid 也补上了",
+    "summary": "**在线试写：[https://betterblueblue.github.io/blue-editor/](https://betterblueblue.gi…",
+    "url": "https://www.v2ex.com/t/1266141",
+    "canonicalUrl": "https://www.v2ex.com/t/1266141",
+    "publishedAt": "2026-12-21T00:10:50.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 98
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "做了个免费开源的typora平替windows安装包333mb这次把mermaid也补上了"
   },
   {
     "id": "ccf15a61f7b68340",

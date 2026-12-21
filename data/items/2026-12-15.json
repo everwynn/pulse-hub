@@ -35,7 +35,7 @@
     ],
     "signals": {
       "reactions": 137,
-      "comments": 90
+      "comments": 91
     },
     "lang": "en",
     "weight": 60,
@@ -473,8 +473,8 @@
       "desktop-agent"
     ],
     "signals": {
-      "stars": 4615,
-      "forks": 502
+      "stars": 4880,
+      "forks": 531
     },
     "lang": "en",
     "weight": 90,
@@ -537,8 +537,8 @@
       "rust"
     ],
     "signals": {
-      "reactions": 215,
-      "comments": 153
+      "reactions": 217,
+      "comments": 155
     },
     "lang": "en",
     "weight": 60,
@@ -1043,8 +1043,8 @@
       "gemini"
     ],
     "signals": {
-      "stars": 36697,
-      "forks": 6227
+      "stars": 38136,
+      "forks": 6421
     },
     "lang": "en",
     "weight": 90,

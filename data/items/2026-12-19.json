@@ -93,23 +93,6 @@
     "titleKey": "大陆的网络能流畅的看appletv影片吗"
   },
   {
-    "id": "0277c24aeb615083",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
-    "summary": "78% of Gen Z shoppers want nostalgic, screen-free gifts this holiday.",
-    "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-19T15:13:00.000Z",
-    "fetchedAt": "2026-12-20T04:55:16.415Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "wiredheadphonesanddigitalcamerasaretoppingwishlistsagainwhytheretrotechcomebackisjustbeginning"
-  },
-  {
     "id": "27b6bf7b9dbd7971",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -277,8 +260,8 @@
     "fetchedAt": "2026-12-20T04:55:16.415Z",
     "tags": [],
     "signals": {
-      "stars": 14743,
-      "forks": 389
+      "stars": 18892,
+      "forks": 483
     },
     "lang": "en",
     "weight": 90,
@@ -1260,6 +1243,28 @@
     "titleKey": "edgeaidaily早报12月19日"
   },
   {
+    "id": "0fdf1c922c6f78ae",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "A shallow dive into formal verification",
+    "summary": "",
+    "url": "https://vitalik.eth.link/general/2026/05/18/fv.html",
+    "canonicalUrl": "https://vitalik.eth.link/general/2026/05/18/fv.html",
+    "publishedAt": "2026-12-19T00:45:48.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 37,
+      "comments": 0
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "ashallowdiveintoformalverification"
+  },
+  {
     "id": "4a1ee373773d1e06",
     "sourceId": "qbitai",
     "sourceName": "量子位",
@@ -1476,8 +1481,8 @@
       "llm-tools"
     ],
     "signals": {
-      "stars": 2496,
-      "forks": 215
+      "stars": 2742,
+      "forks": 240
     },
     "lang": "en",
     "weight": 90,
@@ -1626,8 +1631,8 @@
       "resources"
     ],
     "signals": {
-      "reactions": 83,
-      "comments": 13
+      "reactions": 85,
+      "comments": 21
     },
     "lang": "en",
     "weight": 60,

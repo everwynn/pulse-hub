@@ -77,6 +77,28 @@
     "titleKey": "从aiide到agentic工程系统kiro如何拓展软件开发的边界"
   },
   {
+    "id": "eb68a3f3ede70a8b",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "summary": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPad…",
+    "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "canonicalUrl": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "publishedAt": "2026-12-16T14:12:21.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [
+      "C++"
+    ],
+    "signals": {
+      "stars": 2499,
+      "forks": 400
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "guangyidingoppopadminimacosrelease"
+  },
+  {
     "id": "e42309880543abff",
     "sourceId": "devto",
     "sourceName": "DEV Community",
@@ -129,7 +151,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "SirilLM/siri-llm",
-    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 2412",
+    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 2495",
     "url": "https://github.com/SirilLM/siri-llm",
     "canonicalUrl": "https://github.com/SirilLM/siri-llm",
     "publishedAt": "2026-12-16T14:01:50.000Z",
@@ -138,8 +160,8 @@
       "JavaScript"
     ],
     "signals": {
-      "stars": 2412,
-      "forks": 289
+      "stars": 2495,
+      "forks": 295
     },
     "lang": "en",
     "weight": 90,
@@ -942,8 +964,8 @@
       "webdev"
     ],
     "signals": {
-      "reactions": 188,
-      "comments": 186
+      "reactions": 191,
+      "comments": 197
     },
     "lang": "en",
     "weight": 60,
@@ -2374,8 +2396,8 @@
       "JavaScript"
     ],
     "signals": {
-      "stars": 5603,
-      "forks": 838
+      "stars": 6101,
+      "forks": 900
     },
     "lang": "en",
     "weight": 90,

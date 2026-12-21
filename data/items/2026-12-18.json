@@ -400,8 +400,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 92,
-      "comments": 53
+      "reactions": 98,
+      "comments": 55
     },
     "lang": "en",
     "weight": 60,
@@ -2084,6 +2084,25 @@
     "titleKey": "westillneedtomemorise"
   },
   {
+    "id": "61664d9aea9ec6e0",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Market beyond your means",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-bra…",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "canonicalUrl": "https://openai.com/index/market-beyond-your-means",
+    "publishedAt": "2026-12-18T00:00:00.000Z",
+    "fetchedAt": "2026-12-19T05:05:34.436Z",
+    "tags": [
+      "Product"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "marketbeyondyourmeans"
+  },
+  {
     "id": "69910452580972b3",
     "sourceId": "openai-news",
     "sourceName": "OpenAI News",
@@ -2118,25 +2137,6 @@
     "lang": "en",
     "weight": 95,
     "titleKey": "qodoreviewscode15xasfastwith50fewertokens"
-  },
-  {
-    "id": "61664d9aea9ec6e0",
-    "sourceId": "openai-news",
-    "sourceName": "OpenAI News",
-    "channel": "ai",
-    "title": "Market beyond your means",
-    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-bra…",
-    "url": "https://openai.com/index/market-beyond-your-means",
-    "canonicalUrl": "https://openai.com/index/market-beyond-your-means",
-    "publishedAt": "2026-12-18T00:00:00.000Z",
-    "fetchedAt": "2026-12-19T05:05:34.436Z",
-    "tags": [
-      "Product"
-    ],
-    "signals": {},
-    "lang": "en",
-    "weight": 95,
-    "titleKey": "marketbeyondyourmeans"
   },
   {
     "id": "489dc7c5ba74a612",
@@ -2392,8 +2392,8 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 109,
-      "comments": 48
+      "reactions": 113,
+      "comments": 49
     },
     "lang": "en",
     "weight": 60,

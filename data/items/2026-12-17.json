@@ -61,7 +61,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "anthropics/rattle",
-    "summary": "Rust · ★ 26668",
+    "summary": "Rust · ★ 28805",
     "url": "https://github.com/anthropics/rattle",
     "canonicalUrl": "https://github.com/anthropics/rattle",
     "publishedAt": "2026-12-17T15:10:54.000Z",
@@ -70,8 +70,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 26668,
-      "forks": 2060
+      "stars": 28805,
+      "forks": 2317
     },
     "lang": "en",
     "weight": 90,
@@ -1730,23 +1730,6 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "分享一下大家使用的牙刷吧"
-  },
-  {
-    "id": "aab477cc20c891c3",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-    "summary": "“My wife loves it and calls it her happy place.”",
-    "url": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-17T01:16:00.000Z",
-    "fetchedAt": "2026-12-11T14:59:38.996Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mywifeandiboughtabeachhouseinorangecounty15yearsagohereswhyiregretit"
   },
   {
     "id": "892197e2801e5b95",
