@@ -1,5 +1,317 @@
 [
   {
+    "id": "f941d21d6d54b8a3",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Alpha and Omega Semiconductor sinks almost 11% amid chip-stock weakness",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4685768-alpha-and-omega-semiconductor-sinks-almost-11-amid-chip-stock-weakness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4685768-alpha-and-omega-semiconductor-sinks-almost-11-amid-chip-stock-weakness?feed_item_type=news",
+    "publishedAt": "2026-12-22T15:47:03.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "aosl"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "alphaandomegasemiconductorsinksalmost11amidchipstockweakness"
+  },
+  {
+    "id": "4b9e99672d8249f9",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Fabrinet declines 8% amid broad weakness in technology stocks",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4685756-fabrinet-declines-8-percent-amid-broad-weakness-in-technology-stocks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4685756-fabrinet-declines-8-percent-amid-broad-weakness-in-technology-stocks?feed_item_type=news",
+    "publishedAt": "2026-12-22T15:46:46.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "fn"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "fabrinetdeclines8amidbroadweaknessintechnologystocks"
+  },
+  {
+    "id": "9a76f40581d05085",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Onto Innovation retreats 7% amid Citi's defensive semiconductor stance",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4685754-onto-innovation-retreats-7-percent-amid-citis-defensive-semiconductor-stance?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4685754-onto-innovation-retreats-7-percent-amid-citis-defensive-semiconductor-stance?feed_item_type=news",
+    "publishedAt": "2026-12-22T15:46:02.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "onto"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "ontoinnovationretreats7amidcitisdefensivesemiconductorstance"
+  },
+  {
+    "id": "51336627bd6a6dcd",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Tower Semiconductor retreats 9% amid weakness across semiconductor peers",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4685775-tower-semiconductor-retreats-9-percent-amid-weakness-across-semiconductor-peers?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4685775-tower-semiconductor-retreats-9-percent-amid-weakness-across-semiconductor-peers?feed_item_type=news",
+    "publishedAt": "2026-12-22T15:45:51.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "tsem"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "towersemiconductorretreats9amidweaknessacrosssemiconductorpeers"
+  },
+  {
+    "id": "fdf18fd34fbc1698",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Google DeepMind's built-in security agent significantly reduces prompt injection attacks",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4685733-google-deepminds-built-in-security-agent-significantly-reduces-prompt-injection-attacks?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4685733-google-deepminds-built-in-security-agent-significantly-reduces-prompt-injection-attacks?feed_item_type=news",
+    "publishedAt": "2026-12-22T15:45:34.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "goog",
+      "googl"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "googledeepmindsbuiltinsecurityagentsignificantlyreducespromptinjectionattacks"
+  },
+  {
+    "id": "b4388104752c0bd0",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Ramaco Resources advances 12%, extending its three-day gain",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4685773-ramaco-resources-advances-12-extending-its-three-day-gain?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4685773-ramaco-resources-advances-12-extending-its-three-day-gain?feed_item_type=news",
+    "publishedAt": "2026-12-22T15:45:09.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "metc"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "ramacoresourcesadvances12extendingitsthreedaygain"
+  },
+  {
+    "id": "21b6a7f2ae90bfec",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?",
+    "summary": "“Her employer does not offer any retirement plan.”",
+    "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-22T15:31:00.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "shehasnoplansformarriagemydaughter39earns115000livesrentfreebutonlyhas30000forretirementwhatshouldshedo"
+  },
+  {
+    "id": "447a4cb0f004303c",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+    "summary": "For decades, the paycheck got you out of bed.",
+    "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-22T15:29:00.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "readytoretireanswerthese5questionstomakesureyourlifeafterworkisahappyone"
+  },
+  {
+    "id": "516a1ab5aa98245a",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+    "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+    "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-22T15:15:00.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "iput5000ina529planformynephewhismotherthenadopteda1000dogdoiretaliate"
+  },
+  {
+    "id": "9e3ab1abefea2613",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Is it fair to ask a family member for a loan right before Christmas?",
+    "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+    "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-22T15:00:00.000Z",
+    "fetchedAt": "2026-12-22T06:40:57.235Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "isitfairtoaskafamilymemberforaloanrightbeforechristmas"
+  },
+  {
+    "id": "562d2d40f78d409b",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "当 Demo 不再稀缺：FDE 论坛谈 AI 走进业务的真实门槛",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/fLqEWmp30AJbdgWprJ8D?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/fLqEWmp30AJbdgWprJ8D",
+    "publishedAt": "2026-12-22T14:58:22.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "当demo不再稀缺fde论坛谈ai走进业务的真实门槛"
+  },
+  {
+    "id": "fc3c356044be44b2",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "summary": "The National Security Agency warned that AI’s ability to improve itself could ov…",
+    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-22T14:45:00.000Z",
+    "fetchedAt": "2026-12-18T14:59:03.268Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
+  },
+  {
+    "id": "1f1019ab1524cc72",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "You could have over $400 in unused perks hiding in your subscriptions",
+    "summary": "Time to check whether those recurring charges are worth your hard-earned money.",
+    "url": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-22T14:45:00.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "youcouldhaveover400inunusedperkshidinginyoursubscriptions"
+  },
+  {
+    "id": "c586778f2fc27d1e",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship?",
+    "summary": "“We’re both married, and over the decades we’ve raised children.”",
+    "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-22T14:45:00.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "myfriendof35yearsisobsessedwithotherpeoplesmortgagesandhousepricesshouldiendthefriendship"
+  },
+  {
+    "id": "b916c70b98a7ef2e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Endometriosis: A Cancer-Like Phenomenon",
+    "summary": "",
+    "url": "https://www.intechopen.com/chapters/1241764",
+    "canonicalUrl": "https://www.intechopen.com/chapters/1241764",
+    "publishedAt": "2026-12-22T14:08:25.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 181,
+      "comments": 34
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "endometriosisacancerlikephenomenon"
+  },
+  {
+    "id": "c50b7582540f75fb",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "教授用Astra突袭博士生课题！伯克利数学系大瓜，“丘成桐都组织800人用AI了”",
+    "summary": "允悲！",
+    "url": "https://www.qbitai.com/2026/12/518871.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518871.html",
+    "publishedAt": "2026-12-22T14:06:26.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "资讯",
+      "AI",
+      "UC伯克利",
+      "数学"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "教授用astra突袭博士生课题伯克利数学系大瓜丘成桐都组织800人用ai了"
+  },
+  {
+    "id": "a2f304524638e0c1",
+    "sourceId": "deepmind-blog",
+    "sourceName": "Google DeepMind",
+    "channel": "ai",
+    "title": "Bringing real-time security oversight to AI agents",
+    "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "canonicalUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+    "publishedAt": "2026-12-22T14:02:46.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "bringingrealtimesecurityoversighttoaiagents"
+  },
+  {
     "id": "00e0ec898c79de4a",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +327,89 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "cloudflare采用无头共识算法quepaxa"
+  },
+  {
+    "id": "4d2ddec02896d450",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "How Dell’s stock defied the doubters to become one of the S&P 500’s biggest winners this year",
+    "summary": "Dell pushed past elevated memory-chip costs and a sluggish PC market as it rode …",
+    "url": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-22T14:00:00.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "howdellsstockdefiedthedoubterstobecomeoneofthesp500sbiggestwinnersthisyear"
+  },
+  {
+    "id": "6c6c839451feb11d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Linux on Apple Silicon M1-M6",
+    "summary": "",
+    "url": "https://aurorasilicon.org/",
+    "canonicalUrl": "https://aurorasilicon.org/",
+    "publishedAt": "2026-12-22T13:38:26.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 284,
+      "comments": 168
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "linuxonapplesiliconm1m6"
+  },
+  {
+    "id": "514ca8c29353573a",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenWrt 25.12.7 fixes critical vulnerability",
+    "summary": "",
+    "url": "https://lwn.net/Articles/1115634/",
+    "canonicalUrl": "https://lwn.net/Articles/1115634",
+    "publishedAt": "2026-12-22T13:37:05.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 35,
+      "comments": 10
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openwrt25127fixescriticalvulnerability"
+  },
+  {
+    "id": "7f9ab85090d3e47e",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "心衰大药II期市场预期走弱、年内股价近腰斩，信立泰拿“青苗”BD讲新故事",
+    "summary": "公司年内累计跌幅约45%，而压制市场情绪的，很大一部分来自此前心衰管线JK07不及预期的II期临床数据。",
+    "url": "https://www.tmtpost.com/8249666.html",
+    "canonicalUrl": "https://www.tmtpost.com/8249666.html",
+    "publishedAt": "2026-12-22T13:24:57.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "创新药",
+      "出海",
+      "生物医药",
+      "医疗健康"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "心衰大药ii期市场预期走弱年内股价近腰斩信立泰拿青苗bd讲新故事"
   },
   {
     "id": "e81324d1cca623bd",
@@ -34,6 +429,63 @@
     "titleKey": "firefox159支持基于滚动的css动画至此主流浏览器均已提供基线支持"
   },
   {
+    "id": "78b12d21ed00a827",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "厘清智能发布Litchi World，推动机器人训练环境随任务扩展",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/12/518852.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518852.html",
+    "publishedAt": "2026-12-22T12:54:47.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "资讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "厘清智能发布litchiworld推动机器人训练环境随任务扩展"
+  },
+  {
+    "id": "719d2b077909bea7",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "中国智能硬件出海，如何从15万条评价里找到新生意？｜出海爆品先知",
+    "summary": "15万条亚马逊用户评价里，只有3条提到水面清洁。",
+    "url": "https://www.tmtpost.com/8249679.html",
+    "canonicalUrl": "https://www.tmtpost.com/8249679.html",
+    "publishedAt": "2026-12-22T12:32:25.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "出海参考",
+      "全球化",
+      "智能硬件"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "中国智能硬件出海如何从15万条评价里找到新生意出海爆品先知"
+  },
+  {
+    "id": "a0e9e361a118856c",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？",
+    "summary": "Claude 5.6双模型发布，为何反遭全网退订？",
+    "url": "https://www.tmtpost.com/8249438.html",
+    "canonicalUrl": "https://www.tmtpost.com/8249438.html",
+    "publishedAt": "2026-12-22T12:13:54.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "硬刚openaiclaude56双模型齐发为何越强越受争议"
+  },
+  {
     "id": "f8e1d4c58c43609f",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -49,6 +501,86 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "微软在azurelocal上正式发布foundrylocal和githubenterpriselocal"
+  },
+  {
+    "id": "e6ab5ff3406a280a",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "模型决定硬件的时代开始了：一套WALL-B，自变量造出三种机器人",
+    "summary": "WALL-B具身通用模型撑起复杂任务",
+    "url": "https://www.qbitai.com/2026/12/518834.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518834.html",
+    "publishedAt": "2026-12-22T11:40:54.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "资讯",
+      "自变量"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "模型决定硬件的时代开始了一套wallb自变量造出三种机器人"
+  },
+  {
+    "id": "9ca3112198789fda",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504473",
+    "canonicalUrl": "https://www.oschina.net/news/504473",
+    "publishedAt": "2026-12-22T11:40:19.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "deepseek包揽openrouter周榜前三新模型首周调用量达110万亿token"
+  },
+  {
+    "id": "8319b2191d36c903",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Bosch launches official heat pump APIs for local and remote access",
+    "summary": "",
+    "url": "https://developer.bosch-homecomfortgroup.com/",
+    "canonicalUrl": "https://developer.bosch-homecomfortgroup.com/",
+    "publishedAt": "2026-12-22T11:36:06.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 227,
+      "comments": 114
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "boschlaunchesofficialheatpumpapisforlocalandremoteaccess"
+  },
+  {
+    "id": "422e11878ae3815a",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "移远开发者专访 | 物联之外，静待花开",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504472",
+    "canonicalUrl": "https://www.oschina.net/news/504472",
+    "publishedAt": "2026-12-22T11:01:15.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "移远开发者专访物联之外静待花开"
   },
   {
     "id": "b6085c09d1741622",
@@ -68,6 +600,93 @@
     "titleKey": "anthropic敦促开发者从智能体治理框架中移除过时的结构"
   },
   {
+    "id": "83ef964674583aac",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "硬折扣赛道，开启巷战？",
+    "summary": "硬折扣超市，加速开店",
+    "url": "https://www.tmtpost.com/8249337.html",
+    "canonicalUrl": "https://www.tmtpost.com/8249337.html",
+    "publishedAt": "2026-12-22T10:47:36.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "硬折扣赛道开启巷战"
+  },
+  {
+    "id": "dee40ea1b1d61f08",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "AI写歌五分钟一首，音乐工业链条里谁的岗位被偷了？",
+    "summary": "AI消灭手艺人？",
+    "url": "https://www.tmtpost.com/8249319.html",
+    "canonicalUrl": "https://www.tmtpost.com/8249319.html",
+    "publishedAt": "2026-12-22T10:40:32.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "ai写歌五分钟一首音乐工业链条里谁的岗位被偷了"
+  },
+  {
+    "id": "40e075a95decda30",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "雷军赶上AI大模型的末班车",
+    "summary": "罗福莉的模型，雷军的家底。",
+    "url": "https://www.tmtpost.com/8248849.html",
+    "canonicalUrl": "https://www.tmtpost.com/8248849.html",
+    "publishedAt": "2026-12-22T10:40:19.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "雷军赶上ai大模型的末班车"
+  },
+  {
+    "id": "7a2c72eafce6d3fa",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "ShinyHunters 成员被控雇凶杀人",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86232",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86232",
+    "publishedAt": "2026-12-22T10:26:34.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "shinyhunters成员被控雇凶杀人"
+  },
+  {
+    "id": "8af8573360cfcccf",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "GPUWorks 开源版 v26.13.0 版本发布！",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504471",
+    "canonicalUrl": "https://www.oschina.net/news/504471",
+    "publishedAt": "2026-12-22T10:03:05.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "gpuworks开源版v26130版本发布"
+  },
+  {
     "id": "26ef9710dd2d0851",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -83,6 +702,25 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "被大模型折腾了一年linux二号人物坦言al翻出几十年的旧账接下来18个月会很难熬"
+  },
+  {
+    "id": "a9b706b734076f1d",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "“制裁” Anthropic 的许可证火了，有开发者称 Claude 拒绝处理这类代码",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504470/mit-no-claude-license",
+    "canonicalUrl": "https://www.oschina.net/news/504470/mit-no-claude-license",
+    "publishedAt": "2026-12-22T10:02:22.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "制裁anthropic的许可证火了有开发者称claude拒绝处理这类代码"
   },
   {
     "id": "9788df748e5a641a",
@@ -119,6 +757,265 @@
     "titleKey": "snowflake实时分析架构解析数据摄取流式转换与高并发查询技术趋势"
   },
   {
+    "id": "4cd1697414aa17ca",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "腾势Z9S预售，迪迪虾也要上车了",
+    "summary": "纯电续航1100km",
+    "url": "https://www.qbitai.com/2026/12/518830.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518830.html",
+    "publishedAt": "2026-12-22T09:50:34.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "资讯",
+      "比亚迪"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "腾势z9s预售迪迪虾也要上车了"
+  },
+  {
+    "id": "9ad839e2e2ac85c7",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "多阶段 AI 推理，选最快的节点为何会让任务停下来？",
+    "summary": "",
+    "url": "https://www.oschina.net/doc/843",
+    "canonicalUrl": "https://www.oschina.net/doc/843",
+    "publishedAt": "2026-12-22T09:46:56.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "多阶段ai推理选最快的节点为何会让任务停下来"
+  },
+  {
+    "id": "c412a0cfce923aef",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "当另一个智能体接手 AI 写的代码",
+    "summary": "",
+    "url": "https://www.oschina.net/doc/835",
+    "canonicalUrl": "https://www.oschina.net/doc/835",
+    "publishedAt": "2026-12-22T09:45:01.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "当另一个智能体接手ai写的代码"
+  },
+  {
+    "id": "7b785b325e440431",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51004044",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=51004044",
+    "publishedAt": "2026-12-22T09:36:14.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 892,
+      "comments": 395
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "askhnanywaywecouldhaveanadditionalnonaifrontpage"
+  },
+  {
+    "id": "934242a53e9fb9a5",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86231",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86231",
+    "publishedAt": "2026-12-22T09:30:53.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "eff发布浏览器扩展从搜索结果里过滤ai生成内容"
+  },
+  {
+    "id": "5f8a4c20bc965b0c",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "AI 重写的科学软件算得准吗？",
+    "summary": "",
+    "url": "https://www.oschina.net/doc/834",
+    "canonicalUrl": "https://www.oschina.net/doc/834",
+    "publishedAt": "2026-12-22T09:00:06.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "ai重写的科学软件算得准吗"
+  },
+  {
+    "id": "dcab8c7d5164028d",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "DBErp 3.0.11 正式发布：主程序更新改由 DBPanel 执行",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504460",
+    "canonicalUrl": "https://www.oschina.net/news/504460",
+    "publishedAt": "2026-12-22T08:27:30.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "dberp3011正式发布主程序更新改由dbpanel执行"
+  },
+  {
+    "id": "cbf73bd91bc038b2",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Git 从 2.56 直接跳到 2.98，下一个版本号是 3.0",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504459/git-2-98",
+    "canonicalUrl": "https://www.oschina.net/news/504459/git-2-98",
+    "publishedAt": "2026-12-22T08:23:22.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "git从256直接跳到298下一个版本号是30"
+  },
+  {
+    "id": "24c9d8efff2aa1e2",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "DBPanel 1.1.9 发布：珑大产品可在面板内在线更新",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504457",
+    "canonicalUrl": "https://www.oschina.net/news/504457",
+    "publishedAt": "2026-12-22T08:13:00.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "dbpanel119发布珑大产品可在面板内在线更新"
+  },
+  {
+    "id": "fdc9c93c767590fc",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "What's Your Chinese Zodiac Animal? Join The Third Cup's New Year Postcard Event",
+    "summary": "Find your Chinese zodiac animal and make a bilingual Lunar New Year postcard at …",
+    "url": "https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94",
+    "canonicalUrl": "https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94",
+    "publishedAt": "2026-12-22T08:10:16.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "community",
+      "discuss",
+      "showdev",
+      "culture"
+    ],
+    "signals": {
+      "reactions": 121,
+      "comments": 90
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "whatsyourchinesezodiacanimaljointhethirdcupsnewyearpostcardevent"
+  },
+  {
+    "id": "b180c923d8345c8c",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Meta 被控上传了 82 TiB 安娜的档案盗版书库",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86230",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86230",
+    "publishedAt": "2026-12-22T07:47:32.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "meta被控上传了82tib安娜的档案盗版书库"
+  },
+  {
+    "id": "e93aaa87d0eb644e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "I'm canceling my Anthropic Max subscription",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51002983",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=51002983",
+    "publishedAt": "2026-12-22T07:34:38.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 979,
+      "comments": 253
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "imcancelingmyanthropicmaxsubscription"
+  },
+  {
+    "id": "95f3fabc88b86603",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ask HN: Where did you move to from Claude Code",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51002896",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=51002896",
+    "publishedAt": "2026-12-22T07:21:28.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 804,
+      "comments": 357
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "askhnwheredidyoumovetofromclaudecode"
+  },
+  {
     "id": "1ec24e2ec66ef703",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -134,6 +1031,23 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "anthropic吃完了开源的饭开始掀桌子"
+  },
+  {
+    "id": "6eecaaf45fc509f6",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Anthropic 对模型的安全限制引发广泛争议",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86229",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86229",
+    "publishedAt": "2026-12-22T06:40:55.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "anthropic对模型的安全限制引发广泛争议"
   },
   {
     "id": "0990df5d1daedc60",
@@ -174,6 +1088,64 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "gatekeepersystemsreportsq4results"
+  },
+  {
+    "id": "d1d39bb1c8e94603",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+    "summary": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+    "url": "https://www.qbitai.com/2026/12/518786.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518786.html",
+    "publishedAt": "2026-12-22T06:31:15.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "资讯",
+      "东阳光北京未来实验室",
+      "灵巧操作"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "灵巧操作gpt时刻将至东阳光未来实验室推出标准化超清教材"
+  },
+  {
+    "id": "50d9fa506afc538d",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "OpenWrt 25.12.7 释出修复高危漏洞",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86228",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86228",
+    "publishedAt": "2026-12-22T06:24:28.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "openwrt25127释出修复高危漏洞"
+  },
+  {
+    "id": "578a08f24ca9330a",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "5系报价跌破23万？！宝马降价降出热搜了",
+    "summary": "宝马紧急回应",
+    "url": "https://www.qbitai.com/2026/12/518770.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/518770.html",
+    "publishedAt": "2026-12-22T06:18:37.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "智能车参考",
+      "宝马"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "5系报价跌破23万宝马降价降出热搜了"
   },
   {
     "id": "49fb50b7d5d60ef3",
@@ -234,6 +1206,23 @@
     "titleKey": "phaostechnologyreportsfyresults"
   },
   {
+    "id": "fe8e5f655b8048a3",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "2026 年度汉字是“智”",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86227",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86227",
+    "publishedAt": "2026-12-22T06:15:02.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "2026年度汉字是智"
+  },
+  {
     "id": "8a3da1f68a93a15d",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -281,7 +1270,7 @@
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
     "channel": "tech",
-    "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
+    "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
     "summary": "",
     "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
     "canonicalUrl": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
@@ -291,8 +1280,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 57,
-      "comments": 8
+      "points": 1288,
+      "comments": 372
     },
     "lang": "en",
     "weight": 92,
@@ -435,6 +1424,27 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "五粮液年轻化跳出宴席奔赴年轻人的生活现场"
+  },
+  {
+    "id": "e46f752f9dea015a",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "健身第十三个月了",
+    "summary": "去年 11 月中旬开始进健身房健身，到现在也快十三个月了，从一开始的 85kg 到现在的 75kg，虽然体重变化没有很大，但身材肉眼可见的有线条。",
+    "url": "https://www.v2ex.com/t/1266596",
+    "canonicalUrl": "https://www.v2ex.com/t/1266596",
+    "publishedAt": "2026-12-22T04:15:44.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 77
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "健身第十三个月了"
   },
   {
     "id": "17a1b919a6651167",
@@ -701,8 +1711,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 403,
-      "comments": 172
+      "points": 1003,
+      "comments": 494
     },
     "lang": "en",
     "weight": 92,
@@ -723,12 +1733,33 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 413,
-      "comments": 92
+      "points": 801,
+      "comments": 151
     },
     "lang": "en",
     "weight": 92,
     "titleKey": "kimik32flash"
+  },
+  {
+    "id": "d4d4848181e39526",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "告别 surge/clash 等，做了个 AI 时代的更好看好用的智能代理软件",
+    "summary": "开源的代理客户端我用过不少，内核一个比一个强，但说实话，很多界面和交互还停在上个世纪：出了问题只能翻日志猜，想让某个 App 换条线路得去手改配置，改完也不知道…",
+    "url": "https://www.v2ex.com/t/1266522",
+    "canonicalUrl": "https://www.v2ex.com/t/1266522",
+    "publishedAt": "2026-12-22T01:56:50.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 142
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "告别surgeclash等做了个ai时代的更好看好用的智能代理软件"
   },
   {
     "id": "0537d052b6c2d255",
@@ -751,23 +1782,6 @@
     "titleKey": "元戎新一代robotaxi启动示范运营规模化量产优势加速拓展全球市场"
   },
   {
-    "id": "9e3ab1abefea2613",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Is it fair to ask a family member for a loan right before Christmas?",
-    "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-    "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-22T01:35:00.000Z",
-    "fetchedAt": "2026-12-22T06:40:57.235Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "isitfairtoaskafamilymemberforaloanrightbeforechristmas"
-  },
-  {
     "id": "3ba2bf137dccc658",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -782,7 +1796,7 @@
       "生活"
     ],
     "signals": {
-      "replies": 74
+      "replies": 107
     },
     "lang": "zh",
     "weight": 55,
@@ -803,7 +1817,7 @@
       "程序员"
     ],
     "signals": {
-      "replies": 98
+      "replies": 132
     },
     "lang": "zh",
     "weight": 55,
@@ -824,11 +1838,53 @@
       "分享发现"
     ],
     "signals": {
-      "replies": 166
+      "replies": 309
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "年底最让人感动的prompt"
+  },
+  {
+    "id": "3450ef4f572a8acf",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "话说你们吃饺子都什么蘸料？？",
+    "summary": "蘸醋吧，我一般都是直接宁化府的纯醋，不兑，感觉有点呛呢 蘸蒜泥小米辣酱油吧，又有点偏咸了 纯吃吧，差点意思 你们都蘸什么，请交出你们的焚诀",
+    "url": "https://www.v2ex.com/t/1266499",
+    "canonicalUrl": "https://www.v2ex.com/t/1266499",
+    "publishedAt": "2026-12-22T01:08:16.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 74
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "话说你们吃饺子都什么蘸料"
+  },
+  {
+    "id": "b3982031bab1b436",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "感觉今年过得特别快，是年龄大了，还是社交媒体和 AI 的影响？",
+    "summary": "一年又快结束了，今年明显比往年快。",
+    "url": "https://www.v2ex.com/t/1266494",
+    "canonicalUrl": "https://www.v2ex.com/t/1266494",
+    "publishedAt": "2026-12-22T00:53:42.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 90
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "感觉今年过得特别快是年龄大了还是社交媒体和ai的影响"
   },
   {
     "id": "002ed82061ed9798",
@@ -867,7 +1923,7 @@
       "推广"
     ],
     "signals": {
-      "replies": 86
+      "replies": 161
     },
     "lang": "zh",
     "weight": 55,
@@ -896,21 +1952,23 @@
     "titleKey": "claude56sonnetandopusprovidedanthropicwillletthemworkforyou"
   },
   {
-    "id": "516a1ab5aa98245a",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-    "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-    "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-21T23:45:00.000Z",
-    "fetchedAt": "2026-12-21T17:53:24.642Z",
-    "tags": [],
+    "id": "d5f91ae81b359f7d",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Opening an OpenAI Office in Canada",
+    "summary": "OpenAI is opening an office in Toronto and hiring locally.",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "canonicalUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "publishedAt": "2026-12-22T00:00:00.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [
+      "Company"
+    ],
     "signals": {},
     "lang": "en",
-    "weight": 68,
-    "titleKey": "iput5000ina529planformynephewhismotherthenadopteda1000dogdoiretaliate"
+    "weight": 95,
+    "titleKey": "openinganopenaiofficeincanada"
   },
   {
     "id": "9cbe3697372cdb06",
@@ -949,8 +2007,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 1618,
-      "comments": 487
+      "points": 2562,
+      "comments": 706
     },
     "lang": "en",
     "weight": 92,
@@ -1103,8 +2161,8 @@
       "sideprojects"
     ],
     "signals": {
-      "reactions": 130,
-      "comments": 29
+      "reactions": 137,
+      "comments": 32
     },
     "lang": "en",
     "weight": 60,

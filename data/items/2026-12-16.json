@@ -91,8 +91,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 3004,
-      "forks": 462
+      "stars": 3230,
+      "forks": 485
     },
     "lang": "en",
     "weight": 90,
@@ -151,7 +151,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "SirilLM/siri-llm",
-    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 2552",
+    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 2604",
     "url": "https://github.com/SirilLM/siri-llm",
     "canonicalUrl": "https://github.com/SirilLM/siri-llm",
     "publishedAt": "2026-12-16T14:01:50.000Z",
@@ -160,8 +160,8 @@
       "JavaScript"
     ],
     "signals": {
-      "stars": 2552,
-      "forks": 302
+      "stars": 2604,
+      "forks": 307
     },
     "lang": "en",
     "weight": 90,
@@ -310,8 +310,8 @@
       "claude-code"
     ],
     "signals": {
-      "stars": 1886,
-      "forks": 143
+      "stars": 1941,
+      "forks": 146
     },
     "lang": "en",
     "weight": 90,
@@ -991,8 +991,8 @@
       "webdev"
     ],
     "signals": {
-      "reactions": 191,
-      "comments": 197
+      "reactions": 193,
+      "comments": 204
     },
     "lang": "en",
     "weight": 60,

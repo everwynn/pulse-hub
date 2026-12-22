@@ -260,8 +260,8 @@
     "fetchedAt": "2026-12-20T04:55:16.415Z",
     "tags": [],
     "signals": {
-      "stars": 20341,
-      "forks": 535
+      "stars": 21474,
+      "forks": 588
     },
     "lang": "en",
     "weight": 90,
@@ -326,23 +326,6 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "broadcomtexasinstrumentsstandoutastopsemiconductorstocksfor2027jpm"
-  },
-  {
-    "id": "447a4cb0f004303c",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-    "summary": "For decades, the paycheck got you out of bed.",
-    "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-19T13:00:00.000Z",
-    "fetchedAt": "2026-12-19T14:07:17.850Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "readytoretireanswerthese5questionstomakesureyourlifeafterworkisahappyone"
   },
   {
     "id": "0d79ad48278df597",
@@ -572,8 +555,8 @@
       "Python"
     ],
     "signals": {
-      "stars": 2008,
-      "forks": 340
+      "stars": 2031,
+      "forks": 349
     },
     "lang": "en",
     "weight": 90,
@@ -1489,7 +1472,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "Bndrwe/bob",
-    "summary": "3D modeling, lighting and path tracing for AI agents.",
+    "summary": "A 3D modeling, lighting and rendering engine for AI agents.",
     "url": "https://github.com/Bndrwe/bob",
     "canonicalUrl": "https://github.com/Bndrwe/bob",
     "publishedAt": "2026-12-18T20:56:48.000Z",
@@ -1503,8 +1486,8 @@
       "llm-tools"
     ],
     "signals": {
-      "stars": 2895,
-      "forks": 256
+      "stars": 2968,
+      "forks": 260
     },
     "lang": "en",
     "weight": 90,
