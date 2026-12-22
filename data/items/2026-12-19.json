@@ -260,8 +260,8 @@
     "fetchedAt": "2026-12-20T04:55:16.415Z",
     "tags": [],
     "signals": {
-      "stars": 18892,
-      "forks": 483
+      "stars": 20341,
+      "forks": 535
     },
     "lang": "en",
     "weight": 90,
@@ -556,6 +556,28 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "1年14万亿tokentcl把ai落地的焦虑搞没了"
+  },
+  {
+    "id": "d91e7fe9d7f98e5a",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "khanhduytran0/3uFPSync",
+    "summary": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigni…",
+    "url": "https://github.com/khanhduytran0/3uFPSync",
+    "canonicalUrl": "https://github.com/khanhduytran0/3uFPSync",
+    "publishedAt": "2026-12-19T10:07:18.000Z",
+    "fetchedAt": "2026-12-22T06:40:57.235Z",
+    "tags": [
+      "Python"
+    ],
+    "signals": {
+      "stars": 2008,
+      "forks": 340
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "khanhduytran03ufpsync"
   },
   {
     "id": "8e2198740604af42",
@@ -1481,8 +1503,8 @@
       "llm-tools"
     ],
     "signals": {
-      "stars": 2742,
-      "forks": 240
+      "stars": 2895,
+      "forks": 256
     },
     "lang": "en",
     "weight": 90,
@@ -1631,8 +1653,8 @@
       "resources"
     ],
     "signals": {
-      "reactions": 85,
-      "comments": 21
+      "reactions": 86,
+      "comments": 23
     },
     "lang": "en",
     "weight": 60,

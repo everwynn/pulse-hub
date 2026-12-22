@@ -340,6 +340,27 @@
     "titleKey": "c26因contracts争议重新进入审查现已再次完成定稿"
   },
   {
+    "id": "6f68ae74b15a6b30",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "20261221 WORLD",
+    "summary": "作为一个以文字交流为主的社区，V2EX 已经存在了十多年。",
+    "url": "https://www.v2ex.com/t/1266421",
+    "canonicalUrl": "https://www.v2ex.com/t/1266421",
+    "publishedAt": "2026-12-21T11:41:05.000Z",
+    "fetchedAt": "2026-12-22T06:40:57.235Z",
+    "tags": [
+      "WORLD"
+    ],
+    "signals": {
+      "replies": 181
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "20261221world"
+  },
+  {
     "id": "556c39290fcd513d",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -645,6 +666,28 @@
     "titleKey": "逾74万唐吉诃德客户信息泄漏"
   },
   {
+    "id": "99fbb9638086bcf1",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+    "summary": "",
+    "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+    "canonicalUrl": "https://sparcero.com/apis/eu-uk-exchanges",
+    "publishedAt": "2026-12-21T08:55:01.000Z",
+    "fetchedAt": "2026-12-22T06:40:57.235Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 79,
+      "comments": 12
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnfreeeustockpricesapithankstoeuregmifidii"
+  },
+  {
     "id": "a3577346888ba78c",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -698,6 +741,48 @@
     "titleKey": "linux74释出"
   },
   {
+    "id": "654796f7b34dd4f0",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "公司想采购一批 Claude 账号，不考虑中转站，现在有什么好的办法搞到官方账号吗？",
+    "summary": "",
+    "url": "https://www.v2ex.com/t/1266335",
+    "canonicalUrl": "https://www.v2ex.com/t/1266335",
+    "publishedAt": "2026-12-21T07:38:43.000Z",
+    "fetchedAt": "2026-12-22T06:40:57.235Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 67
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "公司想采购一批claude账号不考虑中转站现在有什么好的办法搞到官方账号吗"
+  },
+  {
+    "id": "829deac1b4fde992",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "北京 vs 成都医疗资源差距",
+    "summary": "在北京呆了近十年，没回成都之前，一直以为都是国内比较大的城市，医疗应该差不了多少。",
+    "url": "https://www.v2ex.com/t/1266316",
+    "canonicalUrl": "https://www.v2ex.com/t/1266316",
+    "publishedAt": "2026-12-21T06:59:51.000Z",
+    "fetchedAt": "2026-12-22T06:40:57.235Z",
+    "tags": [
+      "北京"
+    ],
+    "signals": {
+      "replies": 67
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "北京vs成都医疗资源差距"
+  },
+  {
     "id": "556a0f6369a11405",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -712,7 +797,7 @@
       "职场话题"
     ],
     "signals": {
-      "replies": 89
+      "replies": 107
     },
     "lang": "zh",
     "weight": 55,
@@ -913,23 +998,6 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "termexo0270发布远程编程助手可按需借用桌面端网络"
-  },
-  {
-    "id": "f8ddfa17bafbb5f9",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-    "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care…",
-    "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-21T04:15:00.000Z",
-    "fetchedAt": "2026-12-20T04:55:16.415Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mybrotherisbrokemyparentsaresellinghimtheir850000houseatadiscountamiselfishtoobject"
   },
   {
     "id": "2eedc89bb3a73680",
@@ -1523,6 +1591,44 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "做了个免费开源的typora平替windows安装包333mb这次把mermaid也补上了"
+  },
+  {
+    "id": "b9ba351ef639242d",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together num…",
+    "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "canonicalUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "fetchedAt": "2026-12-22T06:40:57.235Z",
+    "tags": [
+      "Startup"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "hebbiagetstherightanswerin40fewerstepswithgpt63"
+  },
+  {
+    "id": "ae8570e3654c957c",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability resear…",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "canonicalUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "publishedAt": "2026-12-21T00:00:00.000Z",
+    "fetchedAt": "2026-12-22T06:40:57.235Z",
+    "tags": [
+      "Product"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "introducinggpt62cyberandcybercriticalmodelsindaybreak"
   },
   {
     "id": "ccf15a61f7b68340",

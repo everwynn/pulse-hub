@@ -91,8 +91,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 2499,
-      "forks": 400
+      "stars": 3004,
+      "forks": 462
     },
     "lang": "en",
     "weight": 90,
@@ -151,7 +151,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "SirilLM/siri-llm",
-    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 2495",
+    "summary": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型 · JavaScript · ★ 2552",
     "url": "https://github.com/SirilLM/siri-llm",
     "canonicalUrl": "https://github.com/SirilLM/siri-llm",
     "publishedAt": "2026-12-16T14:01:50.000Z",
@@ -160,8 +160,8 @@
       "JavaScript"
     ],
     "signals": {
-      "stars": 2495,
-      "forks": 295
+      "stars": 2552,
+      "forks": 302
     },
     "lang": "en",
     "weight": 90,
@@ -289,6 +289,33 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "尼安德特人曾用赭石处理兽皮"
+  },
+  {
+    "id": "9490f2858ad3ff2c",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "TiElixir/blender-anything",
+    "summary": "Film a place on your phone, get it back in Blender at real size.",
+    "url": "https://github.com/TiElixir/blender-anything",
+    "canonicalUrl": "https://github.com/TiElixir/blender-anything",
+    "publishedAt": "2026-12-16T12:56:18.000Z",
+    "fetchedAt": "2026-12-22T06:40:57.235Z",
+    "tags": [
+      "Python",
+      "3d-reconstruction",
+      "agent-skills",
+      "blender",
+      "camera-tracking",
+      "claude-code"
+    ],
+    "signals": {
+      "stars": 1886,
+      "forks": 143
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "tielixirblenderanything"
   },
   {
     "id": "14cec335ef375456",
@@ -1234,7 +1261,7 @@
       "opensource"
     ],
     "signals": {
-      "reactions": 131,
+      "reactions": 132,
       "comments": 43
     },
     "lang": "en",
