@@ -1296,8 +1296,8 @@
       "llm"
     ],
     "signals": {
-      "stars": 1741,
-      "forks": 461
+      "stars": 1756,
+      "forks": 465
     },
     "lang": "en",
     "weight": 90,
@@ -1360,6 +1360,32 @@
     "titleKey": "tellhnopus55refusestoworkonanybiologyadjacentcode"
   },
   {
+    "id": "bcdaf4a22ef0de16",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "RitOnchain/opentick",
+    "summary": "Open-source TradingView alternative in one native binary, written in Anthropic's…",
+    "url": "https://github.com/RitOnchain/opentick",
+    "canonicalUrl": "https://github.com/RitOnchain/opentick",
+    "publishedAt": "2026-12-19T18:23:00.000Z",
+    "fetchedAt": "2026-12-23T15:46:30.413Z",
+    "tags": [
+      "HTML",
+      "anthropic",
+      "rattle",
+      "self-hosted",
+      "tradingview-alternative"
+    ],
+    "signals": {
+      "stars": 1436,
+      "forks": 198
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "ritonchainopentick"
+  },
+  {
     "id": "68549cd8117b8a05",
     "sourceId": "cnbc-earnings",
     "sourceName": "CNBC · 财报",
@@ -1375,6 +1401,31 @@
     "lang": "en",
     "weight": 82,
     "titleKey": "frommarketrouttorallyhowwenavigatedwallstreetswildweekinstocks"
+  },
+  {
+    "id": "4832b254b6ac0a7e",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Can you prove why your AI declined a customer?",
+    "summary": "If your product uses AI to make a decision about a person, write down why it mad…",
+    "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+    "canonicalUrl": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
+    "publishedAt": "2026-12-19T18:19:54.000Z",
+    "fetchedAt": "2026-12-23T15:46:30.413Z",
+    "tags": [
+      "discuss",
+      "ai",
+      "programming",
+      "startup"
+    ],
+    "signals": {
+      "reactions": 146,
+      "comments": 238
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "canyouprovewhyyouraideclinedacustomer"
   },
   {
     "id": "070a59145f9b6dc4",

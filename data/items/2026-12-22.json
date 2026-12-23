@@ -1045,8 +1045,8 @@
       "culture"
     ],
     "signals": {
-      "reactions": 134,
-      "comments": 117
+      "reactions": 141,
+      "comments": 138
     },
     "lang": "en",
     "weight": 60,
@@ -1863,6 +1863,30 @@
     "titleKey": "元戎新一代robotaxi启动示范运营规模化量产优势加速拓展全球市场"
   },
   {
+    "id": "89687121096a7243",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "The worst advice juniors get is \"just build something\"",
+    "summary": "Every thread about getting into tech ends the same way.",
+    "url": "https://dev.to/maame-codes/the-worst-advice-juniors-get-is-just-build-something-465m",
+    "canonicalUrl": "https://dev.to/maame-codes/the-worst-advice-juniors-get-is-just-build-something-465m",
+    "publishedAt": "2026-12-22T01:38:26.000Z",
+    "fetchedAt": "2026-12-23T15:46:30.413Z",
+    "tags": [
+      "discuss",
+      "beginners",
+      "career"
+    ],
+    "signals": {
+      "reactions": 116,
+      "comments": 87
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "theworstadvicejuniorsgetisjustbuildsomething"
+  },
+  {
     "id": "3ba2bf137dccc658",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -2096,23 +2120,6 @@
     "titleKey": "icantgiveyouthattokenizer"
   },
   {
-    "id": "e6e9670748198213",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-    "summary": "More than 70 million children have a Trump account in their name, and more than …",
-    "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-21T23:25:00.000Z",
-    "fetchedAt": "2026-12-22T06:40:57.235Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "spacexsharesarelandingintrumpaccountsthisisthebestwaytousethatinvestment"
-  },
-  {
     "id": "99419a1aee5af85e",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -2264,8 +2271,8 @@
       "sideprojects"
     ],
     "signals": {
-      "reactions": 149,
-      "comments": 38
+      "reactions": 161,
+      "comments": 40
     },
     "lang": "en",
     "weight": 60,

@@ -400,8 +400,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 102,
-      "comments": 63
+      "reactions": 106,
+      "comments": 65
     },
     "lang": "en",
     "weight": 60,
@@ -1326,7 +1326,7 @@
       "watercooler"
     ],
     "signals": {
-      "reactions": 120,
+      "reactions": 122,
       "comments": 40
     },
     "lang": "en",
@@ -2417,7 +2417,7 @@
       "aigirl"
     ],
     "signals": {
-      "stars": 2237,
+      "stars": 2239,
       "forks": 5
     },
     "lang": "en",
@@ -2525,7 +2525,7 @@
       "PowerShell"
     ],
     "signals": {
-      "stars": 1547,
+      "stars": 1557,
       "forks": 90
     },
     "lang": "en",

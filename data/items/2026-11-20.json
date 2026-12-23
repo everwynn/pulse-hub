@@ -723,6 +723,25 @@
     "titleKey": "jyncv243ai助手确认执行与启动诊断"
   },
   {
+    "id": "61ce1d8e69537bc1",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "🔈技术征文|移远创客造物志01：让脑洞被看见",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504501",
+    "canonicalUrl": "https://www.oschina.net/news/504501",
+    "publishedAt": "2026-11-20T09:25:15.000Z",
+    "fetchedAt": "2026-12-23T15:46:30.413Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "技术征文移远创客造物志01让脑洞被看见"
+  },
+  {
     "id": "239ac400e28a7d03",
     "sourceId": "oschina",
     "sourceName": "开源中国",
