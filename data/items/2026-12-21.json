@@ -823,6 +823,28 @@
     "titleKey": "无名大叔系统优化工具箱3z9woptv121发布146mb单文件的windows系统优化工具箱"
   },
   {
+    "id": "4ad395f9123b6e8a",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "21ar/open-ui",
+    "summary": "A curated collection of real-world UI interactions, motion patterns, and design …",
+    "url": "https://github.com/21ar/open-ui",
+    "canonicalUrl": "https://github.com/21ar/open-ui",
+    "publishedAt": "2026-12-21T06:15:06.000Z",
+    "fetchedAt": "2026-12-23T05:56:56.803Z",
+    "tags": [
+      "Python"
+    ],
+    "signals": {
+      "stars": 2860,
+      "forks": 321
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "21aropenui"
+  },
+  {
     "id": "cdcb3a9bd13418c7",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -1214,6 +1236,28 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "为什么有人觉得deepseek行"
+  },
+  {
+    "id": "075c4e8bc12eb271",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "We're probably looking at the end of running \"stable versions\"",
+    "summary": "",
+    "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+    "canonicalUrl": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+    "publishedAt": "2026-12-21T03:05:02.000Z",
+    "fetchedAt": "2026-12-23T05:56:56.803Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 33,
+      "comments": 7
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "wereprobablylookingattheendofrunningstableversions"
   },
   {
     "id": "cc5d7fef85427f2b",

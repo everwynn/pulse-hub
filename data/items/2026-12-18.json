@@ -400,8 +400,8 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 101,
-      "comments": 59
+      "reactions": 102,
+      "comments": 63
     },
     "lang": "en",
     "weight": 60,
@@ -1326,8 +1326,8 @@
       "watercooler"
     ],
     "signals": {
-      "reactions": 113,
-      "comments": 38
+      "reactions": 120,
+      "comments": 40
     },
     "lang": "en",
     "weight": 60,
@@ -2417,7 +2417,7 @@
       "aigirl"
     ],
     "signals": {
-      "stars": 2232,
+      "stars": 2237,
       "forks": 5
     },
     "lang": "en",
@@ -2442,7 +2442,7 @@
       "discuss"
     ],
     "signals": {
-      "reactions": 130,
+      "reactions": 132,
       "comments": 53
     },
     "lang": "en",
@@ -2525,8 +2525,8 @@
       "PowerShell"
     ],
     "signals": {
-      "stars": 1064,
-      "forks": 40
+      "stars": 1547,
+      "forks": 90
     },
     "lang": "en",
     "weight": 90,

@@ -1,5 +1,49 @@
 [
   {
+    "id": "b1c1091b457105ce",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+    "summary": "",
+    "url": "https://mistral.ai/news/mistral-discovery/",
+    "canonicalUrl": "https://mistral.ai/news/mistral-discovery",
+    "publishedAt": "2026-12-22T15:58:09.000Z",
+    "fetchedAt": "2026-12-23T05:56:56.803Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 1415,
+      "comments": 275
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "mistraldiscoveryfrontieraiinthehandsofscientists"
+  },
+  {
+    "id": "1e1ced953c0c35f6",
+    "sourceId": "google-research",
+    "sourceName": "Google Research",
+    "channel": "ai",
+    "title": "Embedding-free topic discovery in Google Shopping",
+    "summary": "Machine Intelligence",
+    "url": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "canonicalUrl": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
+    "publishedAt": "2026-12-22T15:57:40.000Z",
+    "fetchedAt": "2026-12-23T05:56:56.803Z",
+    "tags": [
+      "Machine Intelligence",
+      "Natural Language Process",
+      "Responsible AI",
+      "Security, Privacy and Ab"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 86,
+    "titleKey": "embeddingfreetopicdiscoveryingoogleshopping"
+  },
+  {
     "id": "f941d21d6d54b8a3",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -115,23 +159,6 @@
     "titleKey": "ramacoresourcesadvances12extendingitsthreedaygain"
   },
   {
-    "id": "21b6a7f2ae90bfec",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘She has no plans for marriage’: My daughter, 39, earns $115,000, lives rent-free — but only has $30,000 for retirement. What should she do?",
-    "summary": "“Her employer does not offer any retirement plan.”",
-    "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-22T15:31:00.000Z",
-    "fetchedAt": "2026-12-22T15:51:17.529Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "shehasnoplansformarriagemydaughter39earns115000livesrentfreebutonlyhas30000forretirementwhatshouldshedo"
-  },
-  {
     "id": "447a4cb0f004303c",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -147,40 +174,6 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "readytoretireanswerthese5questionstomakesureyourlifeafterworkisahappyone"
-  },
-  {
-    "id": "516a1ab5aa98245a",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-    "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-    "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-22T15:15:00.000Z",
-    "fetchedAt": "2026-12-21T17:53:24.642Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "iput5000ina529planformynephewhismotherthenadopteda1000dogdoiretaliate"
-  },
-  {
-    "id": "9e3ab1abefea2613",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Is it fair to ask a family member for a loan right before Christmas?",
-    "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-    "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-22T15:00:00.000Z",
-    "fetchedAt": "2026-12-22T06:40:57.235Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "isitfairtoaskafamilymemberforaloanrightbeforechristmas"
   },
   {
     "id": "562d2d40f78d409b",
@@ -232,23 +225,6 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "youcouldhaveover400inunusedperkshidinginyoursubscriptions"
-  },
-  {
-    "id": "c586778f2fc27d1e",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My friend of 35 years is obsessed with other people’s mortgages and house prices. Should I end the friendship?",
-    "summary": "“We’re both married, and over the decades we’ve raised children.”",
-    "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-22T14:45:00.000Z",
-    "fetchedAt": "2026-12-22T15:51:17.529Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "myfriendof35yearsisobsessedwithotherpeoplesmortgagesandhousepricesshouldiendthefriendship"
   },
   {
     "id": "b916c70b98a7ef2e",
@@ -344,6 +320,27 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "howdellsstockdefiedthedoubterstobecomeoneofthesp500sbiggestwinnersthisyear"
+  },
+  {
+    "id": "12a04fbc0ff4e800",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "[XLLM 福利] 新人免费领 ￥6，国模自部署无限制无道德无审查模型!",
+    "summary": "各位 V 友好，这次给新老用户都安排了一点体验额度 🆕 新人免费领 ￥6 活动期间注册 XLLM，在本帖回复你的站内用户名/uid，核对后发放 ￥6 API 体…",
+    "url": "https://www.v2ex.com/t/1266774",
+    "canonicalUrl": "https://www.v2ex.com/t/1266774",
+    "publishedAt": "2026-12-22T13:39:17.000Z",
+    "fetchedAt": "2026-12-23T05:56:56.803Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 55
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "xllm福利新人免费领6国模自部署无限制无道德无审查模型"
   },
   {
     "id": "6c6c839451feb11d",
@@ -469,6 +466,25 @@
     "titleKey": "中国智能硬件出海如何从15万条评价里找到新生意出海爆品先知"
   },
   {
+    "id": "8e4686d3570a4684",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "水果票据 FruitInvoice v1.3.0：基于 RapidOCR 与 PySide6 的纯本地离线发票识别与查重台账工具",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504474",
+    "canonicalUrl": "https://www.oschina.net/news/504474",
+    "publishedAt": "2026-12-22T12:19:50.000Z",
+    "fetchedAt": "2026-12-23T05:56:56.803Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "水果票据fruitinvoicev130基于rapidocr与pyside6的纯本地离线发票识别与查重台账工具"
+  },
+  {
     "id": "a0e9e361a118856c",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",
@@ -484,6 +500,25 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "硬刚openaiclaude56双模型齐发为何越强越受争议"
+  },
+  {
+    "id": "2819901f5c797022",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "summary": "OpenAI uses safety cases to decide when to start or pause a training run.",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "canonicalUrl": "https://openai.com/index/openai-safety-cases-update",
+    "publishedAt": "2026-12-22T12:00:00.000Z",
+    "fetchedAt": "2026-12-23T05:56:56.803Z",
+    "tags": [
+      "Safety and Alignment"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "anupdateonopenaisapproachtosafetycases"
   },
   {
     "id": "f8e1d4c58c43609f",
@@ -837,6 +872,27 @@
     "titleKey": "askhnanywaywecouldhaveanadditionalnonaifrontpage"
   },
   {
+    "id": "6853ae6735fc874e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "90-94 年出生，没结婚的人还有可能结婚吗",
+    "summary": "32-36，放在 70、80 后在这个年纪基本就不会结婚了。",
+    "url": "https://www.v2ex.com/t/1266717",
+    "canonicalUrl": "https://www.v2ex.com/t/1266717",
+    "publishedAt": "2026-12-22T09:34:14.000Z",
+    "fetchedAt": "2026-12-23T05:56:56.803Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 51
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "9094年出生没结婚的人还有可能结婚吗"
+  },
+  {
     "id": "934242a53e9fb9a5",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -852,6 +908,27 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "eff发布浏览器扩展从搜索结果里过滤ai生成内容"
+  },
+  {
+    "id": "69b24679d48b2b75",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "黑五订购的 Google AI Pro 突然被退款了",
+    "summary": "![图片.png](https://i.249595.xyz/2026/12/22/MFa0zHJN.png)",
+    "url": "https://www.v2ex.com/t/1266707",
+    "canonicalUrl": "https://www.v2ex.com/t/1266707",
+    "publishedAt": "2026-12-22T09:01:14.000Z",
+    "fetchedAt": "2026-12-23T05:56:56.803Z",
+    "tags": [
+      "Google"
+    ],
+    "signals": {
+      "replies": 64
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "黑五订购的googleaipro突然被退款了"
   },
   {
     "id": "5f8a4c20bc965b0c",
@@ -871,6 +948,27 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "ai重写的科学软件算得准吗"
+  },
+  {
+    "id": "a995142149e78afd",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "$99 年付 google pro 居然被退款了",
+    "summary": "",
+    "url": "https://www.v2ex.com/t/1266705",
+    "canonicalUrl": "https://www.v2ex.com/t/1266705",
+    "publishedAt": "2026-12-22T08:59:22.000Z",
+    "fetchedAt": "2026-12-23T05:56:56.803Z",
+    "tags": [
+      "Google"
+    ],
+    "signals": {
+      "replies": 54
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "99年付googlepro居然被退款了"
   },
   {
     "id": "dcab8c7d5164028d",
@@ -947,8 +1045,8 @@
       "culture"
     ],
     "signals": {
-      "reactions": 121,
-      "comments": 90
+      "reactions": 134,
+      "comments": 117
     },
     "lang": "en",
     "weight": 60,
@@ -1308,23 +1406,6 @@
     "lang": "zh",
     "weight": 74,
     "titleKey": "获中国信通院权威认可无问芯穹通过token服务安全可信专项评测"
-  },
-  {
-    "id": "f8ddfa17bafbb5f9",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-    "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care…",
-    "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-22T05:35:00.000Z",
-    "fetchedAt": "2026-12-20T04:55:16.415Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mybrotherisbrokemyparentsaresellinghimtheir850000houseatadiscountamiselfishtoobject"
   },
   {
     "id": "cadec2535c9f5d18",
@@ -2049,6 +2130,28 @@
     "titleKey": "buynowpaylatermaypushteenstooverspendhereshowtopreparethem"
   },
   {
+    "id": "56001fc56a825271",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "New York governor vetoes threat to the open web",
+    "summary": "",
+    "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+    "canonicalUrl": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+    "publishedAt": "2026-12-21T22:11:36.000Z",
+    "fetchedAt": "2026-12-23T05:56:56.803Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 388,
+      "comments": 99
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "newyorkgovernorvetoesthreattotheopenweb"
+  },
+  {
     "id": "ea86f0c8d1361751",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -2161,8 +2264,8 @@
       "sideprojects"
     ],
     "signals": {
-      "reactions": 137,
-      "comments": 32
+      "reactions": 149,
+      "comments": 38
     },
     "lang": "en",
     "weight": 60,
