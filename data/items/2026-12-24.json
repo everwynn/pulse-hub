@@ -1,5 +1,865 @@
 [
   {
+    "id": "5f07619ba812f0f7",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "企业AI应用场景案例｜别让好内容输在慢一步：AI 如何重构短视频全生产链路",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/Xk4PV0Y0QxYike4ZIEB8",
+    "publishedAt": "2026-12-24T13:00:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "企业ai应用场景案例别让好内容输在慢一步ai如何重构短视频全生产链路"
+  },
+  {
+    "id": "a9d3d4d176d0d632",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "AI 开发中的伦理与监管差异",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/UNrf3QuU4K9goh9m5OFw?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/UNrf3QuU4K9goh9m5OFw",
+    "publishedAt": "2026-12-24T13:00:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "ai开发中的伦理与监管差异"
+  },
+  {
+    "id": "c4ebd499a3da0e3f",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "re:Invent｜《 2026 · Quick 新发布》",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/video/zQZpduY2xkpAlXVqxCeO?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/video/zQZpduY2xkpAlXVqxCeO",
+    "publishedAt": "2026-12-24T12:03:50.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "reinvent2026quick新发布"
+  },
+  {
+    "id": "4be9574ee2d9d912",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "AI人才培养实效，听企业说｜2 天 / 4 个模块 / 1 个 Agent Skill：一家头部公募基金的研究员，把日报从“凭感觉”做到“凭证据”",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/TD1Ja5hxkUspAEWrRLIX?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/TD1Ja5hxkUspAEWrRLIX",
+    "publishedAt": "2026-12-24T12:00:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "ai人才培养实效听企业说2天4个模块1个agentskill一家头部公募基金的研究员把日报从凭感觉做到凭证据"
+  },
+  {
+    "id": "d3ae8154295bf520",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "乘客是假的，支付是假的，生产环境却是真的：Lyft 支付压测实战",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/2uias3zoHNgK1eXlm9OB?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/2uias3zoHNgK1eXlm9OB",
+    "publishedAt": "2026-12-24T12:00:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "乘客是假的支付是假的生产环境却是真的lyft支付压测实战"
+  },
+  {
+    "id": "32da6f9ed7beef04",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "2027 年 InfoQ 技术大会全年6站规划发布，生态合作伙伴计划同步开放",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/hljjhlVhYxQSfgjU95Gl?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/hljjhlVhYxQSfgjU95Gl",
+    "publishedAt": "2026-12-24T11:28:12.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "2027年infoq技术大会全年6站规划发布生态合作伙伴计划同步开放"
+  },
+  {
+    "id": "d4b552bb4939b2ae",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/gVI3R84XyoOflhtsJRkb?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/gVI3R84XyoOflhtsJRkb",
+    "publishedAt": "2026-12-24T11:00:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "等账单告警响起钱可能早就花出去了亚马逊云科技给ai智能体设硬预算"
+  },
+  {
+    "id": "3337b2ddff1c7d6c",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "AI人才培养实效，听企业说｜一月孵化50+落地级AI应用，某头部互联网公司的AI人才培养答卷藏在一场内部创新大赛里",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/IZ65ce9PmI7pFefRUebh?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/IZ65ce9PmI7pFefRUebh",
+    "publishedAt": "2026-12-24T11:00:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "ai人才培养实效听企业说一月孵化50落地级ai应用某头部互联网公司的ai人才培养答卷藏在一场内部创新大赛里"
+  },
+  {
+    "id": "b0950e88170cd246",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "SK hynix commits $10B to AI and semiconductor investments in 2027",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686523-sk-hynix-commits-10b-to-ai-and-semiconductor-investments-in-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686523-sk-hynix-commits-10b-to-ai-and-semiconductor-investments-in-2027?feed_item_type=news",
+    "publishedAt": "2026-12-24T05:53:35.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "skhy"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "skhynixcommits10btoaiandsemiconductorinvestmentsin2027"
+  },
+  {
+    "id": "db2548d312d80e8e",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "qData 主数据平台（qData-mdm）专业版 v1.0.0 首发上线：12 大核心功能模块全面打造主数据全生命周期管理体系！",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504511",
+    "canonicalUrl": "https://www.oschina.net/news/504511",
+    "publishedAt": "2026-12-24T05:39:11.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "qdata主数据平台qdatamdm专业版v100首发上线12大核心功能模块全面打造主数据全生命周期管理体系"
+  },
+  {
+    "id": "97c4b1c6f185870c",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Japan services PPI rises 3.7% Y/Y in November, slowest pace since August",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686521-japan-services-ppi-rises-37-yy-in-november-slowest-pace-since-august?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686521-japan-services-ppi-rises-37-yy-in-november-slowest-pace-since-august?feed_item_type=news",
+    "publishedAt": "2026-12-24T05:37:26.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "ewj",
+      "dxj",
+      "fxy",
+      "usd:jpy",
+      "jpy:usd"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "japanservicesppirises37yyinnovemberslowestpacesinceaugust"
+  },
+  {
+    "id": "d75e63d9aec80550",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "China SXT Pharmaceuticals reports 1H results",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686526-china-sxt-pharmaceuticals-reports-1h-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686526-china-sxt-pharmaceuticals-reports-1h-results?feed_item_type=news",
+    "publishedAt": "2026-12-24T05:21:35.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "sxtc"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "chinasxtpharmaceuticalsreports1hresults"
+  },
+  {
+    "id": "0863cc2baac0b68f",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Citius Oncology GAAP EPS of -$0.52, revenue of $9.21M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686525-citius-oncology-gaap-eps-of--052-revenue-of-921m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686525-citius-oncology-gaap-eps-of--052-revenue-of-921m?feed_item_type=news",
+    "publishedAt": "2026-12-24T05:18:50.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "ctor"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "citiusoncologygaapepsof052revenueof921m"
+  },
+  {
+    "id": "2aab6060d555ec17",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Daily Journal GAAP EPS of -$39.55, revenue of $96.2M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686524-daily-journal-gaap-eps-of--3955-revenue-of-962m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686524-daily-journal-gaap-eps-of--3955-revenue-of-962m?feed_item_type=news",
+    "publishedAt": "2026-12-24T05:17:19.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "djco"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "dailyjournalgaapepsof3955revenueof962m"
+  },
+  {
+    "id": "1efca0c1c3d0b45e",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Citius Pharmaceuticals GAAP EPS of -$1.98 beats by $0.05, revenue of $9.2M misses by $1.02M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686522-citius-pharmaceuticals-gaap-eps-of--198-beats-by-005-revenue-of-92m-misses-by-102m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686522-citius-pharmaceuticals-gaap-eps-of--198-beats-by-005-revenue-of-92m-misses-by-102m?feed_item_type=news",
+    "publishedAt": "2026-12-24T05:14:22.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "ctxr"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "citiuspharmaceuticalsgaapepsof198beatsby005revenueof92mmissesby102m"
+  },
+  {
+    "id": "611e11e2a3b106e8",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+    "summary": "AI办公四强浮出水面。",
+    "url": "https://www.qbitai.com/2026/12/519165.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519165.html",
+    "publishedAt": "2026-12-24T04:46:27.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "资讯",
+      "AI办公",
+      "WPS灵犀2.0"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "接盘你的年终汇报wps的这个ai狠角色替打工人扛下所有"
+  },
+  {
+    "id": "cc24f1bcc5760f33",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+    "summary": "通用AI的工业化改造",
+    "url": "https://www.qbitai.com/2026/12/519077.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519077.html",
+    "publishedAt": "2026-12-24T04:05:53.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "上汽大众",
+      "浪潮信息"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "告别文档苦力智能体接手用例编写工程师回归实车测试"
+  },
+  {
+    "id": "c957cd7be293e795",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "印尼改写2027年金属市场：铝增产近140万吨，镍配额压到2.5亿湿吨",
+    "summary": "印尼原生镍产量增速若降至3%，全球供需或接近平衡。",
+    "url": "https://www.tmtpost.com/8251546.html",
+    "canonicalUrl": "https://www.tmtpost.com/8251546.html",
+    "publishedAt": "2026-12-24T04:02:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "印尼改写2027年金属市场铝增产近140万吨镍配额压到25亿湿吨"
+  },
+  {
+    "id": "9e040fde053db5e6",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "AI上岗、零工当道，2026酒店人才风向悄然换轨",
+    "summary": "新一年的酒店人力市场，或许不再是单纯的招人留人游戏。",
+    "url": "https://www.tmtpost.com/8251543.html",
+    "canonicalUrl": "https://www.tmtpost.com/8251543.html",
+    "publishedAt": "2026-12-24T03:54:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "ai上岗零工当道2026酒店人才风向悄然换轨"
+  },
+  {
+    "id": "0a1d6b01c550a5df",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "2026，影视综失去了给观众排班的权力",
+    "summary": "在可供观看的内容越来越多的时代，能够让人重新决定自己的日程，才是最昂贵的文化生产力。",
+    "url": "https://www.tmtpost.com/8251537.html",
+    "canonicalUrl": "https://www.tmtpost.com/8251537.html",
+    "publishedAt": "2026-12-24T03:50:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "2026影视综失去了给观众排班的权力"
+  },
+  {
+    "id": "d4215aabd40d0a62",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "AI办公是操作系统级别的变革吗？",
+    "summary": "历代操作系统级的变革，都遵循这样的标准与逻辑。",
+    "url": "https://www.tmtpost.com/8251445.html",
+    "canonicalUrl": "https://www.tmtpost.com/8251445.html",
+    "publishedAt": "2026-12-24T03:44:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "ai办公是操作系统级别的变革吗"
+  },
+  {
+    "id": "4566ecfa2a791f55",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "消失的500万单外卖",
+    "summary": "那500万单，大概不会有人专门去找了。",
+    "url": "https://www.tmtpost.com/8251396.html",
+    "canonicalUrl": "https://www.tmtpost.com/8251396.html",
+    "publishedAt": "2026-12-24T03:40:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "消失的500万单外卖"
+  },
+  {
+    "id": "a855faf60446cb27",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "全球TOP级游戏主播做AI游戏，AI集体“发疯”，还惊动了Codex负责人？",
+    "summary": "从Claude到GPT，一支AI游戏开发团队。",
+    "url": "https://www.tmtpost.com/8249302.html",
+    "canonicalUrl": "https://www.tmtpost.com/8249302.html",
+    "publishedAt": "2026-12-24T03:33:42.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "全球top级游戏主播做ai游戏ai集体发疯还惊动了codex负责人"
+  },
+  {
+    "id": "237de749d6cf342e",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "OpenAI 展示 GPT-Ada 动画能力：写代码搭建 3D 世界，每个元素都能单独修改",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504510/openai-voyager⁠-animating-worlds",
+    "canonicalUrl": "https://www.oschina.net/news/504510/openai-voyager%E2%81%A0-animating-worlds",
+    "publishedAt": "2026-12-24T03:32:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "openai展示gptada动画能力写代码搭建3d世界每个元素都能单独修改"
+  },
+  {
+    "id": "5b696d5a743caed2",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "微软发布 LiteBox 0.2：重做分页管理、执行安全加固瞄准推测",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504509/microsoft-litebox-0-2",
+    "canonicalUrl": "https://www.oschina.net/news/504509/microsoft-litebox-0-2",
+    "publishedAt": "2026-12-24T02:58:44.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "微软发布litebox02重做分页管理执行安全加固瞄准推测"
+  },
+  {
+    "id": "185cd486eccce46e",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+    "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for …",
+    "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-24T02:52:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "aiisgettingsmarterthanpeoplesamaltmanwarnsashepitchesnewfederalguardrails"
+  },
+  {
+    "id": "0429b7c336892915",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "发现白天做力量训练后半夜容易醒，有什么解决办法吗？",
+    "summary": "我主要跟着 Apple Fitness+做力量训练，最近发现强度稍微大点就会半夜醒了睡不者。",
+    "url": "https://www.v2ex.com/t/1267163",
+    "canonicalUrl": "https://www.v2ex.com/t/1267163",
+    "publishedAt": "2026-12-24T02:12:17.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "健身"
+    ],
+    "signals": {
+      "replies": 41
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "发现白天做力量训练后半夜容易醒有什么解决办法吗"
+  },
+  {
+    "id": "5ae596a1dd75e041",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "看水果推广有感，现在的水果怎么全是纯甜的，没商家考虑种点酸甜口的吗？",
+    "summary": "最近刷到站里不少卖橙子、金桔的帖子，文案都是 xx 度纯甜、完全不酸。",
+    "url": "https://www.v2ex.com/t/1267149",
+    "canonicalUrl": "https://www.v2ex.com/t/1267149",
+    "publishedAt": "2026-12-24T01:44:46.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 48
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "看水果推广有感现在的水果怎么全是纯甜的没商家考虑种点酸甜口的吗"
+  },
+  {
+    "id": "22d2ab79bfa8528f",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51031812",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=51031812",
+    "publishedAt": "2026-12-24T01:38:28.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 90,
+      "comments": 30
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "warnhnvultrserverdownfor3dayssupportunreachable"
+  },
+  {
+    "id": "82f9a0a5406ce3cc",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Gemini4 Neon 和 GPT6.3Astra 谁写代码更强一点？",
+    "summary": "大佬们，之前一直用 Codex，给我的感觉是会降智偶尔还不说“人话”，后来换 Antigravity 了 Gemini4 Neon 模型，用了一段时间感觉很强，…",
+    "url": "https://www.v2ex.com/t/1267144",
+    "canonicalUrl": "https://www.v2ex.com/t/1267144",
+    "publishedAt": "2026-12-24T01:36:14.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 46
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "gemini4neon和gpt63astra谁写代码更强一点"
+  },
+  {
+    "id": "d6aabac684c3ab59",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "6.3Astra 你们都用哪个推理档位？",
+    "summary": "之前一直用高，但感觉上次重置后额度降了不够用。",
+    "url": "https://www.v2ex.com/t/1267137",
+    "canonicalUrl": "https://www.v2ex.com/t/1267137",
+    "publishedAt": "2026-12-24T01:19:53.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 74
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "63astra你们都用哪个推理档位"
+  },
+  {
+    "id": "3847d199d8c4d475",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "SPL智能人力资源管理系统开源 v0.2.2",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504506",
+    "canonicalUrl": "https://www.oschina.net/news/504506",
+    "publishedAt": "2026-12-24T01:18:59.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "spl智能人力资源管理系统开源v022"
+  },
+  {
+    "id": "344db2142320b7cb",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "每天看广告领取「汽水音乐」的穷鬼 VIP，好屈辱",
+    "summary": ":(",
+    "url": "https://www.v2ex.com/t/1267133",
+    "canonicalUrl": "https://www.v2ex.com/t/1267133",
+    "publishedAt": "2026-12-24T01:03:44.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 65
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "每天看广告领取汽水音乐的穷鬼vip好屈辱"
+  },
+  {
+    "id": "21b6a7f2ae90bfec",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+    "summary": "“Her employer does not offer any retirement plan.”",
+    "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-24T00:45:00.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mydaughter39earns115000livesrentfreeandhas30000forretirementisittoolatetocatchup"
+  },
+  {
+    "id": "6bf12800c7c3784f",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    "summary": "“I have no other income beyond Social Security, which I started receiving at 62.…",
+    "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-24T00:45:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imnowarrenbuffettijustsoldapropertyfor25millionhowdoireplacethe150000ayearrentalincome"
+  },
+  {
+    "id": "cc096ddb5ffe1104",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+    "summary": "",
+    "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+    "canonicalUrl": "https://micjm.com/blog/opus-5.6-most-condescending",
+    "publishedAt": "2026-12-23T23:53:32.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 356,
+      "comments": 194
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "opus56passesopus55asmostcondescendingmodel"
+  },
+  {
+    "id": "40441c3f460565d0",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+    "summary": "",
+    "url": "https://devin.ai/blog/neon-vs-opus",
+    "canonicalUrl": "https://devin.ai/blog/neon-vs-opus",
+    "publishedAt": "2026-12-23T23:51:07.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 221,
+      "comments": 75
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "neonvsopuswemeasuredwhatbenchmarkscanttellyou"
+  },
+  {
+    "id": "df01f58c66f071e0",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "I Stand with ASML",
+    "summary": "",
+    "url": "https://lithowar.com/stand-with-asml/",
+    "canonicalUrl": "https://lithowar.com/stand-with-asml",
+    "publishedAt": "2026-12-23T23:10:10.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 171,
+      "comments": 135
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "istandwithasml"
+  },
+  {
+    "id": "2df7854d43cd6aa5",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+    "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to …",
+    "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-23T22:13:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "astrumpsignsfarmbillintolawtheresaboostinitforgrocerystocks"
+  },
+  {
+    "id": "f8044728af0f0f8e",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+    "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Wash…",
+    "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-23T22:03:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "usandchinaextendtradetrucebysixmonthsastensionsmountoverchipexportbill"
+  },
+  {
+    "id": "5ec26a8df35d7ecb",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+    "summary": "“He’s promised to pay me back in full by the end of March.”",
+    "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-23T22:00:00.000Z",
+    "fetchedAt": "2026-12-17T15:03:10.516Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mywifethinksidbefoolishtogivehimmoneymybrotherneeds2000tobuyhiskidschristmasgiftsdoisayyes"
+  },
+  {
+    "id": "d1855c0a77b707cf",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+    "summary": "The artificial-intelligence company has returned to a $2 trillion valuation",
+    "url": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-23T21:44:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "anthropicsstockjumps10asanalystschartapathtomoregainsin2027"
+  },
+  {
+    "id": "fc3c356044be44b2",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "summary": "The National Security Agency warned that AI’s ability to improve itself could ov…",
+    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-23T21:30:00.000Z",
+    "fetchedAt": "2026-12-18T14:59:03.268Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
+  },
+  {
+    "id": "158601a687cdefdc",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+    "summary": "",
+    "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+    "canonicalUrl": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+    "publishedAt": "2026-12-23T21:18:15.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 170,
+      "comments": 97
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "dearulepermanentlyallowscontrolledsubstanceprescribingviatelehealth"
+  },
+  {
+    "id": "0bbee68997327a43",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Paged Out Issue #10 [pdf]",
+    "summary": "",
+    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+    "canonicalUrl": "https://pagedout.institute/download/PagedOut_010.pdf",
+    "publishedAt": "2026-12-23T20:57:30.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 189,
+      "comments": 13
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "pagedoutissue10pdf"
+  },
+  {
     "id": "b8418798e8fe32d7",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -51,6 +911,50 @@
     "titleKey": "agent跑通第1次只要40分钟跑对第100次靠什么"
   },
   {
+    "id": "f480bbe3b49d696c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "summary": "",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "canonicalUrl": "https://www.adriankrebs.ch/hn-lab-sentiment",
+    "publishedAt": "2026-12-23T17:46:50.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 394,
+      "comments": 183
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhntrackinghnsentimentonailabsandtheirmodels"
+  },
+  {
+    "id": "1c0e401eb0e31aa8",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Shellvetica",
+    "summary": "",
+    "url": "https://eieio.games/shellvetica/",
+    "canonicalUrl": "https://eieio.games/shellvetica",
+    "publishedAt": "2026-12-23T17:13:48.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 1007,
+      "comments": 140
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "shellvetica"
+  },
+  {
     "id": "0d9eff7d2df9a2e4",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -66,6 +970,23 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "400台机器人24小时练洗碗每5分钟集体升级figureai死磕真机强化学习"
+  },
+  {
+    "id": "0915b86e32fb841a",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "我们开始像 AI 聊天机器人那样说话？",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86242",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86242",
+    "publishedAt": "2026-12-23T16:10:09.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "我们开始像ai聊天机器人那样说话"
   },
   {
     "id": "061d2b9462755ce1",

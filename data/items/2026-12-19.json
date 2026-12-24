@@ -260,8 +260,8 @@
     "fetchedAt": "2026-12-20T04:55:16.415Z",
     "tags": [],
     "signals": {
-      "stars": 23201,
-      "forks": 647
+      "stars": 23637,
+      "forks": 662
     },
     "lang": "en",
     "weight": 90,
@@ -555,8 +555,8 @@
       "Python"
     ],
     "signals": {
-      "stars": 2074,
-      "forks": 355
+      "stars": 2099,
+      "forks": 359
     },
     "lang": "en",
     "weight": 90,
@@ -1486,8 +1486,8 @@
       "llm-tools"
     ],
     "signals": {
-      "stars": 3371,
-      "forks": 301
+      "stars": 3575,
+      "forks": 321
     },
     "lang": "en",
     "weight": 90,
@@ -1637,7 +1637,7 @@
     ],
     "signals": {
       "reactions": 88,
-      "comments": 27
+      "comments": 28
     },
     "lang": "en",
     "weight": 60,

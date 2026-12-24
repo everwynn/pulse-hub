@@ -193,23 +193,6 @@
     "titleKey": "当demo不再稀缺fde论坛谈ai走进业务的真实门槛"
   },
   {
-    "id": "fc3c356044be44b2",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "summary": "The National Security Agency warned that AI’s ability to improve itself could ov…",
-    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-22T14:45:00.000Z",
-    "fetchedAt": "2026-12-18T14:59:03.268Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
-  },
-  {
     "id": "1f1019ab1524cc72",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -1045,8 +1028,8 @@
       "culture"
     ],
     "signals": {
-      "reactions": 141,
-      "comments": 138
+      "reactions": 152,
+      "comments": 141
     },
     "lang": "en",
     "weight": 60,
@@ -1879,8 +1862,8 @@
       "career"
     ],
     "signals": {
-      "reactions": 116,
-      "comments": 87
+      "reactions": 135,
+      "comments": 94
     },
     "lang": "en",
     "weight": 60,
@@ -2033,6 +2016,28 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "去年送马币今年送羊币老倔驴大a开户巨靠谱赞助播出"
+  },
+  {
+    "id": "5e26341f92cc09df",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "We are entering the software singularity",
+    "summary": "",
+    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "canonicalUrl": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+    "publishedAt": "2026-12-22T00:22:44.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 570,
+      "comments": 844
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "weareenteringthesoftwaresingularity"
   },
   {
     "id": "bca5eb36b580a1fd",
@@ -2271,8 +2276,8 @@
       "sideprojects"
     ],
     "signals": {
-      "reactions": 161,
-      "comments": 40
+      "reactions": 171,
+      "comments": 41
     },
     "lang": "en",
     "weight": 60,
@@ -2512,23 +2517,6 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "买断核心研发千亿狂飙ai纳德拉刚立下1小时恢复死命令微软云转头又崩11小时"
-  },
-  {
-    "id": "5ec26a8df35d7ecb",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-    "summary": "“He’s promised to pay me back in full by the end of March.”",
-    "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-21T17:30:00.000Z",
-    "fetchedAt": "2026-12-17T15:03:10.516Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mywifethinksidbefoolishtogivehimmoneymybrotherneeds2000tobuyhiskidschristmasgiftsdoisayyes"
   },
   {
     "id": "ee139b4bacba8c00",

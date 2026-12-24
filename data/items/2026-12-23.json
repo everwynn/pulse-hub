@@ -230,6 +230,23 @@
     "titleKey": "gifting19000taxfreesoundssimpleuntilfamilyexpectationsandstringsattachedgetintheway"
   },
   {
+    "id": "7cb3870773dd85f5",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "循环神经网络又要回来了",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86241",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86241",
+    "publishedAt": "2026-12-23T15:16:11.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "循环神经网络又要回来了"
+  },
+  {
     "id": "357f43c60664be96",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -342,21 +359,23 @@
     "titleKey": "cheapergastooktheedgeoffinflationinnovemberbutpricepressuresstillbedeviltheeconomy"
   },
   {
-    "id": "21b6a7f2ae90bfec",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-    "summary": "“Her employer does not offer any retirement plan.”",
-    "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-23T14:15:00.000Z",
-    "fetchedAt": "2026-12-22T15:51:17.529Z",
-    "tags": [],
+    "id": "a2d11f10b9a647c7",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "DooTask v1.13.0 发布：支持 MCP 调用应用能力，新增权限隔离的 AI 员工与文档对比审阅",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504505",
+    "canonicalUrl": "https://www.oschina.net/news/504505",
+    "publishedAt": "2026-12-23T14:18:08.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "软件更新新闻"
+    ],
     "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mydaughter39earns115000livesrentfreeandhas30000forretirementisittoolatetocatchup"
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "dootaskv1130发布支持mcp调用应用能力新增权限隔离的ai员工与文档对比审阅"
   },
   {
     "id": "d75fe5270e23adcc",
@@ -517,6 +536,27 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "ai智能体时代的架构即代码来自finoscalm的实践启示"
+  },
+  {
+    "id": "4c6244c4f48c7b76",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "请不要在开源你那破代码了",
+    "summary": "ai 时代软件更追求的是定制化，可能一个软件只适合一个人使用，以后那种提高工作效率，不带核心功能的软件就没有开源的必要了，这类东西以后分享的更应该是整体思路，不…",
+    "url": "https://www.v2ex.com/t/1267081",
+    "canonicalUrl": "https://www.v2ex.com/t/1267081",
+    "publishedAt": "2026-12-23T12:50:22.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 51
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "请不要在开源你那破代码了"
   },
   {
     "id": "82c9aa2590a86874",
@@ -1094,14 +1134,35 @@
     "publishedAt": "2026-12-23T06:06:33.000Z",
     "fetchedAt": "2026-12-23T15:46:30.413Z",
     "tags": [
-      "问与答"
+      "汽车"
     ],
     "signals": {
-      "replies": 163
+      "replies": 200
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "两个月前还在劝大家别换车昨天老婆给我换了辆su7"
+  },
+  {
+    "id": "eee2eda47f20e651",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "人一定要上班？",
+    "summary": "钱攒够了，不结婚光是理财收益就足够覆盖日常基本开销了，但还是不敢停下来。",
+    "url": "https://www.v2ex.com/t/1266943",
+    "canonicalUrl": "https://www.v2ex.com/t/1266943",
+    "publishedAt": "2026-12-23T06:05:27.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 56
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "人一定要上班"
   },
   {
     "id": "6029ebe4885a2c8c",
@@ -1882,6 +1943,28 @@
     "titleKey": "cloudflaresresponsibleaipagestopssayingtheydonttrainllmsonyourdata"
   },
   {
+    "id": "03a497c2b7d989e2",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "ChromaType: Syntax Highlighting Baked into the Font",
+    "summary": "",
+    "url": "https://paulirish.github.io/chromatype/",
+    "canonicalUrl": "https://paulirish.github.io/chromatype",
+    "publishedAt": "2026-12-23T00:25:44.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 15,
+      "comments": 2
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "chromatypesyntaxhighlightingbakedintothefont"
+  },
+  {
     "id": "c586778f2fc27d1e",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -1933,6 +2016,44 @@
     "lang": "zh",
     "weight": 74,
     "titleKey": "奇点已至刚刚claudecode之父发表长文人类只剩想象力"
+  },
+  {
+    "id": "d212033f7984a15b",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "Animating worlds",
+    "summary": "A deeper preview of how artists can use AI to create and refine fully editable a…",
+    "url": "https://openai.com/index/animating-worlds",
+    "canonicalUrl": "https://openai.com/index/animating-worlds",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "Research"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "animatingworlds"
+  },
+  {
+    "id": "fb30517b7facf24b",
+    "sourceId": "openai-news",
+    "sourceName": "OpenAI News",
+    "channel": "ai",
+    "title": "A Sonnet for Another Machine",
+    "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agen…",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "canonicalUrl": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "Safety and Alignment"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 95,
+    "titleKey": "asonnetforanothermachine"
   },
   {
     "id": "b2f5ae0b75dd6138",
@@ -2148,6 +2269,28 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "模型之上拆解视频ai落地的三重技术跃迁"
+  },
+  {
+    "id": "82b9691af5a9fbb4",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The PalmPilot was a software wonderland–no app store required",
+    "summary": "",
+    "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+    "canonicalUrl": "https://www.fastcompany.com/91648185/palmpilot-apps",
+    "publishedAt": "2026-12-22T17:40:08.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 79,
+      "comments": 45
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "thepalmpilotwasasoftwarewonderlandnoappstorerequired"
   },
   {
     "id": "5a06ef9a89556581",

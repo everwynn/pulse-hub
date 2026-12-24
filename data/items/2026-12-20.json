@@ -1253,6 +1253,28 @@
     "titleKey": "dontpayclaudeapirates"
   },
   {
+    "id": "e02efc6b36be70a9",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "PycKamil/skyfall",
+    "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI.",
+    "url": "https://github.com/PycKamil/skyfall",
+    "canonicalUrl": "https://github.com/PycKamil/skyfall",
+    "publishedAt": "2026-12-19T22:45:06.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "Swift"
+    ],
+    "signals": {
+      "stars": 2156,
+      "forks": 123
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "pyckamilskyfall"
+  },
+  {
     "id": "a77ea25bf33cbca5",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -1296,8 +1318,8 @@
       "llm"
     ],
     "signals": {
-      "stars": 1756,
-      "forks": 465
+      "stars": 1777,
+      "forks": 470
     },
     "lang": "en",
     "weight": 90,
@@ -1319,6 +1341,28 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "mylatemotherpromisedmeher20000jewelrycollection10yearsagonowmysisterwantsproofitsmine"
+  },
+  {
+    "id": "5ed60781b1deec45",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "soci-art/3uFPSync-iOS",
+    "summary": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。",
+    "url": "https://github.com/soci-art/3uFPSync-iOS",
+    "canonicalUrl": "https://github.com/soci-art/3uFPSync-iOS",
+    "publishedAt": "2026-12-19T19:41:53.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "Swift"
+    ],
+    "signals": {
+      "stars": 978,
+      "forks": 118
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "sociart3ufpsyncios"
   },
   {
     "id": "a632082f6d0dfe52",
@@ -1378,8 +1422,8 @@
       "tradingview-alternative"
     ],
     "signals": {
-      "stars": 1436,
-      "forks": 198
+      "stars": 1480,
+      "forks": 203
     },
     "lang": "en",
     "weight": 90,
@@ -1420,8 +1464,8 @@
       "startup"
     ],
     "signals": {
-      "reactions": 146,
-      "comments": 238
+      "reactions": 145,
+      "comments": 268
     },
     "lang": "en",
     "weight": 60,

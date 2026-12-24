@@ -516,6 +516,28 @@
     "titleKey": "apachedoris42正式发布全面增强ai搜索agent可观测性与湖仓分析能力"
   },
   {
+    "id": "01cc12e6da25b1ed",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "whstudio123/ChipCell",
+    "summary": "A single-chip LTE base station on ESP32-S31.",
+    "url": "https://github.com/whstudio123/ChipCell",
+    "canonicalUrl": "https://github.com/whstudio123/ChipCell",
+    "publishedAt": "2026-12-21T10:00:52.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "C"
+    ],
+    "signals": {
+      "stars": 1094,
+      "forks": 213
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "whstudio123chipcell"
+  },
+  {
     "id": "159b7647c765f8cb",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -837,8 +859,8 @@
       "Python"
     ],
     "signals": {
-      "stars": 3333,
-      "forks": 362
+      "stars": 3759,
+      "forks": 400
     },
     "lang": "en",
     "weight": 90,
@@ -1764,5 +1786,32 @@
     "lang": "en",
     "weight": 90,
     "titleKey": "chipbeeregisterlosslessscaling2026"
+  },
+  {
+    "id": "eb7e1f3f6e31369f",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "qybaihe/skyphone",
+    "summary": "Talk to your Android phone: a single-binary Rust CLI that streams your phone scr…",
+    "url": "https://github.com/qybaihe/skyphone",
+    "canonicalUrl": "https://github.com/qybaihe/skyphone",
+    "publishedAt": "2026-12-20T16:38:28.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [
+      "Rust",
+      "adb",
+      "ai-agent",
+      "android",
+      "chatgpt",
+      "cli"
+    ],
+    "signals": {
+      "stars": 1005,
+      "forks": 155
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "qybaiheskyphone"
   }
 ]
