@@ -85,6 +85,28 @@
     "titleKey": "infoq2026中国技术力量年度榜单正式揭晓八大方向120项成果上榜"
   },
   {
+    "id": "0c991871ef46afbd",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "Taichu-AI/ZDTaichu5.1-4B",
+    "summary": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding a…",
+    "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+    "canonicalUrl": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+    "publishedAt": "2026-12-18T15:11:56.000Z",
+    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "tags": [
+      "Python"
+    ],
+    "signals": {
+      "stars": 2521,
+      "forks": 2
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "taichuaizdtaichu514b"
+  },
+  {
     "id": "5ada3558471eafaf",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -401,7 +423,7 @@
     ],
     "signals": {
       "reactions": 106,
-      "comments": 65
+      "comments": 66
     },
     "lang": "en",
     "weight": 60,
