@@ -70,8 +70,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 893,
-      "comments": 127
+      "points": 1296,
+      "comments": 172
     },
     "lang": "en",
     "weight": 92,
@@ -552,8 +552,8 @@
       "C"
     ],
     "signals": {
-      "stars": 1094,
-      "forks": 213
+      "stars": 1188,
+      "forks": 235
     },
     "lang": "en",
     "weight": 90,
@@ -881,8 +881,8 @@
       "Python"
     ],
     "signals": {
-      "stars": 4324,
-      "forks": 437
+      "stars": 4492,
+      "forks": 459
     },
     "lang": "en",
     "weight": 90,
@@ -1808,6 +1808,31 @@
     "lang": "en",
     "weight": 90,
     "titleKey": "chipbeeregisterlosslessscaling2026"
+  },
+  {
+    "id": "110e108bc1ef8d2a",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "🐾 DEV Pet Corner #11: Show Us Your Pets!",
+    "summary": "TL;DR DEV Pet Corner is back for another Sunday!",
+    "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5",
+    "canonicalUrl": "https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5",
+    "publishedAt": "2026-12-20T18:26:35.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "discuss",
+      "community",
+      "watercooler",
+      "pets"
+    ],
+    "signals": {
+      "reactions": 100,
+      "comments": 22
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "devpetcorner11showusyourpets"
   },
   {
     "id": "eb7e1f3f6e31369f",

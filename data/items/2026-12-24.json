@@ -671,8 +671,8 @@
       "Go"
     ],
     "signals": {
-      "stars": 2416,
-      "forks": 404
+      "stars": 4201,
+      "forks": 686
     },
     "lang": "en",
     "weight": 90,
@@ -1161,8 +1161,8 @@
       "uncensored-ai-image-vide"
     ],
     "signals": {
-      "stars": 2171,
-      "forks": 4
+      "stars": 2426,
+      "forks": 7
     },
     "lang": "en",
     "weight": 90,
@@ -2242,8 +2242,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 1314,
-      "comments": 453
+      "points": 1796,
+      "comments": 630
     },
     "lang": "en",
     "weight": 92,
@@ -2321,6 +2321,31 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "showhntrackinghnsentimentonailabsandtheirmodels"
+  },
+  {
+    "id": "861be33329064e9f",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "is-kit Reached 300 Stars ⭐🎉 100+ Stars in Just One Month?!",
+    "summary": "Hoi hoi! 👋 Merry Christmas in advance! 🎄🎅 YAY!!! 😸🎉🎉🎉 is-kit has reached 300 Git…",
+    "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
+    "canonicalUrl": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
+    "publishedAt": "2026-12-23T17:20:29.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "typescript",
+      "opensource",
+      "webdev",
+      "frontend"
+    ],
+    "signals": {
+      "reactions": 110,
+      "comments": 57
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "iskitreached300stars100starsinjustonemonth"
   },
   {
     "id": "1c0e401eb0e31aa8",

@@ -1,5 +1,231 @@
 [
   {
+    "id": "3849347e720456cd",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "不止分布式：网易传媒 OceanBase 集中式与向量检索一体化实践",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/B9FTVPXcJbuBuEb82d2Z?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/B9FTVPXcJbuBuEb82d2Z",
+    "publishedAt": "2026-12-25T15:30:33.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "不止分布式网易传媒oceanbase集中式与向量检索一体化实践"
+  },
+  {
+    "id": "9ef21200db5203de",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The Grug Brained AI-Developer: An LLM Appendix",
+    "summary": "",
+    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "canonicalUrl": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "publishedAt": "2026-12-25T14:59:14.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 5,
+      "comments": 0
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "thegrugbrainedaideveloperanllmappendix"
+  },
+  {
+    "id": "02e637e4323c471e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Found a backdoor on my NixOS laptop",
+    "summary": "",
+    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "canonicalUrl": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "publishedAt": "2026-12-25T14:59:10.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 77,
+      "comments": 6
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "foundabackdooronmynixoslaptop"
+  },
+  {
+    "id": "9e3ab1abefea2613",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Is it fair to ask a family member for a loan right before Christmas?",
+    "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+    "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-25T14:30:00.000Z",
+    "fetchedAt": "2026-12-22T06:40:57.235Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "isitfairtoaskafamilymemberforaloanrightbeforechristmas"
+  },
+  {
+    "id": "03f7737bd1d06d9b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Coinbase Hack – $80M+ Stolen",
+    "summary": "",
+    "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+    "canonicalUrl": "https://crypto.news/coinbase-confirms-corporate-funds-theft",
+    "publishedAt": "2026-12-25T14:24:43.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 51,
+      "comments": 8
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "coinbasehack80mstolen"
+  },
+  {
+    "id": "6f4344036381954f",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
+    "summary": "",
+    "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
+    "canonicalUrl": "https://codewithrails.com/blog/ruby-4-1-whats-new",
+    "publishedAt": "2026-12-25T14:00:12.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 14,
+      "comments": 0
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "whatsnewinruby41comparedwithruby40and34"
+  },
+  {
+    "id": "786d48567ee7777b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The Grug Brained Developer",
+    "summary": "",
+    "url": "https://grugbrain.dev/",
+    "canonicalUrl": "https://grugbrain.dev/",
+    "publishedAt": "2026-12-25T13:35:44.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 246,
+      "comments": 72
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "thegrugbraineddeveloper"
+  },
+  {
+    "id": "6bf12800c7c3784f",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    "summary": "“I have no other income beyond Social Security, which I started receiving at 62.…",
+    "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-25T13:30:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imnowarrenbuffettijustsoldapropertyfor25millionhowdoireplacethe150000ayearrentalincome"
+  },
+  {
+    "id": "956e648340d4c974",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Ban, copy, deals, and quotas: Competing playbooks against China's auto rise",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686706-ban-copy-deals-and-quotas-competing-playbooks-against-chinas-auto-rise?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686706-ban-copy-deals-and-quotas-competing-playbooks-against-chinas-auto-rise?feed_item_type=news",
+    "publishedAt": "2026-12-25T13:15:02.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "f",
+      "gm",
+      "tm",
+      "hmc",
+      "tsla",
+      "stla"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "bancopydealsandquotascompetingplaybooksagainstchinasautorise"
+  },
+  {
+    "id": "3aa20bc514b89ff2",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ruby 4.1.0 Released",
+    "summary": "",
+    "url": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/",
+    "canonicalUrl": "https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released",
+    "publishedAt": "2026-12-25T13:10:21.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 125,
+      "comments": 21
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "ruby410released"
+  },
+  {
+    "id": "81919133883c1a0b",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "From Soldier Field to Brazil: Netflix's big sports push",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686654-from-soldier-field-to-brazil-netflixs-big-sports-push?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686654-from-soldier-field-to-brazil-netflixs-big-sports-push?feed_item_type=news",
+    "publishedAt": "2026-12-25T13:00:50.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "nflx"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "fromsoldierfieldtobrazilnetflixsbigsportspush"
+  },
+  {
     "id": "bf53a8bc0b976354",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -32,6 +258,126 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "学ai的和干业务的各忙各的先用四步把真场景找出来从一句业务想法到跑通一个工作台"
+  },
+  {
+    "id": "befc4c5d06bbe4d1",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "France suspends online fine payments after ANSSI confirms compromise",
+    "summary": "",
+    "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+    "canonicalUrl": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+    "publishedAt": "2026-12-25T12:52:34.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 30,
+      "comments": 3
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "francesuspendsonlinefinepaymentsafteranssiconfirmscompromise"
+  },
+  {
+    "id": "32ac5161f65109af",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Opus disagreed with my decisions changed my project and lied about it",
+    "summary": "",
+    "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+    "canonicalUrl": "https://twitter.com/ky__zo/status/2136193907243286847",
+    "publishedAt": "2026-12-25T12:45:18.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 384,
+      "comments": 128
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "opusdisagreedwithmydecisionschangedmyprojectandliedaboutit"
+  },
+  {
+    "id": "3d823110b1826b6b",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”",
+    "summary": "一家同时布局健康防护耗材与心脑血管器械的上市公司，其控制权调整，和一家央企合资金融平台股东的股权安排被放进了同一套交易框架之中。",
+    "url": "https://www.tmtpost.com/8253575.html",
+    "canonicalUrl": "https://www.tmtpost.com/8253575.html",
+    "publishedAt": "2026-12-25T12:43:44.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "医疗健康",
+      "大健康"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "扭亏节点易主复牌首日遇冷蓝帆医疗这场交易藏着一套双向置换"
+  },
+  {
+    "id": "cd3f70542afd21fd",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "沃尔玛新一代门店北京首店开业；必胜汉堡一年拓展至500家；华住会与东航推出联合会员计划｜消研所周报",
+    "summary": "源氏木语首次对外开放功能沙发完整制造链路；斯凯奇公布2027年跑步品类规划。",
+    "url": "https://www.tmtpost.com/8253478.html",
+    "canonicalUrl": "https://www.tmtpost.com/8253478.html",
+    "publishedAt": "2026-12-25T12:35:12.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "新消费",
+      "消费",
+      "消研所周报",
+      "消研所 TRENDMAKERS"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "沃尔玛新一代门店北京首店开业必胜汉堡一年拓展至500家华住会与东航推出联合会员计划消研所周报"
+  },
+  {
+    "id": "c0a7b1cb8ee78a34",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+    "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatme…",
+    "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-25T12:30:00.000Z",
+    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imthesecretsantaforanunpopularcoworkerdoibuyhima25copyofhowtowinfriendsandinfluencepeople"
+  },
+  {
+    "id": "bfb2a40c52a77741",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "欲斥资5.42亿元拿下通业科技23%股权，彭海荣资本版图再扩张 | 并购一线",
+    "summary": "彭海荣家族最近在资本市场上相当活跃。",
+    "url": "https://www.tmtpost.com/8253648.html",
+    "canonicalUrl": "https://www.tmtpost.com/8253648.html",
+    "publishedAt": "2026-12-25T12:29:52.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "欲斥资542亿元拿下通业科技23股权彭海荣资本版图再扩张并购一线"
   },
   {
     "id": "44b2009a7a6f2111",
@@ -85,6 +431,98 @@
     "titleKey": "ai函数优化实战提升输出质量降低89的推理成本技术实践"
   },
   {
+    "id": "7f2cf906650f248f",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+    "summary": "Other popular letters concerned the future of Social Security and a marital disp…",
+    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-25T11:30:00.000Z",
+    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "themostpopularmoneyistcolumnof2026camefromamaninhis70sworkingatwalmart"
+  },
+  {
+    "id": "1897273759ccb343",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "KFC Japan breach exposes up to 17.45M app accounts",
+    "summary": "",
+    "url": "https://japan.kfc.co.jp/news_release/8208",
+    "canonicalUrl": "https://japan.kfc.co.jp/news_release/8208",
+    "publishedAt": "2026-12-25T11:12:12.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 117,
+      "comments": 50
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "kfcjapanbreachexposesupto1745mappaccounts"
+  },
+  {
+    "id": "1008fd56225384ce",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "FSD正开向全球，谁来给中国的智驾定价？",
+    "summary": "卡住FSD在中国普及的，不只是价格。",
+    "url": "https://www.tmtpost.com/8253250.html",
+    "canonicalUrl": "https://www.tmtpost.com/8253250.html",
+    "publishedAt": "2026-12-25T11:07:10.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "fsd正开向全球谁来给中国的智驾定价"
+  },
+  {
+    "id": "3bc908f4fa36bc2e",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+    "summary": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+    "url": "https://www.tmtpost.com/8252822.html",
+    "canonicalUrl": "https://www.tmtpost.com/8252822.html",
+    "publishedAt": "2026-12-25T11:07:08.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "当算力成为生息资产国银金租盯上了ai产业的另一门生意"
+  },
+  {
+    "id": "234a5b21810321df",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
+    "summary": "数学家省略了几个字，Claude补了25238行代码",
+    "url": "https://www.tmtpost.com/8252005.html",
+    "canonicalUrl": "https://www.tmtpost.com/8252005.html",
+    "publishedAt": "2026-12-25T11:07:05.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "anthropic要建一座黄金图书馆装下人类几千年的知识"
+  },
+  {
     "id": "adfe95e4752fd050",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -119,6 +557,42 @@
     "titleKey": "编码效率翻倍全流程只快了15ainative研发卡在哪儿"
   },
   {
+    "id": "fc89b29dc4a6b0fe",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "招商银行否认客户信息泄漏",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86256",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86256",
+    "publishedAt": "2026-12-25T10:20:51.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "招商银行否认客户信息泄漏"
+  },
+  {
+    "id": "36d08ead881ff4ae",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "开源 Python 库 Badgers 用因果图模拟数据质量问题",
+    "summary": "",
+    "url": "https://www.oschina.net/doc/866",
+    "canonicalUrl": "https://www.oschina.net/doc/866",
+    "publishedAt": "2026-12-25T10:11:08.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "开源python库badgers用因果图模拟数据质量问题"
+  },
+  {
     "id": "4e059201459316b7",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -134,6 +608,378 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "如何让几百个agent同时跑得顺英特尔与龙蜥在操作系统层找答案"
+  },
+  {
+    "id": "df530d1c2142d898",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
+    "summary": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing…",
+    "url": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-25T10:05:00.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "johnnydeppspropertyportfoliofromlaandthebahamastoafrenchestate"
+  },
+  {
+    "id": "d96913e8ac86a3fb",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "2026 年日本网络攻击受害数两倍多于 2025 年",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86255",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86255",
+    "publishedAt": "2026-12-25T09:16:33.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "2026年日本网络攻击受害数两倍多于2025年"
+  },
+  {
+    "id": "d9dc5f4e64a70ed9",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "ZSvirt 1.2.0 发布｜自定义多国语言，首次对接 Veeam 与 Commvault，超融合能力升级",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504556",
+    "canonicalUrl": "https://www.oschina.net/news/504556",
+    "publishedAt": "2026-12-25T09:01:37.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "zsvirt120发布自定义多国语言首次对接veeam与commvault超融合能力升级"
+  },
+  {
+    "id": "d9174b1eb34258da",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "攻击者针对 issue 报错细节定制「修复方案」，诱导开发者执行恶意命令",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504555",
+    "canonicalUrl": "https://www.oschina.net/news/504555",
+    "publishedAt": "2026-12-25T08:43:53.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "攻击者针对issue报错细节定制修复方案诱导开发者执行恶意命令"
+  },
+  {
+    "id": "87c1a39a93f9cd9e",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Go Learning & Documentation Translations 简体中文版 v2 正式上线",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504553",
+    "canonicalUrl": "https://www.oschina.net/news/504553",
+    "publishedAt": "2026-12-25T08:22:49.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "golearningdocumentationtranslations简体中文版v2正式上线"
+  },
+  {
+    "id": "a165087887fa0b1c",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Elon Musk says digital superintelligence could outsmart humans at everything by 2027",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686704-elon-musk-says-digital-super-intelligence-could-outsmart-humans-at-everything-by-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686704-elon-musk-says-digital-super-intelligence-could-outsmart-humans-at-everything-by-2027?feed_item_type=news",
+    "publishedAt": "2026-12-25T07:55:26.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "aiq",
+      "botz",
+      "botz:ca",
+      "smh",
+      "arkq",
+      "chat"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "elonmusksaysdigitalsuperintelligencecouldoutsmarthumansateverythingby2027"
+  },
+  {
+    "id": "bb517a0628bb65d6",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "英国实体媒介销量大幅增长",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86254",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86254",
+    "publishedAt": "2026-12-25T07:44:25.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "英国实体媒介销量大幅增长"
+  },
+  {
+    "id": "dfb4ce68ebe27c9b",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/12/519501.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519501.html",
+    "publishedAt": "2026-12-25T07:33:54.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "资讯",
+      "腾讯"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "腾讯云联合minimax完成20余项沙箱优化为大模型强化学习提速"
+  },
+  {
+    "id": "9b9c65d31bc0625d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+    "summary": "Adam之父也差点丢饭碗",
+    "url": "https://www.qbitai.com/2026/12/519486.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519486.html",
+    "publishedAt": "2026-12-25T07:27:55.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "资讯",
+      "AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "卡帕西遭hermes主创怒怼anthropic被曝限制员工参与开放ai研究"
+  },
+  {
+    "id": "f423417e449e5985",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+    "summary": "脏数据清洗、网页开发一句话搞定",
+    "url": "https://www.qbitai.com/2026/12/519467.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519467.html",
+    "publishedAt": "2026-12-25T07:24:56.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "资讯",
+      "AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "谁也没想到最懂中国企业安全的数字员工竟被中国联通搞出来了"
+  },
+  {
+    "id": "f46aa17efe16a511",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "大语言模型会在患者抵触时放弃安全医疗建议",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86253",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86253",
+    "publishedAt": "2026-12-25T07:10:33.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "大语言模型会在患者抵触时放弃安全医疗建议"
+  },
+  {
+    "id": "dea51016b6036f6b",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504550",
+    "canonicalUrl": "https://www.oschina.net/news/504550",
+    "publishedAt": "2026-12-25T07:08:40.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "协议数突破40unitermv23发布新增winrm与宏命令ai支持多会话"
+  },
+  {
+    "id": "1fd017b73eb8a21d",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "qData 主数据平台（qData-mdm）开源版 v1.1.0 发布：新增流程管理与任务管理，提升主数据审批与协同效率",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504549",
+    "canonicalUrl": "https://www.oschina.net/news/504549",
+    "publishedAt": "2026-12-25T06:58:20.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "qdata主数据平台qdatamdm开源版v110发布新增流程管理与任务管理提升主数据审批与协同效率"
+  },
+  {
+    "id": "10d90edb73f4c365",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "anacron 自 2025 年 12 月以来的版本被植入了后门",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86252",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86252",
+    "publishedAt": "2026-12-25T06:49:11.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "anacron自2025年12月以来的版本被植入了后门"
+  },
+  {
+    "id": "e26b5c46fb8631bf",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "罕见，马斯克刚收购了一家德国公司",
+    "summary": "“需要制造制造机器的机器”",
+    "url": "https://www.qbitai.com/2026/12/519455.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519455.html",
+    "publishedAt": "2026-12-25T06:46:15.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "智能车参考",
+      "特斯拉"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "罕见马斯克刚收购了一家德国公司"
+  },
+  {
+    "id": "222f64e8cbe673bc",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Japan, China slip as most Asian and European markets remain closed for Christmas",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686702-japan-china-slip-as-most-asian-and-european-markets-remain-close-for-christmas?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686702-japan-china-slip-as-most-asian-and-european-markets-remain-close-for-christmas?feed_item_type=news",
+    "publishedAt": "2026-12-25T06:13:00.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "fxi",
+      "ewj",
+      "ewy",
+      "dxj",
+      "fxy",
+      "usd"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "japanchinaslipasmostasianandeuropeanmarketsremainclosedforchristmas"
+  },
+  {
+    "id": "e0e22946a81d7156",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+    "summary": "模型、MCP、Agent三大网关合一",
+    "url": "https://www.qbitai.com/2026/12/519436.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519436.html",
+    "publishedAt": "2026-12-25T06:04:38.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "资讯",
+      "AI网关",
+      "多智能体",
+      "腾讯云"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "腾讯云ai网关新版本发布云原生服务治理能力延伸至agent时代"
+  },
+  {
+    "id": "8b606e9509d560ff",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Anthropic 收书、又销毁，到底要干嘛？",
+    "summary": "在东亚收书 850 多吨，然后拆掉书脊，扫描完就销毁原件。",
+    "url": "https://www.v2ex.com/t/1267571",
+    "canonicalUrl": "https://www.v2ex.com/t/1267571",
+    "publishedAt": "2026-12-25T06:04:09.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "AI Agent 智能体"
+    ],
+    "signals": {
+      "replies": 71
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "anthropic收书又销毁到底要干嘛"
+  },
+  {
+    "id": "46b56cffd01daf49",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "明年可能真的是软件公司的生死之年了，锻炼身体吧各位。",
+    "summary": "今早公司开了一次会，我们公司本身就是一家小公司。",
+    "url": "https://www.v2ex.com/t/1267570",
+    "canonicalUrl": "https://www.v2ex.com/t/1267570",
+    "publishedAt": "2026-12-25T06:01:02.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 106
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "明年可能真的是软件公司的生死之年了锻炼身体吧各位"
   },
   {
     "id": "760848cb760a62f8",
@@ -199,6 +1045,28 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "1911goldsecures10mgoldstreamtoadvancetruenorthproject"
+  },
+  {
+    "id": "80e83ee5b057026c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "summary": "",
+    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "canonicalUrl": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "publishedAt": "2026-12-25T05:34:38.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 1140,
+      "comments": 350
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "opushadsilentlyremovedfullproteinsequencesfromourmutationsftdata"
   },
   {
     "id": "64c64c6ffea1aa8c",
@@ -344,6 +1212,27 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "ai重构增长老板请回答20余位重磅嘉宾给出答案2027节点增长大会"
+  },
+  {
+    "id": "9c0fb5a9596a3ec8",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "被告知评优取消，有点难受",
+    "summary": "刚才 HR 发消息通知，因为今年迟到次数太多，绩效评优被取消了（年终奖翻倍+额外年假）。",
+    "url": "https://www.v2ex.com/t/1267534",
+    "canonicalUrl": "https://www.v2ex.com/t/1267534",
+    "publishedAt": "2026-12-25T04:04:12.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 75
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "被告知评优取消有点难受"
   },
   {
     "id": "6246de5fcdb35dce",
@@ -505,7 +1394,7 @@
       "🤖Vibe Coding"
     ],
     "signals": {
-      "replies": 45
+      "replies": 93
     },
     "lang": "zh",
     "weight": 55,
@@ -565,11 +1454,32 @@
       "情感"
     ],
     "signals": {
-      "replies": 51
+      "replies": 71
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "情绪价值到底是什么"
+  },
+  {
+    "id": "39aab3d0fdc59521",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "壮男夏天都觉得冷，听劝去测了维生素 D，才 11 点多",
+    "summary": "有个两三年了，夏天都觉得冷，无精打采的，中午不睡根本扛不住，小红书上查了查，很多都说缺维生素 D，就去查了下 很简单，门口的卫生服务中心就能查，60 多块钱，第…",
+    "url": "https://www.v2ex.com/t/1267446",
+    "canonicalUrl": "https://www.v2ex.com/t/1267446",
+    "publishedAt": "2026-12-25T01:00:17.000Z",
+    "fetchedAt": "2026-12-25T15:42:16.259Z",
+    "tags": [
+      "健康"
+    ],
+    "signals": {
+      "replies": 72
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "壮男夏天都觉得冷听劝去测了维生素d才11点多"
   },
   {
     "id": "43680d3bf79a5645",
@@ -586,7 +1496,7 @@
       "情感问题"
     ],
     "signals": {
-      "replies": 199
+      "replies": 275
     },
     "lang": "zh",
     "weight": 55,
@@ -612,23 +1522,6 @@
     "titleKey": "jyncv281定时运维报告告警恢复日志与跨库ddl兼容修复"
   },
   {
-    "id": "c0a7b1cb8ee78a34",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-    "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatme…",
-    "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-24T22:15:00.000Z",
-    "fetchedAt": "2026-12-24T15:41:11.030Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "imthesecretsantaforanunpopularcoworkerdoibuyhima25copyofhowtowinfriendsandinfluencepeople"
-  },
-  {
     "id": "dff1d2386e06c145",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -649,23 +1542,6 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "afull0clickairdropchainfromatlsbug"
-  },
-  {
-    "id": "6bf12800c7c3784f",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-    "summary": "“I have no other income beyond Social Security, which I started receiving at 62.…",
-    "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-24T21:15:00.000Z",
-    "fetchedAt": "2026-12-24T05:59:18.486Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "imnowarrenbuffettijustsoldapropertyfor25millionhowdoireplacethe150000ayearrentalincome"
   },
   {
     "id": "71490db2294aef62",
@@ -739,23 +1615,6 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "iput5000ina529planformynephewhismotherthenadopteda1000dogdoiretaliate"
-  },
-  {
-    "id": "7f2cf906650f248f",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-    "summary": "Other popular letters concerned the future of Social Security and a marital disp…",
-    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-24T20:00:00.000Z",
-    "fetchedAt": "2026-12-24T15:41:11.030Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "themostpopularmoneyistcolumnof2026camefromamaninhis70sworkingatwalmart"
   },
   {
     "id": "c8f2b848e9501b3b",
