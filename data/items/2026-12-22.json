@@ -370,7 +370,7 @@
       "newsletter"
     ],
     "signals": {
-      "reactions": 99,
+      "reactions": 100,
       "comments": 12
     },
     "lang": "en",
@@ -901,6 +901,33 @@
     "titleKey": "eff发布浏览器扩展从搜索结果里过滤ai生成内容"
   },
   {
+    "id": "8bcabdda63892a6c",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "summary": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collabora…",
+    "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "canonicalUrl": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "publishedAt": "2026-12-22T09:24:35.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [
+      "TypeScript",
+      "agent-harness",
+      "agent-orchestration",
+      "ai-agents",
+      "ai-desktop",
+      "ai-plugins"
+    ],
+    "signals": {
+      "stars": 1200,
+      "forks": 154
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "xingrui7878cryptolokospaceaidesktop"
+  },
+  {
     "id": "69b24679d48b2b75",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -1036,8 +1063,8 @@
       "culture"
     ],
     "signals": {
-      "reactions": 157,
-      "comments": 143
+      "reactions": 160,
+      "comments": 145
     },
     "lang": "en",
     "weight": 60,
@@ -1870,8 +1897,8 @@
       "career"
     ],
     "signals": {
-      "reactions": 141,
-      "comments": 101
+      "reactions": 148,
+      "comments": 134
     },
     "lang": "en",
     "weight": 60,
@@ -2169,8 +2196,8 @@
       "jailbreak"
     ],
     "signals": {
-      "stars": 1542,
-      "forks": 16
+      "stars": 1559,
+      "forks": 20
     },
     "lang": "en",
     "weight": 90,
@@ -2311,7 +2338,7 @@
       "sideprojects"
     ],
     "signals": {
-      "reactions": 185,
+      "reactions": 188,
       "comments": 43
     },
     "lang": "en",

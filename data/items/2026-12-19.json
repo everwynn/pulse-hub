@@ -260,8 +260,8 @@
     "fetchedAt": "2026-12-20T04:55:16.415Z",
     "tags": [],
     "signals": {
-      "stars": 23957,
-      "forks": 673
+      "stars": 24280,
+      "forks": 683
     },
     "lang": "en",
     "weight": 90,
@@ -555,8 +555,8 @@
       "Python"
     ],
     "signals": {
-      "stars": 2133,
-      "forks": 365
+      "stars": 2166,
+      "forks": 368
     },
     "lang": "en",
     "weight": 90,
@@ -1636,7 +1636,7 @@
       "resources"
     ],
     "signals": {
-      "reactions": 88,
+      "reactions": 89,
       "comments": 28
     },
     "lang": "en",

@@ -1,5 +1,83 @@
 [
   {
+    "id": "4984810f58a5b438",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Tell HN: Merry Christmas",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51039205",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=51039205",
+    "publishedAt": "2026-12-24T15:58:26.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 1135,
+      "comments": 360
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "tellhnmerrychristmas"
+  },
+  {
+    "id": "6427b88675c0400e",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "荷兰禁售 Meta 智能眼镜",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86250",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86250",
+    "publishedAt": "2026-12-24T15:49:55.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "荷兰禁售meta智能眼镜"
+  },
+  {
+    "id": "822c525210754c65",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "summary": "",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "canonicalUrl": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
+    "publishedAt": "2026-12-24T15:42:51.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 465,
+      "comments": 214
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "anarmhackintoshwithametaldriverforamdrdna3gpus"
+  },
+  {
+    "id": "ff14494647013b57",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "超强厄尔尼诺将于 2027 年 1 月前后达到峰值",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86249",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86249",
+    "publishedAt": "2026-12-24T15:42:42.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "超强厄尔尼诺将于2027年1月前后达到峰值"
+  },
+  {
     "id": "97c613fb57deb42e",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -95,21 +173,21 @@
     "titleKey": "readytoretireanswerthese5questionstomakesureyourlifeafterworkisahappyone"
   },
   {
-    "id": "7f2cf906650f248f",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-    "summary": "Other popular letters concerned the future of Social Security and a marital disp…",
-    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-24T15:35:00.000Z",
-    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "id": "d523dfc02cd8dafd",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "时区如何影响漏洞响应速度",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86248",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86248",
+    "publishedAt": "2026-12-24T15:30:53.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
     "tags": [],
     "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "themostpopularmoneyistcolumnof2026camefromamaninhis70sworkingatwalmart"
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "时区如何影响漏洞响应速度"
   },
   {
     "id": "e483fee03d270795",
@@ -187,23 +265,6 @@
     "titleKey": "softwareengineersarehavinganidentitycrisisnoonehereiswritingcodeanymore"
   },
   {
-    "id": "c0a7b1cb8ee78a34",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-    "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatme…",
-    "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-24T15:16:00.000Z",
-    "fetchedAt": "2026-12-24T15:41:11.030Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "imthesecretsantaforanunpopularcoworkerdoibuyhima25copyofhowtowinfriendsandinfluencepeople"
-  },
-  {
     "id": "a535483b3abdb379",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -270,6 +331,65 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "国际复材定增获受理电子布第二曲线上马瓶颈与产能过热待解"
+  },
+  {
+    "id": "734587c208bd4377",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "JimuBI 积木大屏 v2.6.0 发布，AI 一句话生成仪表盘",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504539",
+    "canonicalUrl": "https://www.oschina.net/news/504539",
+    "publishedAt": "2026-12-24T14:34:48.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "jimubi积木大屏v260发布ai一句话生成仪表盘"
+  },
+  {
+    "id": "66f1b89d5ce5cf85",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "JimuReport v2.6.0 发布，新增树形报表与分栏打印，支持中英日三语",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504538",
+    "canonicalUrl": "https://www.oschina.net/news/504538",
+    "publishedAt": "2026-12-24T14:34:40.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "jimureportv260发布新增树形报表与分栏打印支持中英日三语"
+  },
+  {
+    "id": "3dfce1491f2cd61e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "有多少兄弟已经靠独立开发或者 OPC，稳定月入 1w+ 了？",
+    "summary": "AI 这么猛，感觉被裁只是时间问题，一直靠上班也不是个办法。",
+    "url": "https://www.v2ex.com/t/1267393",
+    "canonicalUrl": "https://www.v2ex.com/t/1267393",
+    "publishedAt": "2026-12-24T14:32:08.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 72
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "有多少兄弟已经靠独立开发或者opc稳定月入1w了"
   },
   {
     "id": "760957b6183cd206",
@@ -537,6 +657,28 @@
     "titleKey": "openaihasbannedcomposingmusicincodex"
   },
   {
+    "id": "193c5dcdcfea406b",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "yetone/alma",
+    "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone a…",
+    "url": "https://github.com/yetone/alma",
+    "canonicalUrl": "https://github.com/yetone/alma",
+    "publishedAt": "2026-12-24T12:09:19.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [
+      "Go"
+    ],
+    "signals": {
+      "stars": 2416,
+      "forks": 404
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "yetonealma"
+  },
+  {
     "id": "c4ebd499a3da0e3f",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -691,6 +833,28 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "2027年infoq技术大会全年6站规划发布生态合作伙伴计划同步开放"
+  },
+  {
+    "id": "25557aa2cb867f06",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "summary": "",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+    "canonicalUrl": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
+    "publishedAt": "2026-12-24T11:23:22.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 751,
+      "comments": 1056
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "dutchcourtordersmetatohaltsalesofsmartglassesinthenetherlands"
   },
   {
     "id": "9f2d228867dc628e",
@@ -997,8 +1161,8 @@
       "uncensored-ai-image-vide"
     ],
     "signals": {
-      "stars": 1655,
-      "forks": 3
+      "stars": 2171,
+      "forks": 4
     },
     "lang": "en",
     "weight": 90,
@@ -1067,6 +1231,27 @@
     "titleKey": "claudecode之父自曝已告别命令行"
   },
   {
+    "id": "fbec90541282b46a",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "把这段提示词发给你的 AI，让他吐槽你，心脏小的勿试❌",
+    "summary": "Based on everything you know about me and our past chats, roast me and don’t hol…",
+    "url": "https://www.v2ex.com/t/1267299",
+    "canonicalUrl": "https://www.v2ex.com/t/1267299",
+    "publishedAt": "2026-12-24T07:27:07.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 86
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "把这段提示词发给你的ai让他吐槽你心脏小的勿试"
+  },
+  {
     "id": "e491a765c2aa09e8",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -1099,6 +1284,27 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "泰坦星发现甲亚胺"
+  },
+  {
+    "id": "27bbce1e0d392261",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "[推广] TokenLite：GPT 0.05x、国模 $0.02/次、Claude 满血不降智，新用户回帖送 ¥10",
+    "summary": "各位 V 友好，推广一下我最近肉身出海做的 TokenLite，AI API 中转，¥1 = $1 额度。",
+    "url": "https://www.v2ex.com/t/1267289",
+    "canonicalUrl": "https://www.v2ex.com/t/1267289",
+    "publishedAt": "2026-12-24T07:02:29.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 47
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "推广tokenlitegpt005x国模002次claude满血不降智新用户回帖送10"
   },
   {
     "id": "c4365e683b20475a",
@@ -1143,6 +1349,48 @@
     "lang": "zh",
     "weight": 74,
     "titleKey": "谷歌亲自复盘gemini上桌之路拿到大结果我们做对了什么"
+  },
+  {
+    "id": "613ce3f705787707",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "2026 年底，还有人用 intel 的 mac 吗",
+    "summary": "新款 mac 已经出到了 m6 ，intel 的 mac 已经是 6 年前的产品了。",
+    "url": "https://www.v2ex.com/t/1267280",
+    "canonicalUrl": "https://www.v2ex.com/t/1267280",
+    "publishedAt": "2026-12-24T06:42:36.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [
+      "MacBook Pro"
+    ],
+    "signals": {
+      "replies": 87
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "2026年底还有人用intel的mac吗"
+  },
+  {
+    "id": "0fb3e51aae8fceee",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "你在现在的公司工作多久了？请了几次假？都是为了什么？",
+    "summary": "https://i.v2ex.co/u6JgKQ5P.png 入职一年半，请了 6 天，感觉自己请假的次数还挺多的 只有一次是病假，病假发一半工资 上一次请假是…",
+    "url": "https://www.v2ex.com/t/1267269",
+    "canonicalUrl": "https://www.v2ex.com/t/1267269",
+    "publishedAt": "2026-12-24T06:21:05.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 49
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "你在现在的公司工作多久了请了几次假都是为了什么"
   },
   {
     "id": "6d845410116778fe",
@@ -1763,23 +2011,6 @@
     "titleKey": "mydaughter39earns115000livesrentfreeandhas30000forretirementisittoolatetocatchup"
   },
   {
-    "id": "6bf12800c7c3784f",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-    "summary": "“I have no other income beyond Social Security, which I started receiving at 62.…",
-    "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-24T00:45:00.000Z",
-    "fetchedAt": "2026-12-24T05:59:18.486Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "imnowarrenbuffettijustsoldapropertyfor25millionhowdoireplacethe150000ayearrentalincome"
-  },
-  {
     "id": "cc096ddb5ffe1104",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1822,6 +2053,28 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "neonvsopuswemeasuredwhatbenchmarkscanttellyou"
+  },
+  {
+    "id": "766770a960d579fa",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The hard problem of consciousness doesn't correlate with anything",
+    "summary": "",
+    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "canonicalUrl": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+    "publishedAt": "2026-12-23T23:50:16.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 232,
+      "comments": 399
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "thehardproblemofconsciousnessdoesntcorrelatewithanything"
   },
   {
     "id": "df01f58c66f071e0",
@@ -1973,6 +2226,28 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "pagedoutissue10pdf"
+  },
+  {
+    "id": "d24a391ddba89659",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "summary": "",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "canonicalUrl": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "publishedAt": "2026-12-23T19:17:45.000Z",
+    "fetchedAt": "2026-12-25T05:55:59.846Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 1314,
+      "comments": 453
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "opensourceaibackersareorganizingforawashingtonfight"
   },
   {
     "id": "b8418798e8fe32d7",
