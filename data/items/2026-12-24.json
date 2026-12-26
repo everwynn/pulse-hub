@@ -671,8 +671,8 @@
       "Go"
     ],
     "signals": {
-      "stars": 5311,
-      "forks": 854
+      "stars": 5934,
+      "forks": 936
     },
     "lang": "en",
     "weight": 90,
@@ -1141,6 +1141,28 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "微软将询问edge用户自愿将密码和浏览记录同步到copilot"
+  },
+  {
+    "id": "09919f2d8ec1fe54",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "summary": "Compare AI image and video generators by quality, consistency and cost per resul…",
+    "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "canonicalUrl": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "publishedAt": "2026-12-24T08:52:02.000Z",
+    "fetchedAt": "2026-12-26T14:53:41.166Z",
+    "tags": [
+      "uncensored-ai-image-vide"
+    ],
+    "signals": {
+      "stars": 1424,
+      "forks": 1
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "arezoumarita2specaiimagevideogeneratorsnofilter"
   },
   {
     "id": "27535dae3a7f7a61",
@@ -1992,8 +2014,8 @@
       "subscriptions"
     ],
     "signals": {
-      "stars": 1204,
-      "forks": 72
+      "stars": 1212,
+      "forks": 73
     },
     "lang": "en",
     "weight": 90,
@@ -2277,8 +2299,8 @@
       "mcp"
     ],
     "signals": {
-      "reactions": 59,
-      "comments": 49
+      "reactions": 64,
+      "comments": 55
     },
     "lang": "en",
     "weight": 60,
@@ -2358,8 +2380,8 @@
       "frontend"
     ],
     "signals": {
-      "reactions": 114,
-      "comments": 61
+      "reactions": 117,
+      "comments": 71
     },
     "lang": "en",
     "weight": 60,

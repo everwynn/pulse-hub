@@ -371,7 +371,7 @@
     ],
     "signals": {
       "reactions": 101,
-      "comments": 12
+      "comments": 13
     },
     "lang": "en",
     "weight": 60,
@@ -1063,8 +1063,8 @@
       "culture"
     ],
     "signals": {
-      "reactions": 167,
-      "comments": 153
+      "reactions": 171,
+      "comments": 161
     },
     "lang": "en",
     "weight": 60,
@@ -1897,8 +1897,8 @@
       "career"
     ],
     "signals": {
-      "reactions": 161,
-      "comments": 174
+      "reactions": 164,
+      "comments": 180
     },
     "lang": "en",
     "weight": 60,
@@ -2223,8 +2223,8 @@
       "jailbreak"
     ],
     "signals": {
-      "stars": 1583,
-      "forks": 22
+      "stars": 1587,
+      "forks": 23
     },
     "lang": "en",
     "weight": 90,
@@ -2365,8 +2365,8 @@
       "sideprojects"
     ],
     "signals": {
-      "reactions": 203,
-      "comments": 45
+      "reactions": 206,
+      "comments": 46
     },
     "lang": "en",
     "weight": 60,
