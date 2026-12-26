@@ -374,6 +374,33 @@
     "titleKey": "大部分985高校研究生新生人数超过本科"
   },
   {
+    "id": "9b0529f53c55135e",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "thom-heinrich/piratecontextprotocol",
+    "summary": "A link is all you need to connect your LLM to anything you control.",
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "canonicalUrl": "https://github.com/thom-heinrich/piratecontextprotocol",
+    "publishedAt": "2026-12-20T12:23:43.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "Python",
+      "agent-to-agent",
+      "ai-agents",
+      "capability-urls",
+      "hypermedia",
+      "llm"
+    ],
+    "signals": {
+      "stars": 961,
+      "forks": 37
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "thomheinrichpiratecontextprotocol"
+  },
+  {
     "id": "d0774f678ba7479b",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -1465,7 +1492,7 @@
     ],
     "signals": {
       "reactions": 145,
-      "comments": 306
+      "comments": 307
     },
     "lang": "en",
     "weight": 60,

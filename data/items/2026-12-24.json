@@ -671,8 +671,8 @@
       "Go"
     ],
     "signals": {
-      "stars": 4201,
-      "forks": 686
+      "stars": 5311,
+      "forks": 854
     },
     "lang": "en",
     "weight": 90,
@@ -1161,8 +1161,8 @@
       "uncensored-ai-image-vide"
     ],
     "signals": {
-      "stars": 2426,
-      "forks": 7
+      "stars": 2634,
+      "forks": 8
     },
     "lang": "en",
     "weight": 90,
@@ -1973,6 +1973,33 @@
     "titleKey": "spl智能人力资源管理系统开源v022"
   },
   {
+    "id": "de88e9d091529156",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "adaptyteam/paywall-expert",
+    "summary": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, wi…",
+    "url": "https://github.com/adaptyteam/paywall-expert",
+    "canonicalUrl": "https://github.com/adaptyteam/paywall-expert",
+    "publishedAt": "2026-12-24T01:17:11.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "Python",
+      "claude-code",
+      "claude-skills",
+      "paywall",
+      "pricing",
+      "subscriptions"
+    ],
+    "signals": {
+      "stars": 1204,
+      "forks": 72
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "adaptyteampaywallexpert"
+  },
+  {
     "id": "344db2142320b7cb",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -1992,23 +2019,6 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "每天看广告领取汽水音乐的穷鬼vip好屈辱"
-  },
-  {
-    "id": "21b6a7f2ae90bfec",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-    "summary": "“Her employer does not offer any retirement plan.”",
-    "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-24T00:45:00.000Z",
-    "fetchedAt": "2026-12-22T15:51:17.529Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mydaughter39earns115000livesrentfreeandhas30000forretirementisittoolatetocatchup"
   },
   {
     "id": "cc096ddb5ffe1104",
@@ -2167,23 +2177,6 @@
     "titleKey": "anthropicsstockjumps10asanalystschartapathtomoregainsin2027"
   },
   {
-    "id": "fc3c356044be44b2",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "summary": "The National Security Agency warned that AI’s ability to improve itself could ov…",
-    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-23T21:30:00.000Z",
-    "fetchedAt": "2026-12-18T14:59:03.268Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
-  },
-  {
     "id": "158601a687cdefdc",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -2267,6 +2260,31 @@
     "titleKey": "ai人才培养实效听企业说头部智能终端企业ai人才体系化升级实践"
   },
   {
+    "id": "41c8ce60f16598d0",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "I Built an Agentic Video Editor Without Reading the Code",
+    "summary": "This is a submission for the OpenClaw Challenge: Round 2.",
+    "url": "https://dev.to/nickytonline/i-built-an-agentic-video-editor-without-reading-the-code-47l6",
+    "canonicalUrl": "https://dev.to/nickytonline/i-built-an-agentic-video-editor-without-reading-the-code-47l6",
+    "publishedAt": "2026-12-23T18:31:00.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "openclawchallenge",
+      "openclaw",
+      "openshell",
+      "mcp"
+    ],
+    "signals": {
+      "reactions": 59,
+      "comments": 49
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "ibuiltanagenticvideoeditorwithoutreadingthecode"
+  },
+  {
     "id": "d861daf7562d5a81",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -2340,8 +2358,8 @@
       "frontend"
     ],
     "signals": {
-      "reactions": 110,
-      "comments": 57
+      "reactions": 114,
+      "comments": 61
     },
     "lang": "en",
     "weight": 60,

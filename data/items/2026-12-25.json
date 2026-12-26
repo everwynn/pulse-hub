@@ -1,5 +1,27 @@
 [
   {
+    "id": "815ebff23e73e882",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Inference Cooperative",
+    "summary": "",
+    "url": "https://docs.inference.coop/",
+    "canonicalUrl": "https://docs.inference.coop/",
+    "publishedAt": "2026-12-25T15:49:54.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 332,
+      "comments": 117
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "inferencecooperative"
+  },
+  {
     "id": "3849347e720456cd",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +37,40 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "不止分布式网易传媒oceanbase集中式与向量检索一体化实践"
+  },
+  {
+    "id": "060dbec40f8b7ed0",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "肯德基日本 1700 万 App 会员信息泄漏",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86258",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86258",
+    "publishedAt": "2026-12-25T15:09:44.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "肯德基日本1700万app会员信息泄漏"
+  },
+  {
+    "id": "5ad15881668866cd",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86257",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86257",
+    "publishedAt": "2026-12-25T14:59:16.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "solaris114将成为甲骨文唯一支持的版本"
   },
   {
     "id": "9ef21200db5203de",
@@ -59,23 +115,6 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "foundabackdooronmynixoslaptop"
-  },
-  {
-    "id": "9e3ab1abefea2613",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Is it fair to ask a family member for a loan right before Christmas?",
-    "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-    "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-25T14:30:00.000Z",
-    "fetchedAt": "2026-12-22T06:40:57.235Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "isitfairtoaskafamilymemberforaloanrightbeforechristmas"
   },
   {
     "id": "03f7737bd1d06d9b",
@@ -126,7 +165,7 @@
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
     "channel": "tech",
-    "title": "The Grug Brained Developer",
+    "title": "The Grug Brained Developer (2022)",
     "summary": "",
     "url": "https://grugbrain.dev/",
     "canonicalUrl": "https://grugbrain.dev/",
@@ -136,12 +175,12 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 246,
-      "comments": 72
+      "points": 616,
+      "comments": 198
     },
     "lang": "en",
     "weight": 92,
-    "titleKey": "thegrugbraineddeveloper"
+    "titleKey": "thegrugbraineddeveloper2022"
   },
   {
     "id": "6bf12800c7c3784f",
@@ -315,6 +354,7 @@
     "publishedAt": "2026-12-25T12:43:44.000Z",
     "fetchedAt": "2026-12-25T15:42:16.259Z",
     "tags": [
+      "主编精选文章",
       "医疗健康",
       "大健康"
     ],
@@ -344,23 +384,6 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "沃尔玛新一代门店北京首店开业必胜汉堡一年拓展至500家华住会与东航推出联合会员计划消研所周报"
-  },
-  {
-    "id": "c0a7b1cb8ee78a34",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-    "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatme…",
-    "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-25T12:30:00.000Z",
-    "fetchedAt": "2026-12-24T15:41:11.030Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "imthesecretsantaforanunpopularcoworkerdoibuyhima25copyofhowtowinfriendsandinfluencepeople"
   },
   {
     "id": "bfb2a40c52a77741",
@@ -627,6 +650,48 @@
     "titleKey": "johnnydeppspropertyportfoliofromlaandthebahamastoafrenchestate"
   },
   {
+    "id": "4c9c38e92a9167cd",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "被 OpenAI Skydive 震撼到了，明年又一批人失业也许不是危言耸听",
+    "summary": "今天公司部门开大会，领导现场演示 OpenAI Skydive 。",
+    "url": "https://www.v2ex.com/t/1267653",
+    "canonicalUrl": "https://www.v2ex.com/t/1267653",
+    "publishedAt": "2026-12-25T09:25:19.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 34
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "被openaiskydive震撼到了明年又一批人失业也许不是危言耸听"
+  },
+  {
+    "id": "c5eaa01237de2e8a",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "关于个人的一些内容",
+    "summary": "先说一下自己的情况：性别男，已经马上 30 岁了。",
+    "url": "https://www.v2ex.com/t/1267650",
+    "canonicalUrl": "https://www.v2ex.com/t/1267650",
+    "publishedAt": "2026-12-25T09:18:34.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 52
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "关于个人的一些内容"
+  },
+  {
     "id": "d96913e8ac86a3fb",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -661,6 +726,27 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "zsvirt120发布自定义多国语言首次对接veeam与commvault超融合能力升级"
+  },
+  {
+    "id": "f58fb6c42e949f48",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "我的视频播放器 Vidzer 正式上架 Google Play 了，支持 Emby，Plex，NAS 等，送波码",
+    "summary": "### 前言 先祝大家圣诞节和周末快乐！",
+    "url": "https://www.v2ex.com/t/1267636",
+    "canonicalUrl": "https://www.v2ex.com/t/1267636",
+    "publishedAt": "2026-12-25T08:46:38.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 67
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "我的视频播放器vidzer正式上架googleplay了支持embyplexnas等送波码"
   },
   {
     "id": "d9174b1eb34258da",
@@ -699,6 +785,48 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "golearningdocumentationtranslations简体中文版v2正式上线"
+  },
+  {
+    "id": "87f1b820f61971bb",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "做了一个工位养生 app。送码",
+    "summary": "程序员们是久坐的群体，苦于找不到合适的工位轻锻炼 app，然后我让 AI 快速搓了一个。",
+    "url": "https://www.v2ex.com/t/1267623",
+    "canonicalUrl": "https://www.v2ex.com/t/1267623",
+    "publishedAt": "2026-12-25T08:21:29.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 35
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "做了一个工位养生app送码"
+  },
+  {
+    "id": "17a396b55a23b8f4",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "公司 All in AI 后，一切变得光怪陆离。",
+    "summary": "All in AI 后，常常是这样： 同事发过来的需求是 AI 的一个回答的截图/文档，或者就是直接把 AI 的回答复制发给我（又臭又长有时候我真的看都不想看）…",
+    "url": "https://www.v2ex.com/t/1267622",
+    "canonicalUrl": "https://www.v2ex.com/t/1267622",
+    "publishedAt": "2026-12-25T08:18:20.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 36
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "公司allinai后一切变得光怪陆离"
   },
   {
     "id": "a165087887fa0b1c",
@@ -894,6 +1022,27 @@
     "titleKey": "罕见马斯克刚收购了一家德国公司"
   },
   {
+    "id": "b381d1dae3e29bac",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "不会 Go，半小时给自己写了个内网穿透",
+    "summary": "昨天 ddnsto 快到期了。",
+    "url": "https://www.v2ex.com/t/1267585",
+    "canonicalUrl": "https://www.v2ex.com/t/1267585",
+    "publishedAt": "2026-12-25T06:29:26.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 33
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "不会go半小时给自己写了个内网穿透"
+  },
+  {
     "id": "222f64e8cbe673bc",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -972,14 +1121,35 @@
     "publishedAt": "2026-12-25T06:01:02.000Z",
     "fetchedAt": "2026-12-25T15:42:16.259Z",
     "tags": [
-      "程序员"
+      "职场话题"
     ],
     "signals": {
-      "replies": 106
+      "replies": 121
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "明年可能真的是软件公司的生死之年了锻炼身体吧各位"
+  },
+  {
+    "id": "d4d25574e9f5cc5d",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "有哪些第三方平台购买 deepseek token 值得推荐?",
+    "summary": "一直在用 deepseek，一个月下来也得几百块消费，我看到有人写过 opencode 我没用过不知道怎么样，还有哪些第三方的平台值得推荐吗?",
+    "url": "https://www.v2ex.com/t/1267566",
+    "canonicalUrl": "https://www.v2ex.com/t/1267566",
+    "publishedAt": "2026-12-25T05:55:02.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 66
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "有哪些第三方平台购买deepseektoken值得推荐"
   },
   {
     "id": "760848cb760a62f8",
@@ -1195,6 +1365,28 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "中国消费正在重估合肥"
+  },
+  {
+    "id": "9c9e04a0ebd6689d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "A proposal for a new KDE design system",
+    "summary": "",
+    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+    "canonicalUrl": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system",
+    "publishedAt": "2026-12-25T04:38:21.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 143,
+      "comments": 79
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "aproposalforanewkdedesignsystem"
   },
   {
     "id": "ff6958d891d6b304",
@@ -1520,6 +1712,28 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "jyncv281定时运维报告告警恢复日志与跨库ddl兼容修复"
+  },
+  {
+    "id": "f5d4e73f5e42e939",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "fursonek/smooth",
+    "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust · R…",
+    "url": "https://github.com/fursonek/smooth",
+    "canonicalUrl": "https://github.com/fursonek/smooth",
+    "publishedAt": "2026-12-24T22:29:12.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "Rust"
+    ],
+    "signals": {
+      "stars": 3429,
+      "forks": 296
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "fursoneksmooth"
   },
   {
     "id": "dff1d2386e06c145",

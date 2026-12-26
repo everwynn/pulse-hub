@@ -1,5 +1,435 @@
 [
   {
+    "id": "8feeb295f5c88c1b",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru",
+    "publishedAt": "2026-12-26T11:00:00.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "pixel一款用于开发可在终端内运行的像素级精准图形化应用的react工具包"
+  },
+  {
+    "id": "e80bd89ccbad3b8f",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk",
+    "publishedAt": "2026-12-26T10:01:14.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "复杂业务agent的持续进化快手电商导购的harnessloop实践"
+  },
+  {
+    "id": "a74d67b0ec8093bb",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
+    "publishedAt": "2026-12-26T10:00:00.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "github推出用于跨设备ai代理会话的代理主机协议"
+  },
+  {
+    "id": "0c5e8b5e8164b72e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Goodbye, Indie Hacking",
+    "summary": "",
+    "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+    "canonicalUrl": "https://www.coryzue.com/writing/the-end-of-an-era",
+    "publishedAt": "2026-12-26T04:40:48.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 43,
+      "comments": 19
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "goodbyeindiehacking"
+  },
+  {
+    "id": "814d1db83f24f896",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+    "summary": "（12月21日-26日）腾讯本地AI助手QClaw停止运营；DeepSeek被曝开出千万年薪，招人用AI设计芯片；OpenAI推出新模型GPT-Ada，芯片设计…",
+    "url": "https://www.tmtpost.com/8253848.html",
+    "canonicalUrl": "https://www.tmtpost.com/8253848.html",
+    "publishedAt": "2026-12-26T03:02:28.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "主编精选文章",
+      "数智周报"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "数智周报字节跳动大模型一号位吴永辉辞职腾讯撤销优图实验室业务团队并入csig云产品三部"
+  },
+  {
+    "id": "6526eb7d2c7faddc",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "PICO卖到15999，AI能救VR吗？",
+    "summary": "AI改变了成本账，但没有激活消费市场。",
+    "url": "https://www.tmtpost.com/8253789.html",
+    "canonicalUrl": "https://www.tmtpost.com/8253789.html",
+    "publishedAt": "2026-12-26T02:33:35.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "pico卖到15999ai能救vr吗"
+  },
+  {
+    "id": "7852a009da22f4bc",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "京东纾困追觅背后",
+    "summary": "京东注资追觅，布局智能硬件，强化物理世界运营能力。",
+    "url": "https://www.tmtpost.com/8253728.html",
+    "canonicalUrl": "https://www.tmtpost.com/8253728.html",
+    "publishedAt": "2026-12-26T02:14:11.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "京东纾困追觅背后"
+  },
+  {
+    "id": "798faa746bbb72ff",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "Claude被发现偷删训练数据！A社也承认了",
+    "summary": "Claude此前就被质疑故意搞砸AI研究",
+    "url": "https://www.qbitai.com/2026/12/519593.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519593.html",
+    "publishedAt": "2026-12-26T01:57:19.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "资讯",
+      "Claude"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "claude被发现偷删训练数据a社也承认了"
+  },
+  {
+    "id": "978aaaf23a608b0c",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "GPT-6.3 Astra视频压缩算法，被逆向了！",
+    "summary": "6.3 Astra薅羊毛，薅了个寂寞",
+    "url": "https://www.qbitai.com/2026/12/519541.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519541.html",
+    "publishedAt": "2026-12-26T01:53:26.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "资讯",
+      "ChatGPT"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "gpt63astra视频压缩算法被逆向了"
+  },
+  {
+    "id": "664a0428901c118c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "In-browser STM32 bare metal Arduino-like IDE",
+    "summary": "",
+    "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+    "canonicalUrl": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide",
+    "publishedAt": "2026-12-26T01:53:14.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 23,
+      "comments": 2
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "inbrowserstm32baremetalarduinolikeide"
+  },
+  {
+    "id": "739179220106453a",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "产业AI的下一站，是让每家企业拥有自己的智能｜Agnes AI张毅泷@MEET2027",
+    "summary": "产业AI走向去中心化",
+    "url": "https://www.qbitai.com/2026/12/519504.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519504.html",
+    "publishedAt": "2026-12-26T01:41:15.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "资讯",
+      "产业AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "产业ai的下一站是让每家企业拥有自己的智能agnesai张毅泷meet2027"
+  },
+  {
+    "id": "3115631c75347c18",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "Edge AI Daily 早报（12月26日）",
+    "summary": "谷歌DeepMind发布MultiVerse代理基准，最优组合成功率70%；英伟达以开放模型扩展物理AI、机器人与自动驾驶；亚马逊用短信智能体切入购物但守住结账…",
+    "url": "https://www.tmtpost.com/8253813.html",
+    "canonicalUrl": "https://www.tmtpost.com/8253813.html",
+    "publishedAt": "2026-12-26T01:17:49.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "edgeaidaily早报12月26日"
+  },
+  {
+    "id": "1f71b6b515f531db",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Thin NbP wires outperform copper in computer chips",
+    "summary": "",
+    "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+    "canonicalUrl": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips",
+    "publishedAt": "2026-12-26T00:39:14.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 47,
+      "comments": 31
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "thinnbpwiresoutperformcopperincomputerchips"
+  },
+  {
+    "id": "e4ca01d9d1f99a42",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "150 Years of the Telephone",
+    "summary": "",
+    "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "canonicalUrl": "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "publishedAt": "2026-12-25T22:34:07.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 79,
+      "comments": 23
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "150yearsofthetelephone"
+  },
+  {
+    "id": "b00ed2597c47ae1c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "End of an Era",
+    "summary": "",
+    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "canonicalUrl": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "publishedAt": "2026-12-25T21:29:57.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 186,
+      "comments": 183
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "endofanera"
+  },
+  {
+    "id": "fc3c356044be44b2",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "summary": "The National Security Agency warned that AI’s ability to improve itself could ov…",
+    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-25T20:30:00.000Z",
+    "fetchedAt": "2026-12-18T14:59:03.268Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
+  },
+  {
+    "id": "21b6a7f2ae90bfec",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+    "summary": "“Her employer does not offer any retirement plan.”",
+    "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-25T20:12:00.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mydaughter39earns115000livesrentfreeandhas30000forretirementisittoolatetocatchup"
+  },
+  {
+    "id": "cd618f370548492b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ask HN: What fiction books have you been reading in 2026?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51053147",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=51053147",
+    "publishedAt": "2026-12-25T19:53:20.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 284,
+      "comments": 489
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "askhnwhatfictionbookshaveyoubeenreadingin2026"
+  },
+  {
+    "id": "c0a7b1cb8ee78a34",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+    "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatme…",
+    "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-25T19:15:00.000Z",
+    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imthesecretsantaforanunpopularcoworkerdoibuyhima25copyofhowtowinfriendsandinfluencepeople"
+  },
+  {
+    "id": "9e3ab1abefea2613",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Is it fair to ask a family member for a loan right before Christmas?",
+    "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
+    "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-25T18:33:00.000Z",
+    "fetchedAt": "2026-12-22T06:40:57.235Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "isitfairtoaskafamilymemberforaloanrightbeforechristmas"
+  },
+  {
+    "id": "041372d5db9e9162",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+    "summary": "",
+    "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "canonicalUrl": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss",
+    "publishedAt": "2026-12-25T18:32:19.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 151,
+      "comments": 15
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "astronautsconductchristmasevespacewalktorepairiss"
+  },
+  {
+    "id": "46b5a3b0fe935eff",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Freenet 1.0",
+    "summary": "",
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "canonicalUrl": "https://freenet.org/about/news/freenet-1-0",
+    "publishedAt": "2026-12-25T18:01:56.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 905,
+      "comments": 310
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "freenet10"
+  },
+  {
     "id": "67cb7c7a42b685b8",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -17,6 +447,28 @@
     "titleKey": "当ai开始按结果交付收费逻辑岗位与组织的连锁变化"
   },
   {
+    "id": "2bbb69630c7d0a57",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "World's largest telescope dome perform its first half-turn",
+    "summary": "",
+    "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+    "canonicalUrl": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+    "publishedAt": "2026-12-25T17:57:49.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 106,
+      "comments": 39
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "worldslargesttelescopedomeperformitsfirsthalfturn"
+  },
+  {
     "id": "809508ae61aabc09",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -32,6 +484,101 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "37万人每天用quick亚马逊真的变快了吗"
+  },
+  {
+    "id": "1e77c4eb4fdf24a4",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Corgi 0-3 Month T-Bill ETF declares $0.1072 dividend",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686740-corgi-0minus-3-month-t-bill-etf-declares-0_1072-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686740-corgi-0minus-3-month-t-bill-etf-declares-0_1072-dividend?feed_item_type=news",
+    "publishedAt": "2026-12-25T17:46:19.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "cgov"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "corgi03monthtbilletfdeclares01072dividend"
+  },
+  {
+    "id": "ea4683b253c243ab",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Corgi 1-5 Year Investment Grade Corporate Bond ETF declares $0.1303 dividend",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686739-corgi-1minus-5-year-investment-grade-corporate-bond-etf-declares-0_1303-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686739-corgi-1minus-5-year-investment-grade-corporate-bond-etf-declares-0_1303-dividend?feed_item_type=news",
+    "publishedAt": "2026-12-25T17:45:57.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "civg"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "corgi15yearinvestmentgradecorporatebondetfdeclares01303dividend"
+  },
+  {
+    "id": "bfd0a26d8203dea3",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Corgi 0-5 Year High Yield Corporate Bond ETF declares $0.1857 dividend",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686738-corgi-0minus-5-year-high-yield-corporate-bond-etf-declares-0_1857-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686738-corgi-0minus-5-year-high-yield-corporate-bond-etf-declares-0_1857-dividend?feed_item_type=news",
+    "publishedAt": "2026-12-25T17:44:50.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "chyg"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "corgi05yearhighyieldcorporatebondetfdeclares01857dividend"
+  },
+  {
+    "id": "b686cb6b481072ba",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Corgi US Equities 15% Structured Bffr ETF - July S declares $0.0711 dividend",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686736-corgi-us-equities-15-percent-structured-bffr-etf-july-s-declares-0_0711-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686736-corgi-us-equities-15-percent-structured-bffr-etf-july-s-declares-0_0711-dividend?feed_item_type=news",
+    "publishedAt": "2026-12-25T17:44:05.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "cjul"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "corgiusequities15structuredbffretfjulysdeclares00711dividend"
+  },
+  {
+    "id": "517c094dc0fb3889",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Corgi U.S. Equities 15% Structured Bffr ETF-June S declares $0.0709 dividend",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686735-corgi-u-s-equities-15-percent-structured-bffr-etf-june-s-declares-0_0709-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686735-corgi-u-s-equities-15-percent-structured-bffr-etf-june-s-declares-0_0709-dividend?feed_item_type=news",
+    "publishedAt": "2026-12-25T17:43:45.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "cjun"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "corgiusequities15structuredbffretfjunesdeclares00709dividend"
   },
   {
     "id": "345457249e02fe08",
@@ -100,6 +647,40 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "帮kimi省下72硬件预算一个人两天写出js引擎openai为何没全面放开gptada"
+  },
+  {
+    "id": "2e6c74c3690f915e",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+    "summary": "\"We look for companies that history books will be written about, like a Tesla or…",
+    "url": "https://www.tmtpost.com/8253796.html",
+    "canonicalUrl": "https://www.tmtpost.com/8253796.html",
+    "publishedAt": "2026-12-25T16:13:05.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "stevejurvetsonsaysaiismorelikeparentingthanprogramming"
+  },
+  {
+    "id": "ac86797a479dbb3d",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "好奇号漫游车创造火星表面运行时长记录",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86259",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86259",
+    "publishedAt": "2026-12-25T16:09:56.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "好奇号漫游车创造火星表面运行时长记录"
   },
   {
     "id": "be47bfa96c5f2250",

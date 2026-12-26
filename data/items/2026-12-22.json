@@ -1063,8 +1063,8 @@
       "culture"
     ],
     "signals": {
-      "reactions": 162,
-      "comments": 146
+      "reactions": 167,
+      "comments": 153
     },
     "lang": "en",
     "weight": 60,
@@ -1897,8 +1897,8 @@
       "career"
     ],
     "signals": {
-      "reactions": 154,
-      "comments": 147
+      "reactions": 161,
+      "comments": 174
     },
     "lang": "en",
     "weight": 60,
@@ -2075,6 +2075,33 @@
     "titleKey": "weareenteringthesoftwaresingularity"
   },
   {
+    "id": "c8e86b4b736d0847",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "khang99kl/ai-pentest",
+    "summary": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzz…",
+    "url": "https://github.com/khang99kl/ai-pentest",
+    "canonicalUrl": "https://github.com/khang99kl/ai-pentest",
+    "publishedAt": "2026-12-22T00:14:01.000Z",
+    "fetchedAt": "2026-12-26T05:48:40.495Z",
+    "tags": [
+      "Python",
+      "ai-pentest",
+      "ai-security",
+      "cli",
+      "owasp",
+      "penetration-testing"
+    ],
+    "signals": {
+      "stars": 1194,
+      "forks": 15
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "khang99klaipentest"
+  },
+  {
     "id": "bca5eb36b580a1fd",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -2196,8 +2223,8 @@
       "jailbreak"
     ],
     "signals": {
-      "stars": 1575,
-      "forks": 19
+      "stars": 1583,
+      "forks": 22
     },
     "lang": "en",
     "weight": 90,
@@ -2338,8 +2365,8 @@
       "sideprojects"
     ],
     "signals": {
-      "reactions": 196,
-      "comments": 44
+      "reactions": 203,
+      "comments": 45
     },
     "lang": "en",
     "weight": 60,
