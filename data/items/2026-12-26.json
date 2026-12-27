@@ -229,6 +229,26 @@
     "titleKey": "trumpukrainewillsoonreceiveusairdefenseinterceptors"
   },
   {
+    "id": "76033f8360584ba6",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "旧时代密码告危，量子计算创业投资已经抢起来了",
+    "summary": "一场AI之外的创业潮，已悄然展开",
+    "url": "https://www.qbitai.com/2026/12/519737.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519737.html",
+    "publishedAt": "2026-12-26T13:50:45.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "资讯",
+      "密码学"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "旧时代密码告危量子计算创业投资已经抢起来了"
+  },
+  {
     "id": "c29b27b973323cd5",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -446,6 +466,26 @@
     "titleKey": "thesetwoprofessorssaytheunlikelysolutionstoamericasaffordabilitycrisismaycomefromtheworldspoorestcountries"
   },
   {
+    "id": "4ea7362fd84f468d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+    "summary": "12月26日，蚂蚁百灵正式发布并开源新一代 Flash 模型 Ling-3.3-flash",
+    "url": "https://www.qbitai.com/2026/12/519715.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519715.html",
+    "publishedAt": "2026-12-26T11:41:30.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "资讯",
+      "蚂蚁"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "蚂蚁百灵发布ling33flash参数规模不变智能水平登顶开源flash模型榜"
+  },
+  {
     "id": "8feeb295f5c88c1b",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -615,6 +655,32 @@
     "titleKey": "ai时代的暴论大专生ai985"
   },
   {
+    "id": "c5d34dd386394b0a",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "ThornMinister31/Lossless-Scaling-Desktop",
+    "summary": "Lossless Scaling is a versatile application for resizing images and videos witho…",
+    "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+    "canonicalUrl": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+    "publishedAt": "2026-12-26T08:38:17.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "HTML",
+      "lossless-scal-download",
+      "lossless-scaling-3-dlss4",
+      "lossless-scaling-git-ver",
+      "lossless-scaling-patched"
+    ],
+    "signals": {
+      "stars": 1635,
+      "forks": 0
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "thornminister31losslessscalingdesktop"
+  },
+  {
     "id": "1a965d8cc6f37cff",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",
@@ -654,6 +720,47 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "happyeyeballsv3infirefox"
+  },
+  {
+    "id": "8654a1f4aecf6619",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "OpenAI要办学校了，年薪270万招六边形校长",
+    "summary": "OpenAI要办学校了。",
+    "url": "https://www.qbitai.com/2026/12/519708.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519708.html",
+    "publishedAt": "2026-12-26T06:43:31.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "资讯",
+      "OpenAI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "openai要办学校了年薪270万招六边形校长"
+  },
+  {
+    "id": "7e90cc48a6c91b64",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "下一代Agent想要打开世界的大门？得需要这把钥匙！",
+    "summary": "AI的数据供给，也要拼工业化",
+    "url": "https://www.qbitai.com/2026/12/519693.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519693.html",
+    "publishedAt": "2026-12-26T06:40:41.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "资讯",
+      "Agent",
+      "AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "下一代agent想要打开世界的大门得需要这把钥匙"
   },
   {
     "id": "ec2e0545c4d1ee62",
@@ -1123,8 +1230,8 @@
       "headless-browser"
     ],
     "signals": {
-      "stars": 2328,
-      "forks": 151
+      "stars": 2864,
+      "forks": 190
     },
     "lang": "en",
     "weight": 90,
@@ -1158,7 +1265,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "anomalyco/bloodshot",
-    "summary": "A code-first film studio written in Blood · C · ★ 3269",
+    "summary": "A code-first film studio written in Blood · C · ★ 3932",
     "url": "https://github.com/anomalyco/bloodshot",
     "canonicalUrl": "https://github.com/anomalyco/bloodshot",
     "publishedAt": "2026-12-25T22:13:37.000Z",
@@ -1167,8 +1274,8 @@
       "C"
     ],
     "signals": {
-      "stars": 3269,
-      "forks": 146
+      "stars": 3932,
+      "forks": 187
     },
     "lang": "en",
     "weight": 90,

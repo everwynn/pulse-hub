@@ -1,5 +1,331 @@
 [
   {
+    "id": "10e69c0726e35244",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+    "summary": "",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "canonicalUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+    "publishedAt": "2026-12-27T15:01:07.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 6,
+      "comments": 0
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "dedicatedcryptanalysissafeguardsforgemini"
+  },
+  {
+    "id": "516a1ab5aa98245a",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+    "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+    "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-27T14:15:00.000Z",
+    "fetchedAt": "2026-12-21T17:53:24.642Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "iput5000ina529planformynephewhismotherthenadopteda1000dogdoiretaliate"
+  },
+  {
+    "id": "d9f269da16c8292e",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
+    "summary": "The concept of the Santa Claus rally has been a staple on Wall Street for decade…",
+    "url": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-27T14:00:00.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "wallstreetsbigyearendworrywillsantaskiptownforthe4thyearinarow"
+  },
+  {
+    "id": "96268e92179b6882",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+    "summary": "",
+    "url": "https://tinyapps.org/",
+    "canonicalUrl": "https://tinyapps.org/",
+    "publishedAt": "2026-12-27T13:45:12.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 37,
+      "comments": 4
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "tinyappsorgcatalogof144mbsoftwareforwindowsandmac"
+  },
+  {
+    "id": "f2c3fae2865e2251",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "summary": "",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "canonicalUrl": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "publishedAt": "2026-12-27T13:29:24.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 16,
+      "comments": 1
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "nvidiasaichipsuse69ofworldeuvcapacityupfrom1in2023"
+  },
+  {
+    "id": "21b6a7f2ae90bfec",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+    "summary": "“Her employer does not offer any retirement plan.”",
+    "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-27T13:15:00.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mydaughter39earns115000livesrentfreeandhas30000forretirementisittoolatetocatchup"
+  },
+  {
+    "id": "5e0dffb3441ad651",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+    "summary": "Oil and gold industries look particularly vulnerable to crashing, according to t…",
+    "url": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-27T13:15:00.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "dontworrytoomuchaboutabroadstockmarketcrashbutthesetwohotsectorsareanotherstory"
+  },
+  {
+    "id": "5c08146cf9d9926f",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "SHA-512 的 37 和 38 轮迭代可实现碰撞攻击",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86270",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86270",
+    "publishedAt": "2026-12-27T13:06:12.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "sha512的37和38轮迭代可实现碰撞攻击"
+  },
+  {
+    "id": "bb6cd3749cf031e4",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51073273",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=51073273",
+    "publishedAt": "2026-12-27T12:48:39.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 70,
+      "comments": 78
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "askhnwhatisyourfavoritedeepelegantorbeautifulexplanation"
+  },
+  {
+    "id": "b7e3d103aa9004ab",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "三省堂年度词是被 AI 超越的 Gyurareru",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86269",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86269",
+    "publishedAt": "2026-12-27T12:07:29.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "三省堂年度词是被ai超越的gyurareru"
+  },
+  {
+    "id": "c5ceedaa7abfc67c",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "比亚迪和吉利的第二战场，打到了新能源轻卡",
+    "summary": "对物流企业而言，沿着运输线路分布的十座可用充电站，可能比一座城市拥有数百把闪充枪更重要。",
+    "url": "https://www.tmtpost.com/8254454.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254454.html",
+    "publishedAt": "2026-12-27T11:39:25.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "比亚迪和吉利的第二战场打到了新能源轻卡"
+  },
+  {
+    "id": "d21ec46cd23ea0ee",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "老外开始组团来中国看病了",
+    "summary": "大厂抢外国人的挂号单，医疗旅游反向出海了。",
+    "url": "https://www.tmtpost.com/8254413.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254413.html",
+    "publishedAt": "2026-12-27T11:39:20.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "老外开始组团来中国看病了"
+  },
+  {
+    "id": "27e9db8f4dfd75ae",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组",
+    "summary": "增程+全倾转，捅破eVTOL商业化的窗户纸。",
+    "url": "https://www.tmtpost.com/8238826.html",
+    "canonicalUrl": "https://www.tmtpost.com/8238826.html",
+    "publishedAt": "2026-12-27T11:39:14.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "飞行时代李德彪增程全倾转捅破evtol商业化的窗户纸钛资本航空航天组"
+  },
+  {
+    "id": "5b8a727882c7b11e",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "一个月砸超23亿连投两大电池厂，小米下的什么棋？",
+    "summary": "在车企们向愈发多元化的电池厂商敞开怀抱之际，小米最近一个月内接连出手，增持两大电池厂商。",
+    "url": "https://www.tmtpost.com/8254202.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254202.html",
+    "publishedAt": "2026-12-27T11:38:34.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "一个月砸超23亿连投两大电池厂小米下的什么棋"
+  },
+  {
+    "id": "b9ad79baa75f75bc",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "超195亿元注册资本，三峡、华电、国家电投等5家央企密集落子，风光储氢全面铺开",
+    "summary": "能源央企正在通过怎样的组织调整，争夺下一轮大型能源项目开发和综合能源服务市场？",
+    "url": "https://www.tmtpost.com/8254365.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254365.html",
+    "publishedAt": "2026-12-27T11:38:21.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "超195亿元注册资本三峡华电国家电投等5家央企密集落子风光储氢全面铺开"
+  },
+  {
+    "id": "185ce9ad6b8d3626",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "复盘2026中国企业出海，“外地媳妇”终于成了“本地婆”？",
+    "summary": "风浪不会停，但中国企业正从“借风出海”走向“与风浪共舞”……",
+    "url": "https://www.tmtpost.com/8254401.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254401.html",
+    "publishedAt": "2026-12-27T11:38:15.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "复盘2026中国企业出海外地媳妇终于成了本地婆"
+  },
+  {
+    "id": "cfaed6590c346290",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+    "summary": "",
+    "url": "https://eprint.iacr.org/2026/3595",
+    "canonicalUrl": "https://eprint.iacr.org/2026/3595",
+    "publishedAt": "2026-12-27T11:10:56.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 245,
+      "comments": 76
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "newcollisionattacksonsha51237and38steppracticalcollisions"
+  },
+  {
     "id": "cf107171f43f34a8",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -17,6 +343,67 @@
     "titleKey": "cloudsmith发布面向智能体技能治理的ai技能注册表"
   },
   {
+    "id": "b93f267f72fae6d5",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "He was one of the World's most wanted men. So he bought a west African country",
+    "summary": "",
+    "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+    "canonicalUrl": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+    "publishedAt": "2026-12-27T10:48:46.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 83,
+      "comments": 28
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "hewasoneoftheworldsmostwantedmensoheboughtawestafricancountry"
+  },
+  {
+    "id": "23479503179b186a",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "施乐打印机被认为能帮助抵御网络攻击而股价上涨",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86267",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86267",
+    "publishedAt": "2026-12-27T10:33:06.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "施乐打印机被认为能帮助抵御网络攻击而股价上涨"
+  },
+  {
+    "id": "3243b00749f87e05",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Asahi Linux Progress Linux 7.4",
+    "summary": "",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "canonicalUrl": "https://asahilinux.org/2026/12/progress-report-7-4",
+    "publishedAt": "2026-12-27T10:13:54.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 207,
+      "comments": 94
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "asahilinuxprogresslinux74"
+  },
+  {
     "id": "f4edb11cbb85ccec",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -32,6 +419,213 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "aiagent查订单为何要看完整客户档案mcp服务器的默认返回机制正在放大隐私泄露风险"
+  },
+  {
+    "id": "fdb36615e4b92f6b",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "EZTV 被入侵，电视节目文件被替换为 Windows 恶意程序",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86266",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86266",
+    "publishedAt": "2026-12-27T09:47:53.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "eztv被入侵电视节目文件被替换为windows恶意程序"
+  },
+  {
+    "id": "91b828ac97fb0e98",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "36 岁程序员，远程开发，认真找对象（男找女）",
+    "summary": "36 岁，吉林人，独生子，程序员，现在远程工作，旅居在海南万宁。",
+    "url": "https://www.v2ex.com/t/1267965",
+    "canonicalUrl": "https://www.v2ex.com/t/1267965",
+    "publishedAt": "2026-12-27T09:23:41.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "相亲"
+    ],
+    "signals": {
+      "replies": 35
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "36岁程序员远程开发认真找对象男找女"
+  },
+  {
+    "id": "40e84573f18e7107",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "summary": "",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "canonicalUrl": "https://www.nippon.com/en/articles/-/58275",
+    "publishedAt": "2026-12-27T09:16:39.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 279,
+      "comments": 174
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "japanswordoftheyearisgyurareruatermforlosingyourjobtoai"
+  },
+  {
+    "id": "871ac520a7a22ada",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Michael Burry flags Netflix growth concerns; favors Broadcom amid Nvidia woes",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686750-michael-burry-flags-netflixs-slowing-growth-favors-broadcom-amid-nvidia-woes?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686750-michael-burry-flags-netflixs-slowing-growth-favors-broadcom-amid-nvidia-woes?feed_item_type=news",
+    "publishedAt": "2026-12-27T07:43:56.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "nflx",
+      "cmcsa",
+      "avgo",
+      "nflx:ca",
+      "nvda",
+      "goog"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "michaelburryflagsnetflixgrowthconcernsfavorsbroadcomamidnvidiawoes"
+  },
+  {
+    "id": "bfe6674d1a88d955",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "总结一下 claude 被封后，这半个月的损失",
+    "summary": "1.claude 订阅费还有 3 周，大概 150U 被没收； 2.买了 gpt 订阅 500U； 3.minimax,订阅费 469R; 4.自己开一个账号 …",
+    "url": "https://www.v2ex.com/t/1267951",
+    "canonicalUrl": "https://www.v2ex.com/t/1267951",
+    "publishedAt": "2026-12-27T07:31:36.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 36
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "总结一下claude被封后这半个月的损失"
+  },
+  {
+    "id": "d7f1c8c862edd79b",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "为啥 b 站一直不优化视频播放音画不同步的问题？",
+    "summary": "这个是有技术难点还是受众太小众了懒得修了。",
+    "url": "https://www.v2ex.com/t/1267950",
+    "canonicalUrl": "https://www.v2ex.com/t/1267950",
+    "publishedAt": "2026-12-27T07:15:39.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 30
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "为啥b站一直不优化视频播放音画不同步的问题"
+  },
+  {
+    "id": "a303e7f9fadc28fb",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "年纪越大，就越想卖掉台式机换 Mac mini 刷电影和抖音，可行吗",
+    "summary": "24 年 618 花 9200 组装了一台电脑，但是每天下班回来或者是周末，碎片化时间就只想刷手机。",
+    "url": "https://www.v2ex.com/t/1267948",
+    "canonicalUrl": "https://www.v2ex.com/t/1267948",
+    "publishedAt": "2026-12-27T07:06:13.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 22
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "年纪越大就越想卖掉台式机换macmini刷电影和抖音可行吗"
+  },
+  {
+    "id": "122ccbc3b8e2b796",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Dav1d 1.6.0 Concorde",
+    "summary": "",
+    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "canonicalUrl": "https://jbkempf.com/blog/2026/dav1d-1.6.0",
+    "publishedAt": "2026-12-27T06:48:48.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 201,
+      "comments": 39
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "dav1d160concorde"
+  },
+  {
+    "id": "6bf12800c7c3784f",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    "summary": "“I have no other income beyond Social Security, which I started receiving at 62.…",
+    "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-27T06:27:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imnowarrenbuffettijustsoldapropertyfor25millionhowdoireplacethe150000ayearrentalincome"
+  },
+  {
+    "id": "51904ca04f8dc36f",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "9key 一家把中转站做成交易市场网站！每天送 [2000 万 TOKEN] 体验额度！",
+    "summary": "9key 现在还属于刚刚起步阶段 站内打卡送 [1000 万 TOKEN] 帖子内留言我站 ID 再加送 [1000 万 TOKEN] 我们不是一个单纯的中转站…",
+    "url": "https://www.v2ex.com/t/1267933",
+    "canonicalUrl": "https://www.v2ex.com/t/1267933",
+    "publishedAt": "2026-12-27T05:49:44.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 24
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "9key一家把中转站做成交易市场网站每天送2000万token体验额度"
   },
   {
     "id": "35f3381f37b3b15b",
@@ -54,6 +648,49 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "worldflowlargescaletexttovideogenerationinrepresentationspace"
+  },
+  {
+    "id": "c01ff0f0483011c7",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
+    "summary": "AI正式进入许愿创作时代",
+    "url": "https://www.qbitai.com/2026/12/519794.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519794.html",
+    "publishedAt": "2026-12-27T04:35:02.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "资讯",
+      "Vibe Coding",
+      "鹈鹕骑自行车"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "模幻2026鹈鹕只用一年从四肢乱飞到拍上公路大片了"
+  },
+  {
+    "id": "66975c298f3b400d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
+    "summary": "神经网络只是通向AGI的「脚手架」吗？",
+    "url": "https://www.qbitai.com/2026/12/519778.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519778.html",
+    "publishedAt": "2026-12-27T04:32:38.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "OpenAI",
+      "纯代码"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "237行纯代码干翻神经网络openai翁家翌颠覆ai圈常识"
   },
   {
     "id": "42b996782affff93",
@@ -227,6 +864,50 @@
     "titleKey": "驻场anthropic三个月metr发现85攻击穿透监控"
   },
   {
+    "id": "1140dcf2f1771ce3",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+    "summary": "终极目标是亲手下架Claude Code",
+    "url": "https://www.qbitai.com/2026/12/519770.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519770.html",
+    "publishedAt": "2026-12-27T02:20:08.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "资讯",
+      "Anthropic",
+      "Claude Code"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "暴论claudecode之父多agent没涌现rag不如纯文本好框架都在狂删harness"
+  },
+  {
+    "id": "a53754d2731df7a1",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "原来OpenAI找到了数学猜想的万能钥匙！",
+    "summary": "张量的欧几里得几何",
+    "url": "https://www.qbitai.com/2026/12/519757.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519757.html",
+    "publishedAt": "2026-12-27T02:15:14.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "AI for math",
+      "OpenAI",
+      "数学"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "原来openai找到了数学猜想的万能钥匙"
+  },
+  {
     "id": "d191a21910eedb41",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",
@@ -318,7 +999,7 @@
       "汽车"
     ],
     "signals": {
-      "replies": 19
+      "replies": 28
     },
     "lang": "zh",
     "weight": 55,
@@ -339,7 +1020,7 @@
       "OpenAI"
     ],
     "signals": {
-      "replies": 21
+      "replies": 25
     },
     "lang": "zh",
     "weight": 55,
@@ -360,7 +1041,7 @@
       "分享发现"
     ],
     "signals": {
-      "replies": 26
+      "replies": 52
     },
     "lang": "zh",
     "weight": 55,
@@ -425,8 +1106,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 134,
-      "comments": 7
+      "points": 448,
+      "comments": 32
     },
     "lang": "en",
     "weight": 92,
@@ -448,23 +1129,6 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "thehousefeelshostileasweagewespent35000makingourforeverhomesafeforourretirement"
-  },
-  {
-    "id": "21b6a7f2ae90bfec",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-    "summary": "“Her employer does not offer any retirement plan.”",
-    "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-26T19:30:00.000Z",
-    "fetchedAt": "2026-12-22T15:51:17.529Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mydaughter39earns115000livesrentfreeandhas30000forretirementisittoolatetocatchup"
   },
   {
     "id": "ca29c69a133cde03",
@@ -570,10 +1234,15 @@
     "publishedAt": "2026-12-26T18:25:56.000Z",
     "fetchedAt": "2026-12-27T05:39:56.309Z",
     "tags": [
-      "uncensored-ai-image-vide"
+      "ai-chatbot",
+      "ai-futa-generator",
+      "ai-futanari-generator",
+      "ai-generated-futa",
+      "ai-image-generator-free",
+      "image-to-video-ai"
     ],
     "signals": {
-      "stars": 1530,
+      "stars": 2306,
       "forks": 4
     },
     "lang": "en",

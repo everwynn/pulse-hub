@@ -640,6 +640,28 @@
     "titleKey": "openaihasbannedcomposingmusicincodex"
   },
   {
+    "id": "26531b2d3a96681b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Tailremote, a WebRTC desktop streaming that fits on a floppy",
+    "summary": "",
+    "url": "https://github.com/LewisOrton/tailremote",
+    "canonicalUrl": "https://github.com/LewisOrton/tailremote",
+    "publishedAt": "2026-12-24T12:27:54.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 19,
+      "comments": 5
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "tailremoteawebrtcdesktopstreamingthatfitsonafloppy"
+  },
+  {
     "id": "193c5dcdcfea406b",
     "sourceId": "github-trending",
     "sourceName": "GitHub 新晋热门",
@@ -654,8 +676,8 @@
       "Go"
     ],
     "signals": {
-      "stars": 6281,
-      "forks": 1000
+      "stars": 6650,
+      "forks": 1040
     },
     "lang": "en",
     "weight": 90,
@@ -990,6 +1012,28 @@
     "titleKey": "芯光屏首次同步升级海信e8t系列发布十年最强影游旗舰登场"
   },
   {
+    "id": "c53ac20d59618d37",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "I spent 4 days trying to fake a human mouse",
+    "summary": "",
+    "url": "https://sylvestre.dev/blog/human-mouse-movement",
+    "canonicalUrl": "https://sylvestre.dev/blog/human-mouse-movement",
+    "publishedAt": "2026-12-24T10:27:21.000Z",
+    "fetchedAt": "2026-12-27T15:18:31.518Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 148,
+      "comments": 49
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "ispent4daystryingtofakeahumanmouse"
+  },
+  {
     "id": "a756ab6abed70b2c",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -1137,11 +1181,14 @@
     "publishedAt": "2026-12-24T08:52:02.000Z",
     "fetchedAt": "2026-12-26T14:53:41.166Z",
     "tags": [
+      "ai-image-generator-free",
+      "ai-image-generator-onlin",
+      "ai-image-generator-pc",
       "uncensored-ai-image-vide"
     ],
     "signals": {
-      "stars": 2272,
-      "forks": 4
+      "stars": 2710,
+      "forks": 5
     },
     "lang": "en",
     "weight": 90,
@@ -2282,8 +2329,8 @@
       "mcp"
     ],
     "signals": {
-      "reactions": 70,
-      "comments": 62
+      "reactions": 74,
+      "comments": 67
     },
     "lang": "en",
     "weight": 60,
@@ -2363,8 +2410,8 @@
       "frontend"
     ],
     "signals": {
-      "reactions": 123,
-      "comments": 76
+      "reactions": 129,
+      "comments": 83
     },
     "lang": "en",
     "weight": 60,
