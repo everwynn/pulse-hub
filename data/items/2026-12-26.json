@@ -1,5 +1,24 @@
 [
   {
+    "id": "ad869ff33c4cc48f",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Rogers says customer data exposed in cyberattack: Canadian Press",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686746-rogers-says-customer-data-exposed-cyberattack?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686746-rogers-says-customer-data-exposed-cyberattack?feed_item_type=news",
+    "publishedAt": "2026-12-26T15:45:41.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "rci"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "rogerssayscustomerdataexposedincyberattackcanadianpress"
+  },
+  {
     "id": "c377fe0c807798f7",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +34,94 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "ai搜索的基础设施之争元宝搜索做到了什么水平"
+  },
+  {
+    "id": "b0b5298271c02eb3",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "China pledges retaliatory measures if U.S. enacts chip export bill",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686745-china-vows-retaliatory-moves-over-us-chip-export-bill?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686745-china-vows-retaliatory-moves-over-us-chip-export-bill?feed_item_type=news",
+    "publishedAt": "2026-12-26T15:14:15.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "nvda",
+      "asml",
+      "tsm",
+      "arm",
+      "intc",
+      "lscc"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "chinapledgesretaliatorymeasuresifusenactschipexportbill"
+  },
+  {
+    "id": "ea2be55b48ba641e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Tell HN: Everyone is building something and no one is using anything",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51061881",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=51061881",
+    "publishedAt": "2026-12-26T15:10:46.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 1527,
+      "comments": 1081
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "tellhneveryoneisbuildingsomethingandnooneisusinganything"
+  },
+  {
+    "id": "45e0b4271afb7787",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "deepseek harness 越开发问题越多",
+    "summary": "感觉现在问题都收敛不住了，不知道测试是怎么做的。",
+    "url": "https://www.v2ex.com/t/1267866",
+    "canonicalUrl": "https://www.v2ex.com/t/1267866",
+    "publishedAt": "2026-12-26T14:23:20.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "Local LLM"
+    ],
+    "signals": {
+      "replies": 26
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "deepseekharness越开发问题越多"
+  },
+  {
+    "id": "4047a8dae3883f98",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "0.006 一张的 gpt-image 生图大家需要吗",
+    "summary": "https://www.damaomao.cc 注册后留 ID 送 50 张生图额度 同时也有原生 4k 通道和 gemini-nano-banana-3 可选",
+    "url": "https://www.v2ex.com/t/1267861",
+    "canonicalUrl": "https://www.v2ex.com/t/1267861",
+    "publishedAt": "2026-12-26T14:18:10.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 35
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "0006一张的gptimage生图大家需要吗"
   },
   {
     "id": "68d271f4b6a67311",
@@ -501,7 +608,7 @@
       "分享发现"
     ],
     "signals": {
-      "replies": 43
+      "replies": 67
     },
     "lang": "zh",
     "weight": 55,
@@ -649,6 +756,27 @@
     "titleKey": "千次才5元deepseek开放图片搜索api"
   },
   {
+    "id": "850c838292705594",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "部署在 cloudflare 上的网站国内不翻墙几乎无法打开，有啥解决办法吗？",
+    "summary": "我看说有个叫优选 ip 的方案，但是似乎已经不能用了？",
+    "url": "https://www.v2ex.com/t/1267780",
+    "canonicalUrl": "https://www.v2ex.com/t/1267780",
+    "publishedAt": "2026-12-26T06:11:39.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 24
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "部署在cloudflare上的网站国内不翻墙几乎无法打开有啥解决办法吗"
+  },
+  {
     "id": "256cf5578a6c0366",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -663,7 +791,7 @@
       "程序员"
     ],
     "signals": {
-      "replies": 36
+      "replies": 42
     },
     "lang": "zh",
     "weight": 55,
@@ -995,8 +1123,8 @@
       "headless-browser"
     ],
     "signals": {
-      "stars": 1389,
-      "forks": 84
+      "stars": 2328,
+      "forks": 151
     },
     "lang": "en",
     "weight": 90,
@@ -1030,7 +1158,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "anomalyco/bloodshot",
-    "summary": "A code-first film studio written in Blood · C · ★ 1924",
+    "summary": "A code-first film studio written in Blood · C · ★ 3269",
     "url": "https://github.com/anomalyco/bloodshot",
     "canonicalUrl": "https://github.com/anomalyco/bloodshot",
     "publishedAt": "2026-12-25T22:13:37.000Z",
@@ -1039,8 +1167,8 @@
       "C"
     ],
     "signals": {
-      "stars": 1924,
-      "forks": 68
+      "stars": 3269,
+      "forks": 146
     },
     "lang": "en",
     "weight": 90,
@@ -1067,40 +1195,6 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "endofanera"
-  },
-  {
-    "id": "fc3c356044be44b2",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "summary": "The National Security Agency warned that AI’s ability to improve itself could ov…",
-    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-25T20:30:00.000Z",
-    "fetchedAt": "2026-12-18T14:59:03.268Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
-  },
-  {
-    "id": "21b6a7f2ae90bfec",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-    "summary": "“Her employer does not offer any retirement plan.”",
-    "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-25T20:12:00.000Z",
-    "fetchedAt": "2026-12-22T15:51:17.529Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mydaughter39earns115000livesrentfreeandhas30000forretirementisittoolatetocatchup"
   },
   {
     "id": "6de8b0659233aa8c",
@@ -1144,23 +1238,6 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "askhnwhatfictionbookshaveyoubeenreadingin2026"
-  },
-  {
-    "id": "c0a7b1cb8ee78a34",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-    "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatme…",
-    "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-25T19:15:00.000Z",
-    "fetchedAt": "2026-12-24T15:41:11.030Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "imthesecretsantaforanunpopularcoworkerdoibuyhima25copyofhowtowinfriendsandinfluencepeople"
   },
   {
     "id": "9e3ab1abefea2613",

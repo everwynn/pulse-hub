@@ -1,5 +1,620 @@
 [
   {
+    "id": "cf107171f43f34a8",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4",
+    "publishedAt": "2026-12-27T11:00:00.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "cloudsmith发布面向智能体技能治理的ai技能注册表"
+  },
+  {
+    "id": "f4edb11cbb85ccec",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx",
+    "publishedAt": "2026-12-27T10:00:00.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "aiagent查订单为何要看完整客户档案mcp服务器的默认返回机制正在放大隐私泄露风险"
+  },
+  {
+    "id": "35f3381f37b3b15b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+    "summary": "",
+    "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+    "canonicalUrl": "https://tianxingwu.github.io/pages/WorldFlow",
+    "publishedAt": "2026-12-27T04:36:46.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 8,
+      "comments": 2
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "worldflowlargescaletexttovideogenerationinrepresentationspace"
+  },
+  {
+    "id": "42b996782affff93",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "New Model Decay",
+    "summary": "",
+    "url": "https://jeremycai.com/writing/new-model-decay",
+    "canonicalUrl": "https://jeremycai.com/writing/new-model-decay",
+    "publishedAt": "2026-12-27T04:25:33.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 17,
+      "comments": 14
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "newmodeldecay"
+  },
+  {
+    "id": "d244601a40d1df59",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+    "summary": "",
+    "url": "https://osaidefense.org/",
+    "canonicalUrl": "https://osaidefense.org/",
+    "publishedAt": "2026-12-27T04:16:32.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 15,
+      "comments": 1
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "osaidefenseaiyoucontrolnotaithatcontrolsyou"
+  },
+  {
+    "id": "889143e408131f18",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Dither is a programming language for creative coding",
+    "summary": "",
+    "url": "https://dither-lang.netlify.app/",
+    "canonicalUrl": "https://dither-lang.netlify.app/",
+    "publishedAt": "2026-12-27T03:57:34.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 20,
+      "comments": 2
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "ditherisaprogramminglanguageforcreativecoding"
+  },
+  {
+    "id": "50d340b72e0b6160",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+    "summary": "",
+    "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+    "canonicalUrl": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+    "publishedAt": "2026-12-27T03:47:52.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 18,
+      "comments": 14
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "metareviewidentifieswhatworksandwhatdoesnttoreducecrimeandviolence"
+  },
+  {
+    "id": "880f4b184fc92936",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "收入翻倍，毛利率跌到16%：富特科技上市两年三个月再赴港",
+    "summary": "毛利率在下行，客户高度集中，应收账款激增。",
+    "url": "https://www.tmtpost.com/8254368.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254368.html",
+    "publishedAt": "2026-12-27T02:39:58.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "收入翻倍毛利率跌到16富特科技上市两年三个月再赴港"
+  },
+  {
+    "id": "403dde01baadde86",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: An ESP32 Car Gauge",
+    "summary": "",
+    "url": "https://github.com/zhengnanli/round-gauge",
+    "canonicalUrl": "https://github.com/zhengnanli/round-gauge",
+    "publishedAt": "2026-12-27T02:35:48.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 36,
+      "comments": 12
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnanesp32cargauge"
+  },
+  {
+    "id": "ddc66bbc2cf7d8e7",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+    "summary": "",
+    "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+    "canonicalUrl": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+    "publishedAt": "2026-12-27T02:28:47.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 42,
+      "comments": 9
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "offline2026irsschedulecbankcsvcategorizer"
+  },
+  {
+    "id": "2c1a0b86de9071ad",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+    "summary": "人类指令不足3%，Anthropic要管束十倍大的AI“影子公司”。",
+    "url": "https://www.tmtpost.com/8252991.html",
+    "canonicalUrl": "https://www.tmtpost.com/8252991.html",
+    "publishedAt": "2026-12-27T02:24:07.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "主编精选文章",
+      "AGI",
+      "大模型",
+      "Anthropic"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "驻场anthropic三个月metr发现85攻击穿透监控"
+  },
+  {
+    "id": "d191a21910eedb41",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "未来会不会出现“天网灭世”，2027年可能是关键奇点",
+    "summary": "人类应该利用这个时间窗口做什么？",
+    "url": "https://www.tmtpost.com/8254224.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254224.html",
+    "publishedAt": "2026-12-27T01:17:58.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "未来会不会出现天网灭世2027年可能是关键奇点"
+  },
+  {
+    "id": "2d674876cbb09812",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "孙正义，危如累卵",
+    "summary": "如今的AI融资市场，让他想起了26年前的互联网泡沫。",
+    "url": "https://www.tmtpost.com/8253999.html",
+    "canonicalUrl": "https://www.tmtpost.com/8253999.html",
+    "publishedAt": "2026-12-27T01:17:53.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "孙正义危如累卵"
+  },
+  {
+    "id": "54eaf297c96a6a14",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "沉迷AI的老板们，生意更好做了吗？",
+    "summary": "活干快了，钱没多赚。",
+    "url": "https://www.tmtpost.com/8254088.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254088.html",
+    "publishedAt": "2026-12-27T01:17:48.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "主编精选文章",
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "沉迷ai的老板们生意更好做了吗"
+  },
+  {
+    "id": "2c7245e2fc21049a",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "让老外排队的观夏，自己还在找路",
+    "summary": "东方意境，也要被算“功效”账。",
+    "url": "https://www.tmtpost.com/8254218.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254218.html",
+    "publishedAt": "2026-12-27T01:11:00.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "让老外排队的观夏自己还在找路"
+  },
+  {
+    "id": "ae79558c6dc3c980",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "现在感觉车漆被磕碰越来越多了",
+    "summary": "以前没有那么多车漆被磕碰的情况，现在车漆被磕碰的情况越来越多了。",
+    "url": "https://www.v2ex.com/t/1267890",
+    "canonicalUrl": "https://www.v2ex.com/t/1267890",
+    "publishedAt": "2026-12-27T00:43:10.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "汽车"
+    ],
+    "signals": {
+      "replies": 19
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "现在感觉车漆被磕碰越来越多了"
+  },
+  {
+    "id": "35839140364a7d54",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "Tibo，gpt 明天还能再来一次重置吗",
+    "summary": "昨天用的很爽，今天放不开手脚啊",
+    "url": "https://www.v2ex.com/t/1267889",
+    "canonicalUrl": "https://www.v2ex.com/t/1267889",
+    "publishedAt": "2026-12-27T00:29:09.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 21
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "tibogpt明天还能再来一次重置吗"
+  },
+  {
+    "id": "fefce97899cef8a9",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "谁再说中国没有纳税人概念的就跟他急",
+    "summary": "突然发现，打开“个人所得税”APP 查看通知 在扣缴申报通知里面，内容开头就是“尊敬的纳税人........” 所以说 谁再抹黑说中国没有纳税人概念就跟他急 :…",
+    "url": "https://www.v2ex.com/t/1267887",
+    "canonicalUrl": "https://www.v2ex.com/t/1267887",
+    "publishedAt": "2026-12-27T00:07:21.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "分享发现"
+    ],
+    "signals": {
+      "replies": 26
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "谁再说中国没有纳税人概念的就跟他急"
+  },
+  {
+    "id": "714f2e22012c166c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+    "summary": "",
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "canonicalUrl": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "publishedAt": "2026-12-26T21:18:28.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 142,
+      "comments": 34
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "isbufferoverflowdetectionalreadycleaninqwen332b"
+  },
+  {
+    "id": "25f9d6711d43d3f7",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "UK Pirate Radio – Archive of British pirate radio stations",
+    "summary": "",
+    "url": "https://ukpirateradio.co.uk/",
+    "canonicalUrl": "https://ukpirateradio.co.uk/",
+    "publishedAt": "2026-12-26T20:44:20.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 163,
+      "comments": 43
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "ukpirateradioarchiveofbritishpirateradiostations"
+  },
+  {
+    "id": "386002cf775e2eb6",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "summary": "",
+    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "canonicalUrl": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview",
+    "publishedAt": "2026-12-26T20:01:22.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 134,
+      "comments": 7
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "fillingarbitraryshapeswithnonoverlappingproceduralfloralpatterns"
+  },
+  {
+    "id": "e9787a11b080d451",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+    "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leav…",
+    "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-26T19:58:00.000Z",
+    "fetchedAt": "2026-12-23T15:46:30.413Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thehousefeelshostileasweagewespent35000makingourforeverhomesafeforourretirement"
+  },
+  {
+    "id": "21b6a7f2ae90bfec",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+    "summary": "“Her employer does not offer any retirement plan.”",
+    "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-26T19:30:00.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mydaughter39earns115000livesrentfreeandhas30000forretirementisittoolatetocatchup"
+  },
+  {
+    "id": "ca29c69a133cde03",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Gold to bounce back in 2027 after record selloff: FT survey",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686749-gold-to-bounce-back-in-2027-after-record-selloff?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686749-gold-to-bounce-back-in-2027-after-record-selloff?feed_item_type=news",
+    "publishedAt": "2026-12-26T19:25:10.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "xauusd:cur",
+      "gld",
+      "gdx",
+      "iau",
+      "sgol",
+      "gdxj"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "goldtobouncebackin2027afterrecordselloffftsurvey"
+  },
+  {
+    "id": "9e952b1140b07098",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+    "summary": "“I cannot get my head around spending.”",
+    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-26T19:15:00.000Z",
+    "fetchedAt": "2026-12-17T05:47:49.801Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "iretiredat45with5millionandnodebtwhycanionlyjustifysplurgingonbusinessclasstravel"
+  },
+  {
+    "id": "fc3c356044be44b2",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "summary": "The National Security Agency warned that AI’s ability to improve itself could ov…",
+    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-26T18:45:00.000Z",
+    "fetchedAt": "2026-12-18T14:59:03.268Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
+  },
+  {
+    "id": "085eb0ed4e7da6e9",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+    "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can ge…",
+    "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-26T18:38:00.000Z",
+    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "itpaystobookyourspringbreakflightnowyesduringtheholidaysifyouusethistravelhack"
+  },
+  {
+    "id": "c586778f2fc27d1e",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+    "summary": "“We’re both married, and over the decades we’ve raised children.”",
+    "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-26T18:30:00.000Z",
+    "fetchedAt": "2026-12-22T15:51:17.529Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "myfriendof35yearsisobsessedwithotherpeoplesmortgagesandhomesshouldiendthefriendship"
+  },
+  {
+    "id": "913253cf3bb1ce64",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
+    "summary": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI vi…",
+    "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+    "canonicalUrl": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+    "publishedAt": "2026-12-26T18:25:56.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "uncensored-ai-image-vide"
+    ],
+    "signals": {
+      "stars": 1530,
+      "forks": 4
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "userfpjnsfwaiimagevideogenerator"
+  },
+  {
+    "id": "c0a7b1cb8ee78a34",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+    "summary": "“All he does is grunt and groan, and give people side-eye and the silent treatme…",
+    "url": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-26T18:15:00.000Z",
+    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imthesecretsantaforanunpopularcoworkerdoibuyhima25copyofhowtowinfriendsandinfluencepeople"
+  },
+  {
+    "id": "a56682cb63302e96",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+    "summary": "“She makes $40,000 a year, and I make close to $150,000.”",
+    "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-26T18:12:00.000Z",
+    "fetchedAt": "2026-12-16T11:43:52.756Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imsostressedmywifewantstobuya450000homebutwehavethreechildrenandonly80000incashwhosright"
+  },
+  {
     "id": "1297dc7254dd5db1",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,5 +630,67 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "复杂任务执行比肩前沿模型token时延降低50蚂蚁百灵开源ling33flash"
+  },
+  {
+    "id": "6f5a7dd0b66ea750",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Renault says no driving of certain Alpine A390s due to fire risk",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686748-renault-grounds-certain-alpine-a390s-over-fire-risk?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686748-renault-grounds-certain-alpine-a390s-over-fire-risk?feed_item_type=news",
+    "publishedAt": "2026-12-26T17:46:31.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "rnsdf",
+      "rnlsy"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "renaultsaysnodrivingofcertainalpinea390sduetofirerisk"
+  },
+  {
+    "id": "6bf9ff3531394244",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Bayer faces appeals challenging $7.25B Roundup settlement",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686747-bayer-faces-appeals-challenging-7_25b-roundup-settlement?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686747-bayer-faces-appeals-challenging-7_25b-roundup-settlement?feed_item_type=news",
+    "publishedAt": "2026-12-26T16:41:57.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "bayry",
+      "bayzf"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "bayerfacesappealschallenging725broundupsettlement"
+  },
+  {
+    "id": "d68f1525267d9673",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "summary": "",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "canonicalUrl": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "publishedAt": "2026-12-26T16:19:19.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 913,
+      "comments": 371
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "frontieraiarrivesinlaptopsizedopenmodelsapproximately11monthslater"
   }
 ]

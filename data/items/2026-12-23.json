@@ -175,23 +175,6 @@
     "titleKey": "nasdaqjumpedmorethan140sinceitsdec22lowherearethestocksthatrosethemost"
   },
   {
-    "id": "e9787a11b080d451",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-    "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leav…",
-    "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-23T15:39:00.000Z",
-    "fetchedAt": "2026-12-23T15:46:30.413Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "thehousefeelshostileasweagewespent35000makingourforeverhomesafeforourretirement"
-  },
-  {
     "id": "928fc8f8e825e4f7",
     "sourceId": "google-research",
     "sourceName": "Google Research",
@@ -419,6 +402,29 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "whatclaude3dbuildsproduces"
+  },
+  {
+    "id": "4d314918599a6020",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "jualatikah/rob",
+    "summary": "CSS · ★ 1618",
+    "url": "https://github.com/jualatikah/rob",
+    "canonicalUrl": "https://github.com/jualatikah/rob",
+    "publishedAt": "2026-12-23T14:07:35.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "CSS",
+      "rob-run-cheat-overlay"
+    ],
+    "signals": {
+      "stars": 1618,
+      "forks": 1
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "jualatikahrob"
   },
   {
     "id": "1909cb574bd0ed07",
@@ -1887,23 +1893,6 @@
     "titleKey": "你们真的分得清ai的强弱吗"
   },
   {
-    "id": "9e952b1140b07098",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-    "summary": "“I cannot get my head around spending.”",
-    "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-23T00:30:00.000Z",
-    "fetchedAt": "2026-12-17T05:47:49.801Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "iretiredat45with5millionandnodebtwhycanionlyjustifysplurgingonbusinessclasstravel"
-  },
-  {
     "id": "54ef75ceb4a717ae",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1946,23 +1935,6 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "chromatypesyntaxhighlightingbakedintothefont"
-  },
-  {
-    "id": "c586778f2fc27d1e",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-    "summary": "“We’re both married, and over the decades we’ve raised children.”",
-    "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-23T00:16:00.000Z",
-    "fetchedAt": "2026-12-22T15:51:17.529Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "myfriendof35yearsisobsessedwithotherpeoplesmortgagesandhomesshouldiendthefriendship"
   },
   {
     "id": "40cee8fe2096c45e",

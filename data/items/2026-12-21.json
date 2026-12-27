@@ -710,6 +710,33 @@
     "titleKey": "逾74万唐吉诃德客户信息泄漏"
   },
   {
+    "id": "4596923cf42c29c1",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "pingdotgg/t3os",
+    "summary": "An OS for your agents.",
+    "url": "https://github.com/pingdotgg/t3os",
+    "canonicalUrl": "https://github.com/pingdotgg/t3os",
+    "publishedAt": "2026-12-21T09:14:37.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "Python",
+      "ai-agents",
+      "autoinstall",
+      "claude-code",
+      "codex",
+      "computer-use"
+    ],
+    "signals": {
+      "stars": 1404,
+      "forks": 103
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "pingdotggt3os"
+  },
+  {
     "id": "99fbb9638086bcf1",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -806,6 +833,31 @@
     "titleKey": "公司想采购一批claude账号不考虑中转站现在有什么好的办法搞到官方账号吗"
   },
   {
+    "id": "35c127b01b5c0f8e",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "12,000 Reactions to Deleting It: What Went Wrong With Anthropic's New Language",
+    "summary": "59,151 files.",
+    "url": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+    "canonicalUrl": "https://dev.to/varshithvhegde/12000-reactions-to-deleting-it-what-went-wrong-with-anthropics-new-language-54h",
+    "publishedAt": "2026-12-21T07:37:08.000Z",
+    "fetchedAt": "2026-12-27T05:39:56.309Z",
+    "tags": [
+      "ai",
+      "webdev",
+      "programming",
+      "opensource"
+    ],
+    "signals": {
+      "reactions": 76,
+      "comments": 49
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "12000reactionstodeletingitwhatwentwrongwithanthropicsnewlanguage"
+  },
+  {
     "id": "829deac1b4fde992",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -881,8 +933,8 @@
       "Python"
     ],
     "signals": {
-      "stars": 4854,
-      "forks": 492
+      "stars": 5044,
+      "forks": 507
     },
     "lang": "en",
     "weight": 90,
@@ -1827,7 +1879,7 @@
       "pets"
     ],
     "signals": {
-      "reactions": 100,
+      "reactions": 101,
       "comments": 22
     },
     "lang": "en",
