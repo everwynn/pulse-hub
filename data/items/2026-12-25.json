@@ -437,23 +437,6 @@
     "titleKey": "ai函数优化实战提升输出质量降低89的推理成本技术实践"
   },
   {
-    "id": "7f2cf906650f248f",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-    "summary": "Other popular letters concerned the future of Social Security and a marital disp…",
-    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-25T11:30:00.000Z",
-    "fetchedAt": "2026-12-24T15:41:11.030Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "themostpopularmoneyistcolumnof2026camefromamaninhis70sworkingatwalmart"
-  },
-  {
     "id": "1897273759ccb343",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1711,8 +1694,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 7918,
-      "forks": 816
+      "stars": 9307,
+      "forks": 975
     },
     "lang": "en",
     "weight": 90,

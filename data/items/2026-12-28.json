@@ -1,5 +1,774 @@
 [
   {
+    "id": "5a7dcb3d59c54f8e",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "AI 时代技术团队独有的人类优势",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo",
+    "publishedAt": "2026-12-28T14:00:00.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "ai时代技术团队独有的人类优势"
+  },
+  {
+    "id": "8b8c51b2776cc383",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Jaeger 推出链路追踪 AI 辅助排障预览版",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/IMRiOSXaUlWYczvxJGGc",
+    "publishedAt": "2026-12-28T13:00:00.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "jaeger推出链路追踪ai辅助排障预览版"
+  },
+  {
+    "id": "634d647e67870779",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/AcjeeGFf7UrwpTMXjd8p",
+    "publishedAt": "2026-12-28T12:00:00.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "亚马逊云科技推出assurance服务可跨账户与ai智能体自动生成审计证据"
+  },
+  {
+    "id": "0dc3bc5da06db811",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "为 AI 驱动的系统现代化改造构建信任度：基于证据的分析、明确规范与有界智能体循环",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/0Kmu6KXktcZZIVoP1p9E",
+    "publishedAt": "2026-12-28T11:15:36.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "为ai驱动的系统现代化改造构建信任度基于证据的分析明确规范与有界智能体循环"
+  },
+  {
+    "id": "16dee9238e650e53",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "海量用户设备运行于 Arm 架构，你的软件做好专属优化了吗？",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/E31vw6hU1RLvEwPOGBQP?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/E31vw6hU1RLvEwPOGBQP",
+    "publishedAt": "2026-12-28T10:50:43.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "海量用户设备运行于arm架构你的软件做好专属优化了吗"
+  },
+  {
+    "id": "04b2c6adb7c79c62",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "浙大“JEPA博士”终于“交作业”：代码没来只有demo视频，证明自己的五大关键证据没补齐",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/wqtuJFsx5KqFuyzqmEvI?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/wqtuJFsx5KqFuyzqmEvI",
+    "publishedAt": "2026-12-28T10:45:38.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "浙大jepa博士终于交作业代码没来只有demo视频证明自己的五大关键证据没补齐"
+  },
+  {
+    "id": "9fbcd66e3b227f20",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Amazon struggles to catch Musk's Starlink as launch setbacks mount - report",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686768-amazon-struggles-to-catch-musks-starlink-as-launch-setbacks-mount---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686768-amazon-struggles-to-catch-musks-starlink-as-launch-setbacks-mount---report?feed_item_type=news",
+    "publishedAt": "2026-12-28T06:16:16.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "amzn",
+      "spcx",
+      "borgn",
+      "amzn:ca"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "amazonstrugglestocatchmusksstarlinkaslaunchsetbacksmountreport"
+  },
+  {
+    "id": "74f98b1dbeb0398d",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "SK hynix begins mass production of 8-High HBM4E with over 16Gbps speeds",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686764-k-hynix-begins-mass-production-of-8-high-hbm4e-with-over-16gbps-speeds?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686764-k-hynix-begins-mass-production-of-8-high-hbm4e-with-over-16gbps-speeds?feed_item_type=news",
+    "publishedAt": "2026-12-28T05:59:59.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "skhy"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "skhynixbeginsmassproductionof8highhbm4ewithover16gbpsspeeds"
+  },
+  {
+    "id": "0d17fd4ae47cdd76",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "吴永辉，意难平",
+    "summary": "招来一位世界级科学家不容易，如何让他留下来，同样是一道摆在中国科技大厂面前的考题。",
+    "url": "https://www.tmtpost.com/8254705.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254705.html",
+    "publishedAt": "2026-12-28T05:49:37.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "吴永辉意难平"
+  },
+  {
+    "id": "2293ed647d7e73f8",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "显示产业的新生意，藏在一张纸里",
+    "summary": "显示产业的增长，不必局限已有的屏幕。",
+    "url": "https://www.tmtpost.com/8254762.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254762.html",
+    "publishedAt": "2026-12-28T05:49:35.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "显示产业的新生意藏在一张纸里"
+  },
+  {
+    "id": "3ac47effc54a2402",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "China's industrial profit growth slows sharply in November; Jan-Nov FDI drops 4.6% Y/Y",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686762-china-industrial-profit-growth-slows-sharply-in-november-jan-nov-fdi-drops-46-yy?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686762-china-industrial-profit-growth-slows-sharply-in-november-jan-nov-fdi-drops-46-yy?feed_item_type=news",
+    "publishedAt": "2026-12-28T05:40:46.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "fxi",
+      "ewh",
+      "gxc",
+      "caf",
+      "pgj",
+      "tdf"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "chinasindustrialprofitgrowthslowssharplyinnovemberjannovfdidrops46yy"
+  },
+  {
+    "id": "940aea837f837090",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Google bars Gemini from helping crack encryption",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686767-google-bars-gemini-from-helping-crack-encryption?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686767-google-bars-gemini-from-helping-crack-encryption?feed_item_type=news",
+    "publishedAt": "2026-12-28T05:39:44.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "goog",
+      "googl",
+      "openai",
+      "ant"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "googlebarsgeminifromhelpingcrackencryption"
+  },
+  {
+    "id": "dd09cd8ae14cdee0",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Japan retail sales slow to 2.2% Y/Y in November; industrial production ticks up 0.2% M/M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686761-japan-retail-sales-slow-to-22-yy-in-november-industrial-production-ticks-up-02-mm?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686761-japan-retail-sales-slow-to-22-yy-in-november-industrial-production-ticks-up-02-mm?feed_item_type=news",
+    "publishedAt": "2026-12-28T05:31:37.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "ewj",
+      "dxj",
+      "fxy",
+      "usd:jpy",
+      "jpy:usd"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "japanretailsalesslowto22yyinnovemberindustrialproductionticksup02mm"
+  },
+  {
+    "id": "3a5aaf92a7931d47",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "BOJ December summary signals backing for further rate hikes while urging caution above 1.5%",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686760-boj-december-summary-signals-backing-for-further-rate-hikes-while-urging-caution-above-15?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686760-boj-december-summary-signals-backing-for-further-rate-hikes-while-urging-caution-above-15?feed_item_type=news",
+    "publishedAt": "2026-12-28T05:21:50.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "ewj",
+      "dxj",
+      "fxy",
+      "usd:jpy",
+      "jpy:usd"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "bojdecembersummarysignalsbackingforfurtherratehikeswhileurgingcautionabove15"
+  },
+  {
+    "id": "c500d3b22175cca2",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "InfiX.ai创始人杨红霞：Scaling Law没有失效，枯竭的是互联网数据",
+    "summary": "大模型造不出知识，行业知识要靠“模型飞轮”流动起来。",
+    "url": "https://www.tmtpost.com/8253975.html",
+    "canonicalUrl": "https://www.tmtpost.com/8253975.html",
+    "publishedAt": "2026-12-28T05:14:30.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "深度"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "infixai创始人杨红霞scalinglaw没有失效枯竭的是互联网数据"
+  },
+  {
+    "id": "795b492eb30d8ab7",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "京东最“贵”的一群人",
+    "summary": "对一家一年花九千多亿元进货的公司来说，26薪的人力成本并不算贵，买错货的代价要贵得多。",
+    "url": "https://www.tmtpost.com/8254777.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254777.html",
+    "publishedAt": "2026-12-28T04:53:32.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "京东最贵的一群人"
+  },
+  {
+    "id": "f42ae44d5843e27a",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "FM Radio Cartridge for Game Boy",
+    "summary": "",
+    "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+    "canonicalUrl": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+    "publishedAt": "2026-12-28T04:39:26.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 20,
+      "comments": 1
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "fmradiocartridgeforgameboy"
+  },
+  {
+    "id": "4996c87c6da916db",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "年度复盘，2026年酒店业的八个转向",
+    "summary": "站在岁末眺望2027年，变革仍将继续。",
+    "url": "https://www.tmtpost.com/8254694.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254694.html",
+    "publishedAt": "2026-12-28T03:54:07.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "年度复盘2026年酒店业的八个转向"
+  },
+  {
+    "id": "fb7fb9524cafb7e9",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "老铺黄金：一门天然的杠杆生意",
+    "summary": "毛利率回升靠金价，估值跌六成也赖金价",
+    "url": "https://www.tmtpost.com/8254962.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254962.html",
+    "publishedAt": "2026-12-28T03:54:05.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "老铺黄金一门天然的杠杆生意"
+  },
+  {
+    "id": "484d43ce80c5b6fb",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "University of Arizona Systems Down After Cybersecurity Incident",
+    "summary": "",
+    "url": "https://it.arizona.edu/incident",
+    "canonicalUrl": "https://it.arizona.edu/incident",
+    "publishedAt": "2026-12-28T03:45:35.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 43,
+      "comments": 2
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "universityofarizonasystemsdownaftercybersecurityincident"
+  },
+  {
+    "id": "73d68f5a5b021e4f",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "硅谷 AI 科技公司聘请女巫和占星师：挑选开会吉日、把关招聘",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504572",
+    "canonicalUrl": "https://www.oschina.net/news/504572",
+    "publishedAt": "2026-12-28T02:59:41.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "硅谷ai科技公司聘请女巫和占星师挑选开会吉日把关招聘"
+  },
+  {
+    "id": "045db4d572920408",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Writing Leads to Thinking",
+    "summary": "",
+    "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+    "canonicalUrl": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010",
+    "publishedAt": "2026-12-28T02:59:06.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 140,
+      "comments": 24
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "writingleadstothinking"
+  },
+  {
+    "id": "3a290951ce2161c5",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "summary": "",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "canonicalUrl": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "publishedAt": "2026-12-28T02:32:15.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 792,
+      "comments": 216
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "anthropicengineerconfirmsputtingatrojaninclaudedesktop"
+  },
+  {
+    "id": "0e270623ad3bd365",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "百度外包岗位是否考虑入职？",
+    "summary": "本人 33 岁，Golang 开发，6 月份被虾皮裁员后休息了半年，12 月开始面试。",
+    "url": "https://www.v2ex.com/t/1268093",
+    "canonicalUrl": "https://www.v2ex.com/t/1268093",
+    "publishedAt": "2026-12-28T02:22:02.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 56
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "百度外包岗位是否考虑入职"
+  },
+  {
+    "id": "3fd1a76c37bf3fdd",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+    "summary": "",
+    "url": "https://arxiv.org/abs/2612.32252",
+    "canonicalUrl": "https://arxiv.org/abs/2612.32252",
+    "publishedAt": "2026-12-28T01:49:16.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 67,
+      "comments": 32
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "researchersuserhleanformalizationtoleapfrogqwenssmathabilities"
+  },
+  {
+    "id": "fc60cb08c27499cf",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "忍无可忍，无法沟通，求整治楼上吵闹手段",
+    "summary": "今年年中来了一家有毒的祸害家庭搬到我楼上，从一开始 7 点开始装修说不听，到现在每天 7 点开始制造噪音包括小孩敲地板、家里人大喊大叫、光脚奔跑、做饭剁菜，家里…",
+    "url": "https://www.v2ex.com/t/1268069",
+    "canonicalUrl": "https://www.v2ex.com/t/1268069",
+    "publishedAt": "2026-12-28T01:48:24.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 71
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "忍无可忍无法沟通求整治楼上吵闹手段"
+  },
+  {
+    "id": "3ee41f65d88bd5b5",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ask HN: What are you building in your Christmas holidays?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51080177",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=51080177",
+    "publishedAt": "2026-12-28T01:14:56.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 70,
+      "comments": 156
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "askhnwhatareyoubuildinginyourchristmasholidays"
+  },
+  {
+    "id": "f32322b75e27496d",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "赶在 2026 的尾巴,签署了无限期合同.",
+    "summary": "![](https://res.cloudinary.com/xubingok/image/upload/v1798420257/blog/8a1bcce456…",
+    "url": "https://www.v2ex.com/t/1268041",
+    "canonicalUrl": "https://www.v2ex.com/t/1268041",
+    "publishedAt": "2026-12-28T01:11:52.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 105
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "赶在2026的尾巴签署了无限期合同"
+  },
+  {
+    "id": "6bf12800c7c3784f",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+    "summary": "“I have no other income beyond Social Security, which I started receiving at 62.…",
+    "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-28T01:02:00.000Z",
+    "fetchedAt": "2026-12-24T05:59:18.486Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imnowarrenbuffettijustsoldapropertyfor25millionhowdoireplacethe150000ayearrentalincome"
+  },
+  {
+    "id": "8e533b6f02e3d772",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "summary": "",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "canonicalUrl": "https://axxzywastaken.github.io/aurora-feed",
+    "publishedAt": "2026-12-28T00:56:44.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 349,
+      "comments": 185
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "m4maxonlinuxupto28thebatterylife"
+  },
+  {
+    "id": "1da0a3e1571b71ed",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Meerkat v1.0.0 正式版发布，服务器集群实时监控平台",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504570",
+    "canonicalUrl": "https://www.oschina.net/news/504570",
+    "publishedAt": "2026-12-28T00:52:27.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "meerkatv100正式版发布服务器集群实时监控平台"
+  },
+  {
+    "id": "bdb7fac0d30acf4f",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+    "summary": "",
+    "url": "https://status.ansible.community",
+    "canonicalUrl": "https://status.ansible.community/",
+    "publishedAt": "2026-12-28T00:46:43.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 117,
+      "comments": 47
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "ansiblegalaxydownover24hoursnoetaforrecovery"
+  },
+  {
+    "id": "fc3c356044be44b2",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "summary": "The National Security Agency warned that AI’s ability to improve itself could ov…",
+    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-28T00:30:00.000Z",
+    "fetchedAt": "2026-12-18T14:59:03.268Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
+  },
+  {
+    "id": "533ef5a635377a40",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "假如明天就要失业，接下来有什么打算？",
+    "summary": "最近 v 站刷到很多 AI 时代悲观的帖子 特别是晚上刷到基本就焦虑失眠了 现在 AI 太牛逼了，刚好公司最近也有些要裁员的小道消息 不得不做做后面的打算了 如…",
+    "url": "https://www.v2ex.com/t/1268033",
+    "canonicalUrl": "https://www.v2ex.com/t/1268033",
+    "publishedAt": "2026-12-28T00:29:57.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 79
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "假如明天就要失业接下来有什么打算"
+  },
+  {
+    "id": "ef141d1dfce44e4d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "summary": "",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "canonicalUrl": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+    "publishedAt": "2026-12-28T00:19:36.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 88,
+      "comments": 54
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "aiin2050threeobsessionsandautopia"
+  },
+  {
+    "id": "0c946be84286e2fc",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?",
+    "summary": "“We have been under a rate lock with a major car-insurance company for a couple …",
+    "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-28T00:15:00.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "imtiredofbeinggougedbuyingansuvcouldbreakmyratelockanddoublemy1700carinsurancewhatcanido"
+  },
+  {
+    "id": "4d194c9bcab0da1a",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "枫树浏览器创始人推出AI智能体专用浏览器Embiody 1.0，配套MCP工具BrowserDo",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504568",
+    "canonicalUrl": "https://www.oschina.net/news/504568",
+    "publishedAt": "2026-12-28T00:05:02.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "枫树浏览器创始人推出ai智能体专用浏览器embiody10配套mcp工具browserdo"
+  },
+  {
+    "id": "447a4cb0f004303c",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+    "summary": "For decades, the paycheck got you out of bed.",
+    "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-27T22:56:00.000Z",
+    "fetchedAt": "2026-12-19T14:07:17.850Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "readytoretireanswerthese5questionstomakesureyourlifeafterworkisahappyone"
+  },
+  {
+    "id": "e9787a11b080d451",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+    "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leav…",
+    "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-27T21:54:00.000Z",
+    "fetchedAt": "2026-12-23T15:46:30.413Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thehousefeelshostileasweagewespent35000makingourforeverhomesafeforourretirement"
+  },
+  {
     "id": "19411f6ac8904e07",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -32,5 +801,116 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "openai内部17个智能体办了场仙侠婚礼官方公布失控调查报告"
+  },
+  {
+    "id": "243a48729226d151",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
+    "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs sugge…",
+    "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-27T18:29:00.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thestockmarkethasntbottomedyethereswhyimbuyinganyway"
+  },
+  {
+    "id": "487073b9d7e8d0d2",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Termexo v0.31.0-beta.2 发布，新增跨项目工作中心与 Issue 交付",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504567",
+    "canonicalUrl": "https://www.oschina.net/news/504567",
+    "publishedAt": "2026-12-27T17:02:59.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "termexov0310beta2发布新增跨项目工作中心与issue交付"
+  },
+  {
+    "id": "7f2cf906650f248f",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+    "summary": "Other popular letters concerned the future of Social Security and a marital disp…",
+    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-27T17:00:00.000Z",
+    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "themostpopularmoneyistcolumnof2026camefromamaninhis70sworkingatwalmart"
+  },
+  {
+    "id": "e9a5a19929124c24",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "summary": "",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "canonicalUrl": "http://chunkofcoal.com/posts/gpu-json",
+    "publishedAt": "2026-12-27T16:51:00.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 533,
+      "comments": 95
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "jsonhuanganalgorithmforparsingjsonongpus"
+  },
+  {
+    "id": "3c752182722b0e05",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "XXL-AI v2.1.1 发布｜AI应用开发平台",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504566",
+    "canonicalUrl": "https://www.oschina.net/news/504566",
+    "publishedAt": "2026-12-27T16:46:02.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "xxlaiv211发布ai应用开发平台"
+  },
+  {
+    "id": "53872719877f3e0e",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+    "summary": "“I have $164,000 in equity in my home and own a piece of land valued at $60,000.…",
+    "url": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-27T16:45:00.000Z",
+    "fetchedAt": "2026-12-10T14:26:07.261Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "iworkfulltimeihavea4000amonthincomeand146000indebtat69howdoidigmyselfoutofthishole"
   }
 ]

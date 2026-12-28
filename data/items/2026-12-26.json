@@ -576,6 +576,25 @@
     "titleKey": "孟加拉国麻疹疫情致1468人死亡"
   },
   {
+    "id": "5d7981ec89735c49",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "MateOne v0.3.0 发布：13MB 开源多智能体工作台，免命令行一键运行、统一纳管 30 款 CLI 与真实 MCP，内置圆明园 3D 建模实战",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504562/mateone-0-3-0-released",
+    "canonicalUrl": "https://www.oschina.net/news/504562/mateone-0-3-0-released",
+    "publishedAt": "2026-12-26T09:33:03.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "mateonev030发布13mb开源多智能体工作台免命令行一键运行统一纳管30款cli与真实mcp内置圆明园3d建模实战"
+  },
+  {
     "id": "78f476a42f627398",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",
@@ -673,8 +692,8 @@
       "lossless-scaling-patched"
     ],
     "signals": {
-      "stars": 1635,
-      "forks": 0
+      "stars": 1645,
+      "forks": 1
     },
     "lang": "en",
     "weight": 90,
@@ -698,6 +717,25 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "ai圈发起反anthropic运动中国公司也下场了"
+  },
+  {
+    "id": "d6ed57f021f6d199",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "通用代码生成器光船，特默尔尝鲜版四，上传生成哑数据模式",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504561",
+    "canonicalUrl": "https://www.oschina.net/news/504561",
+    "publishedAt": "2026-12-26T08:05:21.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "通用代码生成器光船特默尔尝鲜版四上传生成哑数据模式"
   },
   {
     "id": "12d507dbef190dd6",
@@ -1230,8 +1268,8 @@
       "headless-browser"
     ],
     "signals": {
-      "stars": 2864,
-      "forks": 190
+      "stars": 3524,
+      "forks": 245
     },
     "lang": "en",
     "weight": 90,
@@ -1265,7 +1303,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "anomalyco/bloodshot",
-    "summary": "A code-first film studio written in Blood · C · ★ 3932",
+    "summary": "A code-first film studio written in Blood · C · ★ 4845",
     "url": "https://github.com/anomalyco/bloodshot",
     "canonicalUrl": "https://github.com/anomalyco/bloodshot",
     "publishedAt": "2026-12-25T22:13:37.000Z",
@@ -1274,8 +1312,8 @@
       "C"
     ],
     "signals": {
-      "stars": 3932,
-      "forks": 187
+      "stars": 4845,
+      "forks": 251
     },
     "lang": "en",
     "weight": 90,
@@ -1659,6 +1697,28 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "好奇号漫游车创造火星表面运行时长记录"
+  },
+  {
+    "id": "0299301a3ccc05de",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "rysana-os/ftlc",
+    "summary": "FTLC is a C and C++ compiler · C++ · ★ 1720",
+    "url": "https://github.com/rysana-os/ftlc",
+    "canonicalUrl": "https://github.com/rysana-os/ftlc",
+    "publishedAt": "2026-12-25T16:00:50.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "C++"
+    ],
+    "signals": {
+      "stars": 1720,
+      "forks": 107
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "rysanaosftlc"
   },
   {
     "id": "be47bfa96c5f2250",

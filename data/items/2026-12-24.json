@@ -156,23 +156,6 @@
     "titleKey": "iambictherapeuticsadvances16asitlookstokeepupmomentum"
   },
   {
-    "id": "447a4cb0f004303c",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-    "summary": "For decades, the paycheck got you out of bed.",
-    "url": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-24T15:35:00.000Z",
-    "fetchedAt": "2026-12-19T14:07:17.850Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "readytoretireanswerthese5questionstomakesureyourlifeafterworkisahappyone"
-  },
-  {
     "id": "d523dfc02cd8dafd",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -676,8 +659,8 @@
       "Go"
     ],
     "signals": {
-      "stars": 6650,
-      "forks": 1040
+      "stars": 7225,
+      "forks": 1116
     },
     "lang": "en",
     "weight": 90,
@@ -1187,7 +1170,7 @@
       "uncensored-ai-image-vide"
     ],
     "signals": {
-      "stars": 2710,
+      "stars": 3084,
       "forks": 5
     },
     "lang": "en",
@@ -2329,8 +2312,8 @@
       "mcp"
     ],
     "signals": {
-      "reactions": 74,
-      "comments": 67
+      "reactions": 80,
+      "comments": 75
     },
     "lang": "en",
     "weight": 60,
@@ -2410,8 +2393,8 @@
       "frontend"
     ],
     "signals": {
-      "reactions": 129,
-      "comments": 83
+      "reactions": 145,
+      "comments": 86
     },
     "lang": "en",
     "weight": 60,

@@ -409,7 +409,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "jualatikah/rob",
-    "summary": "CSS · ★ 2068",
+    "summary": "CSS · ★ 2619",
     "url": "https://github.com/jualatikah/rob",
     "canonicalUrl": "https://github.com/jualatikah/rob",
     "publishedAt": "2026-12-23T14:07:35.000Z",
@@ -419,8 +419,8 @@
       "rob-run-cheat-overlay"
     ],
     "signals": {
-      "stars": 2068,
-      "forks": 2
+      "stars": 2619,
+      "forks": 4
     },
     "lang": "en",
     "weight": 90,
@@ -1453,6 +1453,28 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "2026年ai上市成绩单58家企业扎堆上市ai产业链进入估值分层时代"
+  },
+  {
+    "id": "a46ca86709aa0c65",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "LiteLoaderCC/LiteloaderCC",
+    "summary": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。",
+    "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "canonicalUrl": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "publishedAt": "2026-12-23T04:35:10.000Z",
+    "fetchedAt": "2026-12-28T06:20:15.886Z",
+    "tags": [
+      "JavaScript"
+    ],
+    "signals": {
+      "stars": 1427,
+      "forks": 182
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "liteloaderccliteloadercc"
   },
   {
     "id": "53686e13589a18e9",
