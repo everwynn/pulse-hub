@@ -447,28 +447,6 @@
     "titleKey": "notrexedhookshot"
   },
   {
-    "id": "e59d39dfe25122ef",
-    "sourceId": "hn-front",
-    "sourceName": "Hacker News",
-    "channel": "tech",
-    "title": "OpenSSH 10.6p2 Critical workaround for alpine without PAM",
-    "summary": "",
-    "url": "https://www.openssh.org/releasenotes.html#10.6p2",
-    "canonicalUrl": "https://www.openssh.org/releasenotes.html",
-    "publishedAt": "2026-11-05T11:40:30.000Z",
-    "fetchedAt": "2026-11-05T16:28:14.898Z",
-    "tags": [
-      "hacker-news"
-    ],
-    "signals": {
-      "points": 131,
-      "comments": 7
-    },
-    "lang": "en",
-    "weight": 92,
-    "titleKey": "openssh106p2criticalworkaroundforalpinewithoutpam"
-  },
-  {
     "id": "6bfed3a893f3047e",
     "sourceId": "oschina",
     "sourceName": "开源中国",

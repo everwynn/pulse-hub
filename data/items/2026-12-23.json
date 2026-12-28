@@ -196,23 +196,6 @@
     "titleKey": "transformingrawnmrspectraintoprecisemolecularstructures"
   },
   {
-    "id": "348d34aa37bacb2a",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-    "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed wi…",
-    "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-23T15:18:00.000Z",
-    "fetchedAt": "2026-12-23T15:46:30.413Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "gifting19000taxfreesoundssimpleuntilfamilyexpectationsandstringsattachedgetintheway"
-  },
-  {
     "id": "7cb3870773dd85f5",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -1466,11 +1449,16 @@
     "publishedAt": "2026-12-23T04:35:10.000Z",
     "fetchedAt": "2026-12-28T06:20:15.886Z",
     "tags": [
-      "JavaScript"
+      "JavaScript",
+      "anthropic",
+      "anthropic-claude",
+      "claude",
+      "claude-code",
+      "network"
     ],
     "signals": {
-      "stars": 1427,
-      "forks": 182
+      "stars": 2354,
+      "forks": 260
     },
     "lang": "en",
     "weight": 90,

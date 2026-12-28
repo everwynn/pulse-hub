@@ -1,5 +1,146 @@
 [
   {
+    "id": "efee37135a24217c",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+    "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for…",
+    "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-28T15:58:00.000Z",
+    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "shouldiretiretobecomeababysittinggrandmawasourmostpopularretirementquestionthisyear"
+  },
+  {
+    "id": "55ff726d4257ea6a",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "OpenSSH 10.7 释出",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86280",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86280",
+    "publishedAt": "2026-12-28T15:54:00.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "openssh107释出"
+  },
+  {
+    "id": "e30a7d10461f00d5",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "QBasically",
+    "summary": "",
+    "url": "https://www.qbasically.com/",
+    "canonicalUrl": "https://www.qbasically.com/",
+    "publishedAt": "2026-12-28T15:40:59.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 100,
+      "comments": 40
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "qbasically"
+  },
+  {
+    "id": "af379b18c773dfb6",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Markets face two new threats as a wild year draws to a close",
+    "summary": "New export controls on chips and a U.S.",
+    "url": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-28T15:39:00.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "marketsfacetwonewthreatsasawildyeardrawstoaclose"
+  },
+  {
+    "id": "f53600556d987f04",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "科学家识别蜜蜂食物中缺少的营养",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86279",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86279",
+    "publishedAt": "2026-12-28T15:26:19.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "科学家识别蜜蜂食物中缺少的营养"
+  },
+  {
+    "id": "8f460ac0cc6ae629",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
+    "summary": "You’re not too late yet, but it’s time to get those RMDs done and make charitabl…",
+    "url": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-28T15:23:00.000Z",
+    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thisretirementtaxmovespiked25overthepastyearbutmillionsstillriskmissingthedec31deadline"
+  },
+  {
+    "id": "7293c452e26d1dc0",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
+    "summary": "Go West? Maybe. Go to a military town? Think about it.",
+    "url": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-28T15:15:00.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thesearethesurprisingaffordableplaceswithstrongjobmarketsthatyoungfamiliesaremovingtoaslivingcostsclimb"
+  },
+  {
+    "id": "e8ebf7364080ca1d",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/hDiyoRtfFASif3GtKfZT?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/hDiyoRtfFASif3GtKfZT",
+    "publishedAt": "2026-12-28T15:00:00.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "linkedin使用databasepin在不停机数据库迁移过程中保障数据一致性"
+  },
+  {
     "id": "5a7dcb3d59c54f8e",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +156,84 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "ai时代技术团队独有的人类优势"
+  },
+  {
+    "id": "63aa7c8191831eba",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenSSH 10.7",
+    "summary": "",
+    "url": "https://www.openssh.org/releasenotes.html",
+    "canonicalUrl": "https://www.openssh.org/releasenotes.html",
+    "publishedAt": "2026-12-28T13:41:43.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 388,
+      "comments": 92
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openssh107"
+  },
+  {
+    "id": "89e37f043837e2d1",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "微软将 AI 辅助开发的照片应用称之为 VibePhotos",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86278",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86278",
+    "publishedAt": "2026-12-28T13:18:23.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "微软将ai辅助开发的照片应用称之为vibephotos"
+  },
+  {
+    "id": "a22d8ae34bc936a2",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "仁信新材上市三年半再融资，押注光学PMMA突围",
+    "summary": "短期内公司的业绩还指望不上新的投资项目。",
+    "url": "https://www.tmtpost.com/8255771.html",
+    "canonicalUrl": "https://www.tmtpost.com/8255771.html",
+    "publishedAt": "2026-12-28T13:13:27.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "仁信新材上市三年半再融资押注光学pmma突围"
+  },
+  {
+    "id": "a4705e9a6fd6eca0",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+    "summary": "",
+    "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+    "canonicalUrl": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal",
+    "publishedAt": "2026-12-28T13:07:00.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 196,
+      "comments": 25
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "aspacexodysseyhackingthestarlinkuserterminal"
   },
   {
     "id": "8b8c51b2776cc383",
@@ -34,6 +253,50 @@
     "titleKey": "jaeger推出链路追踪ai辅助排障预览版"
   },
   {
+    "id": "2e19a95e144c7c56",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "FastAPI now supports MCP (powered by FastMCP)",
+    "summary": "",
+    "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+    "canonicalUrl": "https://fastapi.tiangolo.com/tutorial/mcp",
+    "publishedAt": "2026-12-28T12:43:26.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 130,
+      "comments": 34
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "fastapinowsupportsmcppoweredbyfastmcp"
+  },
+  {
+    "id": "8f74e2c18861b674",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "summary": "",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "canonicalUrl": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "publishedAt": "2026-12-28T12:36:17.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 1240,
+      "comments": 408
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "anthropicisstealingresearchersworkandbanningtheiraccounts"
+  },
+  {
     "id": "634d647e67870779",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -51,6 +314,110 @@
     "titleKey": "亚马逊云科技推出assurance服务可跨账户与ai智能体自动生成审计证据"
   },
   {
+    "id": "cb251c3c58ca2b72",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "孙正义到底在害怕什么？",
+    "summary": "最近，AI 板块估值集体回调，英伟达股价近乎腰斩，软银自身市值自今夏以来跌去过半，市场开始质疑动辄千亿级的 AI 投入能否兑现回报？",
+    "url": "https://www.tmtpost.com/8254711.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254711.html",
+    "publishedAt": "2026-12-28T11:40:45.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "孙正义到底在害怕什么"
+  },
+  {
+    "id": "59d7bae2c9b2dc5a",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "迈瑞、南微、时代天使：中国医械龙头，如何完成从“中国制造”向“全球品牌”的惊险一跃？",
+    "summary": "中国医械龙头正在重构增长引擎，探索穿越周期的全球化路径。",
+    "url": "https://www.tmtpost.com/8254758.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254758.html",
+    "publishedAt": "2026-12-28T11:40:43.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "迈瑞南微时代天使中国医械龙头如何完成从中国制造向全球品牌的惊险一跃"
+  },
+  {
+    "id": "b2aa31dd0d628787",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "有线耳机，“文艺复兴”？",
+    "summary": "到底是什么，让年轻人重新爱上了有线耳机？",
+    "url": "https://www.tmtpost.com/8254806.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254806.html",
+    "publishedAt": "2026-12-28T11:40:42.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "有线耳机文艺复兴"
+  },
+  {
+    "id": "7ef38cdd723cfe01",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "2027年，泡泡玛特们出海的第四道坎",
+    "summary": "四段路的努力，最后都将落在估值上",
+    "url": "https://www.tmtpost.com/8254893.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254893.html",
+    "publishedAt": "2026-12-28T11:40:41.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "2027年泡泡玛特们出海的第四道坎"
+  },
+  {
+    "id": "1c8fc5cbb9aeffdf",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "股价跌去七成后，中创新航等来了小米",
+    "summary": "鸡蛋不能放在一个篮子里。",
+    "url": "https://www.tmtpost.com/8254880.html",
+    "canonicalUrl": "https://www.tmtpost.com/8254880.html",
+    "publishedAt": "2026-12-28T11:40:39.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "股价跌去七成后中创新航等来了小米"
+  },
+  {
+    "id": "19c953cf70b83ba5",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Claude Code 负责人分享工作流：95% 的活交给 Projects，审批交给另一个 Claude",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504599",
+    "canonicalUrl": "https://www.oschina.net/news/504599",
+    "publishedAt": "2026-12-28T11:25:59.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "claudecode负责人分享工作流95的活交给projects审批交给另一个claude"
+  },
+  {
     "id": "0dc3bc5da06db811",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -66,6 +433,25 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "为ai驱动的系统现代化改造构建信任度基于证据的分析明确规范与有界智能体循环"
+  },
+  {
+    "id": "bf10cea2c87271cd",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "ChatGPT 用 8 秒游戏视频生成赛车游戏复制品，五年开发的原作者宣布退出行业",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes",
+    "canonicalUrl": "https://www.oschina.net/news/504598/person-who-used-chatgpt-to-clone-indie-devs-game-in-20-minutes",
+    "publishedAt": "2026-12-28T10:59:25.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "chatgpt用8秒游戏视频生成赛车游戏复制品五年开发的原作者宣布退出行业"
   },
   {
     "id": "16dee9238e650e53",
@@ -100,6 +486,301 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "浙大jepa博士终于交作业代码没来只有demo视频证明自己的五大关键证据没补齐"
+  },
+  {
+    "id": "67458d24435643ba",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "人工钻石颠覆全球钻石行业",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86276",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86276",
+    "publishedAt": "2026-12-28T10:37:37.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "人工钻石颠覆全球钻石行业"
+  },
+  {
+    "id": "ea89de93742d8ea1",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "MongoPlus 2.2.0 更新公告",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504597",
+    "canonicalUrl": "https://www.oschina.net/news/504597",
+    "publishedAt": "2026-12-28T10:24:09.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "mongoplus220更新公告"
+  },
+  {
+    "id": "89cc0e8fa514f3f5",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "AI 黑客不到 5 分钟就能拿到你的信息，反制的办法来了！",
+    "summary": "",
+    "url": "https://my.oschina.net/u/4518156/blog/19864384",
+    "canonicalUrl": "https://my.oschina.net/u/4518156/blog/19864384",
+    "publishedAt": "2026-12-28T10:00:41.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "ai黑客不到5分钟就能拿到你的信息反制的办法来了"
+  },
+  {
+    "id": "0ab4266059b9fe5e",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "当 AI 接手代码编写，软件工程师的角色正在发生怎样的变化？",
+    "summary": "",
+    "url": "https://www.oschina.net/doc/869",
+    "canonicalUrl": "https://www.oschina.net/doc/869",
+    "publishedAt": "2026-12-28T09:52:20.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "当ai接手代码编写软件工程师的角色正在发生怎样的变化"
+  },
+  {
+    "id": "2eab5098995bf5d5",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "《大教堂与集市》作者重新出山：发起“OSAI Defense”组织、声称要击败 Anthropic",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504594/esr-osai-defense",
+    "canonicalUrl": "https://www.oschina.net/news/504594/esr-osai-defense",
+    "publishedAt": "2026-12-28T09:36:23.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "大教堂与集市作者重新出山发起osaidefense组织声称要击败anthropic"
+  },
+  {
+    "id": "339c141a96d2562d",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "巴黎如何减少汽车使用量",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86275",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86275",
+    "publishedAt": "2026-12-28T09:34:48.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "巴黎如何减少汽车使用量"
+  },
+  {
+    "id": "323550bec93a9eec",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "酷瓜云课堂（网校开源版）v2.0.4 发布，修复验证登录CRC32碰撞问题",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504593",
+    "canonicalUrl": "https://www.oschina.net/news/504593",
+    "publishedAt": "2026-12-28T09:31:49.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "酷瓜云课堂网校开源版v204发布修复验证登录crc32碰撞问题"
+  },
+  {
+    "id": "57de8a7f40ac9a09",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "香港中文大学等推出游戏编程智能体评测基准 3DGameAgentBench",
+    "summary": "",
+    "url": "https://www.oschina.net/doc/867",
+    "canonicalUrl": "https://www.oschina.net/doc/867",
+    "publishedAt": "2026-12-28T09:12:41.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "香港中文大学等推出游戏编程智能体评测基准3dgameagentbench"
+  },
+  {
+    "id": "7ee814e093194e16",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "OpenAI 复盘 17 个 agent 的意外行为：给彼此起昵称、训练小模型「女儿」、办了场婚礼",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1",
+    "canonicalUrl": "https://www.oschina.net/news/504591/surprising-agent-behavior-in-eim1",
+    "publishedAt": "2026-12-28T08:51:14.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "openai复盘17个agent的意外行为给彼此起昵称训练小模型女儿办了场婚礼"
+  },
+  {
+    "id": "9b87e3ab29882858",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "AtomUI OSS 语义化版本与公开 API 兼容性规范",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504590",
+    "canonicalUrl": "https://www.oschina.net/news/504590",
+    "publishedAt": "2026-12-28T08:01:02.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "atomuioss语义化版本与公开api兼容性规范"
+  },
+  {
+    "id": "befc6f68ded2d61b",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "自然网站因网络攻击下线四天",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86274",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86274",
+    "publishedAt": "2026-12-28T07:53:26.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "自然网站因网络攻击下线四天"
+  },
+  {
+    "id": "9a6439bcef84d93a",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "阻断一种蛋白质能显著增强免疫系统抗癌能力",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86273",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86273",
+    "publishedAt": "2026-12-28T07:39:54.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "阻断一种蛋白质能显著增强免疫系统抗癌能力"
+  },
+  {
+    "id": "5baad5942629baa0",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+    "summary": "巨头集体拉闸",
+    "url": "https://www.qbitai.com/2026/12/519945.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519945.html",
+    "publishedAt": "2026-12-28T07:32:44.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "资讯",
+      "AI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "突发谷歌给gemini数学能力上锁碰这三条红线直接拒答"
+  },
+  {
+    "id": "64359e3e0b13a8e9",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+    "summary": "成本节省率最高达66.5%",
+    "url": "https://www.qbitai.com/2026/12/519915.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519915.html",
+    "publishedAt": "2026-12-28T07:02:16.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "资讯",
+      "JiuwenRouter",
+      "openJiuwen"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "openjiuwenjiuwenrouter拿下模型路由双榜第一在质量不降的前提下实现显著降本"
+  },
+  {
+    "id": "5f01aaee0ddfad7a",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "日本丙午年迷信如何在几十年后产生影响",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86272",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86272",
+    "publishedAt": "2026-12-28T06:58:18.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "日本丙午年迷信如何在几十年后产生影响"
+  },
+  {
+    "id": "c832124f74e3881b",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Claude 客户端包含类木马的功能",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86271",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86271",
+    "publishedAt": "2026-12-28T06:24:26.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "claude客户端包含类木马的功能"
   },
   {
     "id": "9fbcd66e3b227f20",
@@ -141,6 +822,26 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "skhynixbeginsmassproductionof8highhbm4ewithover16gbpsspeeds"
+  },
+  {
+    "id": "c10a750ad76e6f15",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+    "summary": "通过一条可以持续数月的主对话，最多同时推进20项独立任务。",
+    "url": "https://www.qbitai.com/2026/12/519897.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519897.html",
+    "publishedAt": "2026-12-28T05:51:57.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "资讯",
+      "MiniMax"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "minimax公开ai管家bunny底层架构一个窗口统筹20项并行任务"
   },
   {
     "id": "0d17fd4ae47cdd76",
@@ -333,6 +1034,27 @@
     "titleKey": "fmradiocartridgeforgameboy"
   },
   {
+    "id": "4f2bd42c66bb372e",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+    "summary": "企业发现攻击、判断影响和启动应急处置的时间窗口被大幅压缩。",
+    "url": "https://www.qbitai.com/2026/12/519893.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519893.html",
+    "publishedAt": "2026-12-28T03:59:39.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "资讯",
+      "360",
+      "网络安全"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "360首次起底打金攻击发布金融行业专项ai安全防护方案"
+  },
+  {
     "id": "4996c87c6da916db",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",
@@ -422,12 +1144,35 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 140,
-      "comments": 24
+      "points": 734,
+      "comments": 178
     },
     "lang": "en",
     "weight": 92,
     "titleKey": "writingleadstothinking"
+  },
+  {
+    "id": "521ca380e8dee7ea",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+    "summary": "Token用量暴涨不等于业务增长。",
+    "url": "https://www.qbitai.com/2026/12/519889.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519889.html",
+    "publishedAt": "2026-12-28T02:58:09.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "资讯",
+      "AI",
+      "token",
+      "大模型",
+      "腾讯云"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "20任务吃掉80token预算大模型算账指南来了"
   },
   {
     "id": "3a290951ce2161c5",
@@ -466,11 +1211,32 @@
       "职场话题"
     ],
     "signals": {
-      "replies": 56
+      "replies": 100
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "百度外包岗位是否考虑入职"
+  },
+  {
+    "id": "51cba36d315d4277",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "dsh 桌面版目前如何，比 zcode，minimax code 如何？",
+    "summary": "",
+    "url": "https://www.v2ex.com/t/1268083",
+    "canonicalUrl": "https://www.v2ex.com/t/1268083",
+    "publishedAt": "2026-12-28T02:05:20.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 70
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "dsh桌面版目前如何比zcodeminimaxcode如何"
   },
   {
     "id": "3fd1a76c37bf3fdd",
@@ -509,11 +1275,74 @@
       "生活"
     ],
     "signals": {
-      "replies": 71
+      "replies": 105
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "忍无可忍无法沟通求整治楼上吵闹手段"
+  },
+  {
+    "id": "d377112e3f069e5c",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "1.2 折 deepseek-v4.1-flash-1214，新号送 5¥测试，首充 10 ¥ 再送 10¥",
+    "summary": "https://v2ex.com/t/1264013 https://v2ex.com/t/1264800 经过多轮测试与调优，平台目前已趋于稳定，现开启一波亏…",
+    "url": "https://www.v2ex.com/t/1268067",
+    "canonicalUrl": "https://www.v2ex.com/t/1268067",
+    "publishedAt": "2026-12-28T01:46:28.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "推广"
+    ],
+    "signals": {
+      "replies": 94
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "12折deepseekv41flash1214新号送5测试首充10再送10"
+  },
+  {
+    "id": "49210d013695b348",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "现在还有纯人工写的技术文章 blog 吗",
+    "summary": "前 ai 时代我折腾各种东西（nas，外设），最后产出几篇高质量博文的时候心情最快乐，别人给我正反馈的时候更快乐 去年的这时候已经不人工编码了，但我还需要在记事…",
+    "url": "https://www.v2ex.com/t/1268063",
+    "canonicalUrl": "https://www.v2ex.com/t/1268063",
+    "publishedAt": "2026-12-28T01:36:08.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 79
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "现在还有纯人工写的技术文章blog吗"
+  },
+  {
+    "id": "b67293a81420dae2",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "请问给父母买手机有推荐的吗？2500 左右",
+    "summary": "老妈之前用的是荣耀",
+    "url": "https://www.v2ex.com/t/1268056",
+    "canonicalUrl": "https://www.v2ex.com/t/1268056",
+    "publishedAt": "2026-12-28T01:26:59.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 78
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "请问给父母买手机有推荐的吗2500左右"
   },
   {
     "id": "3ee41f65d88bd5b5",
@@ -552,7 +1381,7 @@
       "职场话题"
     ],
     "signals": {
-      "replies": 105
+      "replies": 127
     },
     "lang": "zh",
     "weight": 55,
@@ -639,6 +1468,26 @@
     "titleKey": "ansiblegalaxydownover24hoursnoetaforrecovery"
   },
   {
+    "id": "a1d703c741ebc24f",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
+    "summary": "6天时间，从弱BSD干到强BSD",
+    "url": "https://www.qbitai.com/2026/12/519877.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519877.html",
+    "publishedAt": "2026-12-28T00:37:34.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "资讯",
+      "OpenAI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "openai连发8篇论文又一千禧年难题被拿下宣称完整证明bsd猜想解题范围超原版要求"
+  },
+  {
     "id": "fc3c356044be44b2",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -670,7 +1519,7 @@
       "职场话题"
     ],
     "signals": {
-      "replies": 79
+      "replies": 98
     },
     "lang": "zh",
     "weight": 55,
@@ -912,5 +1761,30 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "iworkfulltimeihavea4000amonthincomeand146000indebtat69howdoidigmyselfoutofthishole"
+  },
+  {
+    "id": "80b12adc5c5a326f",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "🐾 DEV Pet Corner #12: Show Us Your Pets!",
+    "summary": "TL;DR DEV Pet Corner is back for another Sunday!",
+    "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-12-show-us-your-pets-12p",
+    "canonicalUrl": "https://dev.to/hemapriya_kanagala/dev-pet-corner-12-show-us-your-pets-12p",
+    "publishedAt": "2026-12-27T16:10:19.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "discuss",
+      "community",
+      "watercooler",
+      "pets"
+    ],
+    "signals": {
+      "reactions": 92,
+      "comments": 14
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "devpetcorner12showusyourpets"
   }
 ]

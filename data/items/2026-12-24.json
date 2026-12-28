@@ -192,23 +192,6 @@
     "titleKey": "conagratosellcanadiantomatobusinesstohighburycanco"
   },
   {
-    "id": "8f460ac0cc6ae629",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
-    "summary": "You’re not too late yet, but it’s time to get those RMDs done and make charitabl…",
-    "url": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-24T15:22:00.000Z",
-    "fetchedAt": "2026-12-24T15:41:11.030Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "thisretirementtaxmovespiked25overthepastyearbutmillionsstillriskmissingthedec31deadline"
-  },
-  {
     "id": "592534a6c7aee4f5",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -263,23 +246,6 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "areyouwealthyforyourageheresthenetworththatputsyouinthetop10foryouragegroup"
-  },
-  {
-    "id": "efee37135a24217c",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-    "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for…",
-    "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-24T15:01:00.000Z",
-    "fetchedAt": "2026-12-24T15:41:11.030Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "shouldiretiretobecomeababysittinggrandmawasourmostpopularretirementquestionthisyear"
   },
   {
     "id": "afa741b16f3a9ae6",
@@ -645,6 +611,28 @@
     "titleKey": "tailremoteawebrtcdesktopstreamingthatfitsonafloppy"
   },
   {
+    "id": "e7b17216826facf1",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+    "summary": "",
+    "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+    "canonicalUrl": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+    "publishedAt": "2026-12-24T12:23:51.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 124,
+      "comments": 55
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "anewaifindina1968photofromspacetheflashofanucleartest"
+  },
+  {
     "id": "193c5dcdcfea406b",
     "sourceId": "github-trending",
     "sourceName": "GitHub 新晋热门",
@@ -659,8 +647,8 @@
       "Go"
     ],
     "signals": {
-      "stars": 7225,
-      "forks": 1116
+      "stars": 7641,
+      "forks": 1176
     },
     "lang": "en",
     "weight": 90,
@@ -1056,6 +1044,33 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "newtechnologycandiagnosefourdeadlydiseasesinanhourwithlittleblood"
+  },
+  {
+    "id": "22f069fea2f92873",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "canaone-ca/canada-one",
+    "summary": "Explore nine mini apps for life in Canada, with English and Russian guides to tr…",
+    "url": "https://github.com/canaone-ca/canada-one",
+    "canonicalUrl": "https://github.com/canaone-ca/canada-one",
+    "publishedAt": "2026-12-24T10:10:00.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "JavaScript",
+      "accessibility",
+      "canada",
+      "city-guide",
+      "classifieds",
+      "english-language"
+    ],
+    "signals": {
+      "stars": 1959,
+      "forks": 4
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "canaonecacanadaone"
   },
   {
     "id": "a21760c1235a014c",
@@ -2312,8 +2327,8 @@
       "mcp"
     ],
     "signals": {
-      "reactions": 80,
-      "comments": 75
+      "reactions": 82,
+      "comments": 77
     },
     "lang": "en",
     "weight": 60,
@@ -2393,8 +2408,8 @@
       "frontend"
     ],
     "signals": {
-      "reactions": 145,
-      "comments": 86
+      "reactions": 155,
+      "comments": 95
     },
     "lang": "en",
     "weight": 60,

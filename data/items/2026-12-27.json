@@ -82,6 +82,31 @@
     "titleKey": "iput5000ina529planformynephewhismotherthenadopteda1000dogdoiretaliate"
   },
   {
+    "id": "2312952fd4c04342",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
+    "summary": "The year is almost over, and many of us finally have some time off.",
+    "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+    "canonicalUrl": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
+    "publishedAt": "2026-12-27T14:09:43.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "javascript",
+      "typescript",
+      "webdev",
+      "node"
+    ],
+    "signals": {
+      "reactions": 96,
+      "comments": 55
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "yesdecemberhas32daysnojavascriptisntbroken"
+  },
+  {
     "id": "d9f269da16c8292e",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -389,6 +414,27 @@
     "titleKey": "thestartupcaféweeklyedition3theholidaytable"
   },
   {
+    "id": "83f1fefd67089358",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "给汽车电池筛电解液，给哈勃老照片提清晰度，国产AI搞科研这么全能了？！",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/12/519851.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519851.html",
+    "publishedAt": "2026-12-27T11:16:52.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "资讯",
+      "AI for Science",
+      "豆包"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "给汽车电池筛电解液给哈勃老照片提清晰度国产ai搞科研这么全能了"
+  },
+  {
     "id": "cfaed6590c346290",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -409,6 +455,26 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "newcollisionattacksonsha512"
+  },
+  {
+    "id": "16fd333c8a5cfc76",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "谷歌70条AI使用技巧火了！有人靠一招年省2800元",
+    "summary": "",
+    "url": "https://www.qbitai.com/2026/12/519825.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519825.html",
+    "publishedAt": "2026-12-27T11:06:33.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "资讯",
+      "Google"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "谷歌70条ai使用技巧火了有人靠一招年省2800元"
   },
   {
     "id": "cf107171f43f34a8",
@@ -1335,7 +1401,7 @@
       "image-to-video-ai"
     ],
     "signals": {
-      "stars": 2615,
+      "stars": 2613,
       "forks": 4
     },
     "lang": "en",

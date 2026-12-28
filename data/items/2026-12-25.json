@@ -1497,6 +1497,33 @@
     "titleKey": "whatsnewinruby41"
   },
   {
+    "id": "676e68c730afc21e",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "brocketdesign/cat-cursor",
+    "summary": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny).",
+    "url": "https://github.com/brocketdesign/cat-cursor",
+    "canonicalUrl": "https://github.com/brocketdesign/cat-cursor",
+    "publishedAt": "2026-12-25T02:53:11.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "Swift",
+      "cat",
+      "cursor",
+      "macos",
+      "menubar-app",
+      "swift"
+    ],
+    "signals": {
+      "stars": 1464,
+      "forks": 259
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "brocketdesigncatcursor"
+  },
+  {
     "id": "dc2af89c0c93449c",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1694,8 +1721,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 9307,
-      "forks": 975
+      "stars": 10424,
+      "forks": 1106
     },
     "lang": "en",
     "weight": 90,

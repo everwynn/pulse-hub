@@ -1227,6 +1227,33 @@
     "titleKey": "zed内存占用明明比vscode更高怎么就是轻量级呢"
   },
   {
+    "id": "5a5b02fe52bef9a1",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "everettjf/PocketNT",
+    "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 a…",
+    "url": "https://github.com/everettjf/PocketNT",
+    "canonicalUrl": "https://github.com/everettjf/PocketNT",
+    "publishedAt": "2026-12-26T01:02:34.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "C++",
+      "android",
+      "arm64",
+      "compatibility-layer",
+      "direct3d",
+      "emulation"
+    ],
+    "signals": {
+      "stars": 1672,
+      "forks": 117
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "everettjfpocketnt"
+  },
+  {
     "id": "1f71b6b515f531db",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1249,6 +1276,28 @@
     "titleKey": "thinnbpwiresoutperformcopperincomputerchips"
   },
   {
+    "id": "6e5f72925f4989ce",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+    "summary": "",
+    "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+    "canonicalUrl": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones",
+    "publishedAt": "2026-12-25T23:54:59.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 29,
+      "comments": 5
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnoutfitportablerubyforcomputersandsmartphones"
+  },
+  {
     "id": "92eb142b15f5c855",
     "sourceId": "github-trending",
     "sourceName": "GitHub 新晋热门",
@@ -1268,8 +1317,8 @@
       "headless-browser"
     ],
     "signals": {
-      "stars": 3524,
-      "forks": 245
+      "stars": 4118,
+      "forks": 286
     },
     "lang": "en",
     "weight": 90,
@@ -1303,7 +1352,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "anomalyco/bloodshot",
-    "summary": "A code-first film studio written in Blood · C · ★ 4845",
+    "summary": "A code-first film studio written in Blood · C · ★ 5613",
     "url": "https://github.com/anomalyco/bloodshot",
     "canonicalUrl": "https://github.com/anomalyco/bloodshot",
     "publishedAt": "2026-12-25T22:13:37.000Z",
@@ -1312,8 +1361,8 @@
       "C"
     ],
     "signals": {
-      "stars": 4845,
-      "forks": 251
+      "stars": 5613,
+      "forks": 298
     },
     "lang": "en",
     "weight": 90,
@@ -1704,7 +1753,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "rysana-os/ftlc",
-    "summary": "FTLC is a C and C++ compiler · C++ · ★ 1720",
+    "summary": "FTLC is a C and C++ compiler · C++ · ★ 1887",
     "url": "https://github.com/rysana-os/ftlc",
     "canonicalUrl": "https://github.com/rysana-os/ftlc",
     "publishedAt": "2026-12-25T16:00:50.000Z",
@@ -1713,8 +1762,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 1720,
-      "forks": 107
+      "stars": 1887,
+      "forks": 116
     },
     "lang": "en",
     "weight": 90,
