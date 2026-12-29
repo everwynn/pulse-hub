@@ -647,8 +647,8 @@
       "Go"
     ],
     "signals": {
-      "stars": 7641,
-      "forks": 1176
+      "stars": 7835,
+      "forks": 1214
     },
     "lang": "en",
     "weight": 90,
@@ -2327,8 +2327,8 @@
       "mcp"
     ],
     "signals": {
-      "reactions": 82,
-      "comments": 77
+      "reactions": 85,
+      "comments": 80
     },
     "lang": "en",
     "weight": 60,
@@ -2409,7 +2409,7 @@
     ],
     "signals": {
       "reactions": 155,
-      "comments": 95
+      "comments": 97
     },
     "lang": "en",
     "weight": 60,

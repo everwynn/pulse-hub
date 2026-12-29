@@ -408,28 +408,6 @@
     "titleKey": "quarkus40正式发布升级vertx5hibernateorm8并引入quarkusdata等新功能"
   },
   {
-    "id": "9afc33dcca72c977",
-    "sourceId": "devto",
-    "sourceName": "DEV Community",
-    "channel": "tech",
-    "title": "What was your win this week?!",
-    "summary": "👋👋👋👋 Looking back on your week -- what was something you're proud of?",
-    "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
-    "canonicalUrl": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
-    "publishedAt": "2026-12-18T14:00:00.000Z",
-    "fetchedAt": "2026-12-19T05:05:34.436Z",
-    "tags": [
-      "weeklyretro"
-    ],
-    "signals": {
-      "reactions": 107,
-      "comments": 67
-    },
-    "lang": "en",
-    "weight": 60,
-    "titleKey": "whatwasyourwinthisweek"
-  },
-  {
     "id": "96bf40598ea2e436",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",

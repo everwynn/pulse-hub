@@ -161,6 +161,28 @@
     "titleKey": "whatsnewinruby41comparedwithruby40and34"
   },
   {
+    "id": "155b7a251854854d",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "What was your win this week!?",
+    "summary": "👋👋👋👋 For some of you this is a holiday week, and for plenty of others it's a reg…",
+    "url": "https://dev.to/devteam/what-was-your-win-this-week-550e",
+    "canonicalUrl": "https://dev.to/devteam/what-was-your-win-this-week-550e",
+    "publishedAt": "2026-12-25T14:00:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "weeklyretro"
+    ],
+    "signals": {
+      "reactions": 76,
+      "comments": 45
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "whatwasyourwinthisweek"
+  },
+  {
     "id": "786d48567ee7777b",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1516,8 +1538,8 @@
       "swift"
     ],
     "signals": {
-      "stars": 1464,
-      "forks": 259
+      "stars": 1552,
+      "forks": 277
     },
     "lang": "en",
     "weight": 90,
@@ -1721,8 +1743,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 10424,
-      "forks": 1106
+      "stars": 11083,
+      "forks": 1203
     },
     "lang": "en",
     "weight": 90,

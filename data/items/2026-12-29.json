@@ -1,5 +1,995 @@
 [
   {
+    "id": "19608c5b5cc1af87",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "速度与失真：如何控制语义漂移 ｜ 技术实践",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/yIiMslWt5Y9XUolt2NpW?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/yIiMslWt5Y9XUolt2NpW",
+    "publishedAt": "2026-12-29T14:48:57.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "速度与失真如何控制语义漂移技术实践"
+  },
+  {
+    "id": "003448686caf7f8c",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "SQL 写对了，业务答案就一定正确吗？解读 Snowflake 业务本体 ｜ 技术实践",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/DVf6s4DPKmewjz8S6sDN?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/DVf6s4DPKmewjz8S6sDN",
+    "publishedAt": "2026-12-29T14:10:16.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "sql写对了业务答案就一定正确吗解读snowflake业务本体技术实践"
+  },
+  {
+    "id": "0d8948f50adc0591",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Pinterest 重构了 Guardian 滥用检测平台，将索引数据的规模从 2 万列缩减至 1 千列",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/xi0ST7L0wsdXR6Nw20Ll?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/xi0ST7L0wsdXR6Nw20Ll",
+    "publishedAt": "2026-12-29T14:00:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "pinterest重构了guardian滥用检测平台将索引数据的规模从2万列缩减至1千列"
+  },
+  {
+    "id": "f5fbceec6f97d512",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW",
+    "publishedAt": "2026-12-29T13:08:01.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "全球金融系统遭遇ai攻击潮有企业被盗划数百万元财务人员连夜拔网线"
+  },
+  {
+    "id": "336f6c24c8caff9e",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "亚马逊云科技通过托管 S3 表功能简化了从 Hive 到 Iceberg 的迁移",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/ZHHT8sViXcZ2W3DAJKJ7?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/ZHHT8sViXcZ2W3DAJKJ7",
+    "publishedAt": "2026-12-29T13:00:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "亚马逊云科技通过托管s3表功能简化了从hive到iceberg的迁移"
+  },
+  {
+    "id": "19a52c4bad8c8abc",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV",
+    "publishedAt": "2026-12-29T12:00:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "ai攻击速度超过补丁部署速度cisco和openai决定让防御也交给ai"
+  },
+  {
+    "id": "da62f9d0bf208b84",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz",
+    "publishedAt": "2026-12-29T11:57:44.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "从谁的模型强到谁的记忆留得住专访clipto首席科学家韩玫"
+  },
+  {
+    "id": "feaf444d625e9cb0",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3",
+    "publishedAt": "2026-12-29T11:47:47.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "从一人卖家到全球品牌amazonquick如何让跨境电商用ai做到十倍效率"
+  },
+  {
+    "id": "1d335e760835a126",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "谷歌分享基于 ADK 和 MCP 搭建供应链 AI 平台的工程经验",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504615/google-supply-chain-ai-platform-with-adk-and-mcp",
+    "canonicalUrl": "https://www.oschina.net/news/504615/google-supply-chain-ai-platform-with-adk-and-mcp",
+    "publishedAt": "2026-12-29T06:54:45.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "谷歌分享基于adk和mcp搭建供应链ai平台的工程经验"
+  },
+  {
+    "id": "2c75d29ff5555f2a",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "10万网红撑起65亿估值！广东夫妇背后的“网红帝国”，要IPO了",
+    "summary": "中国“网红工厂”，准备冲刺IPO了。",
+    "url": "https://www.tmtpost.com/8256271.html",
+    "canonicalUrl": "https://www.tmtpost.com/8256271.html",
+    "publishedAt": "2026-12-29T06:26:38.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "10万网红撑起65亿估值广东夫妇背后的网红帝国要ipo了"
+  },
+  {
+    "id": "a00621f35a79cb54",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "小米下决心",
+    "summary": "一个此生仅有的机会。",
+    "url": "https://www.tmtpost.com/8256068.html",
+    "canonicalUrl": "https://www.tmtpost.com/8256068.html",
+    "publishedAt": "2026-12-29T06:26:36.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "小米下决心"
+  },
+  {
+    "id": "74406354d8965ec3",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Asia markets advance on chipmaker rebound, easing Cuba tensions ahead of China PMI",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687063-asia-markets-advance-on-chipmaker-rebound-eased-cuba-tensions-ahead-of-china-pmi?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687063-asia-markets-advance-on-chipmaker-rebound-eased-cuba-tensions-ahead-of-china-pmi?feed_item_type=news",
+    "publishedAt": "2026-12-29T06:23:35.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "fxi",
+      "ewj",
+      "ewy",
+      "dxj",
+      "fxy",
+      "usd"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "asiamarketsadvanceonchipmakerreboundeasingcubatensionsaheadofchinapmi"
+  },
+  {
+    "id": "fe0faeeffc0492e1",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "独家｜华为中国政企换帅，北京代表张东亚接棒吴辉",
+    "summary": "这场换帅落在中国政企业务刚刚跨过历史门槛之后。",
+    "url": "https://www.tmtpost.com/8255960.html",
+    "canonicalUrl": "https://www.tmtpost.com/8255960.html",
+    "publishedAt": "2026-12-29T06:19:54.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "华为"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "独家华为中国政企换帅北京代表张东亚接棒吴辉"
+  },
+  {
+    "id": "2ca854f20352aa5c",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "商业航天全球首例，昇帆实现柔性太阳翼在轨重复展收｜独家",
+    "summary": "商业卫星太阳翼正从“一次性部署”迈向“在轨自由展收”，为航天器在复杂太空环境中的灵活运行打开了新的工程空间。",
+    "url": "https://www.tmtpost.com/8256294.html",
+    "canonicalUrl": "https://www.tmtpost.com/8256294.html",
+    "publishedAt": "2026-12-29T06:19:19.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "钛极客",
+      "商业航天",
+      "中国航天",
+      "卫星"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "商业航天全球首例昇帆实现柔性太阳翼在轨重复展收独家"
+  },
+  {
+    "id": "2d4f160cf46b4094",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "AI Is Making Everything Sound the Same",
+    "summary": "",
+    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+    "canonicalUrl": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same",
+    "publishedAt": "2026-12-29T05:47:47.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 40,
+      "comments": 13
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "aiismakingeverythingsoundthesame"
+  },
+  {
+    "id": "18fecb9cddddaabd",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "China to cut import tariffs on 936 goods starting Jan. 1, 2027",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687062-china-to-cut-import-tariffs-on-936-goods-starting-jan-1-2027?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687062-china-to-cut-import-tariffs-on-936-goods-starting-jan-1-2027?feed_item_type=news",
+    "publishedAt": "2026-12-29T05:46:53.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "fxi",
+      "ewh",
+      "gxc",
+      "caf",
+      "pgj",
+      "tdf"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "chinatocutimporttariffson936goodsstartingjan12027"
+  },
+  {
+    "id": "2bc15b5827499cf3",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86281",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86281",
+    "publishedAt": "2026-12-29T05:37:33.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "anthropic声称将删除从用户机器上收集的欺诈检测信息"
+  },
+  {
+    "id": "85f519c707862163",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+    "summary": "“It’s far easier to live off a pile of money than to wonder if you will even ear…",
+    "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-29T05:30:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "wefearour401kwillrunoutsowhydowetreatourpaychecksasinfinite"
+  },
+  {
+    "id": "f7723797cb6b2e59",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Gix Internet reports 2H results",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687072-gix-internet-reports-2h-results?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687072-gix-internet-reports-2h-results?feed_item_type=news",
+    "publishedAt": "2026-12-29T05:29:56.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "gixi"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "gixinternetreports2hresults"
+  },
+  {
+    "id": "2d78444850d2c801",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "rm -rf /usr (2011)",
+    "summary": "",
+    "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+    "canonicalUrl": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+    "publishedAt": "2026-12-29T05:28:12.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 43,
+      "comments": 6
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "rmrfusr2011"
+  },
+  {
+    "id": "8ca3cabb9e0a8b28",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "China's JD.com in talks to acquire minority stake in Brazil's Magazine Luiza - report",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687069-chinas-jdcom-in-talks-to-acquire-minority-stake-in-brazils-magazine-luiza---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687069-chinas-jdcom-in-talks-to-acquire-minority-stake-in-brazils-magazine-luiza---report?feed_item_type=news",
+    "publishedAt": "2026-12-29T05:25:47.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "jd",
+      "mgluy",
+      "ewz",
+      "bac",
+      "gs",
+      "brf"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "chinasjdcomintalkstoacquireminoritystakeinbrazilsmagazineluizareport"
+  },
+  {
+    "id": "0132b25edc2818fc",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "整个2026，AI没有停下来等任何人",
+    "summary": "往前走，不回头",
+    "url": "https://www.tmtpost.com/8256201.html",
+    "canonicalUrl": "https://www.tmtpost.com/8256201.html",
+    "publishedAt": "2026-12-29T05:20:22.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "整个2026ai没有停下来等任何人"
+  },
+  {
+    "id": "c8b6240ba8db8482",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "BD出海太顺利，有药企“后悔”了",
+    "summary": "BD的学问",
+    "url": "https://www.tmtpost.com/8256037.html",
+    "canonicalUrl": "https://www.tmtpost.com/8256037.html",
+    "publishedAt": "2026-12-29T05:19:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "bd出海太顺利有药企后悔了"
+  },
+  {
+    "id": "6676d45fc1c44408",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Raytech Holding Limited GAAP EPS of $0.25, revenue of $20.8M",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687071-raytech-holding-limited-gaap-eps-of-025-revenue-of-208m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687071-raytech-holding-limited-gaap-eps-of-025-revenue-of-208m?feed_item_type=news",
+    "publishedAt": "2026-12-29T05:08:35.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "attt"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "raytechholdinglimitedgaapepsof025revenueof208m"
+  },
+  {
+    "id": "b800e79ae6341cf4",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Tuesday’s Economic Calendar",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4686792-tuesday-s-economic-calendar?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4686792-tuesday-s-economic-calendar?feed_item_type=news",
+    "publishedAt": "2026-12-29T05:00:27.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "tuesdayseconomiccalendar"
+  },
+  {
+    "id": "fc3c356044be44b2",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+    "summary": "The National Security Agency warned that AI’s ability to improve itself could ov…",
+    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-29T04:25:00.000Z",
+    "fetchedAt": "2026-12-18T14:59:03.268Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
+  },
+  {
+    "id": "63abee14009a9b9a",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "日本词典出版社宣布 2026 年度词“Gyurareru”，意为被 AI 抢走工作",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504608",
+    "canonicalUrl": "https://www.oschina.net/news/504608",
+    "publishedAt": "2026-12-29T04:03:25.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "日本词典出版社宣布2026年度词gyurareru意为被ai抢走工作"
+  },
+  {
+    "id": "b3cb32f388faf353",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "DeepSeek 研究员刘胜与：明年 AI 将强到无法想象，而我不会“大睡”",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504607",
+    "canonicalUrl": "https://www.oschina.net/news/504607",
+    "publishedAt": "2026-12-29T03:49:50.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "deepseek研究员刘胜与明年ai将强到无法想象而我不会大睡"
+  },
+  {
+    "id": "b2a0cf510f903dec",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "女朋友多次与前任越界，为什么还愿意继续这段感情？",
+    "summary": "年底了，分享一下自己的感情经历，想听听 V 友的看法。",
+    "url": "https://www.v2ex.com/t/1268408",
+    "canonicalUrl": "https://www.v2ex.com/t/1268408",
+    "publishedAt": "2026-12-29T02:48:07.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "情感问题"
+    ],
+    "signals": {
+      "replies": 126
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "女朋友多次与前任越界为什么还愿意继续这段感情"
+  },
+  {
+    "id": "738910f872b8fa04",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "DevForge 0.2.0 正式发布：12 种语言、插件市场、Jupyter 与远程开发全面升级",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504604",
+    "canonicalUrl": "https://www.oschina.net/news/504604",
+    "publishedAt": "2026-12-29T02:41:02.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "devforge020正式发布12种语言插件市场jupyter与远程开发全面升级"
+  },
+  {
+    "id": "233142de2ac1ed5b",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "北京 35+ 前端被裁后的下篇",
+    "summary": "算是今年的总结吧 # 被裁两个整月了，简单说说这两个月的求职经历 距离被裁已经两个整月了。",
+    "url": "https://www.v2ex.com/t/1268403",
+    "canonicalUrl": "https://www.v2ex.com/t/1268403",
+    "publishedAt": "2026-12-29T02:37:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 57
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "北京35前端被裁后的下篇"
+  },
+  {
+    "id": "c6187295588ec101",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "我活着就是悲剧",
+    "summary": "一人养全家 上班 996 讨好领导 下班带娃日夜颠倒 回家还要哄所有人 鸡毛蒜皮破事还要我回家要去天天调解 给我一按键一键 boom 连我一起全都灰飞烟灭吧",
+    "url": "https://www.v2ex.com/t/1268398",
+    "canonicalUrl": "https://www.v2ex.com/t/1268398",
+    "publishedAt": "2026-12-29T02:27:34.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 126
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "我活着就是悲剧"
+  },
+  {
+    "id": "f8ea80bcf36053d4",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "开源跨平台 Markdown 编辑器 FinchMark 发布：主打低门槛编辑与 .mdz 图片打包",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504603",
+    "canonicalUrl": "https://www.oschina.net/news/504603",
+    "publishedAt": "2026-12-29T02:27:02.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "开源跨平台markdown编辑器finchmark发布主打低门槛编辑与mdz图片打包"
+  },
+  {
+    "id": "52e7af7dfe7eb498",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "JeeSite V5.20.1 发布，大量的体验优化，性能提升，让操作更丝滑",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504601",
+    "canonicalUrl": "https://www.oschina.net/news/504601",
+    "publishedAt": "2026-12-29T01:45:28.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "jeesitev5201发布大量的体验优化性能提升让操作更丝滑"
+  },
+  {
+    "id": "a4e4e99243ad80e2",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "OpenRouter for Uncensored Models",
+    "summary": "",
+    "url": "https://openuncensored.com",
+    "canonicalUrl": "https://openuncensored.com/",
+    "publishedAt": "2026-12-29T01:30:04.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 124,
+      "comments": 62
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "openrouterforuncensoredmodels"
+  },
+  {
+    "id": "7f2cf906650f248f",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+    "summary": "Other popular letters concerned the future of Social Security and a marital disp…",
+    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-29T01:30:00.000Z",
+    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "theyearsmostpopularmoneyistlettercamefromawalmartworkerinhis70s"
+  },
+  {
+    "id": "866129e9602019b8",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "又被裁了，烦死个熊人",
+    "summary": "之前在南京干前端干了 10 年，这两年回老家找了个小公司继续干 好家伙，昨天拉我去办公室说效益不好，打算把我开了 这段时间也有预感，天天翻 BOSS 招聘一个匹…",
+    "url": "https://www.v2ex.com/t/1268362",
+    "canonicalUrl": "https://www.v2ex.com/t/1268362",
+    "publishedAt": "2026-12-29T01:28:10.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 153
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "又被裁了烦死个熊人"
+  },
+  {
+    "id": "1d2689f7cba63b22",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "ObjectStack 开源：基于 TypeScript 元数据的可执行业务本体协议与运行时框架",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504600",
+    "canonicalUrl": "https://www.oschina.net/news/504600",
+    "publishedAt": "2026-12-29T01:27:07.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "objectstack开源基于typescript元数据的可执行业务本体协议与运行时框架"
+  },
+  {
+    "id": "50acfdabc4827465",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "媳妇想带其他家的孩子和自家的孩子,晚上在家辅导他们作业，没有费用的那种，这正常吗",
+    "summary": "",
+    "url": "https://www.v2ex.com/t/1268360",
+    "canonicalUrl": "https://www.v2ex.com/t/1268360",
+    "publishedAt": "2026-12-29T01:26:27.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 68
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "媳妇想带其他家的孩子和自家的孩子晚上在家辅导他们作业没有费用的那种这正常吗"
+  },
+  {
+    "id": "c942718dc68e6e68",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Removing a fraud prevention test from Claude",
+    "summary": "",
+    "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "canonicalUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+    "publishedAt": "2026-12-29T01:18:53.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 387,
+      "comments": 264
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "removingafraudpreventiontestfromclaude"
+  },
+  {
+    "id": "a02dad75994403a9",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+    "summary": "“He has given them until March 2027 to move out.”",
+    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-29T01:15:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mybrothertookinourfathernowhesevictingmysistersfromourfamilyhomewhatcanido"
+  },
+  {
+    "id": "7e15df27d759c5e3",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Humane",
+    "summary": "",
+    "url": "https://www.yanirnulman.com/humane",
+    "canonicalUrl": "https://www.yanirnulman.com/humane",
+    "publishedAt": "2026-12-29T01:13:50.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 156,
+      "comments": 65
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "humane"
+  },
+  {
+    "id": "237ec914b72c74eb",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+    "summary": "Worried about awkward silence?",
+    "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-29T00:50:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "soundsmartthisholidayseasonwiththeseconversationstartersaroundaiwealthandmore"
+  },
+  {
+    "id": "d0f8d745526c64ca",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "A/ 在其 claude desktop 中植入过木马模块: umber-finch.bin",
+    "summary": "hn 原帖: https://news.ycombinator.com/item?id=51080837 X 上神棍公司内部某神棍的解释: https://x.…",
+    "url": "https://www.v2ex.com/t/1268337",
+    "canonicalUrl": "https://www.v2ex.com/t/1268337",
+    "publishedAt": "2026-12-28T22:49:55.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 51
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "a在其claudedesktop中植入过木马模块umberfinchbin"
+  },
+  {
+    "id": "728690864ab7473a",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The recovery of the Morris Worm's original source code, after 38 years",
+    "summary": "",
+    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+    "canonicalUrl": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+    "publishedAt": "2026-12-28T22:13:22.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 183,
+      "comments": 39
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "therecoveryofthemorriswormsoriginalsourcecodeafter38years"
+  },
+  {
+    "id": "8a6311d59aa07fd5",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+    "summary": "President Donald Trump says the biggest danger to the U.S.",
+    "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-28T20:59:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "trumpcallsthefedamericasbiggestenemyhereswhyandwhyhecantstopratehikes"
+  },
+  {
+    "id": "ffa74948c0af882e",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+    "summary": "Nearly all Gulf Coast energy exports must squeeze past Cuba to reach global mark…",
+    "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-28T20:55:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "naturalgaspricestumbleonmildweatheroutlookascubashippingrisksraisesupplyglutfears"
+  },
+  {
+    "id": "4402c2ab7ff0fa76",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Time to DeClaude",
+    "summary": "",
+    "url": "https://de-claude.net/",
+    "canonicalUrl": "https://de-claude.net/",
+    "publishedAt": "2026-12-28T20:36:07.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 1557,
+      "comments": 337
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "timetodeclaude"
+  },
+  {
+    "id": "32ed28b8a01a5968",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The Mind of a DeepSeek Engineer",
+    "summary": "",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "canonicalUrl": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "publishedAt": "2026-12-28T19:51:59.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 478,
+      "comments": 246
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "themindofadeepseekengineer"
+  },
+  {
+    "id": "290de489b2e88340",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "What will enter the public domain in 2027?",
+    "summary": "",
+    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "canonicalUrl": "https://publicdomainreview.org/features/entering-the-public-domain/2027",
+    "publishedAt": "2026-12-28T19:39:32.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 398,
+      "comments": 121
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "whatwillenterthepublicdomainin2027"
+  },
+  {
+    "id": "851a62becefe966d",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better.",
+    "summary": "When picking dividend stocks, look beyond simply the yield",
+    "url": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-28T19:31:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thedogsofthedowhavelaggedthesp500foryearsthisbluechipstrategydoesbetter"
+  },
+  {
     "id": "87c9f6d68f08cd7c",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -239,8 +1229,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 124,
-      "comments": 26
+      "points": 531,
+      "comments": 137
     },
     "lang": "en",
     "weight": 92,
@@ -278,8 +1268,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 255,
-      "comments": 61
+      "points": 776,
+      "comments": 133
     },
     "lang": "en",
     "weight": 92,

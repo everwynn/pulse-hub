@@ -99,8 +99,8 @@
       "node"
     ],
     "signals": {
-      "reactions": 96,
-      "comments": 55
+      "reactions": 111,
+      "comments": 66
     },
     "lang": "en",
     "weight": 60,
@@ -651,6 +651,28 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "其实对开发岗位而言记考勤没有任何意义"
+  },
+  {
+    "id": "59993c04ecda7578",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "NetBSD: The operating system that refuses to retire",
+    "summary": "",
+    "url": "https://yespress.io/netbsd",
+    "canonicalUrl": "https://yespress.io/netbsd",
+    "publishedAt": "2026-12-27T08:02:30.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 51,
+      "comments": 17
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "netbsdtheoperatingsystemthatrefusestoretire"
   },
   {
     "id": "871ac520a7a22ada",
@@ -1401,7 +1423,7 @@
       "image-to-video-ai"
     ],
     "signals": {
-      "stars": 2613,
+      "stars": 2967,
       "forks": 4
     },
     "lang": "en",

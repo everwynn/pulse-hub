@@ -370,8 +370,8 @@
       "newsletter"
     ],
     "signals": {
-      "reactions": 105,
-      "comments": 13
+      "reactions": 106,
+      "comments": 14
     },
     "lang": "en",
     "weight": 60,
@@ -1063,8 +1063,8 @@
       "culture"
     ],
     "signals": {
-      "reactions": 186,
-      "comments": 167
+      "reactions": 187,
+      "comments": 169
     },
     "lang": "en",
     "weight": 60,
@@ -1108,6 +1108,30 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "imcancelingmyanthropicmaxsubscription"
+  },
+  {
+    "id": "c2201fe90318cbc3",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "How Much AI Does a Toaster Actually Need?",
+    "summary": "In Poland, Christmas is a pretty big deal, and naturally, that means buying pres…",
+    "url": "https://dev.to/sylwia-lask/how-much-ai-does-a-toaster-actually-need-4h5m",
+    "canonicalUrl": "https://dev.to/sylwia-lask/how-much-ai-does-a-toaster-actually-need-4h5m",
+    "publishedAt": "2026-12-22T07:32:43.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "discuss",
+      "ai",
+      "watercooler"
+    ],
+    "signals": {
+      "reactions": 98,
+      "comments": 53
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "howmuchaidoesatoasteractuallyneed"
   },
   {
     "id": "95f3fabc88b86603",

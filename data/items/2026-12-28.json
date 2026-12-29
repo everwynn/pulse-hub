@@ -636,6 +636,27 @@
     "titleKey": "香港中文大学等推出游戏编程智能体评测基准3dgameagentbench"
   },
   {
+    "id": "347cf6b46146303c",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "我这个需求是买 macbook air 好还是 pro 好",
+    "summary": "想买一台生活机，不碰任何开发，vibe coding 和 AI Agent 内容，当一个文科生的机器来使用，纯粹拿来浏览网页，做笔记，看视频这些的 你们会推荐 …",
+    "url": "https://www.v2ex.com/t/1268254",
+    "canonicalUrl": "https://www.v2ex.com/t/1268254",
+    "publishedAt": "2026-12-28T09:11:18.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "MacBook Pro"
+    ],
+    "signals": {
+      "replies": 45
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "我这个需求是买macbookair好还是pro好"
+  },
+  {
     "id": "7ee814e093194e16",
     "sourceId": "oschina",
     "sourceName": "开源中国",
@@ -653,6 +674,27 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "openai复盘17个agent的意外行为给彼此起昵称训练小模型女儿办了场婚礼"
+  },
+  {
+    "id": "73c0e380f0b1a12d",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "今年以来，你们都替换了哪些 app？我先来",
+    "summary": "- WPS -> craft-anything 里面的三件套 wordcraft/pdfcraft/gridcraft (Rust) - datagrip ->…",
+    "url": "https://www.v2ex.com/t/1268246",
+    "canonicalUrl": "https://www.v2ex.com/t/1268246",
+    "publishedAt": "2026-12-28T08:51:07.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 150
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "今年以来你们都替换了哪些app我先来"
   },
   {
     "id": "9b87e3ab29882858",
@@ -1488,23 +1530,6 @@
     "titleKey": "openai连发8篇论文又一千禧年难题被拿下宣称完整证明bsd猜想解题范围超原版要求"
   },
   {
-    "id": "fc3c356044be44b2",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-    "summary": "The National Security Agency warned that AI’s ability to improve itself could ov…",
-    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-28T00:30:00.000Z",
-    "fetchedAt": "2026-12-18T14:59:03.268Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "thiskeepsmeawakeatnightcouldrogueaiagentsemptymybankaccountandlifesavings"
-  },
-  {
     "id": "533ef5a635377a40",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -1688,23 +1713,6 @@
     "titleKey": "termexov0310beta2发布新增跨项目工作中心与issue交付"
   },
   {
-    "id": "7f2cf906650f248f",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-    "summary": "Other popular letters concerned the future of Social Security and a marital disp…",
-    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-27T17:00:00.000Z",
-    "fetchedAt": "2026-12-24T15:41:11.030Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "themostpopularmoneyistcolumnof2026camefromamaninhis70sworkingatwalmart"
-  },
-  {
     "id": "e9a5a19929124c24",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1780,8 +1788,8 @@
       "pets"
     ],
     "signals": {
-      "reactions": 92,
-      "comments": 14
+      "reactions": 94,
+      "comments": 16
     },
     "lang": "en",
     "weight": 60,
