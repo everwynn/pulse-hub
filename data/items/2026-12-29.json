@@ -1,5 +1,129 @@
 [
   {
+    "id": "d571f408301fdd88",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "summary": "",
+    "url": "https://github.com/simeronAI/marlin",
+    "canonicalUrl": "https://github.com/simeronAI/marlin",
+    "publishedAt": "2026-12-29T15:45:09.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 48,
+      "comments": 11
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "marlin4b26gbmodelbeatingmistral24bandgemma12bat115ts"
+  },
+  {
+    "id": "7f2cf906650f248f",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+    "summary": "Other popular letters concerned the future of Social Security and a marital disp…",
+    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-29T15:15:00.000Z",
+    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "theyearsmostpopularmoneyistlettercamefromawalmartworkerinhis70s"
+  },
+  {
+    "id": "085eb0ed4e7da6e9",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+    "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can ge…",
+    "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-29T15:13:00.000Z",
+    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "itpaystobookyourspringbreakflightnowyesduringtheholidaysifyouusethistravelhack"
+  },
+  {
+    "id": "f125dbe08c1ca107",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "股价大幅腰斩，亨通光电60亿定增“瘦身”，高融资低分红、弱现金转化之困待解",
+    "summary": "难消市场疑虑",
+    "url": "https://www.tmtpost.com/8257061.html",
+    "canonicalUrl": "https://www.tmtpost.com/8257061.html",
+    "publishedAt": "2026-12-29T15:10:29.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "股价大幅腰斩亨通光电60亿定增瘦身高融资低分红弱现金转化之困待解"
+  },
+  {
+    "id": "eb18a4ea420382e9",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86291",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86291",
+    "publishedAt": "2026-12-29T15:02:49.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "google称其gemini4hydrogen和carbon代码被盗"
+  },
+  {
+    "id": "a02dad75994403a9",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+    "summary": "“He has given them until March 2027 to move out.”",
+    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-29T15:00:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mybrotherkindlytookinourfatherbutnowhesevictingmysistersfromourfamilyhomewhatcanido"
+  },
+  {
+    "id": "84ff5139ba36d05f",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Here are the amounts you need to save — by income level — in 2027 if you want to be wealthy",
+    "summary": "The path starts with saving so much that it “hurts,” says one financial guru who…",
+    "url": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-29T14:52:00.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "herearetheamountsyouneedtosavebyincomelevelin2027ifyouwanttobewealthy"
+  },
+  {
     "id": "19608c5b5cc1af87",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +139,89 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "速度与失真如何控制语义漂移技术实践"
+  },
+  {
+    "id": "374eef8b07ff7d75",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "中国在 2026 年完成 99 次发射",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86290",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86290",
+    "publishedAt": "2026-12-29T14:45:10.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "中国在2026年完成99次发射"
+  },
+  {
+    "id": "6ca48586f2a54a8e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+    "summary": "",
+    "url": "https://kantiai.com/",
+    "canonicalUrl": "https://kantiai.com/",
+    "publishedAt": "2026-12-29T14:34:56.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 81,
+      "comments": 37
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnkantitts254kbcpuonlyopensourceneuralttsmodel"
+  },
+  {
+    "id": "cbfc88936730e67d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "summary": "",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "canonicalUrl": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "publishedAt": "2026-12-29T14:26:54.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 238,
+      "comments": 98
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "imstartingtofeellikeineedalawyerpresentwhentalkingtoclaude"
+  },
+  {
+    "id": "63fcb254040ec1f5",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "summary": "",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "canonicalUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
+    "publishedAt": "2026-12-29T14:16:35.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 598,
+      "comments": 331
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "googlesaysattackercopiedgemini4hydrogenandcarboncode"
   },
   {
     "id": "003448686caf7f8c",
@@ -51,6 +258,23 @@
     "titleKey": "pinterest重构了guardian滥用检测平台将索引数据的规模从2万列缩减至1千列"
   },
   {
+    "id": "27a0a1df2c914d7e",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "主流媒体的评论版面出现越来越多的 AI 生成内容",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86289",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86289",
+    "publishedAt": "2026-12-29T13:16:11.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "主流媒体的评论版面出现越来越多的ai生成内容"
+  },
+  {
     "id": "f5fbceec6f97d512",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -85,6 +309,98 @@
     "titleKey": "亚马逊云科技通过托管s3表功能简化了从hive到iceberg的迁移"
   },
   {
+    "id": "30661819603a1197",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "拒绝退休的 NetBSD",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86288",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86288",
+    "publishedAt": "2026-12-29T12:53:21.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "拒绝退休的netbsd"
+  },
+  {
+    "id": "eb29d654717addce",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "重构增长价值链，雅迪给出了穿越周期的方法论",
+    "summary": "以用户为中心，以科技能力回应用户期待，雅迪用样本答案，拆解出一套可落地的方法论，给出了新需求下，穿越周期，重构增长的新路径。",
+    "url": "https://www.tmtpost.com/8255028.html",
+    "canonicalUrl": "https://www.tmtpost.com/8255028.html",
+    "publishedAt": "2026-12-29T12:22:44.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "钛极客",
+      "两轮部落",
+      "钛度出行",
+      "科技前线"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "重构增长价值链雅迪给出了穿越周期的方法论"
+  },
+  {
+    "id": "8c1fd822815ce9b7",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "年销百万后，零跑让造车的人去卖车",
+    "summary": "零跑选择在此时主动求变，恰恰是“领跑”二字更值得琢磨的地方。",
+    "url": "https://www.tmtpost.com/8256174.html",
+    "canonicalUrl": "https://www.tmtpost.com/8256174.html",
+    "publishedAt": "2026-12-29T12:22:02.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "年销百万后零跑让造车的人去卖车"
+  },
+  {
+    "id": "e52c344400684b1c",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "智元姚卯青：没有人比我们更懂部署，规模化已成护城河",
+    "summary": "技术叙事主导着2026年上半年整个具身智能行业，那时大家关心的还是技术路线的分歧和优劣：架构的创新、数据的优化、训练的投入、世界模型的引入等等。",
+    "url": "https://www.tmtpost.com/8255718.html",
+    "canonicalUrl": "https://www.tmtpost.com/8255718.html",
+    "publishedAt": "2026-12-29T12:13:55.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "智元姚卯青没有人比我们更懂部署规模化已成护城河"
+  },
+  {
+    "id": "73bcd9d6703e553b",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "又双叒叕折价“甩卖”不动产，230亿“防水茅”怎么了？",
+    "summary": "频频折价“卖房”之际，东方雨虹在业绩层面正面临着“增收不增利”的尴尬局面。",
+    "url": "https://www.tmtpost.com/8255765.html",
+    "canonicalUrl": "https://www.tmtpost.com/8255765.html",
+    "publishedAt": "2026-12-29T12:00:57.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "又双叒叕折价甩卖不动产230亿防水茅怎么了"
+  },
+  {
     "id": "19a52c4bad8c8abc",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -100,6 +416,28 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "ai攻击速度超过补丁部署速度cisco和openai决定让防御也交给ai"
+  },
+  {
+    "id": "1af4bd87571cd9e0",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+    "summary": "",
+    "url": "https://github.com/constantterm/gln",
+    "canonicalUrl": "https://github.com/constantterm/gln",
+    "publishedAt": "2026-12-29T11:58:22.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 127,
+      "comments": 93
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "langlandsreciprocityforglnovernumberfieldsandgrandriemannhypothesis"
   },
   {
     "id": "da62f9d0bf208b84",
@@ -119,6 +457,25 @@
     "titleKey": "从谁的模型强到谁的记忆留得住专访clipto首席科学家韩玫"
   },
   {
+    "id": "e40960f5cea94afe",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "互联网医疗三巨头退回货架",
+    "summary": "三家公司即便仍能靠卖药和履约赚取利润，在产业链里的位置也正在退回货架。",
+    "url": "https://www.tmtpost.com/8255691.html",
+    "canonicalUrl": "https://www.tmtpost.com/8255691.html",
+    "publishedAt": "2026-12-29T11:52:19.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "互联网医疗三巨头退回货架"
+  },
+  {
     "id": "feaf444d625e9cb0",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -134,6 +491,340 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "从一人卖家到全球品牌amazonquick如何让跨境电商用ai做到十倍效率"
+  },
+  {
+    "id": "39a889d76c2885cd",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "summary": "",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "canonicalUrl": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "publishedAt": "2026-12-29T11:37:46.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 457,
+      "comments": 241
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "sonyupdatesplaystationprivacypolicywithairulesuserscantoptoutof"
+  },
+  {
+    "id": "d3d77ba42a22e2ac",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Anthropic removes Claude feature that silently scanned your devices",
+    "summary": "",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "canonicalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "publishedAt": "2026-12-29T11:12:53.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 384,
+      "comments": 144
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "anthropicremovesclaudefeaturethatsilentlyscannedyourdevices"
+  },
+  {
+    "id": "e2b459747906232b",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "微软用 AI 重写 Windows 11 内置“图库”应用，代码命名出现“VibePhotos”",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents",
+    "canonicalUrl": "https://www.oschina.net/news/504634/windows11-photos-app-front-end-rebuilt-with-ai-agents",
+    "publishedAt": "2026-12-29T10:59:47.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "微软用ai重写windows11内置图库应用代码命名出现vibephotos"
+  },
+  {
+    "id": "6a8f60e1ed9d1468",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Times the US military tried to shoot down the planet Venus",
+    "summary": "",
+    "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+    "canonicalUrl": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+    "publishedAt": "2026-12-29T10:54:19.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 197,
+      "comments": 45
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "timestheusmilitarytriedtoshootdowntheplanetvenus"
+  },
+  {
+    "id": "f7287fa2e828c6bb",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "LinkedIn 变成约会平台",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86287",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86287",
+    "publishedAt": "2026-12-29T10:10:06.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "linkedin变成约会平台"
+  },
+  {
+    "id": "ec008c3ec4b59713",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "蚂蚁开源全双工语音模型 LLaDA3.0-Live，AI 说到一半能听你插话",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504633",
+    "canonicalUrl": "https://www.oschina.net/news/504633",
+    "publishedAt": "2026-12-29T09:59:17.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "蚂蚁开源全双工语音模型llada30liveai说到一半能听你插话"
+  },
+  {
+    "id": "497a87816012da1c",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "爱丁堡大学将 OpenMP 和 OpenACC 程序移植到 Tenstorrent 加速器",
+    "summary": "",
+    "url": "https://www.oschina.net/doc/878",
+    "canonicalUrl": "https://www.oschina.net/doc/878",
+    "publishedAt": "2026-12-29T09:58:29.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "爱丁堡大学将openmp和openacc程序移植到tenstorrent加速器"
+  },
+  {
+    "id": "c893604b3f3df7fd",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "andrew-babo/gflow4ai",
+    "summary": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatG…",
+    "url": "https://github.com/andrew-babo/gflow4ai",
+    "canonicalUrl": "https://github.com/andrew-babo/gflow4ai",
+    "publishedAt": "2026-12-29T09:47:29.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "TypeScript",
+      "ai-agents",
+      "chatgpt",
+      "claude",
+      "cursor",
+      "desktop-app"
+    ],
+    "signals": {
+      "stars": 2026,
+      "forks": 37
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "andrewbabogflow4ai"
+  },
+  {
+    "id": "076d575e95f97f1f",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "《城市之光》将进入公有领域",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86285",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86285",
+    "publishedAt": "2026-12-29T09:20:38.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "城市之光将进入公有领域"
+  },
+  {
+    "id": "3d2381c206a06efe",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Anthropic 承认 Claude 桌面版检测代码越界，已停用 Umber Finch",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504629/anthropic-removes-test-code-to-catch-resellers",
+    "canonicalUrl": "https://www.oschina.net/news/504629/anthropic-removes-test-code-to-catch-resellers",
+    "publishedAt": "2026-12-29T08:59:33.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "anthropic承认claude桌面版检测代码越界已停用umberfinch"
+  },
+  {
+    "id": "d4c33e8c5355ff26",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Mugsun 1.0 开源中后台上线，顺带发了 uni-app x 五端组件库 v1.1.0",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504628",
+    "canonicalUrl": "https://www.oschina.net/news/504628",
+    "publishedAt": "2026-12-29T08:52:24.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "mugsun10开源中后台上线顺带发了uniappx五端组件库v110"
+  },
+  {
+    "id": "44039cbf2a50d66e",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86284",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86284",
+    "publishedAt": "2026-12-29T08:51:39.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "时差反应对睡眠时长的干扰持续较短但对rem睡眠持续较长"
+  },
+  {
+    "id": "5e7a7c81a5c20034",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "夫妻异地，过年回哪里过年",
+    "summary": "昨天我也和老婆吵架了，主要矛盾就是回哪里过年，我们一个江西一个福建，距离 600 公里，开车的话 6 个小时左右 不过目前都在深圳上班 她的想法是一边一年，我不…",
+    "url": "https://www.v2ex.com/t/1268535",
+    "canonicalUrl": "https://www.v2ex.com/t/1268535",
+    "publishedAt": "2026-12-29T08:51:11.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "情感问题"
+    ],
+    "signals": {
+      "replies": 95
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "夫妻异地过年回哪里过年"
+  },
+  {
+    "id": "4e6424ddb1122d1a",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "12 张 AI 生成的全景图，腾讯与四川大学等将其还原成立体场景",
+    "summary": "",
+    "url": "https://www.oschina.net/doc/873",
+    "canonicalUrl": "https://www.oschina.net/doc/873",
+    "publishedAt": "2026-12-29T08:41:10.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "12张ai生成的全景图腾讯与四川大学等将其还原成立体场景"
+  },
+  {
+    "id": "1e619fc31316933e",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "2027 年，Code2Video 会长出更多重磅能力",
+    "summary": "",
+    "url": "https://my.oschina.net/u/9771256/blog/19854851",
+    "canonicalUrl": "https://my.oschina.net/u/9771256/blog/19854851",
+    "publishedAt": "2026-12-29T07:55:36.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "2027年code2video会长出更多重磅能力"
+  },
+  {
+    "id": "97cbf24fab471928",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "MIT 工程师将塑料垃圾变成食品原料",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86283",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86283",
+    "publishedAt": "2026-12-29T07:29:34.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "mit工程师将塑料垃圾变成食品原料"
+  },
+  {
+    "id": "5b0615b5c86610c5",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "马斯克：22 万块 GB300 训练完 3.6T 模型只要 20 天，旧 JAX 栈要半年",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504616",
+    "canonicalUrl": "https://www.oschina.net/news/504616",
+    "publishedAt": "2026-12-29T07:18:42.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "马斯克22万块gb300训练完36t模型只要20天旧jax栈要半年"
   },
   {
     "id": "1d335e760835a126",
@@ -153,6 +844,47 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "谷歌分享基于adk和mcp搭建供应链ai平台的工程经验"
+  },
+  {
+    "id": "312441ccc5bc65bf",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+    "summary": "国产算力快速适配",
+    "url": "https://www.qbitai.com/2026/12/520025.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/520025.html",
+    "publishedAt": "2026-12-29T06:47:36.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "开源",
+      "视频模型"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "视频模型新源神来了sandai开源magi2放出全套代码权重"
+  },
+  {
+    "id": "b8db2d7264bcfb9c",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "🔥企业数据 安全访问平台 v6.6.0 发布",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504614",
+    "canonicalUrl": "https://www.oschina.net/news/504614",
+    "publishedAt": "2026-12-29T06:45:35.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "企业数据安全访问平台v660发布"
   },
   {
     "id": "2c75d29ff5555f2a",
@@ -256,6 +988,23 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "商业航天全球首例昇帆实现柔性太阳翼在轨重复展收独家"
+  },
+  {
+    "id": "0610a329a5337614",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Linux Man pages 再次因缺乏资金停止维护",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86282",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86282",
+    "publishedAt": "2026-12-29T06:04:36.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "linuxmanpages再次因缺乏资金停止维护"
   },
   {
     "id": "2d4f160cf46b4094",
@@ -477,6 +1226,26 @@
     "titleKey": "tuesdayseconomiccalendar"
   },
   {
+    "id": "32a5866cdac27eca",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "用iPhone直接开发App，OpenAI新功能把Mac省了",
+    "summary": "OpenAI又把编程门槛打下来了！",
+    "url": "https://www.qbitai.com/2026/12/520014.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/520014.html",
+    "publishedAt": "2026-12-29T04:56:02.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "资讯",
+      "OpenAI"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "用iphone直接开发appopenai新功能把mac省了"
+  },
+  {
     "id": "fc3c356044be44b2",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -532,6 +1301,68 @@
     "titleKey": "deepseek研究员刘胜与明年ai将强到无法想象而我不会大睡"
   },
   {
+    "id": "91a3b386bdfe87a4",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License",
+    "summary": "之前试过市面上很多在线编辑 PDF 的工具，除了付费的比如 iLovePDF 体验好一点，其它免费的开源的各种我都试过不下十个，共同问题就是用起来更像 Demo…",
+    "url": "https://www.v2ex.com/t/1268435",
+    "canonicalUrl": "https://www.v2ex.com/t/1268435",
+    "publishedAt": "2026-12-29T03:45:26.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 173
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "花了半年做了个浏览器本地编辑pdf的工具送20个终身license"
+  },
+  {
+    "id": "4ef1d65d1bc933f0",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "RoboScience机器科学发布Dodopod咚咚包：人人都能创造机器人新玩法，免费开放！",
+    "summary": "教机器人新本领，只需三步",
+    "url": "https://www.qbitai.com/2026/12/519999.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519999.html",
+    "publishedAt": "2026-12-29T03:17:30.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "RoboScience机器科学"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "roboscience机器科学发布dodopod咚咚包人人都能创造机器人新玩法免费开放"
+  },
+  {
+    "id": "a48c7f43c3084ce9",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "DeepSeek“才华埋昨天”作者拒绝大睡！今年来了好多华为卡，感觉在人类黄金时代",
+    "summary": "“Agent一天，地上一年”",
+    "url": "https://www.qbitai.com/2026/12/519988.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/519988.html",
+    "publishedAt": "2026-12-29T02:51:21.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "资讯",
+      "博客"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "deepseek才华埋昨天作者拒绝大睡今年来了好多华为卡感觉在人类黄金时代"
+  },
+  {
     "id": "b2a0cf510f903dec",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -546,7 +1377,7 @@
       "情感问题"
     ],
     "signals": {
-      "replies": 126
+      "replies": 176
     },
     "lang": "zh",
     "weight": 55,
@@ -586,7 +1417,7 @@
       "职场话题"
     ],
     "signals": {
-      "replies": 57
+      "replies": 95
     },
     "lang": "zh",
     "weight": 55,
@@ -607,7 +1438,7 @@
       "生活"
     ],
     "signals": {
-      "replies": 126
+      "replies": 248
     },
     "lang": "zh",
     "weight": 55,
@@ -631,6 +1462,27 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "开源跨平台markdown编辑器finchmark发布主打低门槛编辑与mdz图片打包"
+  },
+  {
+    "id": "ed04f5b00bf9b04c",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "大家有没有好看的电视剧推荐，最近或者以前，只要经典的都行",
+    "summary": "我先来几个抛砖引玉，《毛骗》《端脑 真人版》《大秦帝国 裂变 纵横 崛起》",
+    "url": "https://www.v2ex.com/t/1268382",
+    "canonicalUrl": "https://www.v2ex.com/t/1268382",
+    "publishedAt": "2026-12-29T02:08:27.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "剧集"
+    ],
+    "signals": {
+      "replies": 88
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "大家有没有好看的电视剧推荐最近或者以前只要经典的都行"
   },
   {
     "id": "52e7af7dfe7eb498",
@@ -666,29 +1518,12 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 124,
-      "comments": 62
+      "points": 578,
+      "comments": 195
     },
     "lang": "en",
     "weight": 92,
     "titleKey": "openrouterforuncensoredmodels"
-  },
-  {
-    "id": "7f2cf906650f248f",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-    "summary": "Other popular letters concerned the future of Social Security and a marital disp…",
-    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-29T01:30:00.000Z",
-    "fetchedAt": "2026-12-24T15:41:11.030Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "theyearsmostpopularmoneyistlettercamefromawalmartworkerinhis70s"
   },
   {
     "id": "866129e9602019b8",
@@ -705,7 +1540,7 @@
       "职场话题"
     ],
     "signals": {
-      "replies": 153
+      "replies": 202
     },
     "lang": "zh",
     "weight": 55,
@@ -745,7 +1580,7 @@
       "生活"
     ],
     "signals": {
-      "replies": 68
+      "replies": 83
     },
     "lang": "zh",
     "weight": 55,
@@ -766,29 +1601,12 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 387,
-      "comments": 264
+      "points": 986,
+      "comments": 689
     },
     "lang": "en",
     "weight": 92,
     "titleKey": "removingafraudpreventiontestfromclaude"
-  },
-  {
-    "id": "a02dad75994403a9",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-    "summary": "“He has given them until March 2027 to move out.”",
-    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-29T01:15:00.000Z",
-    "fetchedAt": "2026-12-29T07:00:34.166Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mybrothertookinourfathernowhesevictingmysistersfromourfamilyhomewhatcanido"
   },
   {
     "id": "7e15df27d759c5e3",

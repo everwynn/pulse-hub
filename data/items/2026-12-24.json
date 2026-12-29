@@ -647,8 +647,8 @@
       "Go"
     ],
     "signals": {
-      "stars": 7835,
-      "forks": 1214
+      "stars": 8009,
+      "forks": 1256
     },
     "lang": "en",
     "weight": 90,
@@ -1065,7 +1065,7 @@
       "english-language"
     ],
     "signals": {
-      "stars": 1959,
+      "stars": 1956,
       "forks": 4
     },
     "lang": "en",
@@ -2327,8 +2327,8 @@
       "mcp"
     ],
     "signals": {
-      "reactions": 85,
-      "comments": 80
+      "reactions": 86,
+      "comments": 83
     },
     "lang": "en",
     "weight": 60,
@@ -2408,8 +2408,8 @@
       "frontend"
     ],
     "signals": {
-      "reactions": 155,
-      "comments": 97
+      "reactions": 162,
+      "comments": 103
     },
     "lang": "en",
     "weight": 60,

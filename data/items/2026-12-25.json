@@ -175,7 +175,7 @@
       "weeklyretro"
     ],
     "signals": {
-      "reactions": 76,
+      "reactions": 78,
       "comments": 45
     },
     "lang": "en",
@@ -1743,8 +1743,8 @@
       "Rust"
     ],
     "signals": {
-      "stars": 11083,
-      "forks": 1203
+      "stars": 11730,
+      "forks": 1291
     },
     "lang": "en",
     "weight": 90,

@@ -99,8 +99,8 @@
       "node"
     ],
     "signals": {
-      "reactions": 111,
-      "comments": 66
+      "reactions": 154,
+      "comments": 81
     },
     "lang": "en",
     "weight": 60,
@@ -406,8 +406,8 @@
       "webdev"
     ],
     "signals": {
-      "reactions": 72,
-      "comments": 44
+      "reactions": 79,
+      "comments": 63
     },
     "lang": "en",
     "weight": 60,
@@ -996,6 +996,28 @@
     "titleKey": "edgeone自动部署插件发布zblogphp接入edgeonemakers"
   },
   {
+    "id": "4d1d985eff11244e",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "PocketNT: Run Windows on ARM64 programs natively on Android",
+    "summary": "",
+    "url": "https://github.com/everettjf/PocketNT",
+    "canonicalUrl": "https://github.com/everettjf/PocketNT",
+    "publishedAt": "2026-12-27T03:17:23.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 26,
+      "comments": 5
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "pocketntrunwindowsonarm64programsnativelyonandroid"
+  },
+  {
     "id": "880f4b184fc92936",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",
@@ -1370,23 +1392,6 @@
     "titleKey": "iretiredat45with5millionandnodebtwhycanionlyjustifysplurgingonbusinessclasstravel"
   },
   {
-    "id": "085eb0ed4e7da6e9",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
-    "summary": "Locking in a spring 2027 flight now might feel premature, but peak routes can ge…",
-    "url": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-26T18:38:00.000Z",
-    "fetchedAt": "2026-12-24T15:41:11.030Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "itpaystobookyourspringbreakflightnowyesduringtheholidaysifyouusethistravelhack"
-  },
-  {
     "id": "c586778f2fc27d1e",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -1423,8 +1428,8 @@
       "image-to-video-ai"
     ],
     "signals": {
-      "stars": 2967,
-      "forks": 4
+      "stars": 3301,
+      "forks": 7
     },
     "lang": "en",
     "weight": 90,
@@ -1500,6 +1505,28 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "renaultsaysnodrivingofcertainalpinea390sduetofirerisk"
+  },
+  {
+    "id": "393b9656d242b2b2",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+    "summary": "",
+    "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+    "canonicalUrl": "https://thinkingmachines.ai/blog/taming-reward-seeking",
+    "publishedAt": "2026-12-26T17:03:18.000Z",
+    "fetchedAt": "2026-12-29T16:31:33.201Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 105,
+      "comments": 14
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "tamingrewardseekingininkling2smallandmini"
   },
   {
     "id": "6bf9ff3531394244",

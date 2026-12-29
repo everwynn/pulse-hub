@@ -1227,33 +1227,6 @@
     "titleKey": "zed内存占用明明比vscode更高怎么就是轻量级呢"
   },
   {
-    "id": "5a5b02fe52bef9a1",
-    "sourceId": "github-trending",
-    "sourceName": "GitHub 新晋热门",
-    "channel": "tech",
-    "title": "everettjf/PocketNT",
-    "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 a…",
-    "url": "https://github.com/everettjf/PocketNT",
-    "canonicalUrl": "https://github.com/everettjf/PocketNT",
-    "publishedAt": "2026-12-26T01:02:34.000Z",
-    "fetchedAt": "2026-12-28T18:58:53.346Z",
-    "tags": [
-      "C++",
-      "android",
-      "arm64",
-      "compatibility-layer",
-      "direct3d",
-      "emulation"
-    ],
-    "signals": {
-      "stars": 1853,
-      "forks": 131
-    },
-    "lang": "en",
-    "weight": 90,
-    "titleKey": "everettjfpocketnt"
-  },
-  {
     "id": "1f71b6b515f531db",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -1317,8 +1290,8 @@
       "headless-browser"
     ],
     "signals": {
-      "stars": 4452,
-      "forks": 314
+      "stars": 4730,
+      "forks": 351
     },
     "lang": "en",
     "weight": 90,
@@ -1352,7 +1325,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "anomalyco/bloodshot",
-    "summary": "A code-first film studio written in Blood · C · ★ 6211",
+    "summary": "A code-first film studio written in Blood · C · ★ 6566",
     "url": "https://github.com/anomalyco/bloodshot",
     "canonicalUrl": "https://github.com/anomalyco/bloodshot",
     "publishedAt": "2026-12-25T22:13:37.000Z",
@@ -1361,8 +1334,8 @@
       "C"
     ],
     "signals": {
-      "stars": 6211,
-      "forks": 333
+      "stars": 6566,
+      "forks": 361
     },
     "lang": "en",
     "weight": 90,
@@ -1753,7 +1726,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "rysana-os/ftlc",
-    "summary": "FTLC is a C and C++ compiler · C++ · ★ 1961",
+    "summary": "FTLC is a C and C++ compiler · C++ · ★ 2021",
     "url": "https://github.com/rysana-os/ftlc",
     "canonicalUrl": "https://github.com/rysana-os/ftlc",
     "publishedAt": "2026-12-25T16:00:50.000Z",
@@ -1762,8 +1735,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 1961,
-      "forks": 123
+      "stars": 2021,
+      "forks": 128
     },
     "lang": "en",
     "weight": 90,
