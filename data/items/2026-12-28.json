@@ -529,8 +529,8 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 35,
-      "comments": 29
+      "reactions": 44,
+      "comments": 35
     },
     "lang": "en",
     "weight": 60,
@@ -765,8 +765,8 @@
       "Kotlin"
     ],
     "signals": {
-      "stars": 1857,
-      "forks": 169
+      "stars": 2455,
+      "forks": 229
     },
     "lang": "en",
     "weight": 90,
@@ -1163,7 +1163,7 @@
     "publishedAt": "2026-12-28T04:20:34.000Z",
     "fetchedAt": "2026-12-30T06:15:54.622Z",
     "tags": [
-      "C",
+      "Rust",
       "adb",
       "android",
       "android-emulator",
@@ -1171,8 +1171,8 @@
       "emulator"
     ],
     "signals": {
-      "stars": 2698,
-      "forks": 322
+      "stars": 3374,
+      "forks": 385
     },
     "lang": "en",
     "weight": 90,
@@ -1788,6 +1788,28 @@
     "titleKey": "openai内部怎么用智能体一次狂删3万行代码却有一件事死活不敢放手"
   },
   {
+    "id": "90f6845766b25818",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+    "summary": "",
+    "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+    "canonicalUrl": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+    "publishedAt": "2026-12-27T20:21:44.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 70,
+      "comments": 36
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "arareportraitofthenewyorktimesnewsroomonthenightthetitanicsank"
+  },
+  {
     "id": "520457828790be38",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -1941,8 +1963,8 @@
       "writing"
     ],
     "signals": {
-      "reactions": 141,
-      "comments": 134
+      "reactions": 150,
+      "comments": 148
     },
     "lang": "en",
     "weight": 60,

@@ -1,5 +1,260 @@
 [
   {
+    "id": "9330a48b8cc4445f",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Amplify SILJ Junior Silver Miners Covered Call ETF declares $0.395 dividend",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687613-amplify-silj-junior-silver-miners-covered-call-etf-declares-0_395-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687613-amplify-silj-junior-silver-miners-covered-call-etf-declares-0_395-dividend?feed_item_type=news",
+    "publishedAt": "2026-12-30T15:59:31.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "sljy"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "amplifysiljjuniorsilverminerscoveredcalletfdeclares0395dividend"
+  },
+  {
+    "id": "8758af0f6442ca46",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Amplify Samsung SOFR ETF declares $0.3361 dividend",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687612-amplify-samsung-sofr-etf-declares-0_3361-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687612-amplify-samsung-sofr-etf-declares-0_3361-dividend?feed_item_type=news",
+    "publishedAt": "2026-12-30T15:59:29.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "sofr"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "amplifysamsungsofretfdeclares03361dividend"
+  },
+  {
+    "id": "53e8e0860bff22f5",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Amplify Natural Resources DividendIncome ETF declares $0.4163 dividend",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687611-amplify-natural-resources-dividendincome-etf-declares-0_4163-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687611-amplify-natural-resources-dividendincome-etf-declares-0_4163-dividend?feed_item_type=news",
+    "publishedAt": "2026-12-30T15:58:49.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "ndiv"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "amplifynaturalresourcesdividendincomeetfdeclares04163dividend"
+  },
+  {
+    "id": "ad52e193c64b4dfa",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Amplify Cash Flow Dividend Leaders ETF declares $0.0365 dividend",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687610-amplify-cash-flow-dividend-leaders-etf-declares-0_0365-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687610-amplify-cash-flow-dividend-leaders-etf-declares-0_0365-dividend?feed_item_type=news",
+    "publishedAt": "2026-12-30T15:58:47.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "cows"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "amplifycashflowdividendleadersetfdeclares00365dividend"
+  },
+  {
+    "id": "30a381497bbd8a6a",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Amplify TLT US Treasury 12% Option Income ETF declares $0.206 dividend",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687609-amplify-tlt-us-treasury-12-percent-option-income-etf-declares-0_206-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687609-amplify-tlt-us-treasury-12-percent-option-income-etf-declares-0_206-dividend?feed_item_type=news",
+    "publishedAt": "2026-12-30T15:58:11.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "tltp"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "amplifytltustreasury12optionincomeetfdeclares0206dividend"
+  },
+  {
+    "id": "b07aa9d92b1f88ac",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Amplify COWS Covered Call ETF declares $0.21 dividend",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687608-amplify-cows-covered-call-etf-declares-0_21-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687608-amplify-cows-covered-call-etf-declares-0_21-dividend?feed_item_type=news",
+    "publishedAt": "2026-12-30T15:57:54.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "hcow"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "amplifycowscoveredcalletfdeclares021dividend"
+  },
+  {
+    "id": "2448a945e1e91122",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
+    "summary": "The new names are honest.",
+    "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-30T15:57:00.000Z",
+    "fetchedAt": "2026-12-28T18:58:53.346Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "socialsecuritysnewnameforage62comeswithawarningaminimumclaimcouldnowlockina45cutforlife"
+  },
+  {
+    "id": "348d34aa37bacb2a",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+    "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed wi…",
+    "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-30T15:56:00.000Z",
+    "fetchedAt": "2026-12-23T15:46:30.413Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "gifting19000taxfreesoundssimpleuntilfamilyexpectationsandstringsattachedgetintheway"
+  },
+  {
+    "id": "0361c0c093f8581b",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "SpaceX 计划建造月球通信网络",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86300",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86300",
+    "publishedAt": "2026-12-30T15:40:32.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "spacex计划建造月球通信网络"
+  },
+  {
+    "id": "602f6996302f4726",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The secret to value stocks’ blowout success in 2026 came from an unlikely source",
+    "summary": "The Russell 1000 Value Index is on track to trounce the Russell Growth Index thi…",
+    "url": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-30T15:33:00.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thesecrettovaluestocksblowoutsuccessin2026camefromanunlikelysource"
+  },
+  {
+    "id": "7028ae4c17472ec9",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Learn how to moneymaxx in the new year",
+    "summary": "Join the MarketWatch Money Challenge to set yourself up for financial success in…",
+    "url": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-30T15:30:00.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "learnhowtomoneymaxxinthenewyear"
+  },
+  {
+    "id": "7f2cf906650f248f",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+    "summary": "Other popular letters concerned the future of Social Security and a marital disp…",
+    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-30T14:30:00.000Z",
+    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "theyearsmostpopularmoneyistlettercamefromawalmartworkerinhis70s"
+  },
+  {
+    "id": "960efaa510daef23",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Debunking the cats vs. snakes response time myth",
+    "summary": "",
+    "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+    "canonicalUrl": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth",
+    "publishedAt": "2026-12-30T14:28:52.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 30,
+      "comments": 20
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "debunkingthecatsvssnakesresponsetimemyth"
+  },
+  {
+    "id": "0e688cdbbae3eb58",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "硅谷NEX-T 2026峰会聚焦AI下一轮变革及投资机遇",
+    "summary": "NEX-T峰会由总部位于硅谷的NextFin.AI和钛媒体集团联合主办，汇聚了科技和风险投资领域的多位领军人物，包括谷歌创新实验室Google X的创始人、自动…",
+    "url": "https://www.tmtpost.com/8258506.html",
+    "canonicalUrl": "https://www.tmtpost.com/8258506.html",
+    "publishedAt": "2026-12-30T14:18:18.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "硅谷next2026峰会聚焦ai下一轮变革及投资机遇"
+  },
+  {
     "id": "72fc409ca56935ca",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +270,139 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "ai时代我们该如何守住人类的主体性"
+  },
+  {
+    "id": "2dadde9e69edf48d",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
+    "summary": "Juggling retirement planning with saving and paying off debt can be tough — but …",
+    "url": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-30T14:00:00.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "shouldidipintomy401ktopaymycreditcarddebtwhathappensifilosemyjob"
+  },
+  {
+    "id": "0bfe596e9aa6f9c7",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "阿里巴巴及另外5只中国股票蓄势待涨",
+    "summary": "2026年对中国市场来说并不是太好的一年。",
+    "url": "https://www.tmtpost.com/8258665.html",
+    "canonicalUrl": "https://www.tmtpost.com/8258665.html",
+    "publishedAt": "2026-12-30T13:59:59.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "阿里巴巴及另外5只中国股票蓄势待涨"
+  },
+  {
+    "id": "9da4e803bbd10d33",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+    "summary": "",
+    "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+    "canonicalUrl": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+    "publishedAt": "2026-12-30T13:37:33.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 57,
+      "comments": 21
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "fingerprintingtheterminallyonlineliesdamnedliesandtermxterm256colorvideo"
+  },
+  {
+    "id": "a4cb95181b4f0aed",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "盟升电子复牌跌5%：四川国资接盘，商誉压力待考",
+    "summary": "川发引领资本进一步入主",
+    "url": "https://www.tmtpost.com/8258607.html",
+    "canonicalUrl": "https://www.tmtpost.com/8258607.html",
+    "publishedAt": "2026-12-30T13:36:12.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "盟升电子复牌跌5四川国资接盘商誉压力待考"
+  },
+  {
+    "id": "53b0ab5357003ca7",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "这款空间相机抢先打入硅谷供应链，数据荒有解了！",
+    "summary": "鸡蛋大小，5毫米精度，30米测距不衰减",
+    "url": "https://www.qbitai.com/2026/12/520243.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/520243.html",
+    "publishedAt": "2026-12-30T13:32:06.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "速腾聚创"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "这款空间相机抢先打入硅谷供应链数据荒有解了"
+  },
+  {
+    "id": "a76b2bdd72dc2a78",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "拟再豪掷70亿押注泰国，超颖电子在AI PCB景气周期里负重扩产",
+    "summary": "扩产红利与财务压力并行，2026年前三季度亏损1.49亿元。",
+    "url": "https://www.tmtpost.com/8258587.html",
+    "canonicalUrl": "https://www.tmtpost.com/8258587.html",
+    "publishedAt": "2026-12-30T13:22:24.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "工业制造",
+      "制造业",
+      "AGI",
+      "算力"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "拟再豪掷70亿押注泰国超颖电子在aipcb景气周期里负重扩产"
+  },
+  {
+    "id": "a02dad75994403a9",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+    "summary": "“He has given them until March 2027 to move out.”",
+    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-30T13:15:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mybrotherkindlytookinourfatherbutnowhesevictingmysistersfromourfamilyhomewhatcanido"
   },
   {
     "id": "66bf356af1ec85c4",
@@ -34,6 +422,62 @@
     "titleKey": "copilotfusion优化智能体编码任务的每一轮交互以降低成本"
   },
   {
+    "id": "adc8728923536ea8",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+    "summary": "January can be a good time for investors to get healthy discounts on quality sto…",
+    "url": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-30T12:30:00.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "6stocksthatlookattractivebecausetheyarebeatendownbytaxlossselling"
+  },
+  {
+    "id": "9f5a6ed5102e52b2",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "沃客非凡：九成收入来自印尼，巨额赎回负债高悬",
+    "summary": "沃客非凡收入高度依赖印尼市场，每年至少九成收入来自该区域。",
+    "url": "https://www.tmtpost.com/8249940.html",
+    "canonicalUrl": "https://www.tmtpost.com/8249940.html",
+    "publishedAt": "2026-12-30T12:29:06.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "IPO速递"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "沃客非凡九成收入来自印尼巨额赎回负债高悬"
+  },
+  {
+    "id": "472f1c0dd82d2582",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "车位比车多，为什么小区楼下还是找不到车位",
+    "summary": "车位多于车辆，老小区仍一位难求。",
+    "url": "https://www.tmtpost.com/8258534.html",
+    "canonicalUrl": "https://www.tmtpost.com/8258534.html",
+    "publishedAt": "2026-12-30T12:28:09.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "城市",
+      "智慧城市"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "车位比车多为什么小区楼下还是找不到车位"
+  },
+  {
     "id": "39272297a9c7cb8c",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -51,6 +495,66 @@
     "titleKey": "tanstackstart10稳定版发布主打显式api及55倍的ssr吞吐量提升"
   },
   {
+    "id": "6c6597122c005859",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "国产GPU高光时刻：这片晶圆，纯国产的！",
+    "summary": "10余款新品齐发，开发者突破100万",
+    "url": "https://www.qbitai.com/2026/12/520127.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/520127.html",
+    "publishedAt": "2026-12-30T11:51:56.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "资讯",
+      "首页轮播",
+      "国产GPU",
+      "摩尔线程"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "国产gpu高光时刻这片晶圆纯国产的"
+  },
+  {
+    "id": "9caec40bc20a2d6a",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "谷歌承认云端测试环境被入侵，两款 Gemini 模型代码在圣诞期间被窃",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
+    "canonicalUrl": "https://www.oschina.net/news/504667/google-cries-thief-as-attacker-steals-code-from-two-ai-models",
+    "publishedAt": "2026-12-30T11:22:10.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "谷歌承认云端测试环境被入侵两款gemini模型代码在圣诞期间被窃"
+  },
+  {
+    "id": "5619178c60548c94",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "分布式性能优化-关键基础设施",
+    "summary": "",
+    "url": "https://my.oschina.net/xiandafu/blog/19873779",
+    "canonicalUrl": "https://my.oschina.net/xiandafu/blog/19873779",
+    "publishedAt": "2026-12-30T11:07:57.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "分布式性能优化关键基础设施"
+  },
+  {
     "id": "62269c25090d2caa",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -66,6 +570,25 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "还不卸载claude为抓账号倒卖anthropic偷塞间谍软件openai也动过这念头"
+  },
+  {
+    "id": "80841d9199a5e56b",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "英伟达开源 Agent 框架“nano-code2video”，用代码生成 3D 场景",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504665/nvidia-nanolize-code2video",
+    "canonicalUrl": "https://www.oschina.net/news/504665/nvidia-nanolize-code2video",
+    "publishedAt": "2026-12-30T11:03:55.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "英伟达开源agent框架nanocode2video用代码生成3d场景"
   },
   {
     "id": "fd1c1f3b48df6e18",
@@ -102,6 +625,137 @@
     "titleKey": "cloudflare针对workers和durableobject推出了支出限额"
   },
   {
+    "id": "77705dffa4d50034",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Easysearch 3.0.0 正式发布：全面升级 Lucene 10，AI 搜索与向量检索能力再进阶",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504664/easysearch-3-0-0-release",
+    "canonicalUrl": "https://www.oschina.net/news/504664/easysearch-3-0-0-release",
+    "publishedAt": "2026-12-30T10:55:49.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "easysearch300正式发布全面升级lucene10ai搜索与向量检索能力再进阶"
+  },
+  {
+    "id": "bfd1955b83e8ea1a",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "Goodlink 全新传输协议，叠加 BBR 拥塞控制算法与丢包补偿",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504663",
+    "canonicalUrl": "https://www.oschina.net/news/504663",
+    "publishedAt": "2026-12-30T10:45:39.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "goodlink全新传输协议叠加bbr拥塞控制算法与丢包补偿"
+  },
+  {
+    "id": "ffc63d27a3890e32",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Show HN: Websites that closed for the holidays for security reasons",
+    "summary": "",
+    "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+    "canonicalUrl": "https://www.adriankrebs.ch/blog/holiday-shutdowns",
+    "publishedAt": "2026-12-30T10:37:45.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 226,
+      "comments": 131
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "showhnwebsitesthatclosedfortheholidaysforsecurityreasons"
+  },
+  {
+    "id": "0e734154aaa3dc0c",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "监控视频拍到熊本地震断层破裂瞬间",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86299",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86299",
+    "publishedAt": "2026-12-30T10:31:22.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "监控视频拍到熊本地震断层破裂瞬间"
+  },
+  {
+    "id": "470c11510c9d2c7d",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂",
+    "summary": "12 月 29 日，乐享科技旗下元点机器人在苏州举行M1人形机器人5000台量产下线交付仪式",
+    "url": "https://www.qbitai.com/2026/12/520116.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/520116.html",
+    "publishedAt": "2026-12-30T10:13:28.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "资讯",
+      "元点机器人"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "元点机器人达成全球首个5000台消费级人形机器人量产交付全球首度开放消费级人形机器人量产工厂"
+  },
+  {
+    "id": "7aae15f35ad0ee52",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "自然网站恢复上线",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86298",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86298",
+    "publishedAt": "2026-12-30T10:10:56.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "自然网站恢复上线"
+  },
+  {
+    "id": "ad67774a3959bc2d",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86297",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86297",
+    "publishedAt": "2026-12-30T10:01:12.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "metaai负责人汪滔在闭门会议称人类相对于ai而言是蠢货"
+  },
+  {
     "id": "8d89fe74f713056f",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -117,6 +771,318 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "devframe一个适用于可插拔开发工具的框架无关的基础架构"
+  },
+  {
+    "id": "b651e70b77edd647",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "原昌宏从围棋中获得 QR 码的灵感",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86296",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86296",
+    "publishedAt": "2026-12-30T09:08:11.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "原昌宏从围棋中获得qr码的灵感"
+  },
+  {
+    "id": "2c559f286d8d4f86",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "一张照片、一段声音，YiMu v1 让数字人实时响应文字指令",
+    "summary": "",
+    "url": "https://www.oschina.net/doc/882",
+    "canonicalUrl": "https://www.oschina.net/doc/882",
+    "publishedAt": "2026-12-30T09:04:55.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "一张照片一段声音yimuv1让数字人实时响应文字指令"
+  },
+  {
+    "id": "52517707d37e343e",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "数据库迁移同步工具CloudCanal新版本发布，OceanBase Oracle原生直连CDC",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504649",
+    "canonicalUrl": "https://www.oschina.net/news/504649",
+    "publishedAt": "2026-12-30T08:27:43.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "数据库迁移同步工具cloudcanal新版本发布oceanbaseoracle原生直连cdc"
+  },
+  {
+    "id": "5f836731c4b29b49",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%",
+    "summary": "近日，阿里巴巴旗下高德正式发布具身仿真平台ABot-Sim 0",
+    "url": "https://www.qbitai.com/2026/12/520106.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/520106.html",
+    "publishedAt": "2026-12-30T08:09:17.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "资讯",
+      "高德"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "高德发布具身仿真平台abotsim0打通具身仿真训练全链路真机补拣货成功率超90"
+  },
+  {
+    "id": "4c2ba5497f3ea967",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "JimuBI 积木 BI 2.6.0：一句话生成仪表盘，选张表就能出图",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504648",
+    "canonicalUrl": "https://www.oschina.net/news/504648",
+    "publishedAt": "2026-12-30T08:03:55.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "jimubi积木bi260一句话生成仪表盘选张表就能出图"
+  },
+  {
+    "id": "51e2a911ccb6db62",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "JimuReport 积木报表 2.6.0：四项功能免费开放，复杂报表从取数到打印更顺手",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504647",
+    "canonicalUrl": "https://www.oschina.net/news/504647",
+    "publishedAt": "2026-12-30T08:00:00.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "jimureport积木报表260四项功能免费开放复杂报表从取数到打印更顺手"
+  },
+  {
+    "id": "7fa9cff1e5858f8b",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "只改约 1000 个参数，浙大等将 Qwen3.5 重复作答率从 86.6% 降至 2.1%",
+    "summary": "",
+    "url": "https://www.oschina.net/doc/879",
+    "canonicalUrl": "https://www.oschina.net/doc/879",
+    "publishedAt": "2026-12-30T07:57:24.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "只改约1000个参数浙大等将qwen35重复作答率从866降至21"
+  },
+  {
+    "id": "1511191ae5e5fb24",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "A fast, formally verified, and trustworthy Wasm compiler",
+    "summary": "",
+    "url": "https://arxiv.org/abs/2612.42643",
+    "canonicalUrl": "https://arxiv.org/abs/2612.42643",
+    "publishedAt": "2026-12-30T07:55:12.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 144,
+      "comments": 48
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "afastformallyverifiedandtrustworthywasmcompiler"
+  },
+  {
+    "id": "1e938efe330f621f",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+    "summary": "12月30日，小米发布国内首个“真实场景开箱即用”的通用机器人基座模型",
+    "url": "https://www.qbitai.com/2026/12/520099.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/520099.html",
+    "publishedAt": "2026-12-30T07:52:09.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "资讯",
+      "小米"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "小米发布xiaomirobotics2走向真实世界的通用机器人基座模型"
+  },
+  {
+    "id": "982b482669918a87",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "AI 音乐人在 Spotify 上大量流失听众",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86295",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86295",
+    "publishedAt": "2026-12-30T07:43:47.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "ai音乐人在spotify上大量流失听众"
+  },
+  {
+    "id": "03a6fe27664149bc",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "小孩和谁姓的问题",
+    "summary": "最近和女朋友聊到结婚后的小孩问题。",
+    "url": "https://www.v2ex.com/t/1268790",
+    "canonicalUrl": "https://www.v2ex.com/t/1268790",
+    "publishedAt": "2026-12-30T07:10:46.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 238
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "小孩和谁姓的问题"
+  },
+  {
+    "id": "b6569c97306298ec",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "glibc 发现有 26 年历史的无密码本地 root 提权漏洞",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86294",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86294",
+    "publishedAt": "2026-12-30T07:00:55.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "glibc发现有26年历史的无密码本地root提权漏洞"
+  },
+  {
+    "id": "1fb0bf7394606585",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Beating Neural Nets with Code",
+    "summary": "",
+    "url": "https://trinkle23897.github.io/beating-neural-nets/",
+    "canonicalUrl": "https://trinkle23897.github.io/beating-neural-nets",
+    "publishedAt": "2026-12-30T06:35:19.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 220,
+      "comments": 77
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "beatingneuralnetswithcode"
+  },
+  {
+    "id": "d572fca814fb8f7c",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐",
+    "summary": "12月30日，B站「AI无限竞技场」发布2026 AI测评趋势观察，同步升级模型测评榜单",
+    "url": "https://www.qbitai.com/2026/12/520088.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/520088.html",
+    "publishedAt": "2026-12-30T06:13:28.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "资讯",
+      "b站"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "b站ai无限竞技场年度测评趋势00后创作者占比超五成生活兴趣测评更受青睐"
+  },
+  {
+    "id": "9102105988ec98b6",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一",
+    "summary": "12月30日，阿里发布全新一代语音模型Qwen-Audio-4系列",
+    "url": "https://www.qbitai.com/2026/12/520085.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/520085.html",
+    "publishedAt": "2026-12-30T06:06:28.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "资讯",
+      "阿里"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "阿里发布新一代语音模型qwenaudio4语音合成登顶全球第一"
+  },
+  {
+    "id": "48aac5eba7a57339",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "分享点好消息：要涨工资了！",
+    "summary": "最近在 v 站刷到太多负面情绪的帖子了，都是裁员、失业、焦虑，所以分享点个人的好消息：本人马上要涨工资了！",
+    "url": "https://www.v2ex.com/t/1268757",
+    "canonicalUrl": "https://www.v2ex.com/t/1268757",
+    "publishedAt": "2026-12-30T05:55:45.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 153
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "分享点好消息要涨工资了"
   },
   {
     "id": "96d9a14256c7e831",
@@ -161,6 +1127,48 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "asianstocksdivergeamidfreshuschinatechrestrictionsandsteadyusfutures"
+  },
+  {
+    "id": "b71eda9e0be435f4",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Who’s at Your Table? Come Sit for a While at The Third Cup",
+    "summary": "Last time, I left a stack of Lunar New Year postcards on the counter.",
+    "url": "https://dev.to/thethirdcup/whos-at-your-table-come-sit-for-a-while-at-the-third-cup-399c",
+    "canonicalUrl": "https://dev.to/thethirdcup/whos-at-your-table-come-sit-for-a-while-at-the-third-cup-399c",
+    "publishedAt": "2026-12-30T05:45:07.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "discuss",
+      "community",
+      "showdev",
+      "programming"
+    ],
+    "signals": {
+      "reactions": 92,
+      "comments": 16
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "whosatyourtablecomesitforawhileatthethirdcup"
+  },
+  {
+    "id": "9e55d8ee10a69d49",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "手机平板冰箱电视等 2027 年不再有补贴",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86293",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86293",
+    "publishedAt": "2026-12-30T05:43:46.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "手机平板冰箱电视等2027年不再有补贴"
   },
   {
     "id": "88aabc2093e1f512",
@@ -242,6 +1250,28 @@
     "titleKey": "lockheedmartinsecures698marmycontractmodificationforah64apachesensorsupport"
   },
   {
+    "id": "3a8ffd70a1b70b09",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "summary": "",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "canonicalUrl": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "publishedAt": "2026-12-30T04:39:27.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 995,
+      "comments": 438
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "claudeopus56silentlysabotagedprojectoveritsownethicaljudgments"
+  },
+  {
     "id": "48549348f2c3db66",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -279,6 +1309,27 @@
     "lang": "zh",
     "weight": 66,
     "titleKey": "原力灵机临界点签约共研回应大模型冲击"
+  },
+  {
+    "id": "a0a237a010c07009",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "小米 YU7，理想 i6，mode Y，最低配三款车怎么选？",
+    "summary": "嗯，美系油车开了 11 年多了，实在撑不住了。",
+    "url": "https://www.v2ex.com/t/1268725",
+    "canonicalUrl": "https://www.v2ex.com/t/1268725",
+    "publishedAt": "2026-12-30T03:29:26.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 103
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "小米yu7理想i6modey最低配三款车怎么选"
   },
   {
     "id": "4c9e3836914fc6bb",
@@ -391,6 +1442,27 @@
     "titleKey": "gflowv160发布go生态轻量级极易扩展国产数据库开箱即用的中国式审批工作流平台"
   },
   {
+    "id": "f4a53d2e91a4d759",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "平常使用 codex 时，梯子需要开 tun 模式吗？开了 tun 模式问题好多",
+    "summary": "你们平常用 codex 的时候会开启梯子的 tun 模式吗？",
+    "url": "https://www.v2ex.com/t/1268683",
+    "canonicalUrl": "https://www.v2ex.com/t/1268683",
+    "publishedAt": "2026-12-30T02:15:38.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "OpenAI"
+    ],
+    "signals": {
+      "replies": 61
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "平常使用codex时梯子需要开tun模式吗开了tun模式问题好多"
+  },
+  {
     "id": "c5e3cb00ab488bf0",
     "sourceId": "v2ex-hot",
     "sourceName": "V2EX 热门",
@@ -405,7 +1477,7 @@
       "iPhone"
     ],
     "signals": {
-      "replies": 95
+      "replies": 140
     },
     "lang": "zh",
     "weight": 55,
@@ -443,7 +1515,7 @@
       "生活"
     ],
     "signals": {
-      "replies": 105
+      "replies": 145
     },
     "lang": "zh",
     "weight": 55,
@@ -481,11 +1553,32 @@
       "职场话题"
     ],
     "signals": {
-      "replies": 47
+      "replies": 71
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "一年一度私企老登的服从性测试公司群里的信息"
+  },
+  {
+    "id": "b0bca5ab1fc6d302",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "2027 电摩求推荐",
+    "summary": "坐标长沙，两年前提问后买了台铃菲畅电自，冬天基本 20 公里左右就要充电，打算换电摩，预算 6K 左右，求大佬们推荐性价比高一些的。",
+    "url": "https://www.v2ex.com/t/1268639",
+    "canonicalUrl": "https://www.v2ex.com/t/1268639",
+    "publishedAt": "2026-12-30T00:52:04.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "问与答"
+    ],
+    "signals": {
+      "replies": 62
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "2027电摩求推荐"
   },
   {
     "id": "deafe4bb1562be16",
@@ -507,23 +1600,6 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "新时代乞丐"
-  },
-  {
-    "id": "a02dad75994403a9",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
-    "summary": "“He has given them until March 2027 to move out.”",
-    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-30T00:00:00.000Z",
-    "fetchedAt": "2026-12-29T07:00:34.166Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mybrotherkindlytookinourfatherbutnowhesevictingmysistersfromourfamilyhomewhatcanido"
   },
   {
     "id": "85f519c707862163",
@@ -618,8 +1694,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 459,
-      "comments": 337
+      "points": 713,
+      "comments": 483
     },
     "lang": "en",
     "weight": 92,
@@ -662,29 +1738,12 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 955,
-      "comments": 392
+      "points": 1289,
+      "comments": 578
     },
     "lang": "en",
     "weight": 92,
     "titleKey": "a26yearoldglibcbugthatgivesyourootwithoutapassword"
-  },
-  {
-    "id": "348d34aa37bacb2a",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-    "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed wi…",
-    "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-29T19:33:00.000Z",
-    "fetchedAt": "2026-12-23T15:46:30.413Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "gifting19000taxfreesoundssimpleuntilfamilyexpectationsandstringsattachedgetintheway"
   },
   {
     "id": "47c191e91c8268be",
@@ -796,8 +1855,8 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 651,
-      "comments": 274
+      "points": 841,
+      "comments": 391
     },
     "lang": "en",
     "weight": 92,

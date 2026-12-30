@@ -767,25 +767,6 @@
     "titleKey": "谷歌公布已发现500多个xss漏洞的ai安全代理pagebreak"
   },
   {
-    "id": "91cb72389bd691e2",
-    "sourceId": "oschina",
-    "sourceName": "开源中国",
-    "channel": "tech",
-    "title": "Goodlink 全新传输协议，叠加 BBR 拥塞控制算法与丢包补偿",
-    "summary": "",
-    "url": "https://www.oschina.net/news/503645",
-    "canonicalUrl": "https://www.oschina.net/news/503645",
-    "publishedAt": "2026-11-18T10:43:02.000Z",
-    "fetchedAt": "2026-11-18T17:14:38.805Z",
-    "tags": [
-      "软件更新新闻"
-    ],
-    "signals": {},
-    "lang": "zh",
-    "weight": 64,
-    "titleKey": "goodlink全新传输协议叠加bbr拥塞控制算法与丢包补偿"
-  },
-  {
     "id": "c6e8d1253c293f89",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",

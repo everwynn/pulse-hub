@@ -44,23 +44,6 @@
     "titleKey": "thenextwaveofsoftwareinnovationwillcomefromremovinglayers"
   },
   {
-    "id": "7f2cf906650f248f",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-    "summary": "Other popular letters concerned the future of Social Security and a marital disp…",
-    "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-29T15:15:00.000Z",
-    "fetchedAt": "2026-12-24T15:41:11.030Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "theyearsmostpopularmoneyistlettercamefromawalmartworkerinhis70s"
-  },
-  {
     "id": "085eb0ed4e7da6e9",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -144,6 +127,28 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "速度与失真如何控制语义漂移技术实践"
+  },
+  {
+    "id": "83ce120b485b6b4b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "SectorC: A C Compiler that fits in the 512 byte boot sector",
+    "summary": "",
+    "url": "https://github.com/xorvoid/sectorc",
+    "canonicalUrl": "https://github.com/xorvoid/sectorc",
+    "publishedAt": "2026-12-29T14:48:19.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 24,
+      "comments": 3
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "sectorcaccompilerthatfitsinthe512bytebootsector"
   },
   {
     "id": "374eef8b07ff7d75",
@@ -676,12 +681,32 @@
       "desktop-app"
     ],
     "signals": {
-      "stars": 2088,
-      "forks": 49
+      "stars": 2118,
+      "forks": 58
     },
     "lang": "en",
     "weight": 90,
     "titleKey": "andrewbabogflow4ai"
+  },
+  {
+    "id": "2da11cb17c5b6673",
+    "sourceId": "qbitai",
+    "sourceName": "量子位",
+    "channel": "ai",
+    "title": "周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系",
+    "summary": "12月29日，360集团就近期发生的银企直联系统遭AI攻击事件举办媒体说明会",
+    "url": "https://www.qbitai.com/2026/12/520070.html",
+    "canonicalUrl": "https://www.qbitai.com/2026/12/520070.html",
+    "publishedAt": "2026-12-29T09:43:52.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "资讯",
+      "360"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 74,
+    "titleKey": "周鸿祎智能体将成未来网络攻防主体360推出ai全自动防御体系"
   },
   {
     "id": "076d575e95f97f1f",
@@ -2069,23 +2094,6 @@
     "titleKey": "2026企业级agent实战案例精选"
   },
   {
-    "id": "2448a945e1e91122",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-    "summary": "The new names are honest.",
-    "url": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-28T17:06:00.000Z",
-    "fetchedAt": "2026-12-28T18:58:53.346Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "socialsecuritysnewnameforage62comeswithawarningaminimumclaimcouldnowlockina45cutforlife"
-  },
-  {
     "id": "f172383fab9884fe",
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
@@ -2189,5 +2197,27 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "geoffreyhintonwantsopenweightsbanned"
+  },
+  {
+    "id": "e90d83994cda380d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51090202",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=51090202",
+    "publishedAt": "2026-12-28T16:44:20.000Z",
+    "fetchedAt": "2026-12-30T16:03:18.280Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 764,
+      "comments": 507
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "askhnisrequiringfulldiskaccessforacodingtestnormalnow"
   }
 ]
