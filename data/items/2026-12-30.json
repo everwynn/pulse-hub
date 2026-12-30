@@ -1,5 +1,748 @@
 [
   {
+    "id": "72fc409ca56935ca",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "AI 时代，我们该如何守住人类的主体性",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/LJ8pa7o89F4YcSil6Yh8?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/LJ8pa7o89F4YcSil6Yh8",
+    "publishedAt": "2026-12-30T14:00:00.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "ai时代我们该如何守住人类的主体性"
+  },
+  {
+    "id": "66bf356af1ec85c4",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh",
+    "publishedAt": "2026-12-30T13:00:00.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "copilotfusion优化智能体编码任务的每一轮交互以降低成本"
+  },
+  {
+    "id": "39272297a9c7cb8c",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b",
+    "publishedAt": "2026-12-30T12:00:00.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "tanstackstart10稳定版发布主打显式api及55倍的ssr吞吐量提升"
+  },
+  {
+    "id": "62269c25090d2caa",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM",
+    "publishedAt": "2026-12-30T11:04:22.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "还不卸载claude为抓账号倒卖anthropic偷塞间谍软件openai也动过这念头"
+  },
+  {
+    "id": "fd1c1f3b48df6e18",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9",
+    "publishedAt": "2026-12-30T11:00:59.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "昔日废弃数据明日ai资产2027年企业如何重新规划数据与人才"
+  },
+  {
+    "id": "65e52920cf846af3",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Cloudflare 针对 Workers 和 Durable Object 推出了支出限额",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/j2qARufR74pAocOowN8q?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/j2qARufR74pAocOowN8q",
+    "publishedAt": "2026-12-30T11:00:00.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "cloudflare针对workers和durableobject推出了支出限额"
+  },
+  {
+    "id": "8d89fe74f713056f",
+    "sourceId": "infoq-cn",
+    "sourceName": "InfoQ 中文",
+    "channel": "tech",
+    "title": "Devframe：一个适用于可插拔开发工具的、框架无关的基础架构",
+    "summary": "点击查看原文>",
+    "url": "https://www.infoq.cn/article/eUWaqIfApBLcBNB44exF?utm_source=rss&utm_medium=article",
+    "canonicalUrl": "https://www.infoq.cn/article/eUWaqIfApBLcBNB44exF",
+    "publishedAt": "2026-12-30T10:00:00.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 70,
+    "titleKey": "devframe一个适用于可插拔开发工具的框架无关的基础架构"
+  },
+  {
+    "id": "96d9a14256c7e831",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Jensen Huang-Megaspeed ties opened doors for Nvidia AI chips in China - report",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687380-jensen-huang-megaspeed-ties-opened-doors-for-nvidia-ai-chips-in-china---report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687380-jensen-huang-megaspeed-ties-opened-doors-for-nvidia-ai-chips-in-china---report?feed_item_type=news",
+    "publishedAt": "2026-12-30T05:54:30.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "nvda",
+      "nvda:ca"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "jensenhuangmegaspeedtiesopeneddoorsfornvidiaaichipsinchinareport"
+  },
+  {
+    "id": "024908b151941ad8",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Asian stocks diverge amid fresh U.S.-China tech restrictions and steady U.S. futures",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687374-asian-stocks-diverge-amid-fresh-us-china-tech-restrictions-steady-us-futures?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687374-asian-stocks-diverge-amid-fresh-us-china-tech-restrictions-steady-us-futures?feed_item_type=news",
+    "publishedAt": "2026-12-30T05:52:54.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "fxi",
+      "ewj",
+      "ewy",
+      "dxj",
+      "fxy",
+      "usd"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "asianstocksdivergeamidfreshuschinatechrestrictionsandsteadyusfutures"
+  },
+  {
+    "id": "88aabc2093e1f512",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Valion Bio files Form S-1 for resale of up to 25M shares by Tumim Stone Capital",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687385-valion-bio-files-form-s-1-for-resale-of-up-to-25m-shares-by-tumim-stone-capital?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687385-valion-bio-files-form-s-1-for-resale-of-up-to-25m-shares-by-tumim-stone-capital?feed_item_type=news",
+    "publishedAt": "2026-12-30T05:32:39.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "vbio"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "valionbiofilesforms1forresaleofupto25msharesbytumimstonecapital"
+  },
+  {
+    "id": "cc35aa70c1c8ab1c",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Bell Boeing secures $18M Navy delivery order for V-22 Osprey fleet readiness",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687383-bell-boeing-secures-18m-navy-delivery-order-for-v-22-osprey-fleet-readiness?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687383-bell-boeing-secures-18m-navy-delivery-order-for-v-22-osprey-fleet-readiness?feed_item_type=news",
+    "publishedAt": "2026-12-30T05:20:49.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "txt",
+      "ba",
+      "ba:ca"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "bellboeingsecures18mnavydeliveryorderforv22ospreyfleetreadiness"
+  },
+  {
+    "id": "b0702ee5152f8e9c",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Trump Media faces legal setback over paid access to president's market-moving posts",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687378-trump-media-faces-legal-setback-over-paid-access-to-presidents-market-moving-posts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687378-trump-media-faces-legal-setback-over-paid-access-to-presidents-market-moving-posts?feed_item_type=news",
+    "publishedAt": "2026-12-30T05:18:26.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "djt"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "trumpmediafaceslegalsetbackoverpaidaccesstopresidentsmarketmovingposts"
+  },
+  {
+    "id": "8622db2f62968490",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Lockheed Martin secures $69.8M Army contract modification for AH-64 Apache sensor support",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687381-lockheed-martin-secures-698m-army-contract-modification-for-ah-64-apache-sensor-support?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687381-lockheed-martin-secures-698m-army-contract-modification-for-ah-64-apache-sensor-support?feed_item_type=news",
+    "publishedAt": "2026-12-30T05:16:38.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "lmt",
+      "lmt:ca"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "lockheedmartinsecures698marmycontractmodificationforah64apachesensorsupport"
+  },
+  {
+    "id": "48549348f2c3db66",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "France's National Assembly website defaced",
+    "summary": "",
+    "url": "https://www.assemblee-nationale.fr/",
+    "canonicalUrl": "https://www.assemblee-nationale.fr/",
+    "publishedAt": "2026-12-30T04:01:11.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 62,
+      "comments": 13
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "francesnationalassemblywebsitedefaced"
+  },
+  {
+    "id": "b09f102da67e54db",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "原力灵机临界点签约共研，回应大模型冲击",
+    "summary": "12月29日的签约仪式后，两位创始人用30多分钟回答了同一个问题，通用大模型冲到面前之后，模型加灵巧手的组合还剩多少空间。",
+    "url": "https://www.tmtpost.com/8257564.html",
+    "canonicalUrl": "https://www.tmtpost.com/8257564.html",
+    "publishedAt": "2026-12-30T03:56:26.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "原力灵机临界点签约共研回应大模型冲击"
+  },
+  {
+    "id": "4c9e3836914fc6bb",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "爱美客3.3亿赎回童颜针，但医美行业的牌照红利到期了",
+    "summary": "赔钱拿回代理权，市场已翻了天。",
+    "url": "https://www.tmtpost.com/8257472.html",
+    "canonicalUrl": "https://www.tmtpost.com/8257472.html",
+    "publishedAt": "2026-12-30T03:25:00.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "爱美客33亿赎回童颜针但医美行业的牌照红利到期了"
+  },
+  {
+    "id": "fe53d31497b89985",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "基金市场概况与资产配置观点（12.21—12.27）",
+    "summary": "在基金市场，新发基金募集份额合计257.27亿份，其中纯债型基金占比七成，22只基金产品发生清盘。",
+    "url": "https://www.tmtpost.com/8257584.html",
+    "canonicalUrl": "https://www.tmtpost.com/8257584.html",
+    "publishedAt": "2026-12-30T03:18:55.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "基金市场概况与资产配置观点12211227"
+  },
+  {
+    "id": "fee11d34a6835178",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "上市公司TOP5济安评估（12月21日至12月27日）",
+    "summary": "本周机构调研热度较上周相比有所降温，单家公司接待的机构数量也同步下滑，头部标的的扎堆调研效应有所减弱。",
+    "url": "https://www.tmtpost.com/8257573.html",
+    "canonicalUrl": "https://www.tmtpost.com/8257573.html",
+    "publishedAt": "2026-12-30T03:18:41.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "上市公司top5济安评估12月21日至12月27日"
+  },
+  {
+    "id": "3c3ad761c8d457f0",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "互联网大厂，全面重资产化",
+    "summary": "大厂换骨，算力入表。",
+    "url": "https://www.tmtpost.com/8257444.html",
+    "canonicalUrl": "https://www.tmtpost.com/8257444.html",
+    "publishedAt": "2026-12-30T03:16:00.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "互联网大厂全面重资产化"
+  },
+  {
+    "id": "1f356b5a933c1cd4",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "“耐用五年”成新卖点，手机厂商为何自断财路？",
+    "summary": "智能手机，告别“快消时代”。",
+    "url": "https://www.tmtpost.com/8257329.html",
+    "canonicalUrl": "https://www.tmtpost.com/8257329.html",
+    "publishedAt": "2026-12-30T03:12:00.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "耐用五年成新卖点手机厂商为何自断财路"
+  },
+  {
+    "id": "d4a1e9b8679c5473",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "GFlow v1.6.0 发布：Go 生态、轻量级、极易扩展、国产数据库开箱即用的中国式审批工作流平台",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504643",
+    "canonicalUrl": "https://www.oschina.net/news/504643",
+    "publishedAt": "2026-12-30T02:40:05.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "gflowv160发布go生态轻量级极易扩展国产数据库开箱即用的中国式审批工作流平台"
+  },
+  {
+    "id": "c5e3cb00ab488bf0",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "老婆的 iphone15 pro max 512 只剩下 10g 了",
+    "summary": "老婆的 iphone15 pro max 512 只剩下 10g 了，想删点东西，又怕删除，各位老哥们，有什么好的工具吗？",
+    "url": "https://www.v2ex.com/t/1268677",
+    "canonicalUrl": "https://www.v2ex.com/t/1268677",
+    "publishedAt": "2026-12-30T02:08:22.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "iPhone"
+    ],
+    "signals": {
+      "replies": 95
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "老婆的iphone15promax512只剩下10g了"
+  },
+  {
+    "id": "e5bfbb60469dff42",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+    "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
+    "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-30T01:45:00.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mylatebrotherleft70ofhisestatetohisfavoritecharitieshowcaniundothis"
+  },
+  {
+    "id": "e23af1127df8cace",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "有孩子的家庭，今年冬天你们家仔生病了吗",
+    "summary": "孩子不到三岁，因为今年上了小小班，幼儿园里交叉感染特别严重，之前基本不去医院的，下半年光发烧就三次。",
+    "url": "https://www.v2ex.com/t/1268656",
+    "canonicalUrl": "https://www.v2ex.com/t/1268656",
+    "publishedAt": "2026-12-30T01:36:26.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 105
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "有孩子的家庭今年冬天你们家仔生病了吗"
+  },
+  {
+    "id": "7ef05abd7bc6bee2",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+    "summary": "The ‘death cross’ is more often than not a lagging indicator.",
+    "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-30T01:33:00.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "dowandsp500seetheirfirstdeathcrossessinceapril2025"
+  },
+  {
+    "id": "7a1476ceeaf59d15",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "一年一度，私企老登的服从性测试，公司群里的信息",
+    "summary": "所有人 [跨年欢聚学习邀约] 各位同事： 岁末收官，聚力迎新。",
+    "url": "https://www.v2ex.com/t/1268651",
+    "canonicalUrl": "https://www.v2ex.com/t/1268651",
+    "publishedAt": "2026-12-30T01:31:25.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 47
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "一年一度私企老登的服从性测试公司群里的信息"
+  },
+  {
+    "id": "deafe4bb1562be16",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "新时代乞丐",
+    "summary": "OP 每天开车上班都遇到的奇葩事,不吐不快.",
+    "url": "https://www.v2ex.com/t/1268635",
+    "canonicalUrl": "https://www.v2ex.com/t/1268635",
+    "publishedAt": "2026-12-30T00:38:33.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "生活"
+    ],
+    "signals": {
+      "replies": 49
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "新时代乞丐"
+  },
+  {
+    "id": "a02dad75994403a9",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+    "summary": "“He has given them until March 2027 to move out.”",
+    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-30T00:00:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "mybrotherkindlytookinourfatherbutnowhesevictingmysistersfromourfamilyhomewhatcanido"
+  },
+  {
+    "id": "85f519c707862163",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+    "summary": "“It’s far easier to live off a pile of money than to wonder if you will even ear…",
+    "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-29T23:45:00.000Z",
+    "fetchedAt": "2026-12-29T07:00:34.166Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "retireesfeartheir401kswillrundrysowhydotherestofustreatourpaychecksasinfinite"
+  },
+  {
+    "id": "f7bc9bf4b384204c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Happy 17th Birthday to Krebsonsecurity.com",
+    "summary": "",
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "canonicalUrl": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com",
+    "publishedAt": "2026-12-29T23:33:38.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 222,
+      "comments": 19
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "happy17thbirthdaytokrebsonsecuritycom"
+  },
+  {
+    "id": "47d6cb7ff727f2cf",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+    "summary": "Some experts see the coming hearings as just ‘political theater,’ while others s…",
+    "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-29T23:11:00.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "aistopceostofaceoffwithnewdemocraticledcongresswhymoresafetyrulescouldbenefitbigtech"
+  },
+  {
+    "id": "32ce61ae43294871",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Why is everyone making the same game?",
+    "summary": "",
+    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+    "canonicalUrl": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game",
+    "publishedAt": "2026-12-29T22:09:08.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 450,
+      "comments": 314
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "whyiseveryonemakingthesamegame"
+  },
+  {
+    "id": "14628d2440d14e32",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Ask HN: Best short but information dense books?",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51109767",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=51109767",
+    "publishedAt": "2026-12-29T20:50:58.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 459,
+      "comments": 337
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "askhnbestshortbutinformationdensebooks"
+  },
+  {
+    "id": "c4cd8a725d4bb6c3",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "summary": "",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "canonicalUrl": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "publishedAt": "2026-12-29T20:17:47.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 209,
+      "comments": 33
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "confusedtcplinuxremotekernelmemorycorruptionondefaultconfiguration"
+  },
+  {
+    "id": "6e885319c15b5f6a",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "A 26-year-old glibc bug that gives you root without a password",
+    "summary": "",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "canonicalUrl": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "publishedAt": "2026-12-29T20:01:30.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 955,
+      "comments": 392
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "a26yearoldglibcbugthatgivesyourootwithoutapassword"
+  },
+  {
+    "id": "348d34aa37bacb2a",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+    "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed wi…",
+    "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-29T19:33:00.000Z",
+    "fetchedAt": "2026-12-23T15:46:30.413Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "gifting19000taxfreesoundssimpleuntilfamilyexpectationsandstringsattachedgetintheway"
+  },
+  {
+    "id": "47c191e91c8268be",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "We have forgotten that privacy is a means, not a goal [video]",
+    "summary": "",
+    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+    "canonicalUrl": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+    "publishedAt": "2026-12-29T19:14:09.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 190,
+      "comments": 99
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "wehaveforgottenthatprivacyisameansnotagoalvideo"
+  },
+  {
+    "id": "c5b7d10cd4031023",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+    "summary": "After ripping off the fastest pace of growth in three years, the U.S.",
+    "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-29T18:43:00.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "netzeroeconomygdpcouldshownogrowthattheendof2026butdontbefooled"
+  },
+  {
+    "id": "9b8852e903583649",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027.",
+    "summary": "Stock-market declines between Christmas and New Year’s aren’t the kiss of death",
+    "url": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-29T18:05:00.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "whatiftheresnosantaclausrallyagainthisyearwhyinvestorsshouldntpanicabout2027"
+  },
+  {
     "id": "d09951e985fca6f6",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -15,6 +758,50 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "让好内容发生让真经验流动aicon北京2026优秀出品人与明星讲师揭晓"
+  },
+  {
+    "id": "36362262b2dc7122",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "summary": "",
+    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "canonicalUrl": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "publishedAt": "2026-12-29T17:06:32.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 257,
+      "comments": 30
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "japanengineerbehindqrcodedrewinspirationfromgoboardgameswithfather"
+  },
+  {
+    "id": "0e4c6188504ad070",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Europe's Electricity, Live",
+    "summary": "",
+    "url": "https://380kv.eu/",
+    "canonicalUrl": "https://380kv.eu/",
+    "publishedAt": "2026-12-29T16:56:17.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 651,
+      "comments": 274
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "europeselectricitylive"
   },
   {
     "id": "6fbd50d563ec054c",
@@ -212,6 +999,23 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "thisretirementtaxmovespiked25overthepastyearbutmillionsstillriskmissingthedec31deadline"
+  },
+  {
+    "id": "bb38cf8b9084bc46",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "世界最大光学望远镜完成首次圆顶半圈转动",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86292",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86292",
+    "publishedAt": "2026-12-29T16:00:01.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "世界最大光学望远镜完成首次圆顶半圈转动"
   },
   {
     "id": "00511e8a711849dc",

@@ -22,6 +22,28 @@
     "titleKey": "marlin4b26gbmodelbeatingmistral24bandgemma12bat115ts"
   },
   {
+    "id": "063bdfb2b0f54f70",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "The next wave of software innovation will come from removing layers",
+    "summary": "",
+    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+    "canonicalUrl": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+    "publishedAt": "2026-12-29T15:33:56.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 209,
+      "comments": 102
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "thenextwaveofsoftwareinnovationwillcomefromremovinglayers"
+  },
+  {
     "id": "7f2cf906650f248f",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -88,23 +110,6 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "google称其gemini4hydrogen和carbon代码被盗"
-  },
-  {
-    "id": "a02dad75994403a9",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
-    "summary": "“He has given them until March 2027 to move out.”",
-    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-29T15:00:00.000Z",
-    "fetchedAt": "2026-12-29T07:00:34.166Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mybrotherkindlytookinourfatherbutnowhesevictingmysistersfromourfamilyhomewhatcanido"
   },
   {
     "id": "84ff5139ba36d05f",
@@ -206,7 +211,7 @@
     "sourceId": "hn-front",
     "sourceName": "Hacker News",
     "channel": "tech",
-    "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+    "title": "Unauthorized exfiltration from a testing environment",
     "summary": "",
     "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
     "canonicalUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
@@ -216,12 +221,12 @@
       "hacker-news"
     ],
     "signals": {
-      "points": 598,
-      "comments": 331
+      "points": 1620,
+      "comments": 807
     },
     "lang": "en",
     "weight": 92,
-    "titleKey": "googlesaysattackercopiedgemini4hydrogenandcarboncode"
+    "titleKey": "unauthorizedexfiltrationfromatestingenvironment"
   },
   {
     "id": "003448686caf7f8c",
@@ -239,6 +244,25 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "sql写对了业务答案就一定正确吗解读snowflake业务本体技术实践"
+  },
+  {
+    "id": "44e545a85bdeecc2",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "开源 Rust 工作台 MateOne v0.3.2 发布：统一纳管 30 款 AI CLI，内置替代 IDEA/Navicat/SecureCRT/Postman/K8s 的全套研发面板",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504635",
+    "canonicalUrl": "https://www.oschina.net/news/504635",
+    "publishedAt": "2026-12-29T14:02:53.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "开源rust工作台mateonev032发布统一纳管30款aicli内置替代ideanavicatsecurecrtpostmank8s的全套研发面板"
   },
   {
     "id": "0d8948f50adc0591",
@@ -652,8 +676,8 @@
       "desktop-app"
     ],
     "signals": {
-      "stars": 2026,
-      "forks": 37
+      "stars": 2088,
+      "forks": 49
     },
     "lang": "en",
     "weight": 90,
@@ -675,6 +699,48 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "城市之光将进入公有领域"
+  },
+  {
+    "id": "851ee7771fc9c199",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳",
+    "summary": "别看现在国内外对 anthropic 喊打喊杀，但我觉得 A/可能就会在这种舆论狂潮中越来越稳。",
+    "url": "https://www.v2ex.com/t/1268544",
+    "canonicalUrl": "https://www.v2ex.com/t/1268544",
+    "publishedAt": "2026-12-29T09:09:25.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 71
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "虽然我也痛恨anthropic但悲观的觉得a的地位可能会越来越稳"
+  },
+  {
+    "id": "6a4eabaf084db24a",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "我非常推荐各位程序员去 X 上运营一下个人的 X 账号,不管是开源还是商业推广都有不错的效果。",
+    "summary": "我是 12 月 5 号正式在 x 上运营个人账号，开了认证，主打的是独立开发者，做买断 APP 的。",
+    "url": "https://www.v2ex.com/t/1268543",
+    "canonicalUrl": "https://www.v2ex.com/t/1268543",
+    "publishedAt": "2026-12-29T09:09:05.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "程序员"
+    ],
+    "signals": {
+      "replies": 49
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "我非常推荐各位程序员去x上运营一下个人的x账号不管是开源还是商业推广都有不错的效果"
   },
   {
     "id": "3d2381c206a06efe",
@@ -743,10 +809,10 @@
     "publishedAt": "2026-12-29T08:51:11.000Z",
     "fetchedAt": "2026-12-29T16:31:33.201Z",
     "tags": [
-      "情感问题"
+      "生活"
     ],
     "signals": {
-      "replies": 95
+      "replies": 172
     },
     "lang": "zh",
     "weight": 55,
@@ -825,6 +891,27 @@
     "lang": "zh",
     "weight": 64,
     "titleKey": "马斯克22万块gb300训练完36t模型只要20天旧jax栈要半年"
+  },
+  {
+    "id": "031f7a5c49458669",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "40 岁的职场老狗，我的幸与不幸。",
+    "summary": "先说下个人情况：40 岁+女+未婚未育+北京互联网公司+数据分析师 昨天我们组一个能力不错的女生合同到期，没有被续约。",
+    "url": "https://www.v2ex.com/t/1268499",
+    "canonicalUrl": "https://www.v2ex.com/t/1268499",
+    "publishedAt": "2026-12-29T06:59:35.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 95
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "40岁的职场老狗我的幸与不幸"
   },
   {
     "id": "1d335e760835a126",
@@ -1070,23 +1157,6 @@
     "titleKey": "anthropic声称将删除从用户机器上收集的欺诈检测信息"
   },
   {
-    "id": "85f519c707862163",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
-    "summary": "“It’s far easier to live off a pile of money than to wonder if you will even ear…",
-    "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-29T05:30:00.000Z",
-    "fetchedAt": "2026-12-29T07:00:34.166Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "wefearour401kwillrunoutsowhydowetreatourpaychecksasinfinite"
-  },
-  {
     "id": "f7723797cb6b2e59",
     "sourceId": "seekingalpha-news",
     "sourceName": "Seeking Alpha · 快讯",
@@ -1320,6 +1390,28 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "花了半年做了个浏览器本地编辑pdf的工具送20个终身license"
+  },
+  {
+    "id": "198633955cee6088",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "A £6 radar motion sensor that detects people through a closed door",
+    "summary": "",
+    "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+    "canonicalUrl": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601",
+    "publishedAt": "2026-12-29T03:36:59.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 125,
+      "comments": 23
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "a6radarmotionsensorthatdetectspeoplethroughacloseddoor"
   },
   {
     "id": "4ef1d65d1bc933f0",
@@ -1958,23 +2050,6 @@
     "lang": "en",
     "weight": 68,
     "titleKey": "itsnotjustchipshownewcontrolsonexportstochinacouldhitthebroaderaitrade"
-  },
-  {
-    "id": "348d34aa37bacb2a",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-    "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed wi…",
-    "url": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-28T17:45:00.000Z",
-    "fetchedAt": "2026-12-23T15:46:30.413Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "gifting19000taxfreesoundssimpleuntilfamilyexpectationsandstringsattachedgetintheway"
   },
   {
     "id": "503d7eae2f7b31bc",

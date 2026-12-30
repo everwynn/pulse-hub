@@ -1290,8 +1290,8 @@
       "headless-browser"
     ],
     "signals": {
-      "stars": 4730,
-      "forks": 351
+      "stars": 5083,
+      "forks": 381
     },
     "lang": "en",
     "weight": 90,
@@ -1325,7 +1325,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "anomalyco/bloodshot",
-    "summary": "A code-first film studio written in Blood · C · ★ 6566",
+    "summary": "A code-first film studio written in Blood · C · ★ 7078",
     "url": "https://github.com/anomalyco/bloodshot",
     "canonicalUrl": "https://github.com/anomalyco/bloodshot",
     "publishedAt": "2026-12-25T22:13:37.000Z",
@@ -1334,8 +1334,8 @@
       "C"
     ],
     "signals": {
-      "stars": 6566,
-      "forks": 361
+      "stars": 7078,
+      "forks": 413
     },
     "lang": "en",
     "weight": 90,
@@ -1726,7 +1726,7 @@
     "sourceName": "GitHub 新晋热门",
     "channel": "tech",
     "title": "rysana-os/ftlc",
-    "summary": "FTLC is a C and C++ compiler · C++ · ★ 2021",
+    "summary": "FTLC is a C and C++ compiler · C++ · ★ 2080",
     "url": "https://github.com/rysana-os/ftlc",
     "canonicalUrl": "https://github.com/rysana-os/ftlc",
     "publishedAt": "2026-12-25T16:00:50.000Z",
@@ -1735,8 +1735,8 @@
       "C++"
     ],
     "signals": {
-      "stars": 2021,
-      "forks": 128
+      "stars": 2080,
+      "forks": 131
     },
     "lang": "en",
     "weight": 90,

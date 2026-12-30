@@ -529,8 +529,8 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 31,
-      "comments": 25
+      "reactions": 35,
+      "comments": 29
     },
     "lang": "en",
     "weight": 60,
@@ -749,6 +749,28 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "今年以来你们都替换了哪些app我先来"
+  },
+  {
+    "id": "cc81b63894365671",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "NarYuki/Droidmony",
+    "summary": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root · Kotlin · …",
+    "url": "https://github.com/NarYuki/Droidmony",
+    "canonicalUrl": "https://github.com/NarYuki/Droidmony",
+    "publishedAt": "2026-12-28T08:05:24.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "Kotlin"
+    ],
+    "signals": {
+      "stars": 1857,
+      "forks": 169
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "naryukidroidmony"
   },
   {
     "id": "9b87e3ab29882858",
@@ -1128,6 +1150,33 @@
     "lang": "en",
     "weight": 92,
     "titleKey": "fmradiocartridgeforgameboy"
+  },
+  {
+    "id": "ecf828e39c1ce09b",
+    "sourceId": "github-trending",
+    "sourceName": "GitHub 新晋热门",
+    "channel": "tech",
+    "title": "zhinea/tinydroid",
+    "summary": "An entire Android emulator in 50 MB of RAM.",
+    "url": "https://github.com/zhinea/tinydroid",
+    "canonicalUrl": "https://github.com/zhinea/tinydroid",
+    "publishedAt": "2026-12-28T04:20:34.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "C",
+      "adb",
+      "android",
+      "android-emulator",
+      "arm64",
+      "emulator"
+    ],
+    "signals": {
+      "stars": 2698,
+      "forks": 322
+    },
+    "lang": "en",
+    "weight": 90,
+    "titleKey": "zhineatinydroid"
   },
   {
     "id": "4f2bd42c66bb372e",
@@ -1680,6 +1729,31 @@
     "titleKey": "readytoretireanswerthese5questionstomakesureyourlifeafterworkisahappyone"
   },
   {
+    "id": "c6b82c64021df7d8",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "Over 400 comments fixed my AI audit record",
+    "summary": "Six months after an AI system makes a decision, someone will ask you to explain …",
+    "url": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+    "canonicalUrl": "https://dev.to/startupcafe/over-400-comments-fixed-my-ai-audit-record-2en7",
+    "publishedAt": "2026-12-27T22:23:34.000Z",
+    "fetchedAt": "2026-12-30T06:15:54.622Z",
+    "tags": [
+      "ai",
+      "discuss",
+      "security",
+      "startup"
+    ],
+    "signals": {
+      "reactions": 84,
+      "comments": 84
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "over400commentsfixedmyaiauditrecord"
+  },
+  {
     "id": "e9787a11b080d451",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -1842,7 +1916,7 @@
       "pets"
     ],
     "signals": {
-      "reactions": 95,
+      "reactions": 96,
       "comments": 16
     },
     "lang": "en",
@@ -1867,8 +1941,8 @@
       "writing"
     ],
     "signals": {
-      "reactions": 127,
-      "comments": 126
+      "reactions": 141,
+      "comments": 134
     },
     "lang": "en",
     "weight": 60,
