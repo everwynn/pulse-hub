@@ -199,6 +199,28 @@
     "titleKey": "learnhowtomoneymaxxinthenewyear"
   },
   {
+    "id": "159b98ddc60a76e0",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "JD.com to train 100k engineers to run robots remotely",
+    "summary": "",
+    "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+    "canonicalUrl": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely",
+    "publishedAt": "2026-12-30T14:51:36.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 55,
+      "comments": 48
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "jdcomtotrain100kengineerstorunrobotsremotely"
+  },
+  {
     "id": "7f2cf906650f248f",
     "sourceId": "marketwatch-top",
     "sourceName": "MarketWatch · 头条",
@@ -1150,8 +1172,8 @@
       "programming"
     ],
     "signals": {
-      "reactions": 110,
-      "comments": 27
+      "reactions": 112,
+      "comments": 31
     },
     "lang": "en",
     "weight": 60,
@@ -2011,23 +2033,6 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "从问数到自建agent出海企业正在把主动权还给业务一线"
-  },
-  {
-    "id": "efee37135a24217c",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-    "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for…",
-    "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-29T16:07:00.000Z",
-    "fetchedAt": "2026-12-24T15:41:11.030Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "shouldiretiretobecomeababysittinggrandmawasourmostpopularretirementquestionthisyear"
   },
   {
     "id": "8f460ac0cc6ae629",

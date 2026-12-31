@@ -287,6 +287,28 @@
     "titleKey": "pinterest重构了guardian滥用检测平台将索引数据的规模从2万列缩减至1千列"
   },
   {
+    "id": "2a3b802dbb69f2dd",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
+    "summary": "",
+    "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
+    "canonicalUrl": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record",
+    "publishedAt": "2026-12-29T13:33:18.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 31,
+      "comments": 10
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "researcherusedaniphonecameraandaitoreconstructsoundfromavinylrecord"
+  },
+  {
     "id": "27a0a1df2c914d7e",
     "sourceId": "solidot",
     "sourceName": "Solidot 奇客",
@@ -411,8 +433,8 @@
       "productivity"
     ],
     "signals": {
-      "reactions": 63,
-      "comments": 55
+      "reactions": 78,
+      "comments": 64
     },
     "lang": "en",
     "weight": 60,
@@ -706,8 +728,8 @@
       "desktop-app"
     ],
     "signals": {
-      "stars": 2135,
-      "forks": 62
+      "stars": 2153,
+      "forks": 65
     },
     "lang": "en",
     "weight": 90,
@@ -1383,8 +1405,8 @@
       "buildinpublic"
     ],
     "signals": {
-      "reactions": 105,
-      "comments": 57
+      "reactions": 120,
+      "comments": 63
     },
     "lang": "en",
     "weight": 60,

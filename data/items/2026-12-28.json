@@ -529,8 +529,8 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 46,
-      "comments": 40
+      "reactions": 50,
+      "comments": 69
     },
     "lang": "en",
     "weight": 60,
@@ -765,8 +765,8 @@
       "Kotlin"
     ],
     "signals": {
-      "stars": 2866,
-      "forks": 265
+      "stars": 3167,
+      "forks": 296
     },
     "lang": "en",
     "weight": 90,
@@ -1171,8 +1171,8 @@
       "emulator"
     ],
     "signals": {
-      "stars": 3889,
-      "forks": 431
+      "stars": 4228,
+      "forks": 468
     },
     "lang": "en",
     "weight": 90,
@@ -1754,23 +1754,6 @@
     "titleKey": "over400commentsfixedmyaiauditrecord"
   },
   {
-    "id": "e9787a11b080d451",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-    "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leav…",
-    "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-27T21:54:00.000Z",
-    "fetchedAt": "2026-12-23T15:46:30.413Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "thehousefeelshostileasweagewespent35000makingourforeverhomesafeforourretirement"
-  },
-  {
     "id": "19411f6ac8904e07",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -1939,7 +1922,7 @@
     ],
     "signals": {
       "reactions": 97,
-      "comments": 16
+      "comments": 19
     },
     "lang": "en",
     "weight": 60,
@@ -1963,8 +1946,8 @@
       "writing"
     ],
     "signals": {
-      "reactions": 166,
-      "comments": 156
+      "reactions": 171,
+      "comments": 161
     },
     "lang": "en",
     "weight": 60,

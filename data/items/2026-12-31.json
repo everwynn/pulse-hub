@@ -1,5 +1,359 @@
 [
   {
+    "id": "a910f381162cd6e6",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Cyngn changes name to Material Robotics",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687847-cyngn-changes-name-to-material-robotics?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687847-cyngn-changes-name-to-material-robotics?feed_item_type=news",
+    "publishedAt": "2026-12-31T15:50:05.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "cyn"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "cyngnchangesnametomaterialrobotics"
+  },
+  {
+    "id": "69a29a039aaa8f19",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Hackers race to develop Apple iPhone exploit that could affect millions of devices: report",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687848-hackers-race-to-develop-iphone-exploit-that-could-affect-millions-of-devices-report?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687848-hackers-race-to-develop-iphone-exploit-that-could-affect-millions-of-devices-report?feed_item_type=news",
+    "publishedAt": "2026-12-31T15:48:03.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "aapl"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "hackersracetodevelopappleiphoneexploitthatcouldaffectmillionsofdevicesreport"
+  },
+  {
+    "id": "f0847e158f7e7f50",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "EHang granted air operator certificate for passenger flights in Sri Lanka",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687841-ehang-granted-air-operator-certificate-for-passenger-flights-in-sri-lanka?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687841-ehang-granted-air-operator-certificate-for-passenger-flights-in-sri-lanka?feed_item_type=news",
+    "publishedAt": "2026-12-31T15:45:56.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "eh",
+      "evtl",
+      "joby",
+      "achr"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "ehanggrantedairoperatorcertificateforpassengerflightsinsrilanka"
+  },
+  {
+    "id": "f68ebe3875c1da1c",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There’s good news and bad news.",
+    "summary": "The last time jobless claims were this low was in 1969, when the U.S.",
+    "url": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-31T15:37:00.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "uslayoffsfellin2026toa57yearlowbyonemeasuretheresgoodnewsandbadnews"
+  },
+  {
+    "id": "7511f01beefac573",
+    "sourceId": "seekingalpha-news",
+    "sourceName": "Seeking Alpha · 快讯",
+    "channel": "finance",
+    "title": "Julong jumps 27%, extending its sharp run",
+    "summary": "",
+    "url": "https://seekingalpha.com/news/4687842-julong-jumps-27-extending-its-sharp-run?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+    "canonicalUrl": "https://seekingalpha.com/news/4687842-julong-jumps-27-extending-its-sharp-run?feed_item_type=news",
+    "publishedAt": "2026-12-31T15:33:45.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "jlhl"
+    ],
+    "signals": {},
+    "lang": "en",
+    "weight": 58,
+    "titleKey": "julongjumps27extendingitssharprun"
+  },
+  {
+    "id": "16aacba3e6eec278",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Gucci parent CEO’s leaked remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+    "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods …",
+    "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-31T15:32:00.000Z",
+    "fetchedAt": "2026-12-31T06:13:34.198Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "gucciparentceosleakedremarksaboutcrazyconsumersshowtheluxuryindustryislosingitsway"
+  },
+  {
+    "id": "698dbb3c1ad9c19b",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "4chan 全站限制色情内容",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86312",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86312",
+    "publishedAt": "2026-12-31T15:10:56.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "4chan全站限制色情内容"
+  },
+  {
+    "id": "3f7dc08b82982c7c",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Medicare says it’s ‘crushing’ waste, fraud and abuse with AI-backed prior authorizations",
+    "summary": "Critics are raising concerns about denials of care and lack of information about…",
+    "url": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-31T15:03:00.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "medicaresaysitscrushingwastefraudandabusewithaibackedpriorauthorizations"
+  },
+  {
+    "id": "1a8195b86bc4b108",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "职业经理人担任 CEO 的企业更可能降低薪水",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86311",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86311",
+    "publishedAt": "2026-12-31T15:02:51.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "职业经理人担任ceo的企业更可能降低薪水"
+  },
+  {
+    "id": "fba8c7c693161b08",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "summary": "",
+    "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "canonicalUrl": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+    "publishedAt": "2026-12-31T15:01:25.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 355,
+      "comments": 140
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "chatgptdesktopuploadslocalcodewithtrainingandanalyticsoff"
+  },
+  {
+    "id": "be0dfe7abae31287",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Niri 26.12 Released",
+    "summary": "",
+    "url": "https://lwn.net/Articles/1117144/",
+    "canonicalUrl": "https://lwn.net/Articles/1117144",
+    "publishedAt": "2026-12-31T14:58:42.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 47,
+      "comments": 16
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "niri2612released"
+  },
+  {
+    "id": "bc2f1fcce8cf4df8",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Home Assistant, beyond the light switch",
+    "summary": "",
+    "url": "https://dr-knz.net/ha/",
+    "canonicalUrl": "https://dr-knz.net/ha",
+    "publishedAt": "2026-12-31T14:51:14.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 46,
+      "comments": 17
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "homeassistantbeyondthelightswitch"
+  },
+  {
+    "id": "a7a779187870d37a",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+    "summary": "Handling high housing costs and annoying co-workers were prominent themes in thi…",
+    "url": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-31T14:46:00.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "shoulda35yearoldbuyamobilehomecanyousueyourlandlordfornotfixingtheelevatorthesewereourmostreaddollarsignscolumnsof2026"
+  },
+  {
+    "id": "6d0ffda6131b0f5b",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "Firefox 通过欧盟的浏览器选择法律获得 800 万新用户",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86310",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86310",
+    "publishedAt": "2026-12-31T14:45:37.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "firefox通过欧盟的浏览器选择法律获得800万新用户"
+  },
+  {
+    "id": "bcaf522d6f2a86ad",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+    "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buyin…",
+    "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-31T14:43:00.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "howdoyoustackupfinanciallyagainstyourpeersourmostreadmoneystoriesanswerthatquestionandninemoreworthaskingin2027"
+  },
+  {
+    "id": "efee37135a24217c",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
+    "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for…",
+    "url": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-31T14:30:00.000Z",
+    "fetchedAt": "2026-12-24T15:41:11.030Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "shouldiretiretobecomeababysittinggrandmawasourmostpopularretirementquestionthisyear"
+  },
+  {
+    "id": "e9787a11b080d451",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+    "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leav…",
+    "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-31T14:28:00.000Z",
+    "fetchedAt": "2026-12-23T15:46:30.413Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "thehousefeelshostileasweagewespent35000makingourforeverhomesafeforourretirement"
+  },
+  {
+    "id": "dd07d11b343040be",
+    "sourceId": "marketwatch-top",
+    "sourceName": "MarketWatch · 头条",
+    "channel": "finance",
+    "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+    "summary": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day…",
+    "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+    "canonicalUrl": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+    "publishedAt": "2026-12-31T14:27:00.000Z",
+    "fetchedAt": "2026-12-31T06:13:34.198Z",
+    "tags": [],
+    "signals": {},
+    "lang": "en",
+    "weight": 68,
+    "titleKey": "isthestockmarketopenonnewyearseveandnewyearsday"
+  },
+  {
+    "id": "3a9c5a718ba187dc",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "\"Good Enough\" Local Inference on Mac",
+    "summary": "",
+    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "canonicalUrl": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac",
+    "publishedAt": "2026-12-31T14:04:36.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 85,
+      "comments": 47
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "goodenoughlocalinferenceonmac"
+  },
+  {
     "id": "eadb0fc0f96cdd65",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -17,6 +371,84 @@
     "titleKey": "anthropic利用基于结果的策略进行代码审核将回滚数量减少了三分之二"
   },
   {
+    "id": "797dc099813c424c",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "9,502 programming languages in one self-reproducing loop",
+    "summary": "",
+    "url": "https://ghuntley.com/quine/",
+    "canonicalUrl": "https://ghuntley.com/quine",
+    "publishedAt": "2026-12-31T13:55:13.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 82,
+      "comments": 59
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "9502programminglanguagesinoneselfreproducingloop"
+  },
+  {
+    "id": "1f2a5e526557790c",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
+    "summary": "算力大单是否能转化为业绩，还要看后面几个交付节点。",
+    "url": "https://www.tmtpost.com/8259607.html",
+    "canonicalUrl": "https://www.tmtpost.com/8259607.html",
+    "publishedAt": "2026-12-31T13:45:51.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "换主半年后签下3161亿算力大单金海高科第二曲线待验收"
+  },
+  {
+    "id": "bd4d76c87853a1c3",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "卫星图像展示厄尔尼诺的全球影响",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86308",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86308",
+    "publishedAt": "2026-12-31T13:20:17.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "卫星图像展示厄尔尼诺的全球影响"
+  },
+  {
+    "id": "3e956a5f10f3dabe",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Maybe We're All a Bit Liable?",
+    "summary": "",
+    "url": "https://leejo.github.io/2026/12/31/liability/",
+    "canonicalUrl": "https://leejo.github.io/2026/12/31/liability",
+    "publishedAt": "2026-12-31T13:07:42.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 52,
+      "comments": 31
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "maybewereallabitliable"
+  },
+  {
     "id": "561fd8a96575fe2a",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -32,6 +464,28 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "groundcover推出面向值班工程师和ai代理的investigations功能"
+  },
+  {
+    "id": "b0788feea39596b3",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Performance Prompts",
+    "summary": "",
+    "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "canonicalUrl": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+    "publishedAt": "2026-12-31T12:15:39.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 133,
+      "comments": 24
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "performanceprompts"
   },
   {
     "id": "c9f921bd7043e3d3",
@@ -85,6 +539,40 @@
     "titleKey": "storybook11正式发布新增智能体能力csf4factoryapi与无界面cli"
   },
   {
+    "id": "94feb8064eaf3292",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "4.98亿收编四家疏散企业，青鸟智控更名后首笔并购落子",
+    "summary": "无业绩承诺的家族资产包，现金底线替代对赌风控。",
+    "url": "https://www.tmtpost.com/8259557.html",
+    "canonicalUrl": "https://www.tmtpost.com/8259557.html",
+    "publishedAt": "2026-12-31T10:57:05.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "498亿收编四家疏散企业青鸟智控更名后首笔并购落子"
+  },
+  {
+    "id": "96f79eefb1be319a",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "大疆与拓竹都存在竞业协议，但各有商业计算",
+    "summary": "把大疆、拓竹的做法放在一起看，一个容易被忽略的事实是：不只大疆有竞业协议，拓竹也有。",
+    "url": "https://www.tmtpost.com/8259577.html",
+    "canonicalUrl": "https://www.tmtpost.com/8259577.html",
+    "publishedAt": "2026-12-31T10:42:13.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "大疆与拓竹都存在竞业协议但各有商业计算"
+  },
+  {
     "id": "c7ed5763fec20d19",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -100,6 +588,136 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "谷歌两款gemini4模型代码被盗fbi介入调查"
+  },
+  {
+    "id": "ae12ed94b2b2a836",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "独立开源浏览器 Ladybird 发布 Windows 版本",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504694/ladybird-windows-alpha",
+    "canonicalUrl": "https://www.oschina.net/news/504694/ladybird-windows-alpha",
+    "publishedAt": "2026-12-31T10:35:31.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "独立开源浏览器ladybird发布windows版本"
+  },
+  {
+    "id": "d379ca823b0ac060",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "中国拟立AI法，大厂迎来新考验",
+    "summary": "中国拟立AI法，大厂迎来新考验",
+    "url": "https://www.tmtpost.com/8259269.html",
+    "canonicalUrl": "https://www.tmtpost.com/8259269.html",
+    "publishedAt": "2026-12-31T10:27:59.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "中国拟立ai法大厂迎来新考验"
+  },
+  {
+    "id": "149a3d1ac42cb71f",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "大疆的人才，大疆的对手",
+    "summary": "两家公司的路径不同，却都让大疆面临一个新问题：今天的竞争对手，究竟应该如何定义？",
+    "url": "https://www.tmtpost.com/8259189.html",
+    "canonicalUrl": "https://www.tmtpost.com/8259189.html",
+    "publishedAt": "2026-12-31T10:21:16.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "大疆的人才大疆的对手"
+  },
+  {
+    "id": "3661c6706e0674a4",
+    "sourceId": "tmtpost",
+    "sourceName": "钛媒体",
+    "channel": "finance",
+    "title": "后Astra时代，视触觉如何撬动机器人数据的下个千万小时？",
+    "summary": "与李瑞聊：从MIT到纬钛机器人的十年",
+    "url": "https://www.tmtpost.com/8259191.html",
+    "canonicalUrl": "https://www.tmtpost.com/8259191.html",
+    "publishedAt": "2026-12-31T10:21:14.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "投稿"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 66,
+    "titleKey": "后astra时代视触觉如何撬动机器人数据的下个千万小时"
+  },
+  {
+    "id": "47f541fd53f70d58",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "朗兰兹纲领可能已部分解决",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86305",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86305",
+    "publishedAt": "2026-12-31T10:16:43.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "朗兰兹纲领可能已部分解决"
+  },
+  {
+    "id": "1151498214a3da84",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Tell HN: Happy New Year",
+    "summary": "",
+    "url": "https://news.ycombinator.com/item?id=51130763",
+    "canonicalUrl": "https://news.ycombinator.com/item?id=51130763",
+    "publishedAt": "2026-12-31T10:11:24.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 406,
+      "comments": 151
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "tellhnhappynewyear"
+  },
+  {
+    "id": "fa57291f43ea756d",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "有人翻了 VLC 的圣诞帽彩蛋源码，发现输入一串 Konami 代码会让播放器下雪",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504693/vlc-santa-hat",
+    "canonicalUrl": "https://www.oschina.net/news/504693/vlc-santa-hat",
+    "publishedAt": "2026-12-31T10:06:55.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "有人翻了vlc的圣诞帽彩蛋源码发现输入一串konami代码会让播放器下雪"
   },
   {
     "id": "844dd5a39f450bd7",
@@ -119,6 +737,25 @@
     "titleKey": "kirocrew保障软件工厂每周千条pr稳定交付"
   },
   {
+    "id": "6c4ec6ce4364d4fb",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "AI 为什么会编造不存在的 Python 接口？悉尼大学等实测8款模型",
+    "summary": "",
+    "url": "https://www.oschina.net/doc/888",
+    "canonicalUrl": "https://www.oschina.net/doc/888",
+    "publishedAt": "2026-12-31T09:03:29.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "ai为什么会编造不存在的python接口悉尼大学等实测8款模型"
+  },
+  {
     "id": "91fe6543ce973978",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -134,6 +771,215 @@
     "lang": "zh",
     "weight": 70,
     "titleKey": "邀您参与2026workbuddy企业版年度评选"
+  },
+  {
+    "id": "3a4a966685cd2088",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "qData 数据中台开源版 v2.0.2 发布：增强 SQL 解析能力，优化脚本执行与 Oracle 元数据采集",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504690",
+    "canonicalUrl": "https://www.oschina.net/news/504690",
+    "publishedAt": "2026-12-31T08:55:21.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "qdata数据中台开源版v202发布增强sql解析能力优化脚本执行与oracle元数据采集"
+  },
+  {
+    "id": "e5a4f59589dd889d",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Claude Sift Beacon Evidence",
+    "summary": "",
+    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "canonicalUrl": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+    "publishedAt": "2026-12-31T08:50:46.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 1005,
+      "comments": 376
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "claudesiftbeaconevidence"
+  },
+  {
+    "id": "29478bf808537fae",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "六角未来提出 VisionCoder，通过三维物体重建增强多模态模型的物理理解能力",
+    "summary": "",
+    "url": "https://www.oschina.net/doc/887",
+    "canonicalUrl": "https://www.oschina.net/doc/887",
+    "publishedAt": "2026-12-31T08:30:57.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "六角未来提出visioncoder通过三维物体重建增强多模态模型的物理理解能力"
+  },
+  {
+    "id": "c5e2129b9fe249b5",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "AMH 7.4 发布，安全稳定轻量纯净的主机面板",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504686",
+    "canonicalUrl": "https://www.oschina.net/news/504686",
+    "publishedAt": "2026-12-31T08:20:44.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "amh74发布安全稳定轻量纯净的主机面板"
+  },
+  {
+    "id": "7efe95638bba4f99",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "NSA 证实 ECC、DSA 和 Diffie-Hellman 加密技术存在弱点",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86304",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86304",
+    "publishedAt": "2026-12-31T08:18:49.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "nsa证实eccdsa和diffiehellman加密技术存在弱点"
+  },
+  {
+    "id": "e3f0a4ead710887b",
+    "sourceId": "hn-front",
+    "sourceName": "Hacker News",
+    "channel": "tech",
+    "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+    "summary": "",
+    "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+    "canonicalUrl": "https://f-droid.org/packages/org.chromium.chrome.fdroid",
+    "publishedAt": "2026-12-31T07:49:12.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "hacker-news"
+    ],
+    "signals": {
+      "points": 182,
+      "comments": 57
+    },
+    "lang": "en",
+    "weight": 92,
+    "titleKey": "chromiumtheopensourcewebbrowsergooglechromeisbuiltfromisinfdroid"
+  },
+  {
+    "id": "683f32d13c597a4f",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "“安卓跑 iOS”开源项目 iDroid 发布更新，显著提升帧率刷新绘制性能",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504684",
+    "canonicalUrl": "https://www.oschina.net/news/504684",
+    "publishedAt": "2026-12-31T07:48:39.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "安卓跑ios开源项目idroid发布更新显著提升帧率刷新绘制性能"
+  },
+  {
+    "id": "d9ccd429955b5d47",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86303",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86303",
+    "publishedAt": "2026-12-31T07:14:19.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "spacex利用anthropic蒸馏训练grok"
+  },
+  {
+    "id": "f5c500d0da9f732c",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "2027 年，AI 行业会迎来十倍加速的跃迁式增长吗？",
+    "summary": "",
+    "url": "https://my.oschina.net/IDP/blog/19873395",
+    "canonicalUrl": "https://my.oschina.net/IDP/blog/19873395",
+    "publishedAt": "2026-12-31T06:38:07.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "2027年ai行业会迎来十倍加速的跃迁式增长吗"
+  },
+  {
+    "id": "6be83f513028d94a",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "AI Agent 上下文越聊越长？我给 Agent 腾出了 4 万 Token",
+    "summary": "",
+    "url": "https://my.oschina.net/u/5783135/blog/19844775",
+    "canonicalUrl": "https://my.oschina.net/u/5783135/blog/19844775",
+    "publishedAt": "2026-12-31T06:37:29.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "综合新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "aiagent上下文越聊越长我给agent腾出了4万token"
+  },
+  {
+    "id": "e3f64759eda5fe41",
+    "sourceId": "solidot",
+    "sourceName": "Solidot 奇客",
+    "channel": "tech",
+    "title": "新浏览器 Ladybird 释出首个 Windows 版本",
+    "summary": "",
+    "url": "https://www.solidot.org/story?sid=86302",
+    "canonicalUrl": "https://www.solidot.org/story?sid=86302",
+    "publishedAt": "2026-12-31T06:30:42.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [],
+    "signals": {},
+    "lang": "zh",
+    "weight": 72,
+    "titleKey": "新浏览器ladybird释出首个windows版本"
   },
   {
     "id": "86b9ce729900a920",
@@ -158,6 +1004,25 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "asianmarketstrademixedonfinaldayof2026aschinapmistabilizestrumpsets15coppertariff"
+  },
+  {
+    "id": "ba927d0712d33287",
+    "sourceId": "oschina",
+    "sourceName": "开源中国",
+    "channel": "tech",
+    "title": "开源数据库管理工具CloudDM支持SQL工单支持数据导入、导出和回滚备份",
+    "summary": "",
+    "url": "https://www.oschina.net/news/504678",
+    "canonicalUrl": "https://www.oschina.net/news/504678",
+    "publishedAt": "2026-12-31T05:56:59.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "软件更新新闻"
+    ],
+    "signals": {},
+    "lang": "zh",
+    "weight": 64,
+    "titleKey": "开源数据库管理工具clouddm支持sql工单支持数据导入导出和回滚备份"
   },
   {
     "id": "e6e9ef287943349e",
@@ -283,23 +1148,6 @@
     "lang": "en",
     "weight": 58,
     "titleKey": "vencannaventures1h2026gaapepsof001revenueof045m"
-  },
-  {
-    "id": "dd07d11b343040be",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
-    "summary": "Wall Street enjoys another three-day holiday weekend this year as New Year’s Day…",
-    "url": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-31T05:01:00.000Z",
-    "fetchedAt": "2026-12-31T06:13:34.198Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "isthestockmarketopenonnewyearseveandnewyearsday"
   },
   {
     "id": "d9c5ea31edee4d52",
@@ -534,11 +1382,32 @@
       "生活"
     ],
     "signals": {
-      "replies": 68
+      "replies": 115
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "家人不幸在电信营业厅内滑倒摔伤住院要求电信赔偿终身免费2000兆宽带过分吧"
+  },
+  {
+    "id": "ef41531b9960fc9e",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "2026 最后一天了，给 2027 的自己定个目标吧",
+    "summary": "明天元旦了，估计大家也不会逛 V2 了，趁着今天上班摸鱼的时间，想想后面的路怎么走 愿 2027 年的你，依然有探索世界的好奇，有重新开始的勇气，也有享受平凡生…",
+    "url": "https://www.v2ex.com/t/1268957",
+    "canonicalUrl": "https://www.v2ex.com/t/1268957",
+    "publishedAt": "2026-12-31T02:08:20.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "职场话题"
+    ],
+    "signals": {
+      "replies": 89
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "2026最后一天了给2027的自己定个目标吧"
   },
   {
     "id": "a02dad75994403a9",
@@ -572,11 +1441,32 @@
       "职场话题"
     ],
     "signals": {
-      "replies": 94
+      "replies": 131
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "尼玛地铁上有人看h片"
+  },
+  {
+    "id": "06e0f96142df8dc9",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "收了几天 claude 解封号了，揭秘下收这个是做什么",
+    "summary": "已经有好几个 v 友联系我出号了，也收了一些，这个论坛目前应该是收不到了，所以揭秘下我收这个做什么。",
+    "url": "https://www.v2ex.com/t/1268945",
+    "canonicalUrl": "https://www.v2ex.com/t/1268945",
+    "publishedAt": "2026-12-31T01:47:00.000Z",
+    "fetchedAt": "2026-12-31T16:23:10.363Z",
+    "tags": [
+      "Claude"
+    ],
+    "signals": {
+      "replies": 115
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "收了几天claude解封号了揭秘下收这个是做什么"
   },
   {
     "id": "63dcad9a439359e8",
@@ -632,7 +1522,7 @@
       "硬件"
     ],
     "signals": {
-      "replies": 59
+      "replies": 121
     },
     "lang": "zh",
     "weight": 55,
@@ -675,28 +1565,11 @@
       "剧集"
     ],
     "signals": {
-      "replies": 78
+      "replies": 91
     },
     "lang": "zh",
     "weight": 55,
     "titleKey": "有人看剧版哈利波特吗"
-  },
-  {
-    "id": "16aacba3e6eec278",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-    "summary": "Comments made by Luca de Meo, CEO of Gucci parent Kering, show the luxury-goods …",
-    "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-31T00:22:00.000Z",
-    "fetchedAt": "2026-12-31T06:13:34.198Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "keringceosremarksaboutcrazyconsumersshowtheluxuryindustryislosingitsway"
   },
   {
     "id": "1279710a635039ed",
@@ -713,7 +1586,7 @@
       "分享创造"
     ],
     "signals": {
-      "replies": 69
+      "replies": 151
     },
     "lang": "zh",
     "weight": 55,
@@ -734,7 +1607,7 @@
       "生活"
     ],
     "signals": {
-      "replies": 160
+      "replies": 195
     },
     "lang": "zh",
     "weight": 55,
@@ -921,8 +1794,8 @@
       "ai"
     ],
     "signals": {
-      "reactions": 85,
-      "comments": 25
+      "reactions": 104,
+      "comments": 64
     },
     "lang": "en",
     "weight": 60,
@@ -948,8 +1821,8 @@
       "claude-code"
     ],
     "signals": {
-      "stars": 2637,
-      "forks": 203
+      "stars": 3570,
+      "forks": 219
     },
     "lang": "en",
     "weight": 90,
