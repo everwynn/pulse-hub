@@ -394,6 +394,31 @@
     "titleKey": "年销百万后零跑让造车的人去卖车"
   },
   {
+    "id": "5b7b5bd69a2c3520",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "CI/CD is underrated",
+    "summary": "Every CI/CD pipeline runs.",
+    "url": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
+    "canonicalUrl": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
+    "publishedAt": "2026-12-29T12:15:15.000Z",
+    "fetchedAt": "2026-12-31T06:13:34.198Z",
+    "tags": [
+      "devops",
+      "github",
+      "cicd",
+      "productivity"
+    ],
+    "signals": {
+      "reactions": 63,
+      "comments": 55
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "cicdisunderrated"
+  },
+  {
     "id": "e52c344400684b1c",
     "sourceId": "tmtpost",
     "sourceName": "钛媒体",
@@ -681,8 +706,8 @@
       "desktop-app"
     ],
     "signals": {
-      "stars": 2118,
-      "forks": 58
+      "stars": 2135,
+      "forks": 62
     },
     "lang": "en",
     "weight": 90,
@@ -1339,6 +1364,31 @@
     "lang": "zh",
     "weight": 74,
     "titleKey": "用iphone直接开发appopenai新功能把mac省了"
+  },
+  {
+    "id": "b859ee72b06e57b7",
+    "sourceId": "devto",
+    "sourceName": "DEV Community",
+    "channel": "tech",
+    "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
+    "summary": "A thank you to the people in my comments, and to DEV for creating this space.",
+    "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
+    "canonicalUrl": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
+    "publishedAt": "2026-12-29T04:30:25.000Z",
+    "fetchedAt": "2026-12-31T06:13:34.198Z",
+    "tags": [
+      "ai",
+      "community",
+      "discuss",
+      "buildinpublic"
+    ],
+    "signals": {
+      "reactions": 105,
+      "comments": 57
+    },
+    "lang": "en",
+    "weight": 60,
+    "titleKey": "devgavemeaoneyearbadgeimadesomeforyou"
   },
   {
     "id": "fc3c356044be44b2",

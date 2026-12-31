@@ -388,23 +388,6 @@
     "titleKey": "拟再豪掷70亿押注泰国超颖电子在aipcb景气周期里负重扩产"
   },
   {
-    "id": "a02dad75994403a9",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
-    "summary": "“He has given them until March 2027 to move out.”",
-    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-30T13:15:00.000Z",
-    "fetchedAt": "2026-12-29T07:00:34.166Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mybrotherkindlytookinourfatherbutnowhesevictingmysistersfromourfamilyhomewhatcanido"
-  },
-  {
     "id": "66bf356af1ec85c4",
     "sourceId": "infoq-cn",
     "sourceName": "InfoQ 中文",
@@ -978,7 +961,7 @@
       "生活"
     ],
     "signals": {
-      "replies": 238
+      "replies": 302
     },
     "lang": "zh",
     "weight": 55,
@@ -1000,6 +983,27 @@
     "lang": "zh",
     "weight": 72,
     "titleKey": "glibc发现有26年历史的无密码本地root提权漏洞"
+  },
+  {
+    "id": "fd4c8b8e3a04a45a",
+    "sourceId": "v2ex-hot",
+    "sourceName": "V2EX 热门",
+    "channel": "tech",
+    "title": "[送终身 License] 支持语音输入和实时字幕的 Mac 翻译工作台，主要不想用沉浸式翻译了",
+    "summary": "给各位 v 友拜个早年，产品之前在发在 TestFlight 上，可看前贴 [/t/1265209](https://www.v2ex.com/t/126520…",
+    "url": "https://www.v2ex.com/t/1268781",
+    "canonicalUrl": "https://www.v2ex.com/t/1268781",
+    "publishedAt": "2026-12-30T06:46:21.000Z",
+    "fetchedAt": "2026-12-31T06:13:34.198Z",
+    "tags": [
+      "分享创造"
+    ],
+    "signals": {
+      "replies": 81
+    },
+    "lang": "zh",
+    "weight": 55,
+    "titleKey": "送终身license支持语音输入和实时字幕的mac翻译工作台主要不想用沉浸式翻译了"
   },
   {
     "id": "1fb0bf7394606585",
@@ -1146,8 +1150,8 @@
       "programming"
     ],
     "signals": {
-      "reactions": 92,
-      "comments": 16
+      "reactions": 110,
+      "comments": 27
     },
     "lang": "en",
     "weight": 60,
@@ -1482,23 +1486,6 @@
     "lang": "zh",
     "weight": 55,
     "titleKey": "老婆的iphone15promax512只剩下10g了"
-  },
-  {
-    "id": "e5bfbb60469dff42",
-    "sourceId": "marketwatch-top",
-    "sourceName": "MarketWatch · 头条",
-    "channel": "finance",
-    "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-    "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
-    "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-    "canonicalUrl": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-    "publishedAt": "2026-12-30T01:45:00.000Z",
-    "fetchedAt": "2026-12-30T06:15:54.622Z",
-    "tags": [],
-    "signals": {},
-    "lang": "en",
-    "weight": 68,
-    "titleKey": "mylatebrotherleft70ofhisestatetohisfavoritecharitieshowcaniundothis"
   },
   {
     "id": "e23af1127df8cace",

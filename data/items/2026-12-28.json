@@ -529,8 +529,8 @@
       "beginners"
     ],
     "signals": {
-      "reactions": 44,
-      "comments": 35
+      "reactions": 46,
+      "comments": 40
     },
     "lang": "en",
     "weight": 60,
@@ -765,8 +765,8 @@
       "Kotlin"
     ],
     "signals": {
-      "stars": 2455,
-      "forks": 229
+      "stars": 2866,
+      "forks": 265
     },
     "lang": "en",
     "weight": 90,
@@ -1171,8 +1171,8 @@
       "emulator"
     ],
     "signals": {
-      "stars": 3374,
-      "forks": 385
+      "stars": 3889,
+      "forks": 431
     },
     "lang": "en",
     "weight": 90,
@@ -1938,7 +1938,7 @@
       "pets"
     ],
     "signals": {
-      "reactions": 96,
+      "reactions": 97,
       "comments": 16
     },
     "lang": "en",
@@ -1963,8 +1963,8 @@
       "writing"
     ],
     "signals": {
-      "reactions": 150,
-      "comments": 148
+      "reactions": 166,
+      "comments": 156
     },
     "lang": "en",
     "weight": 60,
